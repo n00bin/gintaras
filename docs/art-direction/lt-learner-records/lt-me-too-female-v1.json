@@ -1,0 +1,19 @@
+{
+  "id": "lt-me-too-female-v1",
+  "generator": "built-in image_gen",
+  "prompt": "Use case: precise-object-edit. Image 1 is an approved Lithuanian course illustration and the edit target. Image 2 is the identity reference for the female learner. Replace ONLY the yellow-shirted male learner in image 1 with that female learner: warm brown shoulder-length wavy hair, warm skin tone, friendly large oval eyes, plain golden yellow top, navy trousers and cream shoes. If the same learner appears twice, replace both depictions consistently. Preserve the original action, gesture, expression and all essential meaning cues exactly, including food, drink, containers, allergy/negation symbols, country flags, question marks, furniture and books. Keep all other people and their roles unchanged. In two-person scenes the long dark straight-haired woman in green is Rūta; preserve her, replace only the yellow-shirted learner. Do not add new characters or arbitrary objects. Preserve composition, generous margins, flat warm textured storybook style and transparent background. No written words, labels or watermark. Asset: me-too.",
+  "references": [
+    "pics/art-v2/me-too.webp",
+    "docs/art-direction/masters/portrait-learner-female-v1.png"
+  ],
+  "status": "exported",
+  "scope": "Lithuanian first-person learner artwork",
+  "master": "docs/art-direction/masters/lt-me-too-female-v1.png",
+  "asset": "pics/art-v2/lt-me-too-female-v1.webp",
+  "bytes": 43642,
+  "review_status": "approved",
+  "reviewer": "assistant visual review",
+  "reviewed_utc": "2026-11-29T01:57:02.204854+00:00",
+  "reviewed_sha256": "9c7f825b321ce0f7879be4b421b77c41f119bd511bc161e5360f2fea2d29cdd9",
+  "review_reason": "Reviewed generated outputs and final exported 112px/56px sheets on light/dark. Female identity and original picture meanings retained; clean transparent margins. Initial flag-picture haze and halo rejected before integration."
+}

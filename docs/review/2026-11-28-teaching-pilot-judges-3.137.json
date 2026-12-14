@@ -1,0 +1,1895 @@
+{
+  "date": "2026-11-28",
+  "release": "3.137",
+  "build": 209,
+  "scope": "Local optional first-meeting teaching pilot, Lithuanian and Spanish. Not a whole-course audit.",
+  "source_commit": "1795727290fa8e0026f2542923c65e0c54cf194d",
+  "uncommitted_changes_included": true,
+  "source_sha256": {
+    "index.html": "3c17f5b4a02a57a1c5d6d74bd3d715cf9f80ddcc82c566ffb8733d95773a47bc",
+    "sw.js": "093576eb4e2144f151118dcf32f8ce54ad2252de0226ccefd94c641eb9694231",
+    "teaching-pilot.js": "ccdcc4d4361bb2940a9b7106dd494a7fdeded16c2584be31cedc6df3fef7bb9c",
+    "teaching-pilot-content.js": "5153b9dfb406eb4c2fe7cb5484cb0a81403d5424ddcdc4b28d756e84467fd7bd",
+    "learning-design.js": "57b5c3d019daf18ed92022323843cde30d841da7b8b268f18e75b62b2d3042fa",
+    "activity-core.js": "12ab4b15ab89e68c11c761130514920482cb2a26cad40892e589db31ed15dc3b",
+    "lang/lt.js": "8e247cee318a9a365e2192160976b12dde22708671122db9de06ca9ed73d27fc",
+    "lang/es.js": "2892fdc7e7f3bf3069a1d13900a3f0d77ad471af697635cb0ede6c837b006448",
+    "course-path.js": "b30f23df30983f9a56df859102ac92b654939a098a50da7a0104ef6fa62e36bb",
+    "unit-progress.js": "da9d790a7342e8fd71cf147a7265225aaf85e8ee23b887961f580647d81e7049"
+  },
+  "changes": [
+    "Corrective feedback sits beside the reply and scrolls into view.",
+    "Three shuffled listening checks compare audio with four picture meanings.",
+    "Two reading checks identify the author of a message matching a picture.",
+    "Three written responses require interpreting recordings in a neutral station scene.",
+    "Later recall checks listening, reading and written replies without repeating teaching stages."
+  ],
+  "judges": {
+    "new-user": {
+      "judge": "new-user",
+      "build": "3.137 / teaching content v3",
+      "date": "2026-11-28",
+      "scope": {
+        "languages": [
+          "lt",
+          "es"
+        ],
+        "environment": "Isolated headless Chrome, 390x844 and wrong-reply check at 390x640; private fresh contexts, local HTTP server, service workers blocked",
+        "entry": "?lang=lt#teaching-pilot and ?lang=es#teaching-pilot",
+        "historical_report_preserved": "output/judges/new-user-judge-3.136.json"
+      },
+      "tested": [
+        "Both languages: complete model→3 listening trials→2 reading message pairs→build→2-turn interaction→speaking skip→3 audio-dependent station replies→summary→ordinary course lesson. Actual UI buttons and fields; real model playback completed at normal speed.",
+        "Wrong listening image, wrong farewell greeting, invalid station reply, appropriate farewell alternatives, visible full/help tiers, reading resume and station full-example resume.",
+        "Denied microphone route; summary accurately reports Not recorded. No real recording captured.",
+        "Simulated time via Date.now override after completion; later recall button opens listening with no teaching models. Did not claim an elapsed day or actual retention."
+      ],
+      "limits": [
+        "No claim of human learning, hearing quality, pronunciation assessment, native-language correctness certification, fluency, real spaced retention or ranking.",
+        "Headless viewport geometry is not real-phone testing; no onscreen keyboard was simulated. No screen reader, keyboard-only, desktop or offline pass.",
+        "Fresh profiles were used; unrelated onboarding dismissed through state setup. No real existing-account migration or mature-progress protection test. No production source edits or user browser/profile changes.",
+        "Supported answers were obtained through visible help in listening, reading, build and station trials; this tests usability and evidence honesty, not unaided learner difficulty.",
+        "Male profile only in full visits. Female model selection remains source-reviewed, not independently browser-tested here.",
+        "Recall entry was browser-tested; remaining recall transition listening→reading→transfer and omission of model/build/speaking stages were source-reviewed, not all replayed in recall mode."
+      ],
+      "verdict": {
+        "status": "pass for a narrow supported beginner pilot",
+        "blocking_failure_observed": false,
+        "summary": "The two prior medium findings are resolved in the tested scope. Feedback is visible after wrong replies at both viewport heights. Reading requires identifying written-message meaning rather than remembering greeting/farewell order, and station replies require audio interpretation with no scene-answer cue. This remains short greeting practice with honest task-level reporting, not proof of CEFR progress or retention."
+      },
+      "strengths": [
+        {
+          "basis": "firsthand browser",
+          "detail": "Five meaningful image/audio models still precede first learning practice. English help is optional and graduated; restored help remains available on resume."
+        },
+        {
+          "basis": "firsthand browser",
+          "detail": "Three listening recordings with four pictured meanings and two named-author message pairs create more distinct evidence than the previous single listening/sorted exchange."
+        },
+        {
+          "basis": "firsthand browser",
+          "detail": "Neutral station encounter provides no sun or departure arrow: audio must distinguish the requested communicative function before typed reply is enabled."
+        },
+        {
+          "basis": "firsthand browser",
+          "detail": "Wrong reply feedback is placed by the form and scrolled into view. Unsupported/retried work and unrecorded speaking are described accurately in summary."
+        }
+      ],
+      "resolved_findings": [
+        {
+          "id": "NU-136-01",
+          "status": "resolved in tested viewports",
+          "evidence": [
+            {
+              "language": "lt",
+              "stage": "farewell-wrong-844",
+              "hidden": false,
+              "text": "The meeting is ending. Look at the doorway cue and try a farewell.",
+              "rect": {
+                "x": 43,
+                "y": 753.265625,
+                "width": 304,
+                "height": 68.375,
+                "top": 753.265625,
+                "right": 347,
+                "bottom": 821.640625,
+                "left": 43
+              },
+              "viewport": 844,
+              "dialogScroll": 8
+            },
+            {
+              "language": "lt",
+              "stage": "farewell-wrong-640",
+              "hidden": false,
+              "text": "The meeting is ending. Look at the doorway cue and try a farewell.",
+              "rect": {
+                "x": 43,
+                "y": 360.265625,
+                "width": 304,
+                "height": 68.375,
+                "top": 360.265625,
+                "right": 347,
+                "bottom": 428.640625,
+                "left": 43
+              },
+              "viewport": 640,
+              "dialogScroll": 401
+            },
+            {
+              "language": "lt",
+              "stage": "no-mic",
+              "hidden": false,
+              "text": "The microphone could not open. You can practise aloud and continue without a recorded result.",
+              "rect": {
+                "x": 43,
+                "y": 568.109375,
+                "width": 304,
+                "height": 91.5625,
+                "top": 568.109375,
+                "right": 347,
+                "bottom": 659.671875,
+                "left": 43
+              },
+              "viewport": 844,
+              "dialogScroll": 0
+            },
+            {
+              "language": "lt",
+              "stage": "transfer-wrong",
+              "hidden": false,
+              "text": "Replay the message and decide how to respond. A greeting and a farewell do different jobs.",
+              "rect": {
+                "x": 43,
+                "y": 651.453125,
+                "width": 304,
+                "height": 91.5625,
+                "top": 651.453125,
+                "right": 347,
+                "bottom": 743.015625,
+                "left": 43
+              },
+              "viewport": 844,
+              "dialogScroll": 13
+            },
+            {
+              "language": "es",
+              "stage": "farewell-wrong-844",
+              "hidden": false,
+              "text": "The meeting is ending. Look at the doorway cue and try a farewell.",
+              "rect": {
+                "x": 43,
+                "y": 753.265625,
+                "width": 304,
+                "height": 68.375,
+                "top": 753.265625,
+                "right": 347,
+                "bottom": 821.640625,
+                "left": 43
+              },
+              "viewport": 844,
+              "dialogScroll": 8
+            },
+            {
+              "language": "es",
+              "stage": "farewell-wrong-640",
+              "hidden": false,
+              "text": "The meeting is ending. Look at the doorway cue and try a farewell.",
+              "rect": {
+                "x": 43,
+                "y": 360.265625,
+                "width": 304,
+                "height": 68.375,
+                "top": 360.265625,
+                "right": 347,
+                "bottom": 428.640625,
+                "left": 43
+              },
+              "viewport": 640,
+              "dialogScroll": 401
+            },
+            {
+              "language": "es",
+              "stage": "no-mic",
+              "hidden": false,
+              "text": "The microphone could not open. You can practise aloud and continue without a recorded result.",
+              "rect": {
+                "x": 43,
+                "y": 568.109375,
+                "width": 304,
+                "height": 91.5625,
+                "top": 568.109375,
+                "right": 347,
+                "bottom": 659.671875,
+                "left": 43
+              },
+              "viewport": 844,
+              "dialogScroll": 0
+            },
+            {
+              "language": "es",
+              "stage": "transfer-wrong",
+              "hidden": false,
+              "text": "Replay the message and decide how to respond. A greeting and a farewell do different jobs.",
+              "rect": {
+                "x": 43,
+                "y": 651.453125,
+                "width": 304,
+                "height": 91.5625,
+                "top": 651.453125,
+                "right": 347,
+                "bottom": 743.015625,
+                "left": 43
+              },
+              "viewport": 844,
+              "dialogScroll": 13
+            }
+          ],
+          "screenshots": [
+            "output/judges/new-user-3.137/lt-farewell-wrong-844.png",
+            "output/judges/new-user-3.137/lt-farewell-wrong-640.png",
+            "output/judges/new-user-3.137/es-farewell-wrong-844.png",
+            "output/judges/new-user-3.137/es-farewell-wrong-640.png"
+          ]
+        },
+        {
+          "id": "NU-136-02",
+          "status": "resolved for the pilot stated scope",
+          "evidence": "Browser walkthrough shows two picture-to-written-author tasks and three neutral-scene audio-to-typed-reply encounters. Source persists randomized phase plans and rotates trials, removing the former fixed greeting-before-farewell answer rule.",
+          "screenshots": [
+            "output/judges/new-user-3.137/lt-reading.png",
+            "output/judges/new-user-3.137/es-reading.png",
+            "output/judges/new-user-3.137/lt-transfer-1-before.png",
+            "output/judges/new-user-3.137/es-transfer-1-before.png"
+          ]
+        }
+      ],
+      "findings": [],
+      "recommendations": [
+        "Keep outcome wording limited to this short visit; summary already states no CEFR/pronunciation assessment.",
+        "Before broader release, validate real-phone keyboard behavior and actual delayed unaided recall with learners.",
+        "Retain protected-course-progress verification as a separate automated check; fresh-guest browser totals are limited evidence."
+      ],
+      "firsthand_observations": [
+        {
+          "language": "lt",
+          "stage": "models",
+          "text": "Your first meeting\nSave & close\n\nObserve and listen\n\nMeet the greetings. Look at each scene and listen. You can replay before moving on.\n\nLabas\n\nListen\nEnglish help\n\nLabas rytas\n\nListen\nEnglish help\n\nLaba diena\n\nListen\nEnglish help\n\nLabas vakaras\n\nListen\nEnglish help\n\nIki\n\nListen\nEnglish help\nTry understanding them\n\nA greeting starts the meeting. A farewell ends it. Time-specific greetings fit the light shown in the scenes.",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "lt",
+          "stage": "listen-1-before",
+          "text": "Your first meeting\nSave & close\n\nUnderstand what you hear\n\nListen, then choose the picture that matches the message.\n\n1 of 3 recordings\n\nListen to the message\nNeed help?",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "lt",
+          "stage": "listen-wrong",
+          "text": "Your first meeting\nSave & close\n\nUnderstand what you hear\n\nListen, then choose the picture that matches the message.\n\n1 of 3 recordings\n\nListen to the message\n\nListen again and compare the meaning with the pictures. You can ask for a picture cue.\n\nShow a starting word",
+          "feedback": {
+            "hidden": false,
+            "text": "Listen again and compare the meaning with the pictures. You can ask for a picture cue.",
+            "rect": {
+              "x": 43,
+              "y": 573.484375,
+              "width": 304,
+              "height": 91.5625,
+              "top": 573.484375,
+              "right": 347,
+              "bottom": 665.046875,
+              "left": 43
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "lt",
+          "stage": "listen-2-before",
+          "text": "Your first meeting\nSave & close\n\nUnderstand what you hear\n\nListen, then choose the picture that matches the message.\n\n2 of 3 recordings\n\nListen to the message\nNeed help?",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "lt",
+          "stage": "listen-3-before",
+          "text": "Your first meeting\nSave & close\n\nUnderstand what you hear\n\nListen, then choose the picture that matches the message.\n\n3 of 3 recordings\n\nListen to the message\nNeed help?",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "lt",
+          "stage": "reading",
+          "text": "Your first meeting\nSave & close\n\nRead for meaning\n\nRead both messages. Which person wrote the message that matches this picture?\n\n1 of 2 message pairs\n\nRūta\n\nIki\n\nJonas\n\nLabas vakaras\n\nRūta\nJonas\nNeed help?",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "lt",
+          "stage": "resume-read",
+          "same_messages": true
+        },
+        {
+          "language": "lt",
+          "stage": "reading-resumed",
+          "text": "Your first meeting\nSave & close\n\nRead for meaning\n\nRead both messages. Which person wrote the message that matches this picture?\n\n1 of 2 message pairs\n\nJonas\n\nLabas vakaras\n\nRūta\n\nIki\n\nRūta\nJonas\nNeed help?",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "lt",
+          "stage": "build",
+          "text": "Your first meeting\nSave & close\n\nBuild a greeting\n\nAt a café\n\nPut together a greeting for this scene.\n\nvakaras\nrytas\nLabas\nLaba\ndiena\nStart the sentence againCheck greetingNeed help?",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "lt",
+          "stage": "farewell-wrong-844",
+          "text": "Your first meeting\nSave & close\n\nRespond to someone\n\n→\nAt a café\n\nListen and respond to this person.\n\n2 of 2 turns\n\nHear their next turn\nCheck reply\n\nThe meeting is ending. Look at the doorway cue and try a farewell.\n\ną\nč\nę\nė\nį\nš\nų\nū\nž\nNeed help?",
+          "feedback": {
+            "hidden": false,
+            "text": "The meeting is ending. Look at the doorway cue and try a farewell.",
+            "rect": {
+              "x": 43,
+              "y": 753.265625,
+              "width": 304,
+              "height": 68.375,
+              "top": 753.265625,
+              "right": 347,
+              "bottom": 821.640625,
+              "left": 43
+            },
+            "viewport": 844,
+            "dialogScroll": 8
+          }
+        },
+        {
+          "language": "lt",
+          "stage": "farewell-wrong-640",
+          "text": "Your first meeting\nSave & close\n\nRespond to someone\n\n→\nAt a café\n\nListen and respond to this person.\n\n2 of 2 turns\n\nHear their next turn\nCheck reply\n\nThe meeting is ending. Look at the doorway cue and try a farewell.\n\ną\nč\nę\nė\nį\nš\nų\nū\nž\nNeed help?",
+          "feedback": {
+            "hidden": false,
+            "text": "The meeting is ending. Look at the doorway cue and try a farewell.",
+            "rect": {
+              "x": 43,
+              "y": 360.265625,
+              "width": 304,
+              "height": 68.375,
+              "top": 360.265625,
+              "right": 347,
+              "bottom": 428.640625,
+              "left": 43
+            },
+            "viewport": 640,
+            "dialogScroll": 401
+          }
+        },
+        {
+          "language": "lt",
+          "stage": "no-mic",
+          "text": "Your first meeting\nSave & close\n\nSay it yourself\n\nIn a park\n\nSay a reply for this scene. Record it, listen to yourself, then compare with an example.\n\nYour recording stays in this tab and is discarded when you leave this step.\n\nRecord my greeting\n\nThe microphone could not open. You can practise aloud and continue without a recorded result.\n\nHear an exampleI listened and comparedContinue without recordingNeed help?",
+          "feedback": {
+            "hidden": false,
+            "text": "The microphone could not open. You can practise aloud and continue without a recorded result.",
+            "rect": {
+              "x": 43,
+              "y": 568.109375,
+              "width": 304,
+              "height": 91.5625,
+              "top": 568.109375,
+              "right": 347,
+              "bottom": 659.671875,
+              "left": 43
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "lt",
+          "stage": "transfer-1-before",
+          "text": "Your first meeting\nSave & close\n\nUse it somewhere new\n\nAt a station\n\nListen to this person, then write an appropriate reply.\n\n1 of 3 short encounters\n\nHear the person\nCheck reply\ną\nč\nę\nė\nį\nš\nų\nū\nž\nNeed help?",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 13
+          }
+        },
+        {
+          "language": "lt",
+          "stage": "transfer-wrong",
+          "text": "Your first meeting\nSave & close\n\nUse it somewhere new\n\nAt a station\n\nListen to this person, then write an appropriate reply.\n\n1 of 3 short encounters\n\nHear the person\nCheck reply\n\nReplay the message and decide how to respond. A greeting and a farewell do different jobs.\n\ną\nč\nę\nė\nį\nš\nų\nū\nž\nNeed help?",
+          "feedback": {
+            "hidden": false,
+            "text": "Replay the message and decide how to respond. A greeting and a farewell do different jobs.",
+            "rect": {
+              "x": 43,
+              "y": 651.453125,
+              "width": 304,
+              "height": 91.5625,
+              "top": 651.453125,
+              "right": 347,
+              "bottom": 743.015625,
+              "left": 43
+            },
+            "viewport": 844,
+            "dialogScroll": 13
+          }
+        },
+        {
+          "language": "lt",
+          "stage": "transfer-resumed-help",
+          "text": "Your first meeting\nSave & close\n\nUse it somewhere new\n\nAt a station\n\nListen to this person, then write an appropriate reply.\n\n1 of 3 short encounters\n\nHear the person\nCheck reply\ną\nč\nę\nė\nį\nš\nų\nū\nž\nExample shown\nIki",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "lt",
+          "stage": "resume-transfer",
+          "same_help": true,
+          "submit_disabled_until_audio": true
+        },
+        {
+          "language": "lt",
+          "stage": "transfer-2-before",
+          "text": "Your first meeting\nSave & close\n\nUse it somewhere new\n\nAt a station\n\nListen to this person, then write an appropriate reply.\n\n2 of 3 short encounters\n\nHear the person\nCheck reply\ną\nč\nę\nė\nį\nš\nų\nū\nž\nNeed help?",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "lt",
+          "stage": "transfer-3-before",
+          "text": "Your first meeting\nSave & close\n\nUse it somewhere new\n\nAt a station\n\nListen to this person, then write an appropriate reply.\n\n3 of 3 short encounters\n\nHear the person\nCheck reply\ną\nč\nę\nė\nį\nš\nų\nū\nž\nNeed help?",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 24
+          }
+        },
+        {
+          "language": "lt",
+          "stage": "summary",
+          "text": "Your first meeting\nSave & close\nYour first meeting · practised\nListening · Practised with support or retries · 3 short tasks\nReading · Practised with support or retries · 2 short tasks\nGuided writing · Practised with support or retries\nInteraction · Practised with support or retries\nSpeaking · Not recorded\nWriting in a changed scene · Practised with support or retries · 3 short tasks\n\nThese results describe this visit. They do not establish a CEFR level or assess pronunciation.\n\nOutside the app: greet someone today and listen to how they answer. If it feels comfortable, try again with another person.\n\nCome back tomorrow for a later recall check with changed scenes.\n\nPractise with changed scenesContinue my course",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "lt",
+          "stage": "recall-start",
+          "text": "Your first meeting\nSave & close\n\nUnderstand what you hear\n\nListen, then choose the picture that matches the message.\n\n1 of 3 recordings\n\nListen to the message\nNeed help?",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "lt",
+          "stage": "end",
+          "errors": [],
+          "saved": {
+            "version": 1,
+            "visits": [
+              {
+                "id": "2628e81f-cc74-45b8-b420-408e9547cfc1",
+                "contentVersion": 3,
+                "mode": "learn",
+                "variant": 1,
+                "step": 7,
+                "startedAt": 1795883532106,
+                "results": {
+                  "observe": {
+                    "tries": 0,
+                    "hint": 0,
+                    "heard": false,
+                    "done": true,
+                    "models": [
+                      "hello",
+                      "morning",
+                      "day",
+                      "evening",
+                      "bye"
+                    ],
+                    "skill": "learning",
+                    "independent": false
+                  },
+                  "listen": {
+                    "tries": 4,
+                    "hint": 1,
+                    "heard": true,
+                    "done": true,
+                    "plan": [
+                      {
+                        "kind": "bye",
+                        "voice": "leonas"
+                      },
+                      {
+                        "kind": "day",
+                        "voice": "leonas"
+                      },
+                      {
+                        "kind": "morning",
+                        "voice": "ona"
+                      }
+                    ],
+                    "cursor": 2,
+                    "turnHints": {
+                      "listen-0": 1,
+                      "listen-1": 1,
+                      "listen-2": 1
+                    },
+                    "trials": {
+                      "0": {
+                        "tries": 2,
+                        "correct": true,
+                        "audioCompleted": true
+                      },
+                      "1": {
+                        "tries": 1,
+                        "correct": true,
+                        "audioCompleted": true
+                      },
+                      "2": {
+                        "tries": 1,
+                        "correct": true,
+                        "audioCompleted": true
+                      }
+                    },
+                    "skill": "listening",
+                    "method": "audio-to-picture",
+                    "samples": 3,
+                    "independent": false
+                  },
+                  "read": {
+                    "tries": 2,
+                    "hint": 4,
+                    "heard": false,
+                    "done": true,
+                    "plan": [
+                      {
+                        "kind": "evening",
+                        "other": "bye",
+                        "person": 1
+                      },
+                      {
+                        "kind": "bye",
+                        "other": "morning",
+                        "person": 1
+                      }
+                    ],
+                    "cursor": 1,
+                    "turnHints": {
+                      "read-0": 4,
+                      "read-1": 4
+                    },
+                    "trials": {
+                      "0": {
+                        "tries": 1,
+                        "correct": true
+                      },
+                      "1": {
+                        "tries": 1,
+                        "correct": true
+                      }
+                    },
+                    "skill": "reading",
+                    "method": "written-message-to-person",
+                    "samples": 2,
+                    "independent": false
+                  },
+                  "build": {
+                    "tries": 1,
+                    "hint": 4,
+                    "heard": false,
+                    "done": true,
+                    "skill": "guided writing",
+                    "independent": false
+                  },
+                  "interact": {
+                    "tries": 4,
+                    "hint": 0,
+                    "heard": true,
+                    "done": true,
+                    "turnResults": {
+                      "0": {
+                        "tries": 1,
+                        "correct": true
+                      },
+                      "1": {
+                        "tries": 3,
+                        "correct": true
+                      }
+                    },
+                    "turnHints": {},
+                    "turn": 1,
+                    "skill": "interaction",
+                    "method": "supported-scene-exchange",
+                    "independent": false
+                  },
+                  "speak": {
+                    "tries": 0,
+                    "hint": 0,
+                    "heard": false,
+                    "done": false,
+                    "recorded": false,
+                    "replayed": false,
+                    "compared": false,
+                    "skill": "speaking",
+                    "method": "not-recorded",
+                    "independent": false
+                  },
+                  "transfer": {
+                    "tries": 4,
+                    "hint": 4,
+                    "heard": true,
+                    "done": true,
+                    "plan": [
+                      {
+                        "kind": "bye",
+                        "person": 0
+                      },
+                      {
+                        "kind": "bye",
+                        "person": 0
+                      },
+                      {
+                        "kind": "day",
+                        "person": 0
+                      }
+                    ],
+                    "cursor": 2,
+                    "turnHints": {
+                      "transfer-0": 4,
+                      "transfer-1": 4,
+                      "transfer-2": 4
+                    },
+                    "trials": {
+                      "0": {
+                        "tries": 2,
+                        "correct": true,
+                        "audioCompleted": true
+                      },
+                      "1": {
+                        "tries": 1,
+                        "correct": true,
+                        "audioCompleted": true
+                      },
+                      "2": {
+                        "tries": 1,
+                        "correct": true,
+                        "audioCompleted": true
+                      }
+                    },
+                    "skill": "writing",
+                    "method": "heard-message-to-written-reply",
+                    "samples": 3,
+                    "independent": false
+                  }
+                },
+                "completedAt": 1795883562752,
+                "revisitAt": 1795969962752
+              },
+              {
+                "id": "bf7d9c94-fd47-4d34-8703-1c14eb318fe8",
+                "contentVersion": 3,
+                "mode": "revisit",
+                "variant": 2,
+                "step": 1,
+                "startedAt": 1795969968646,
+                "results": {
+                  "listen": {
+                    "tries": 0,
+                    "hint": 0,
+                    "heard": false,
+                    "done": false,
+                    "plan": [
+                      {
+                        "kind": "bye",
+                        "voice": "ona"
+                      },
+                      {
+                        "kind": "morning",
+                        "voice": "ona"
+                      },
+                      {
+                        "kind": "evening",
+                        "voice": "ona"
+                      }
+                    ],
+                    "cursor": 0
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "language": "es",
+          "stage": "models",
+          "text": "Your first meeting\nSave & close\n\nObserve and listen\n\nMeet the greetings. Look at each scene and listen. You can replay before moving on.\n\nHola\n\nListen\nEnglish help\n\nBuenos días\n\nListen\nEnglish help\n\nBuenas tardes\n\nListen\nEnglish help\n\nBuenas noches\n\nListen\nEnglish help\n\nAdiós\n\nListen\nEnglish help\nTry understanding them\n\nA greeting starts the meeting. A farewell ends it. Time-specific greetings fit the light shown in the scenes.",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "es",
+          "stage": "listen-1-before",
+          "text": "Your first meeting\nSave & close\n\nUnderstand what you hear\n\nListen, then choose the picture that matches the message.\n\n1 of 3 recordings\n\nListen to the message\nNeed help?",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "es",
+          "stage": "listen-wrong",
+          "text": "Your first meeting\nSave & close\n\nUnderstand what you hear\n\nListen, then choose the picture that matches the message.\n\n1 of 3 recordings\n\nListen to the message\n\nListen again and compare the meaning with the pictures. You can ask for a picture cue.\n\nShow a starting word",
+          "feedback": {
+            "hidden": false,
+            "text": "Listen again and compare the meaning with the pictures. You can ask for a picture cue.",
+            "rect": {
+              "x": 43,
+              "y": 573.484375,
+              "width": 304,
+              "height": 91.5625,
+              "top": 573.484375,
+              "right": 347,
+              "bottom": 665.046875,
+              "left": 43
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "es",
+          "stage": "listen-2-before",
+          "text": "Your first meeting\nSave & close\n\nUnderstand what you hear\n\nListen, then choose the picture that matches the message.\n\n2 of 3 recordings\n\nListen to the message\nNeed help?",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "es",
+          "stage": "listen-3-before",
+          "text": "Your first meeting\nSave & close\n\nUnderstand what you hear\n\nListen, then choose the picture that matches the message.\n\n3 of 3 recordings\n\nListen to the message\nNeed help?",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "es",
+          "stage": "reading",
+          "text": "Your first meeting\nSave & close\n\nRead for meaning\n\nRead both messages. Which person wrote the message that matches this picture?\n\n1 of 2 message pairs\n\nMariana\n\nBuenas noches\n\nDiego\n\nAdiós\n\nDiego\nMariana\nNeed help?",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "es",
+          "stage": "resume-read",
+          "same_messages": true
+        },
+        {
+          "language": "es",
+          "stage": "reading-resumed",
+          "text": "Your first meeting\nSave & close\n\nRead for meaning\n\nRead both messages. Which person wrote the message that matches this picture?\n\n1 of 2 message pairs\n\nDiego\n\nAdiós\n\nMariana\n\nBuenas noches\n\nMariana\nDiego\nNeed help?",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "es",
+          "stage": "build",
+          "text": "Your first meeting\nSave & close\n\nBuild a greeting\n\nAt a café\n\nPut together a greeting for this scene.\n\nnoches\nBuenos\nBuenas\ndías\ntardes\nStart the sentence againCheck greetingNeed help?",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "es",
+          "stage": "farewell-wrong-844",
+          "text": "Your first meeting\nSave & close\n\nRespond to someone\n\n→\nAt a café\n\nListen and respond to this person.\n\n2 of 2 turns\n\nHear their next turn\nCheck reply\n\nThe meeting is ending. Look at the doorway cue and try a farewell.\n\ná\né\ní\nó\nú\nñ\nü\nNeed help?",
+          "feedback": {
+            "hidden": false,
+            "text": "The meeting is ending. Look at the doorway cue and try a farewell.",
+            "rect": {
+              "x": 43,
+              "y": 753.265625,
+              "width": 304,
+              "height": 68.375,
+              "top": 753.265625,
+              "right": 347,
+              "bottom": 821.640625,
+              "left": 43
+            },
+            "viewport": 844,
+            "dialogScroll": 8
+          }
+        },
+        {
+          "language": "es",
+          "stage": "farewell-wrong-640",
+          "text": "Your first meeting\nSave & close\n\nRespond to someone\n\n→\nAt a café\n\nListen and respond to this person.\n\n2 of 2 turns\n\nHear their next turn\nCheck reply\n\nThe meeting is ending. Look at the doorway cue and try a farewell.\n\ná\né\ní\nó\nú\nñ\nü\nNeed help?",
+          "feedback": {
+            "hidden": false,
+            "text": "The meeting is ending. Look at the doorway cue and try a farewell.",
+            "rect": {
+              "x": 43,
+              "y": 360.265625,
+              "width": 304,
+              "height": 68.375,
+              "top": 360.265625,
+              "right": 347,
+              "bottom": 428.640625,
+              "left": 43
+            },
+            "viewport": 640,
+            "dialogScroll": 401
+          }
+        },
+        {
+          "language": "es",
+          "stage": "no-mic",
+          "text": "Your first meeting\nSave & close\n\nSay it yourself\n\nIn a park\n\nSay a reply for this scene. Record it, listen to yourself, then compare with an example.\n\nYour recording stays in this tab and is discarded when you leave this step.\n\nRecord my greeting\n\nThe microphone could not open. You can practise aloud and continue without a recorded result.\n\nHear an exampleI listened and comparedContinue without recordingNeed help?",
+          "feedback": {
+            "hidden": false,
+            "text": "The microphone could not open. You can practise aloud and continue without a recorded result.",
+            "rect": {
+              "x": 43,
+              "y": 568.109375,
+              "width": 304,
+              "height": 91.5625,
+              "top": 568.109375,
+              "right": 347,
+              "bottom": 659.671875,
+              "left": 43
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "es",
+          "stage": "transfer-1-before",
+          "text": "Your first meeting\nSave & close\n\nUse it somewhere new\n\nAt a station\n\nListen to this person, then write an appropriate reply.\n\n1 of 3 short encounters\n\nHear the person\nCheck reply\ná\né\ní\nó\nú\nñ\nü\nNeed help?",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 13
+          }
+        },
+        {
+          "language": "es",
+          "stage": "transfer-wrong",
+          "text": "Your first meeting\nSave & close\n\nUse it somewhere new\n\nAt a station\n\nListen to this person, then write an appropriate reply.\n\n1 of 3 short encounters\n\nHear the person\nCheck reply\n\nReplay the message and decide how to respond. A greeting and a farewell do different jobs.\n\ná\né\ní\nó\nú\nñ\nü\nNeed help?",
+          "feedback": {
+            "hidden": false,
+            "text": "Replay the message and decide how to respond. A greeting and a farewell do different jobs.",
+            "rect": {
+              "x": 43,
+              "y": 651.453125,
+              "width": 304,
+              "height": 91.5625,
+              "top": 651.453125,
+              "right": 347,
+              "bottom": 743.015625,
+              "left": 43
+            },
+            "viewport": 844,
+            "dialogScroll": 13
+          }
+        },
+        {
+          "language": "es",
+          "stage": "transfer-resumed-help",
+          "text": "Your first meeting\nSave & close\n\nUse it somewhere new\n\nAt a station\n\nListen to this person, then write an appropriate reply.\n\n1 of 3 short encounters\n\nHear the person\nCheck reply\ná\né\ní\nó\nú\nñ\nü\nExample shown\nBuenas tardes",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "es",
+          "stage": "resume-transfer",
+          "same_help": true,
+          "submit_disabled_until_audio": true
+        },
+        {
+          "language": "es",
+          "stage": "transfer-2-before",
+          "text": "Your first meeting\nSave & close\n\nUse it somewhere new\n\nAt a station\n\nListen to this person, then write an appropriate reply.\n\n2 of 3 short encounters\n\nHear the person\nCheck reply\ná\né\ní\nó\nú\nñ\nü\nNeed help?",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "es",
+          "stage": "transfer-3-before",
+          "text": "Your first meeting\nSave & close\n\nUse it somewhere new\n\nAt a station\n\nListen to this person, then write an appropriate reply.\n\n3 of 3 short encounters\n\nHear the person\nCheck reply\ná\né\ní\nó\nú\nñ\nü\nNeed help?",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 24
+          }
+        },
+        {
+          "language": "es",
+          "stage": "summary",
+          "text": "Your first meeting\nSave & close\nYour first meeting · practised\nListening · Practised with support or retries · 3 short tasks\nReading · Practised with support or retries · 2 short tasks\nGuided writing · Practised with support or retries\nInteraction · Practised with support or retries\nSpeaking · Not recorded\nWriting in a changed scene · Practised with support or retries · 3 short tasks\n\nThese results describe this visit. They do not establish a CEFR level or assess pronunciation.\n\nOutside the app: greet someone today and listen to how they answer. If it feels comfortable, try again with another person.\n\nCome back tomorrow for a later recall check with changed scenes.\n\nPractise with changed scenesContinue my course",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "es",
+          "stage": "recall-start",
+          "text": "Your first meeting\nSave & close\n\nUnderstand what you hear\n\nListen, then choose the picture that matches the message.\n\n1 of 3 recordings\n\nListen to the message\nNeed help?",
+          "feedback": {
+            "hidden": true,
+            "text": "",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "viewport": 844,
+            "dialogScroll": 0
+          }
+        },
+        {
+          "language": "es",
+          "stage": "end",
+          "errors": [],
+          "saved": {
+            "version": 1,
+            "visits": [
+              {
+                "id": "ac5974b5-f5ec-47fc-8460-d798154db781",
+                "contentVersion": 3,
+                "mode": "learn",
+                "variant": 2,
+                "step": 7,
+                "startedAt": 1795883570806,
+                "results": {
+                  "observe": {
+                    "tries": 0,
+                    "hint": 0,
+                    "heard": false,
+                    "done": true,
+                    "models": [
+                      "hello",
+                      "morning",
+                      "day",
+                      "evening",
+                      "bye"
+                    ],
+                    "skill": "learning",
+                    "independent": false
+                  },
+                  "listen": {
+                    "tries": 4,
+                    "hint": 1,
+                    "heard": true,
+                    "done": true,
+                    "plan": [
+                      {
+                        "kind": "evening",
+                        "voice": "ona"
+                      },
+                      {
+                        "kind": "bye",
+                        "voice": "ona"
+                      },
+                      {
+                        "kind": "morning",
+                        "voice": "leonas"
+                      }
+                    ],
+                    "cursor": 2,
+                    "turnHints": {
+                      "listen-0": 1,
+                      "listen-1": 1,
+                      "listen-2": 1
+                    },
+                    "trials": {
+                      "0": {
+                        "tries": 2,
+                        "correct": true,
+                        "audioCompleted": true
+                      },
+                      "1": {
+                        "tries": 1,
+                        "correct": true,
+                        "audioCompleted": true
+                      },
+                      "2": {
+                        "tries": 1,
+                        "correct": true,
+                        "audioCompleted": true
+                      }
+                    },
+                    "skill": "listening",
+                    "method": "audio-to-picture",
+                    "samples": 3,
+                    "independent": false
+                  },
+                  "read": {
+                    "tries": 2,
+                    "hint": 4,
+                    "heard": false,
+                    "done": true,
+                    "plan": [
+                      {
+                        "kind": "bye",
+                        "other": "evening",
+                        "person": 1
+                      },
+                      {
+                        "kind": "morning",
+                        "other": "bye",
+                        "person": 0
+                      }
+                    ],
+                    "cursor": 1,
+                    "turnHints": {
+                      "read-0": 4,
+                      "read-1": 4
+                    },
+                    "trials": {
+                      "0": {
+                        "tries": 1,
+                        "correct": true
+                      },
+                      "1": {
+                        "tries": 1,
+                        "correct": true
+                      }
+                    },
+                    "skill": "reading",
+                    "method": "written-message-to-person",
+                    "samples": 2,
+                    "independent": false
+                  },
+                  "build": {
+                    "tries": 1,
+                    "hint": 4,
+                    "heard": false,
+                    "done": true,
+                    "skill": "guided writing",
+                    "independent": false
+                  },
+                  "interact": {
+                    "tries": 4,
+                    "hint": 0,
+                    "heard": true,
+                    "done": true,
+                    "turnResults": {
+                      "0": {
+                        "tries": 1,
+                        "correct": true
+                      },
+                      "1": {
+                        "tries": 3,
+                        "correct": true
+                      }
+                    },
+                    "turnHints": {},
+                    "turn": 1,
+                    "skill": "interaction",
+                    "method": "supported-scene-exchange",
+                    "independent": false
+                  },
+                  "speak": {
+                    "tries": 0,
+                    "hint": 0,
+                    "heard": false,
+                    "done": false,
+                    "recorded": false,
+                    "replayed": false,
+                    "compared": false,
+                    "skill": "speaking",
+                    "method": "not-recorded",
+                    "independent": false
+                  },
+                  "transfer": {
+                    "tries": 4,
+                    "hint": 4,
+                    "heard": true,
+                    "done": true,
+                    "plan": [
+                      {
+                        "kind": "day",
+                        "person": 1
+                      },
+                      {
+                        "kind": "bye",
+                        "person": 1
+                      },
+                      {
+                        "kind": "day",
+                        "person": 0
+                      }
+                    ],
+                    "cursor": 2,
+                    "turnHints": {
+                      "transfer-0": 4,
+                      "transfer-1": 4,
+                      "transfer-2": 4
+                    },
+                    "trials": {
+                      "0": {
+                        "tries": 2,
+                        "correct": true,
+                        "audioCompleted": true
+                      },
+                      "1": {
+                        "tries": 1,
+                        "correct": true,
+                        "audioCompleted": true
+                      },
+                      "2": {
+                        "tries": 1,
+                        "correct": true,
+                        "audioCompleted": true
+                      }
+                    },
+                    "skill": "writing",
+                    "method": "heard-message-to-written-reply",
+                    "samples": 3,
+                    "independent": false
+                  }
+                },
+                "completedAt": 1795883597291,
+                "revisitAt": 1795969997291
+              },
+              {
+                "id": "c54aa82d-7042-49f9-b3f0-2835308dfe06",
+                "contentVersion": 3,
+                "mode": "revisit",
+                "variant": 0,
+                "step": 1,
+                "startedAt": 1795970001322,
+                "results": {
+                  "listen": {
+                    "tries": 0,
+                    "hint": 0,
+                    "heard": false,
+                    "done": false,
+                    "plan": [
+                      {
+                        "kind": "evening",
+                        "voice": "leonas"
+                      },
+                      {
+                        "kind": "bye",
+                        "voice": "leonas"
+                      },
+                      {
+                        "kind": "day",
+                        "voice": "ona"
+                      }
+                    ],
+                    "cursor": 0
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "source_derived": [
+        "listenForMeaning makes three stored trials with two time greetings plus a farewell; choices shuffle four meanings.",
+        "readExchange persists two pairs with randomized author/alternative, each requiring matching a pictured meaning to a written message.",
+        "changedMessage stores three audio-dependent encounters with no time/departure scene cues. Generic hello and configured farewell alternatives remain allowed.",
+        "begin(revisit) starts at listening; next skips from reading to transfer; completion schedules another due date one day later."
+      ],
+      "screenshots": [
+        "output/judges/new-user-3.137/es-build.png",
+        "output/judges/new-user-3.137/es-course-return.png",
+        "output/judges/new-user-3.137/es-farewell-wrong-640.png",
+        "output/judges/new-user-3.137/es-farewell-wrong-844.png",
+        "output/judges/new-user-3.137/es-listen-1-before.png",
+        "output/judges/new-user-3.137/es-listen-2-before.png",
+        "output/judges/new-user-3.137/es-listen-3-before.png",
+        "output/judges/new-user-3.137/es-listen-wrong.png",
+        "output/judges/new-user-3.137/es-models.png",
+        "output/judges/new-user-3.137/es-no-mic.png",
+        "output/judges/new-user-3.137/es-reading-resumed.png",
+        "output/judges/new-user-3.137/es-reading.png",
+        "output/judges/new-user-3.137/es-recall-start.png",
+        "output/judges/new-user-3.137/es-summary.png",
+        "output/judges/new-user-3.137/es-transfer-1-before.png",
+        "output/judges/new-user-3.137/es-transfer-2-before.png",
+        "output/judges/new-user-3.137/es-transfer-3-before.png",
+        "output/judges/new-user-3.137/es-transfer-resumed-help.png",
+        "output/judges/new-user-3.137/es-transfer-wrong.png",
+        "output/judges/new-user-3.137/lt-build.png",
+        "output/judges/new-user-3.137/lt-course-return.png",
+        "output/judges/new-user-3.137/lt-farewell-wrong-640.png",
+        "output/judges/new-user-3.137/lt-farewell-wrong-844.png",
+        "output/judges/new-user-3.137/lt-listen-1-before.png",
+        "output/judges/new-user-3.137/lt-listen-2-before.png",
+        "output/judges/new-user-3.137/lt-listen-3-before.png",
+        "output/judges/new-user-3.137/lt-listen-wrong.png",
+        "output/judges/new-user-3.137/lt-models.png",
+        "output/judges/new-user-3.137/lt-no-mic.png",
+        "output/judges/new-user-3.137/lt-reading-resumed.png",
+        "output/judges/new-user-3.137/lt-reading.png",
+        "output/judges/new-user-3.137/lt-recall-start.png",
+        "output/judges/new-user-3.137/lt-summary.png",
+        "output/judges/new-user-3.137/lt-transfer-1-before.png",
+        "output/judges/new-user-3.137/lt-transfer-2-before.png",
+        "output/judges/new-user-3.137/lt-transfer-3-before.png",
+        "output/judges/new-user-3.137/lt-transfer-resumed-help.png",
+        "output/judges/new-user-3.137/lt-transfer-wrong.png"
+      ],
+      "artifacts": {
+        "script": "output/judges/new-user-3.137/walkthrough.py",
+        "observations": "output/judges/new-user-3.137/walkthrough.json"
+      },
+      "source_hashes": {
+        "teaching-pilot.js": "ccdcc4d4361bb2940a9b7106dd494a7fdeded16c2584be31cedc6df3fef7bb9c",
+        "teaching-pilot-content.js": "5153b9dfb406eb4c2fe7cb5484cb0a81403d5424ddcdc4b28d756e84467fd7bd"
+      }
+    },
+    "product": {
+      "scope": {
+        "product": "Wordami optional first-meeting teaching pilot",
+        "release": "3.137",
+        "build": 209,
+        "content_version": 3,
+        "boundary": "Local frozen pilot and its normal-course progress boundary; no whole-course evaluation or competitor ranking."
+      },
+      "verdict": {
+        "ready_for_broader_optional_pilot": "Yes, for a broader optional pilot with novice learners; no product blocker found in this review.",
+        "ready_as_validated_replacement_method": "Not established. No human learning, native accuracy, or actual delayed retention outcomes were measured.",
+        "reason": "The changes separate supported social practice from audio-dependent checks. Multiple randomized messages now test greeting/farewell meaning and time-of-day recognition, and the prior picture-driven policy no longer passes distinct listening or transfer independently. This is a substantive instructional and measurement improvement.",
+        "next_step": "Run novice observation and actual next-day checks while retaining course progress separation and conservative evidence language."
+      },
+      "tested": [
+        "Fresh isolated headless Chrome contexts at 390x844: Lithuanian male/female and Spanish male/female. Own local HTTP server; user browser untouched.",
+        "Four complete normal visits and four complete simulated-eligible later checks.",
+        "Actual HTMLAudioElement playing events, playback accelerated to 3x; no inference of human hearing or comprehension.",
+        "Constant morning picture selection in all listening trials, followed by source-aware correct recovery.",
+        "Prior visual-policy transfer: generic hello in the neutral station with no departure cue; farewell rejection then correct source-aware recovery.",
+        "Two written-message→author trials per normal and later visit, completed with source-aware oracle to inspect routing and evidence.",
+        "Supported generic greeting/farewell conversation, full-example construction hint, microphone denied and not-recorded continuation.",
+        "Later route directly listening→reading→transfer; no models, construction, supported conversation or speaking results attributed to that visit.",
+        "Protected items, lessons, conversations, checks, placement, epoch, activity summary, course path and learning-design goals compared within each visit.",
+        "Source SHA256 before/after; exact unchanged hashes included.",
+        "Visible local feedback inspected in screenshots; transfer rejection status bounding box verified inside 390x844 viewport."
+      ],
+      "before_findings_disposition": [
+        {
+          "id": "PRODUCT-01",
+          "before": "Fixed valid response policy cannot discriminate listening comprehension",
+          "disposition": "Addressed for the distinct listening evidence; supported conversation intentionally retained.",
+          "evidence": "Each listening plan has three randomized recordings (two different time greetings plus farewell), four randomized meaning pictures, and a playback gate per trial. Constant morning selection produced misses; all four normal and all four later listening results were not independent after retries. Conversation stores method:supported-scene-exchange, while listening stores audio-to-picture. Generic hello/farewell remains appropriate for the narrow social goal and is not treated as a defect."
+        },
+        {
+          "id": "PRODUCT-02",
+          "before": "Changed scenes provide limited transfer and no demonstrated retention",
+          "disposition": "Prior picture-driven transfer shortcut addressed; real retention remains untested.",
+          "evidence": "The station scene now shows only place and partner, without time/departure cues. Every three-encounter plan includes greeting and farewell, in varied order. Generic hello was rejected for farewell trials in all four normal and later visits. The later route samples listening, reading and transfer before model teaching. Clock eligibility simulation confirms mechanics only, not retention."
+        },
+        {
+          "id": "PRODUCT-03",
+          "before": "Reading and listening evidence is one narrow item each",
+          "disposition": "Addressed for the reported narrow tasks.",
+          "evidence": "Listening now has three trials, reading has two written-message-to-person trials with randomized author assignment, transfer has three encounters. Summaries disclose short task counts. Reading now requires mapping a written phrase to a meaningful picture and its named author, rather than arranging the invariant greeting-before-farewell sequence."
+        }
+      ],
+      "strengths": [
+        "Useful novice phrases remain paired with meaningful images, target text and playable models before checks.",
+        "Hints remain optional and progressive; source tracks scoped trial hints and retries across the phase, preventing independent status after support or misses.",
+        "Transfer now requires at least distinguishing auditory greeting from farewell; it does not require an unnaturally specific reply when a generic greeting is legitimate.",
+        "All denied-microphone normal visits report Speaking · Not recorded; none count recording as done or independent.",
+        "Summary says practised and describes this visit, explicitly disclaims CEFR establishment and pronunciation assessment, and now shows sample counts.",
+        "Both normal and later visits left tested protected course state unchanged across all four states.",
+        "Local retry feedback explains the distinction between greeting and farewell and remains visibly near the form."
+      ],
+      "findings": [
+        {
+          "id": "PRODUCT-137-01",
+          "severity": "limitation",
+          "title": "Transfer demonstrates a narrow auditory distinction, not broad usable-language mastery",
+          "evidence": "A generic hello remains valid for any greeting; a farewell answers any farewell. New random ordering removes the prior fixed visual policy, but this is still a two-intent first-meeting task with familiar phrases, not an open conversation or broad new-context task.",
+          "steps_to_reproduce": [
+            "Reach the neutral-station encounters.",
+            "Respond to any recognized greeting with generic hello, and any recognized farewell with a valid farewell."
+          ],
+          "fix": "Retain these natural replies. Describe the outcome as greeting/farewell response practice; extend future pilots with another taught meaning or communicative need before making broader transfer claims."
+        },
+        {
+          "id": "PRODUCT-137-02",
+          "severity": "limitation",
+          "title": "Learning and retention claims still require novice and real delayed evidence",
+          "evidence": "This review used source-aware recovery and timestamp simulation. No person learned from the materials during the test, and no overnight interval elapsed. Multiple trials improve discrimination but do not demonstrate learning gains or real-world retention. The current summary appropriately avoids those claims.",
+          "steps_to_reproduce": [
+            "Complete scripted visits with source-aware answers.",
+            "Move only pilot revisit eligibility to the past and run the delayed route."
+          ],
+          "fix": "Observe novices using the sequence unaided, then repeat randomized checks after an actual delay. Keep test success and learner outcomes separate."
+        }
+      ],
+      "priorities": [
+        "Broaden optional pilot testing with real novice learners and actual delayed checks.",
+        "Preserve the distinction between supported exchange, audio-to-picture recognition and heard-message-to-written-reply evidence.",
+        "Continue reporting local task results without CEFR, pronunciation or learning-gain claims."
+      ],
+      "coverage": [
+        {
+          "language": "lt",
+          "gender": "m",
+          "normal_protected": true,
+          "later_protected": true,
+          "normal_listening_independent": false,
+          "normal_transfer_independent": false,
+          "later_listening_independent": false,
+          "later_transfer_independent": false,
+          "normal_speaking_method": "not-recorded",
+          "normal_speaking_done": false,
+          "later_phases": [
+            "listen",
+            "read",
+            "transfer"
+          ],
+          "page_errors": []
+        },
+        {
+          "language": "lt",
+          "gender": "f",
+          "normal_protected": true,
+          "later_protected": true,
+          "normal_listening_independent": false,
+          "normal_transfer_independent": false,
+          "later_listening_independent": false,
+          "later_transfer_independent": false,
+          "normal_speaking_method": "not-recorded",
+          "normal_speaking_done": false,
+          "later_phases": [
+            "listen",
+            "read",
+            "transfer"
+          ],
+          "page_errors": []
+        },
+        {
+          "language": "es",
+          "gender": "m",
+          "normal_protected": true,
+          "later_protected": true,
+          "normal_listening_independent": false,
+          "normal_transfer_independent": false,
+          "later_listening_independent": false,
+          "later_transfer_independent": false,
+          "normal_speaking_method": "not-recorded",
+          "normal_speaking_done": false,
+          "later_phases": [
+            "listen",
+            "read",
+            "transfer"
+          ],
+          "page_errors": []
+        },
+        {
+          "language": "es",
+          "gender": "f",
+          "normal_protected": true,
+          "later_protected": true,
+          "normal_listening_independent": false,
+          "normal_transfer_independent": false,
+          "later_listening_independent": false,
+          "later_transfer_independent": false,
+          "normal_speaking_method": "not-recorded",
+          "normal_speaking_done": false,
+          "later_phases": [
+            "listen",
+            "read",
+            "transfer"
+          ],
+          "page_errors": []
+        }
+      ],
+      "limits": [
+        "Headless automation cannot certify a human heard the audio, semantic listening competence, native language quality or pronunciation.",
+        "Source-aware reading/build/correct-recovery responses validate task execution and evidence accounting; they are not blind human comprehension evidence.",
+        "No real microphone recording, offline, sign-in, desktop, full accessibility, whole-course or production deployment assessment.",
+        "Randomized plans observed in eight visits do not mathematically eliminate chance success; random trial selection and source logic were also inspected."
+      ],
+      "evidence": {
+        "observations": "output/judges/product-3.137/observations.json",
+        "screenshots": [
+          "output/judges/product-3.137/es-f-later-listening-feedback.png",
+          "output/judges/product-3.137/es-f-later-transfer-rejection-0.png",
+          "output/judges/product-3.137/es-f-later-transfer-rejection-1.png",
+          "output/judges/product-3.137/es-f-summary.png",
+          "output/judges/product-3.137/es-f-transfer-rejection-0.png",
+          "output/judges/product-3.137/es-m-later-listening-feedback.png",
+          "output/judges/product-3.137/es-m-later-transfer-rejection-0.png",
+          "output/judges/product-3.137/es-m-later-transfer-rejection-1.png",
+          "output/judges/product-3.137/es-m-listening-feedback.png",
+          "output/judges/product-3.137/es-m-summary.png",
+          "output/judges/product-3.137/es-m-transfer-rejection-2.png",
+          "output/judges/product-3.137/lt-f-later-transfer-rejection-0.png",
+          "output/judges/product-3.137/lt-f-later-transfer-rejection-1.png",
+          "output/judges/product-3.137/lt-f-listening-feedback.png",
+          "output/judges/product-3.137/lt-f-summary.png",
+          "output/judges/product-3.137/lt-f-transfer-rejection-0.png",
+          "output/judges/product-3.137/lt-m-later-transfer-rejection-1.png",
+          "output/judges/product-3.137/lt-m-later-transfer-rejection-2.png",
+          "output/judges/product-3.137/lt-m-listening-feedback.png",
+          "output/judges/product-3.137/lt-m-summary.png",
+          "output/judges/product-3.137/lt-m-transfer-rejection-0.png",
+          "output/judges/product-3.137/lt-m-transfer-rejection-1.png"
+        ],
+        "source_hashes_sha256": {
+          "before": {
+            "teaching-pilot.js": "ccdcc4d4361bb2940a9b7106dd494a7fdeded16c2584be31cedc6df3fef7bb9c",
+            "teaching-pilot-content.js": "5153b9dfb406eb4c2fe7cb5484cb0a81403d5424ddcdc4b28d756e84467fd7bd",
+            "index.html": "3c17f5b4a02a57a1c5d6d74bd3d715cf9f80ddcc82c566ffb8733d95773a47bc",
+            "lang/lt.js": "8e247cee318a9a365e2192160976b12dde22708671122db9de06ca9ed73d27fc",
+            "lang/es.js": "2892fdc7e7f3bf3069a1d13900a3f0d77ad471af697635cb0ede6c837b006448",
+            "activity-core.js": "12ab4b15ab89e68c11c761130514920482cb2a26cad40892e589db31ed15dc3b",
+            "learning-design.js": "57b5c3d019daf18ed92022323843cde30d841da7b8b268f18e75b62b2d3042fa",
+            "course-path.js": "b30f23df30983f9a56df859102ac92b654939a098a50da7a0104ef6fa62e36bb",
+            "unit-progress.js": "da9d790a7342e8fd71cf147a7265225aaf85e8ee23b887961f580647d81e7049"
+          },
+          "after": {
+            "teaching-pilot.js": "ccdcc4d4361bb2940a9b7106dd494a7fdeded16c2584be31cedc6df3fef7bb9c",
+            "teaching-pilot-content.js": "5153b9dfb406eb4c2fe7cb5484cb0a81403d5424ddcdc4b28d756e84467fd7bd",
+            "index.html": "3c17f5b4a02a57a1c5d6d74bd3d715cf9f80ddcc82c566ffb8733d95773a47bc",
+            "lang/lt.js": "8e247cee318a9a365e2192160976b12dde22708671122db9de06ca9ed73d27fc",
+            "lang/es.js": "2892fdc7e7f3bf3069a1d13900a3f0d77ad471af697635cb0ede6c837b006448",
+            "activity-core.js": "12ab4b15ab89e68c11c761130514920482cb2a26cad40892e589db31ed15dc3b",
+            "learning-design.js": "57b5c3d019daf18ed92022323843cde30d841da7b8b268f18e75b62b2d3042fa",
+            "course-path.js": "b30f23df30983f9a56df859102ac92b654939a098a50da7a0104ef6fa62e36bb",
+            "unit-progress.js": "da9d790a7342e8fd71cf147a7265225aaf85e8ee23b887961f580647d81e7049"
+          },
+          "unchanged": true
+        },
+        "prior_report": "output/judges/product-judge-3.136.json"
+      }
+    }
+  },
+  "functional_browser_verification": {
+    "passed": true,
+    "checks": [
+      {
+        "language": "lt",
+        "completed_stages": [
+          "observe",
+          "listen",
+          "read",
+          "build",
+          "interact",
+          "speak",
+          "transfer"
+        ],
+        "page_errors": [],
+        "protected_progress_unchanged": true
+      },
+      {
+        "language": "lt",
+        "gender": "m",
+        "audio_failure_gated": true,
+        "denied_microphone_skippable": true,
+        "help_tiers_tracked": true
+      },
+      {
+        "language": "lt",
+        "offline_reload_images_and_downloaded_audio": true
+      },
+      {
+        "language": "es",
+        "completed_stages": [
+          "observe",
+          "listen",
+          "read",
+          "build",
+          "interact",
+          "speak",
+          "transfer"
+        ],
+        "page_errors": [],
+        "protected_progress_unchanged": true
+      },
+      {
+        "language": "es",
+        "gender": "m",
+        "audio_failure_gated": true,
+        "denied_microphone_skippable": true,
+        "help_tiers_tracked": true
+      },
+      {
+        "language": "es",
+        "offline_reload_images_and_downloaded_audio": true
+      },
+      {
+        "language": "lt",
+        "gender": "m",
+        "partner_voice_matches_portrait": true,
+        "speaking_example_matches_saved_gender": true
+      },
+      {
+        "language": "lt",
+        "gender": "f",
+        "partner_voice_matches_portrait": true,
+        "speaking_example_matches_saved_gender": true
+      },
+      {
+        "language": "es",
+        "gender": "m",
+        "partner_voice_matches_portrait": true,
+        "speaking_example_matches_saved_gender": true
+      },
+      {
+        "language": "es",
+        "gender": "f",
+        "partner_voice_matches_portrait": true,
+        "speaking_example_matches_saved_gender": true
+      },
+      {
+        "language": "lt",
+        "farewell_requires_different_response": true,
+        "farewell_alternatives_accepted": true,
+        "picture_hint_restored": true,
+        "earlier_visits_retained": true,
+        "protected_progress_unchanged": true
+      },
+      {
+        "language": "es",
+        "farewell_requires_different_response": true,
+        "farewell_alternatives_accepted": true,
+        "picture_hint_restored": true,
+        "earlier_visits_retained": true,
+        "protected_progress_unchanged": true
+      }
+    ]
+  },
+  "protected_system_checks": [
+    "Both language course checks passed.",
+    "Published IDs and data-safety checks passed.",
+    "Session builder, language packs, CEFR design, course path, activity recorder and unit progress are byte-identical to HEAD.",
+    "Semantic art boundary and site-package checks passed."
+  ],
+  "limits": [
+    "AI judge reviews do not establish human learning gains, fluency, native accuracy or overnight retention.",
+    "The pilot covers greetings and farewells only. The image-audit repair queue and broader teaching rollout remain open.",
+    "Automated mobile-size browser tests do not reproduce a real phone keyboard.",
+    "This report describes local files; no deployment was performed."
+  ]
+}

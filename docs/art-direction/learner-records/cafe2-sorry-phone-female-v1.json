@@ -1,0 +1,19 @@
+{
+  "id": "cafe2-sorry-phone-female-v1",
+  "generator": "built-in image_gen",
+  "prompt": "Use case: precise-object-edit. Image 1 is the edit target, an approved transparent café story panel. Image 2 is the identity reference for the female learner. Replace ONLY the yellow-shirted male learner on the RIGHT in image 1 with the young adult female learner in image 2: same warm skin tone, warm brown shoulder-length wavy hair, friendly oval eyes, yellow crew-neck top, navy trousers, cream shoes. Keep her seated pose, gestures, gaze and expression matching the target's action. Keep Rūta on the LEFT exactly as is: long straight dark brown hair and bangs, round gold earrings, green patterned sweater, coral trousers. Preserve all hands, furniture, cups, symbolic icons, and story meaning; if a handshake, their hands must still meet naturally. Do not change camera, composition, character count, palette or flat textured storybook style. No text. Genuine transparent background. Do not crop the scene. Panel: cafe2-sorry-phone.",
+  "references": [
+    "pics/art-v2/cafe2-sorry-phone.webp",
+    "docs/art-direction/masters/portrait-learner-female-v1.png"
+  ],
+  "finding": "G02",
+  "status": "exported",
+  "master": "docs/art-direction/masters/cafe2-sorry-phone-female-v1.png",
+  "asset": "pics/art-v2/cafe2-sorry-phone-female-v1.webp",
+  "bytes": 48310,
+  "review_status": "approved",
+  "reviewer": "assistant visual review",
+  "reviewed_utc": "2026-11-28T19:01:51.041999+00:00",
+  "reviewed_sha256": "564596788cff80eac5032d56a2f16a5ed9ada9bedbe9eef7304beb923ca716b6",
+  "review_reason": "Reviewed generated master and exported 112px/56px light and dark sheets. Female learner identity, named cast, gesture and meaning cues retained; no blocking clipping or cue mismatch at reviewed sizes."
+}

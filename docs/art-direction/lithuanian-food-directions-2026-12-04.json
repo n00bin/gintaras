@@ -1,0 +1,220 @@
+{
+  "build": "3.166 / 238",
+  "status": "Root cue/branch/offline checks passed; independent bounded review requires the female word-form Quick holdout repair. Whole-reference work continues.",
+  "sources_sha256": {
+    "index.html": "ba41faa74ef6a161b1bda24c90dbea9227ef3003cfefce1df97bb24409c84983",
+    "sw.js": "670093888d75b801768d6acd3848dd47135fd387db3277a7010a2e037c295f19",
+    "lithuanian-dialogue-context.js": "9eabc26167540ee96c5198e77430f944328527f6b539222cd94eab04dc8fd08b",
+    "lithuanian-dialogue-audio.js": "d6c53d426c06c2f8bd8673467b4f172c2cffffafc55ba08aae324132368edcc8",
+    "lang/lt.js": "8e247cee318a9a365e2192160976b12dde22708671122db9de06ca9ed73d27fc",
+    "lang/es.js": "2892fdc7e7f3bf3069a1d13900a3f0d77ad471af697635cb0ede6c837b006448"
+  },
+  "reports": [
+    "output/judges/food-directions-product-3.166.json",
+    "output/judges/food-directions-readiness-3.166.json",
+    "output/judges/learning-activities-next-3.166.json"
+  ],
+  "implemented": [
+    "cv22 Sunday lunch,cv3 restaurant,cv4 directions now use native/context and pictures before requested English help at29primary checkpoints. Eight visual choice screens frame food/allergy choices as practice scenarios.",
+    "Nine actor-free editable diagrams support salt request,two diners,menu recommendation,bill request,meal approval,forward-then-left railway route,here/there markers,map request and distance. Existing named portraits and matched hungry/full/allergy images are retained.",
+    "Six finite shorter replies credit only supplied vocabulary and retain actual written/recognised history, optional help and saved drafts.",
+    "Original language packs, course order/IDs, CEFR content, milestone/reward criteria, earned progress and FSRS formulas remain intact."
+  ],
+  "proof": [
+    "Root46focused controls pass, including29primary checkpoints,profiles,11story/Quick short-answer credit/history/reload controls,3changed-meaning negatives,and saved help/draft boundaries.",
+    "Root34phone controls,six complete selected branches and55cached picture files pass; nine injected recognizer-output controls pass.",
+    "Old39dialogue controls and five paired-audio controls pass on3.166. Both courses, data/ID safety, required curriculum structure audit and1729-file package preflight pass.",
+    "Independent11small-phone/semantic samples and protection checks pass, but the judge independently reproduces a female-form readiness defect. Its separate main recovery driver is explicitly partial, not a recovery approval."
+  ],
+  "open_findings": [
+    "FEMALE-FORM-QUICK-HOLDOUT-01: current female alergiška is absent from the taught-word lookup despite the canonical male form being known; female allergy Quick card is held out. Repair next without changing its item identity or scheduler.",
+    "PIC-WRITE-01: independent next-work audit finds a known written food exercise dominated by English with a tiny supporting image; use reviewed picture/context first with optional durable help."
+  ],
+  "limits": [
+    "Six selected complete branch combinations, not every combination of all choices.",
+    "Native SVGs are scene cues and schematic routes, not geographic maps or universal word definitions.",
+    "Known-word fixtures, injected recognizer text, generated audio and AI judges do not establish native accuracy, spontaneous human skill or delayed retention."
+  ],
+  "assets": [
+    {
+      "id": "lt-dialogue-salt-request-v1",
+      "generator": "editable native SVG",
+      "native_source": "docs/art-direction/dialogue-context/lt-dialogue-salt-request-v1.svg",
+      "master": "docs/art-direction/dialogue-context/lt-dialogue-salt-request-v1.png",
+      "meaning": "A salt shaker is out of reach beyond the diner’s plate; an arrow requests it toward the diner. It does not imply salt was already passed.",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "Actor-free scene/communicative-intent cue, not a universal lexical definition",
+      "asset": "pics/art-v2/lt-dialogue-salt-request-v1.webp",
+      "export_sha256": "2867c9bd6a89138a1c08ef632a9a3cc79aefc3e607d03816adfe0700de2b8f24",
+      "bytes": 11192,
+      "reviewer": "root assistant native SVG/export visual review",
+      "reviewed_sha256": "2867c9bd6a89138a1c08ef632a9a3cc79aefc3e607d03816adfe0700de2b8f24",
+      "review_scope": "Viewed170/112/56px light/dark WebP exports and authoring previews; full salt-request and left-route previews inspected. Shapes/arrows are scene-specific intentions alongside native speech. Route has one forward-then-left junction and railway icon; not geographic navigation. Actor-free cues contain no answer words or learner gender.56px is supplementary; primary scenes use170/112/96px.",
+      "review_evidence": [
+        "output/food-directions-art-review/export-light.png",
+        "output/food-directions-art-review/export-dark.png"
+      ]
+    },
+    {
+      "id": "lt-dialogue-table-two-v1",
+      "generator": "editable native SVG",
+      "native_source": "docs/art-direction/dialogue-context/lt-dialogue-table-two-v1.svg",
+      "master": "docs/art-direction/dialogue-context/lt-dialogue-table-two-v1.png",
+      "meaning": "Two places and two chairs for the learner and Jonas; the table request is for two, without assigning learner appearance.",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "Actor-free scene/communicative-intent cue, not a universal lexical definition",
+      "asset": "pics/art-v2/lt-dialogue-table-two-v1.webp",
+      "export_sha256": "0cab27afb5e6ef6b0eb12446ee9a1549db6e8c131636be8978d2bde7dae72a76",
+      "bytes": 12686,
+      "reviewer": "root assistant native SVG/export visual review",
+      "reviewed_sha256": "0cab27afb5e6ef6b0eb12446ee9a1549db6e8c131636be8978d2bde7dae72a76",
+      "review_scope": "Viewed170/112/56px light/dark WebP exports and authoring previews; full salt-request and left-route previews inspected. Shapes/arrows are scene-specific intentions alongside native speech. Route has one forward-then-left junction and railway icon; not geographic navigation. Actor-free cues contain no answer words or learner gender.56px is supplementary; primary scenes use170/112/96px.",
+      "review_evidence": [
+        "output/food-directions-art-review/export-light.png",
+        "output/food-directions-art-review/export-dark.png"
+      ]
+    },
+    {
+      "id": "lt-dialogue-recommendation-v1",
+      "generator": "editable native SVG",
+      "native_source": "docs/art-direction/dialogue-context/lt-dialogue-recommendation-v1.svg",
+      "master": "docs/art-direction/dialogue-context/lt-dialogue-recommendation-v1.png",
+      "meaning": "The menu is open and the diner asks the waitress for a recommendation. No specific food answer is prescribed.",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "Actor-free scene/communicative-intent cue, not a universal lexical definition",
+      "asset": "pics/art-v2/lt-dialogue-recommendation-v1.webp",
+      "export_sha256": "72996968378858d907efa49eaa6097a83c49b8bcf1307e0691170780d972ba92",
+      "bytes": 6776,
+      "reviewer": "root assistant native SVG/export visual review",
+      "reviewed_sha256": "72996968378858d907efa49eaa6097a83c49b8bcf1307e0691170780d972ba92",
+      "review_scope": "Viewed170/112/56px light/dark WebP exports and authoring previews; full salt-request and left-route previews inspected. Shapes/arrows are scene-specific intentions alongside native speech. Route has one forward-then-left junction and railway icon; not geographic navigation. Actor-free cues contain no answer words or learner gender.56px is supplementary; primary scenes use170/112/96px.",
+      "review_evidence": [
+        "output/food-directions-art-review/export-light.png",
+        "output/food-directions-art-review/export-dark.png"
+      ]
+    },
+    {
+      "id": "lt-dialogue-bill-request-v1",
+      "generator": "editable native SVG",
+      "native_source": "docs/art-direction/dialogue-context/lt-dialogue-bill-request-v1.svg",
+      "master": "docs/art-direction/dialogue-context/lt-dialogue-bill-request-v1.png",
+      "meaning": "The meal is finished and the diner requests the receipt toward their place; a request rather than completed payment.",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "Actor-free scene/communicative-intent cue, not a universal lexical definition",
+      "asset": "pics/art-v2/lt-dialogue-bill-request-v1.webp",
+      "export_sha256": "2773237e142c3bf0fe6f67147e7109a447fcd5a5cf8b96066725be1f39b12b00",
+      "bytes": 11352,
+      "reviewer": "root assistant native SVG/export visual review",
+      "reviewed_sha256": "2773237e142c3bf0fe6f67147e7109a447fcd5a5cf8b96066725be1f39b12b00",
+      "review_scope": "Viewed170/112/56px light/dark WebP exports and authoring previews; full salt-request and left-route previews inspected. Shapes/arrows are scene-specific intentions alongside native speech. Route has one forward-then-left junction and railway icon; not geographic navigation. Actor-free cues contain no answer words or learner gender.56px is supplementary; primary scenes use170/112/96px.",
+      "review_evidence": [
+        "output/food-directions-art-review/export-light.png",
+        "output/food-directions-art-review/export-dark.png"
+      ]
+    },
+    {
+      "id": "lt-dialogue-food-enjoyed-v1",
+      "generator": "editable native SVG",
+      "native_source": "docs/art-direction/dialogue-context/lt-dialogue-food-enjoyed-v1.svg",
+      "master": "docs/art-direction/dialogue-context/lt-dialogue-food-enjoyed-v1.png",
+      "meaning": "A positive reaction to the meal in the current story; a plate and approval gesture, with no answer text.",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "Actor-free scene/communicative-intent cue, not a universal lexical definition",
+      "asset": "pics/art-v2/lt-dialogue-food-enjoyed-v1.webp",
+      "export_sha256": "e33258e977804ea21c5a91a5fb1e2e1d15f92fa8a8521a61da98b925f4296dc6",
+      "bytes": 10780,
+      "reviewer": "root assistant native SVG/export visual review",
+      "reviewed_sha256": "e33258e977804ea21c5a91a5fb1e2e1d15f92fa8a8521a61da98b925f4296dc6",
+      "review_scope": "Viewed170/112/56px light/dark WebP exports and authoring previews; full salt-request and left-route previews inspected. Shapes/arrows are scene-specific intentions alongside native speech. Route has one forward-then-left junction and railway icon; not geographic navigation. Actor-free cues contain no answer words or learner gender.56px is supplementary; primary scenes use170/112/96px.",
+      "review_evidence": [
+        "output/food-directions-art-review/export-light.png",
+        "output/food-directions-art-review/export-dark.png"
+      ]
+    },
+    {
+      "id": "lt-dialogue-straight-left-station-v1",
+      "generator": "editable native SVG",
+      "native_source": "docs/art-direction/dialogue-context/lt-dialogue-straight-left-station-v1.svg",
+      "master": "docs/art-direction/dialogue-context/lt-dialogue-straight-left-station-v1.png",
+      "meaning": "One illustrative junction: go forward, then left toward a railway station. Not the earlier right-turn route and not geographic navigation.",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "Actor-free scene/communicative-intent cue, not a universal lexical definition",
+      "asset": "pics/art-v2/lt-dialogue-straight-left-station-v1.webp",
+      "export_sha256": "d9ab4e3177ce6c266101f46fb93e24a86f725c093d7598c72394a19e0f084795",
+      "bytes": 9998,
+      "reviewer": "root assistant native SVG/export visual review",
+      "reviewed_sha256": "d9ab4e3177ce6c266101f46fb93e24a86f725c093d7598c72394a19e0f084795",
+      "review_scope": "Viewed170/112/56px light/dark WebP exports and authoring previews; full salt-request and left-route previews inspected. Shapes/arrows are scene-specific intentions alongside native speech. Route has one forward-then-left junction and railway icon; not geographic navigation. Actor-free cues contain no answer words or learner gender.56px is supplementary; primary scenes use170/112/96px.",
+      "review_evidence": [
+        "output/food-directions-art-review/export-light.png",
+        "output/food-directions-art-review/export-dark.png"
+      ]
+    },
+    {
+      "id": "lt-dialogue-here-there-station-v1",
+      "generator": "editable native SVG",
+      "native_source": "docs/art-direction/dialogue-context/lt-dialogue-here-there-station-v1.svg",
+      "master": "docs/art-direction/dialogue-context/lt-dialogue-here-there-station-v1.png",
+      "meaning": "The same forward-then-left schematic, with separate current-position and station markers; native speech supplies here and there. Not geographic navigation.",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "Actor-free scene/communicative-intent cue, not a universal lexical definition",
+      "asset": "pics/art-v2/lt-dialogue-here-there-station-v1.webp",
+      "export_sha256": "eb119cb2169bcb7285e52fdbb0ebcf74d9e8076b9751c12e3730a6c29af27baa",
+      "bytes": 10778,
+      "reviewer": "root assistant native SVG/export visual review",
+      "reviewed_sha256": "eb119cb2169bcb7285e52fdbb0ebcf74d9e8076b9751c12e3730a6c29af27baa",
+      "review_scope": "Viewed170/112/56px light/dark WebP exports and authoring previews; full salt-request and left-route previews inspected. Shapes/arrows are scene-specific intentions alongside native speech. Route has one forward-then-left junction and railway icon; not geographic navigation. Actor-free cues contain no answer words or learner gender.56px is supplementary; primary scenes use170/112/96px.",
+      "review_evidence": [
+        "output/food-directions-art-review/export-light.png",
+        "output/food-directions-art-review/export-dark.png"
+      ]
+    },
+    {
+      "id": "lt-dialogue-map-request-v1",
+      "generator": "editable native SVG",
+      "native_source": "docs/art-direction/dialogue-context/lt-dialogue-map-request-v1.svg",
+      "master": "docs/art-direction/dialogue-context/lt-dialogue-map-request-v1.png",
+      "meaning": "A folded map is requested for the route; no actual destination or right/left instruction is invented.",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "Actor-free scene/communicative-intent cue, not a universal lexical definition",
+      "asset": "pics/art-v2/lt-dialogue-map-request-v1.webp",
+      "export_sha256": "927ec74a2b8901092b406c7c5221d1a77a89c94666c109adeb6d13c4d1713239",
+      "bytes": 11858,
+      "reviewer": "root assistant native SVG/export visual review",
+      "reviewed_sha256": "927ec74a2b8901092b406c7c5221d1a77a89c94666c109adeb6d13c4d1713239",
+      "review_scope": "Viewed170/112/56px light/dark WebP exports and authoring previews; full salt-request and left-route previews inspected. Shapes/arrows are scene-specific intentions alongside native speech. Route has one forward-then-left junction and railway icon; not geographic navigation. Actor-free cues contain no answer words or learner gender.56px is supplementary; primary scenes use170/112/96px.",
+      "review_evidence": [
+        "output/food-directions-art-review/export-light.png",
+        "output/food-directions-art-review/export-dark.png"
+      ]
+    },
+    {
+      "id": "lt-dialogue-station-distance-v1",
+      "generator": "editable native SVG",
+      "native_source": "docs/art-direction/dialogue-context/lt-dialogue-station-distance-v1.svg",
+      "master": "docs/art-direction/dialogue-context/lt-dialogue-station-distance-v1.png",
+      "meaning": "An open question about the distance between the current position and railway station, without answering near/far or inventing a route.",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "Actor-free scene/communicative-intent cue, not a universal lexical definition",
+      "asset": "pics/art-v2/lt-dialogue-station-distance-v1.webp",
+      "export_sha256": "195d72be128e883a1551e52f6f0abec8e24d95fe9dfdc717bff623caefbc40f4",
+      "bytes": 12672,
+      "reviewer": "root assistant native SVG/export visual review",
+      "reviewed_sha256": "195d72be128e883a1551e52f6f0abec8e24d95fe9dfdc717bff623caefbc40f4",
+      "review_scope": "Viewed170/112/56px light/dark WebP exports and authoring previews; full salt-request and left-route previews inspected. Shapes/arrows are scene-specific intentions alongside native speech. Route has one forward-then-left junction and railway icon; not geographic navigation. Actor-free cues contain no answer words or learner gender.56px is supplementary; primary scenes use170/112/96px.",
+      "review_evidence": [
+        "output/food-directions-art-review/export-light.png",
+        "output/food-directions-art-review/export-dark.png"
+      ]
+    }
+  ]
+}

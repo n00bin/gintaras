@@ -1,0 +1,32 @@
+{
+  "id": "lt-language-evening-chat-v1",
+  "conversation": "cv17",
+  "role": "First-person language evening; named Laura, learner outside frame",
+  "prompt": "Reference1 is Laura identity; reference2 is the established course illustration style; reference3 is this chapter's room/character continuity anchor. Keep Laura, the round cream table, amber chairs, navy wall panels, dark arched window, warm hanging amber lamp and evening palette consistent with reference3. Create one new illustrated language-course story panel using the supplied images as character/style references. Laura must match the portrait: short wavy dark-brown bob, warm medium peach skin, large brown eyes, round yellow earrings, dark-brown long-sleeved top with a cream collar, turquoise pinafore with one cream flower and coral centre. She is a participant at a language evening, not staff. Match the existing warm flat storybook artwork, rounded expressive shapes, subtle paper texture, navy/turquoise/amber/coral/cream palette. The same small round cream cafe table and amber chair recur in a cosy evening cafe, with a subtle window and warm lamp. First-person seated viewer: Laura is the only visible person and looks toward the viewer where appropriate. No learner body, hands, reflection or gender marker. No text, letters, labels, flags, subtitles, speech bubbles, watermark or frame. Keep actions large and readable at170px on a phone. Transparent background outside the coherent scene silhouette. Laura sits at the table and listens attentively, with an open conversational gesture. No cups or book yet. The scene supports introductions and talking about learning, living or working; do not depict a particular learner job.",
+  "references": [
+    "pics/art-v2/portrait-laura.webp",
+    "pics/art-v2/cafe2-introduces.webp",
+    "docs/art-direction/masters/lt-language-evening-arrival-v1.png"
+  ],
+  "generator": "built-in image_gen",
+  "status": "exported",
+  "review_status": "approved",
+  "master": "docs/art-direction/masters/lt-language-evening-chat-v1.png",
+  "asset": "pics/art-v2/lt-language-evening-chat-v1.webp",
+  "generation_prompt": "Reference1 is Laura identity; reference2 is the established course illustration style; reference3 is this chapter's room/character continuity anchor. Keep Laura, the round cream table, amber chairs, navy wall panels, dark arched window, warm hanging amber lamp and evening palette consistent with reference3. Create one new illustrated language-course story panel using the supplied images as character/style references. Laura must match the portrait: short wavy dark-brown bob, warm medium peach skin, large brown eyes, round yellow earrings, dark-brown long-sleeved top with a cream collar, turquoise pinafore with one cream flower and coral centre. She is a participant at a language evening, not staff. Match the existing warm flat storybook artwork, rounded expressive shapes, subtle paper texture, navy/turquoise/amber/coral/cream palette. The same small round cream cafe table and amber chair recur in a cosy evening cafe, with a subtle window and warm lamp. First-person seated viewer: Laura is the only visible person and looks toward the viewer where appropriate. No learner body, hands, reflection or gender marker. No text, letters, labels, flags, subtitles, speech bubbles, watermark or frame. Keep actions large and readable at170px on a phone. Transparent background outside the coherent scene silhouette. Laura sits at the table and listens attentively, with an open conversational gesture. No cups or book yet. The scene supports introductions and talking about learning, living or working; do not depict a particular learner job.",
+  "generated_source": "C:\\Users\\N00Bin\\.codex\\generated_images\\01a21eba-697b-7cf2-bb97-81fd2bd462f0\\exec-503ed101-c41b-41ac-9c12-27ea0805a833.png",
+  "master_sha256": "3eb0f26c51e6a266f4f60cdc42b7aae0ac9bb19d49b2c7907432ef7583e33bb0",
+  "export_sha256": "59c6bba9af4c07bbc407f39307480e787a369f434043fbd5f1f2b3cbd3f4da65",
+  "bytes": 56552,
+  "reviewer": "root assistant visual review",
+  "reviewed_sha256": "59c6bba9af4c07bbc407f39307480e787a369f434043fbd5f1f2b3cbd3f4da65",
+  "review_scope": "Viewed all six full generated masters and170/112/56px light/dark export sheets. Laura retains the portrait identity, outfit, bob and earrings; room, round table and amber chairs remain coherent. The offer has tea/coffee/water on a side tray; the later table has exactly two matching cups without asserting a chosen drink. Open book appears for reading and closes at departure. No learner body, gender marker or answer text. Scenes display at170px on normal phones,112px on short phones and96px in short-phone choices. Current chapter phone review verifies the whole scene alongside the native question and reply controls.56px is supplementary and does not carry all drink distinctions. Arrival/cups use an already-seated/end-of-action pose, which supports their dialogue moments without requiring a motion sequence.",
+  "review_evidence": [
+    "output/language-evening-art-review/art-light.png",
+    "output/language-evening-art-review/art-dark.png"
+  ],
+  "mobile_review_evidence": [
+    "output/language-evening-3.162/verification.json",
+    "output/language-evening-3.162/layout-verification.json"
+  ]
+}

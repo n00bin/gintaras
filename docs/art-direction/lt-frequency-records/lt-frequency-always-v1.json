@@ -1,0 +1,23 @@
+{
+  "id": "lt-frequency-always-v1",
+  "generator": "deterministic editable SVG",
+  "native_source": "docs/art-direction/lt-frequency/lt-frequency-always-v1.svg",
+  "prompt": "Matched frequency cue: always. Eight comparable occasions; 8 marked. No English, actor or gender marker. Counts are schematic contrasts, not exact definitions or a calendar week.",
+  "references": [
+    "pics/art-v2/always.webp"
+  ],
+  "marked_occasions": 8,
+  "total_occasions": 8,
+  "status": "exported",
+  "review_status": "approved",
+  "master": "docs/art-direction/masters/lt-frequency-always-v1.png",
+  "asset": "pics/art-v2/lt-frequency-always-v1.webp",
+  "bytes": 13954,
+  "reviewer": "root assistant visual review",
+  "reviewed_sha256": "2f56579b3e23eed51e299eb3ebc67dad63d37c7c0f9ea037df6b065c0f3170d2",
+  "review_scope": "Compared all four matching exports at 170, 112 and 56 pixels on light and dark backgrounds. All/some/one/zero marks remain distinct, with no actor or English labels. Schematic contrasts do not define numerical word-frequency thresholds.",
+  "review_evidence": [
+    "output/frequency-art-3.144/light.png",
+    "output/frequency-art-3.144/dark.png"
+  ]
+}

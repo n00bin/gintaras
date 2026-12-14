@@ -37,7 +37,7 @@ def inventory():
              if p.is_file() and (p.name in ROOT_FILES or p.suffix in ROOT_SUFFIXES
                                 or p.suffix == '.png' and p.name.startswith(('icon-', 'wordami-'))
                                 or p.name == 'og-image.png')}
-    for folder in ['audio', 'pics', 'lang']:
+    for folder in ['audio', 'pics', 'lang', 'cue-audio']:
         for path in (ROOT / folder).rglob('*'):
             if path.is_file() and not path.is_symlink() and path.suffix.lower() in ASSET_SUFFIXES:
                 if any(part.startswith('.') for part in path.relative_to(ROOT).parts):
@@ -54,6 +54,9 @@ def inventory():
 
 
 def validate(files):
+    alt_check = subprocess.run(['node', 'tools/check_dialogue_alt_text.js'], cwd=ROOT,
+                               capture_output=True, text=True, encoding='utf8')
+    assert alt_check.returncode == 0, 'Dialogue image alternatives: ' + alt_check.stdout + alt_check.stderr
     names = {p.as_posix() for p in files}
     assert ROOT_FILES <= names, 'Missing site entry file'
     for filename in ['index.html', 'privacy.html']:
@@ -64,7 +67,8 @@ def validate(files):
     for icon in manifest.get('icons', []):
         assert icon['src'].lstrip('./') in names, 'Unpackaged installation icon'
     assert 'learning-design.js' in names and 'source-support.js' in names
-    program = "const fs=require('fs'),s=fs.readFileSync('sw.js','utf8');console.log(JSON.stringify(new Function('self','importScripts','WordamiAudioHost',s.split('self.addEventListener')[0]+';return CORE;')({registration:{scope:'https://example.invalid/'}},()=>{},{create:()=>({})})));"
+    program = "require('./learner-art.js');require('./lithuanian-learner-art.js');require('./lithuanian-stairwell-story.js');require('./lithuanian-river-story.js');require('./lithuanian-language-evening-story.js');require('./lithuanian-dialogue-context.js');const fs=require('fs'),s=fs.readFileSync('sw.js','utf8');console.log(JSON.stringify(new Function('self','importScripts','WordamiAudioHost',s.split('self.addEventListener')[0]+';return CORE;')({registration:{scope:'https://example.invalid/'}},()=>{},{create:()=>({})})));"
+    program = program.replace("require('./lithuanian-dialogue-context.js');", "require('./lithuanian-dialogue-context.js');require('./lithuanian-dialogue-audio.js');require('./market-writing-cues.js');").replace(';return CORE;', ';return CORE.concat(WordamiDialogueAudio.files());')
     core = json.loads(subprocess.check_output(['node', '-e', program], cwd=ROOT).decode('utf8'))
     assert len(core) == len(set(core)), 'Duplicate offline cache path'
     for path in core:

@@ -1,0 +1,24 @@
+{
+  "id": "lt-i-don-t-have-time-female-v1",
+  "generator": "built-in image_gen",
+  "prompt": "Use case: precise-object-edit. Image 1 is the edit target, an approved vocabulary illustration. Image 2 is the identity reference for the female learner. Replace only the yellow-shirted male learner in image 1 with this female learner: warm brown shoulder-length wavy hair, warm skin tone, large oval eyes, plain golden yellow top, navy trousers, cream shoes. Preserve the original pose, action, expression, layout, all meaning cues and all objects. Match the flat warm lightly textured storybook style and clean outlines. Keep every object comfortably inside the square frame. No lettering, words, labels, watermark or new characters. Preserve genuine transparent background. Keep the worried stop-hand gesture, the blue-rimmed clock and the red cross above the clock. This means having no time, not merely checking the time.",
+  "references": [
+    "pics/art-v2/i-don-t-have-time.webp",
+    "docs/art-direction/masters/portrait-learner-female-v1.png"
+  ],
+  "status": "exported",
+  "scope": "Four independently reproduced missing Lithuanian first-person learner variants",
+  "bindings": [
+    "u23a-1:4"
+  ],
+  "generation_prompt": "Use case: precise-object-edit. Image 1 is the edit target, an approved vocabulary illustration. Image 2 is the identity reference for the female learner. Replace only the yellow-shirted male learner in image 1 with this female learner: warm brown shoulder-length wavy hair, warm skin tone, large oval eyes, plain golden yellow top, navy trousers, cream shoes. Preserve the original pose, action, expression, layout, all meaning cues and all objects. Match the flat warm lightly textured storybook style and clean outlines. Keep every object comfortably inside the square frame. No lettering, words, labels, watermark or new characters. Preserve genuine transparent background. Keep the worried stop-hand gesture, the blue-rimmed clock and the red cross above the clock. This means having no time, not merely checking the time.",
+  "prompt_input_encoding": "Read with explicit UTF8; actual prompt is ASCII-only.",
+  "master": "docs/art-direction/masters/lt-i-don-t-have-time-female-v1.png",
+  "asset": "pics/art-v2/lt-i-don-t-have-time-female-v1.webp",
+  "bytes": 32206,
+  "review_status": "approved",
+  "reviewer": "assistant visual review",
+  "reviewed_utc": "2026-12-02T04:26:14.323348+00:00",
+  "reviewed_sha256": "1cc4d2e99d657add7a4f5bddfe7380dd24998c5ca362ac99a75538d39a276962",
+  "review_reason": "Viewed original/edit/reference and each generated output; reviewed final112px/56px light/dark sheets. Female learner identity, original clock-negation/fever/indoor-rain/remembered-park meaning cues, transparency and margins preserved. No added wording; male originals retained."
+}

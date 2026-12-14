@@ -1,0 +1,453 @@
+{
+  "date": "2026-11-28",
+  "build": 208,
+  "release": "3.136",
+  "review_type": "Independent AI judge reviews plus deterministic regression checks",
+  "scope": "Current local first-meeting teaching pilot in Lithuanian and Spanish; not a whole-course certification or live-site audit.",
+  "source_commit": "1795727290fa8e0026f2542923c65e0c54cf194d",
+  "uncommitted_changes_included": true,
+  "source_sha256": {
+    "index.html": "41747d496c3fba4ba8548d63f5a0a0d7f2a7313425865b99d34ebbc5ba6e9fa9",
+    "sw.js": "2e3b801566d6bc1dba44836e5cc16e2be4b142730421f60aa9d0a7db296e03ff",
+    "teaching-pilot.js": "055e07ab7829d189e2cb6c9be85f4f733b7c13df980a060a23a2e1032f627a95",
+    "teaching-pilot-content.js": "71eccb1fab436e04d21a23a80b8ee01eb70b0ecaa97367fcfb399223214c9dad",
+    "learning-design.js": "57b5c3d019daf18ed92022323843cde30d841da7b8b268f18e75b62b2d3042fa",
+    "activity-core.js": "12ab4b15ab89e68c11c761130514920482cb2a26cad40892e589db31ed15dc3b",
+    "lang/lt.js": "8e247cee318a9a365e2192160976b12dde22708671122db9de06ca9ed73d27fc",
+    "lang/es.js": "2892fdc7e7f3bf3069a1d13900a3f0d77ad471af697635cb0ede6c837b006448",
+    "course-path.js": "b30f23df30983f9a56df859102ac92b654939a098a50da7a0104ef6fa62e36bb",
+    "unit-progress.js": "da9d790a7342e8fd71cf147a7265225aaf85e8ee23b887961f580647d81e7049"
+  },
+  "judges": [
+    {
+      "role": "new-user",
+      "artifact": "output/judges/new-user-judge-3.136.json",
+      "report": {
+        "judge": "new-user",
+        "build": "208 / 3.136",
+        "date": "2026-11-28",
+        "scope": {
+          "target": "CURRENT LOCAL teaching pilot; isolated headless Chrome, phone viewport 390x844",
+          "languages": [
+            "lt",
+            "es"
+          ],
+          "entry": "?lang=lt#teaching-pilot and ?lang=es#teaching-pilot",
+          "source_files": [
+            "teaching-pilot.js",
+            "teaching-pilot-content.js"
+          ],
+          "prior_report": "Read for persona/context only; conclusions independently formed"
+        },
+        "tested": [
+          "Fresh isolated browser contexts; dismissed unrelated welcome/profile onboarding through a small state setup. No course completion, pilot answers or progress injected in full walkthrough.",
+          "Both languages: all 7 phases completed through real UI. Model recordings requested and browser playback completed at normal speed. No assertion of hearing or pronunciation quality.",
+          "Opened optional English help; used picture, starting-word, English and full-example help; deliberately chose an incorrect listening image and typed a greeting when a farewell was needed.",
+          "Saved and closed on reading phase, reopened pilot and continued at reading with preceding work retained.",
+          "Generic greeting accepted in interaction. Lithuanian Iki! and Spanish Hasta luego accepted on farewell turn (Spanish differed from revealed Adiós).",
+          "Attempted microphone with no permission/device available; received failure message, continued without recording and summary correctly said Speaking · Not recorded.",
+          "Continue my course opened an actual ordinary lesson; pilot closed; visible course totals remained zero on these fresh guest profiles.",
+          "Separate narrow geometry probe seeded only a second conversation turn to reproduce the already observed mobile offscreen feedback."
+        ],
+        "limits": [
+          "No human acquisition, retention, delayed recall, fluency, native-language certification, comparative rankings, or elapsed-day claim.",
+          "No live deployment, desktop layout, keyboard-only/screen-reader pass, offline interruption, real microphone capture/replay, or real existing-account progress migration.",
+          "Only male profile setup used in complete visits. Female selection not exercised; source comparison voice uses S.me.g to select female/male model. Conversation partners have authored voices independent of learner gender.",
+          "No service worker enabled; no user browser/profile touched. Main walkthrough chooses supported answers through visible help, so does not establish unaided task difficulty.",
+          "Source-derived: visits schedule recall one day later and rotate 3 variants; actual spaced recall not tested. Source-derived: no core grade/save/path gate calls in pilot; fresh visible totals alone do not prove preservation of mature existing progress.",
+          "Mobile results use a headless 390x844 viewport, with no real phone or onscreen keyboard. Feedback geometry is from that fixed viewport, not a claim about keyboard-resized mobile behavior."
+        ],
+        "verdict": {
+          "status": "usable narrow pilot with improvements needed",
+          "blocking_failure_observed": false,
+          "summary": "Both languages teach five forms before practice, recover kindly and return to the course. Images and optional help work. However, a phone learner can miss failure feedback, and the reading/transfer evidence is much narrower than the phase labels suggest. This visit is credible greeting practice, not evidence of broad comprehension or CEFR progress."
+        },
+        "strengths": [
+          {
+            "basis": "firsthand browser",
+            "detail": "Model cards pair meaningful hello/arrival, sunrise, daylight, sunset and departure art with target text and real recording buttons. English meanings stay collapsed unless requested."
+          },
+          {
+            "basis": "firsthand browser",
+            "detail": "Activities change from image choice to ordering, word construction, two typed conversation turns, optional speaking and a new place. There is no long chain of repeated typing."
+          },
+          {
+            "basis": "firsthand browser",
+            "detail": "Help is graduated and summary honestly distinguishes support/retries, first-time success and unrecorded speaking."
+          },
+          {
+            "basis": "firsthand browser",
+            "detail": "Wrong farewell greeting was rejected with an action-specific explanation; plausible farewell alternatives were accepted. Save/resume and return to ordinary lessons worked without JavaScript errors."
+          }
+        ],
+        "findings": [
+          {
+            "id": "NU-136-01",
+            "severity": "medium",
+            "title": "Phone failure feedback can be below the visible dialog",
+            "evidence": {
+              "basis": "firsthand browser plus geometry probe",
+              "detail": "After Check reply with Labas on departure turn, the failure status is below the 844px viewport. Probe measured status top=946.45, bottom=992.83, dialog scrollTop=0. Screenshot shows the input and check button but no error explanation. The no-microphone explanation is also at the bottom edge; the skip route remains visible. This is headless mobile-sized geometry; no onscreen keyboard was present or simulated.",
+              "artifacts": [
+                "output/judges/new-user/lt-farewell-wrong.png",
+                "output/judges/new-user/es-farewell-wrong.png",
+                "output/judges/new-user/lt-feedback-geometry.png"
+              ]
+            },
+            "steps_to_reproduce": [
+              "Use 390x844 viewport; reach conversation turn 2.",
+              "Play the person, type Labas (or Hola), tap Check reply.",
+              "Observe that button/input remain visible while corrective status sits below the fold."
+            ],
+            "fix": "Place answer feedback directly beside the reply/check area or scroll the status into view after submission, keeping input available for retry. Verify at phone heights with all accent-key rows."
+          },
+          {
+            "id": "NU-136-02",
+            "severity": "medium",
+            "title": "Reading and changed-scene tasks provide thin comprehension evidence",
+            "evidence": {
+              "basis": "firsthand browser with source confirmation",
+              "detail": "Read for meaning consists only of two greeting/farewell buttons plus a visible arrival-to-departure picture strip; the order is the same relation each visit. Source readExchange always checks greeting,farewell. The station task changes place/light but asks another isolated greeting or farewell; source replyField accepts generic hello for any greeting scene. These are useful supported recognition/production tasks, but repeated success can rely on the fixed meeting script rather than interpreting a fresh message or communicative need.",
+              "artifacts": [
+                "output/judges/new-user/es-reading.png",
+                "output/judges/new-user/lt-transfer.png"
+              ]
+            },
+            "steps_to_reproduce": [
+              "Complete the model and listening phases.",
+              "Read the two-message ordering task: arrival always precedes farewell.",
+              "Reach the station writing task; compare the communicative demand with the preceding cafe greeting."
+            ],
+            "fix": "Keep this short pilot but add a small unseen communicative detail: choose which person/message needs a reply, interpret whether someone is arriving or leaving without fixed turn order, or respond to one new short exchange. Label current two-message task as ordering a greeting exchange; reserve broader comprehension claims for richer evidence."
+          }
+        ],
+        "recommendations": [
+          "Fix mobile feedback placement before using error recovery as a polished learner-facing example.",
+          "Preserve optional English help, meaningful time/departure cues and explicit unsupported-speaking summaries.",
+          "Add one varied reading/interaction situation before extending claims about comprehension or changed-context transfer.",
+          "Use a separate real delayed learner check and mature-profile protection test before judging retention or migration safety."
+        ],
+        "screenshots": [
+          "output/judges/new-user/es-alternative-farewell.png",
+          "output/judges/new-user/es-build-help.png",
+          "output/judges/new-user/es-build.png",
+          "output/judges/new-user/es-course-return.png",
+          "output/judges/new-user/es-english-help.png",
+          "output/judges/new-user/es-farewell-wrong.png",
+          "output/judges/new-user/es-farewell.png",
+          "output/judges/new-user/es-interaction.png",
+          "output/judges/new-user/es-listening.png",
+          "output/judges/new-user/es-models.png",
+          "output/judges/new-user/es-no-mic.png",
+          "output/judges/new-user/es-overview.png",
+          "output/judges/new-user/es-picture-hint.png",
+          "output/judges/new-user/es-reading.png",
+          "output/judges/new-user/es-resume-offer.png",
+          "output/judges/new-user/es-resumed-reading.png",
+          "output/judges/new-user/es-speaking.png",
+          "output/judges/new-user/es-summary.png",
+          "output/judges/new-user/es-transfer.png",
+          "output/judges/new-user/es-wrong-answer.png",
+          "output/judges/new-user/lt-alternative-farewell.png",
+          "output/judges/new-user/lt-build-help.png",
+          "output/judges/new-user/lt-build.png",
+          "output/judges/new-user/lt-course-return.png",
+          "output/judges/new-user/lt-english-help.png",
+          "output/judges/new-user/lt-farewell-wrong.png",
+          "output/judges/new-user/lt-farewell.png",
+          "output/judges/new-user/lt-feedback-geometry.png",
+          "output/judges/new-user/lt-interaction.png",
+          "output/judges/new-user/lt-listening.png",
+          "output/judges/new-user/lt-models.png",
+          "output/judges/new-user/lt-no-mic.png",
+          "output/judges/new-user/lt-overview.png",
+          "output/judges/new-user/lt-picture-hint.png",
+          "output/judges/new-user/lt-reading.png",
+          "output/judges/new-user/lt-resume-offer.png",
+          "output/judges/new-user/lt-resumed-reading.png",
+          "output/judges/new-user/lt-speaking.png",
+          "output/judges/new-user/lt-summary.png",
+          "output/judges/new-user/lt-transfer.png",
+          "output/judges/new-user/lt-wrong-answer.png"
+        ],
+        "artifacts": {
+          "walkthrough": "output/judges/new-user/walkthrough.json",
+          "script": "output/judges/new-user/walkthrough.py",
+          "geometry_script": "output/judges/new-user/feedback_probe.py"
+        },
+        "source_hashes": {
+          "teaching-pilot.js": "055e07ab7829d189e2cb6c9be85f4f733b7c13df980a060a23a2e1032f627a95",
+          "teaching-pilot-content.js": "71eccb1fab436e04d21a23a80b8ee01eb70b0ecaa97367fcfb399223214c9dad"
+        }
+      }
+    },
+    {
+      "role": "product",
+      "artifact": "output/judges/product-judge-3.136.json",
+      "report": {
+        "scope": {
+          "product": "Wordami local teaching pilot",
+          "build": 208,
+          "release": "3.136",
+          "content_version": 2,
+          "focus": "First meeting pilot and its boundary with original course teaching, not whole-course evaluation or competitor ranking",
+          "prior_persona": "Read docs/review/2026-11-25-award-judge-3.132.md for persona only; no prior quality or ranking treated as present evidence"
+        },
+        "tested": [
+          "Independent fresh Chrome headless Playwright contexts at 390x844 for lt/m, lt/f, es/m, es/f",
+          "All seven phases in four complete visits; real HTMLAudioElement playing events observed, audio accelerated to 3x",
+          "Blind sequential choice strategy in listening; fixed generic hello then farewell policy for interaction",
+          "Changed-scene writing with generic greeting on arrival or farewell when visible doorway appears",
+          "Denied microphone and continue without recording in all four states",
+          "New changed-scenes visit creates next variant; simulated later eligibility starts at interaction without model teaching; fixed response policy repeated",
+          "Protected item/lesson/conversation/check/placement/epoch/activity state compared before and after ordinary visit",
+          "Source inspection: authored content, phase implementation, generic reply acceptance, hint persistence/independence, delayed recall, normal buildSession/grade/review boundary"
+        ],
+        "limits": [
+          "No human learner outcomes, real overnight retention, real microphone, pronunciation judgement, or native language accuracy certification",
+          "Media playing and source voice routing do not establish that a human heard or understood the recording",
+          "No whole-course, CEFR attainment, competitor ranking, sign-in, offline, accessibility, or desktop certification",
+          "Reading ordering used known greeting/farewell IDs in the automation; this tests execution and its narrow demand, not an independently blind reading result",
+          "Construction deliberately used the full-example hint; it is support evidence, not retrieval evidence",
+          "Delayed eligibility was simulated in local pilot data; later checks were completed through interaction only, not the remaining speaking/transfer/summary phases",
+          "Saved gender states were tested; no claims about actual perceived voice sex or native quality"
+        ],
+        "verdict": {
+          "broader_rollout": "Keep as an optional, clearly bounded instructional pilot. Not yet sufficient evidence for broader rollout as a validated replacement teaching method.",
+          "reason": "The pilot genuinely introduces usable short phrases with scene meaning, listening models and increasingly productive tasks. Its measurement is too narrow to show whether learners understood speech, transferred beyond the fixed meeting pattern, or retained learning overnight. Generic greetings/farewells are legitimate for this goal; their acceptance is not itself a bug.",
+          "readiness_conditions": [
+            "Add an audio-dependent, unpredictable meaning check and changed interaction order",
+            "Use a more substantive changed-context retrieval task while keeping beginner demands small",
+            "Observe novice learners and run actual delayed checks before asserting learning improvement"
+          ]
+        },
+        "strengths": [
+          "Five models combine readable target phrases, playable audio and optional English; time imagery and farewell image provide meaningful associations rather than arbitrary decoration.",
+          "The sequence moves from models and recognition into ordering, construction, a two-turn response and writing; producing a real greeting/farewell is useful beginner language.",
+          "Help begins hidden, progresses picture → starting word → English → full example, and support/retries prevent the independent flag. Fresh changed visits do not inherit model completion.",
+          "All four denied-microphone runs retained speaking done:false, method:not-recorded, independent:false and summary Speaking · Not recorded.",
+          "The summary says results describe this visit and do not establish CEFR level or assess pronunciation. It says practised rather than mastered.",
+          "All four ordinary visits left the tested protected state byte-identical. The pilot has its own local key and does not call course grade/save/activity recording; normal course retrieval and scheduler remain the route to course credit.",
+          "The later check is withheld until eligible and begins with response rather than requiring model exposure first; this is an appropriate retrieval-oriented starting design."
+        ],
+        "findings": [
+          {
+            "id": "PRODUCT-01",
+            "severity": "medium",
+            "title": "Fixed valid response policy cannot discriminate listening comprehension",
+            "evidence": "In all four language/gender runs, generic Labas/Hola followed by Viso gero/Adiós passed the ordinary and simulated-later interaction with tries:2, hint:0, independent:true. Playback was real, but the strategy ignored its meaning. Source conversation() always asks a greeting then farewell; replyField accepts the generic hello for all three time greetings. The scene additionally reveals time and departure. These are legitimate social responses, but successful interaction here does not establish auditory comprehension.",
+            "steps_to_reproduce": [
+              "Start a visit, complete models and advance to Respond to someone.",
+              "Play the first turn; ignore its content and type Labas (lt) or Hola (es).",
+              "Play the next turn; ignore its content and type Viso gero (lt) or Adiós (es).",
+              "Repeat on an eligible later check: greeting/farewell order remains fixed."
+            ],
+            "fix": "Keep these valid responses in teaching practice. Separately add a short randomized audio-only check where the utterance determines the action or response, including some farewell-first trials. Report that evidence separately from supported scene-based interaction."
+          },
+          {
+            "id": "PRODUCT-02",
+            "severity": "medium",
+            "title": "Changed scenes provide limited transfer and no demonstrated retention",
+            "evidence": "The normal transfer changes café to station and time, or adds departure for variant 1, but generic hello works for every arrival. This policy passed all four first-visit transfer tasks first time without help. begin() cycles only three variants; revisit starts at the same two-turn café interaction and later repeats a scene response. Browser runs verified eligibility and fresh retrieval entry, not real overnight memory.",
+            "steps_to_reproduce": [
+              "Finish interaction and skip recording.",
+              "On the station scene reply only with generic hello, unless the doorway indicates farewell.",
+              "Finish and start changed scenes; observe the next of three variants.",
+              "After actual eligibility, or controlled test-only timestamp simulation, start the later check and use the same two-response policy."
+            ],
+            "fix": "Describe this as reuse in a changed picture. Add small unpredictable differences requiring an additional known meaning, vary turn order and partner intent, and collect actual next-day unaided results. Do not use a clock simulation or a passing test suite as retention evidence."
+          },
+          {
+            "id": "PRODUCT-03",
+            "severity": "low",
+            "title": "Reading and listening evidence is one narrow item each",
+            "evidence": "Reading orders only one greeting and one farewell, aided by an arrival→departure picture strip. Listening selects among three time pictures once; a blind first-choice strategy can receive Correct first time without help by chance, as observed in some runs. The summary accurately describes the response event and disclaims CEFR, so this is a measurement limit rather than fabricated attainment.",
+            "steps_to_reproduce": [
+              "At listening choose a picture without deriving its meaning from the audio.",
+              "At reading order the one greeting before the one farewell.",
+              "Complete the visit and observe the per-skill first-time labels."
+            ],
+            "fix": "Retain the accessible first teaching check, then sample two or three short distinct meanings after intervening tasks. Use task-specific labels such as greeting-to-picture choice and greeting/farewell order if these results are reused in wider reporting."
+          }
+        ],
+        "priorities": [
+          "Before broad claims: add discriminating auditory and changed-context checks, then test with actual novices over time.",
+          "Keep valid generic social responses; improve evidence collection rather than artificially rejecting natural greetings.",
+          "Retain explicit support tracking, no-mic honesty, CEFR disclaimers and separation from scheduled course credit."
+        ],
+        "coverage": {
+          "states": [
+            {
+              "language": "lt",
+              "gender": "m",
+              "protected_state_unchanged": true,
+              "blind_listening_choice_attempts": 2,
+              "generic_interaction_independent": true,
+              "generic_transfer_independent": true,
+              "speaking": {
+                "tries": 0,
+                "hint": 0,
+                "heard": false,
+                "done": false,
+                "recorded": false,
+                "replayed": false,
+                "compared": false,
+                "skill": "speaking",
+                "method": "not-recorded",
+                "independent": false
+              },
+              "later_interaction_independent": true,
+              "page_errors": []
+            },
+            {
+              "language": "lt",
+              "gender": "f",
+              "protected_state_unchanged": true,
+              "blind_listening_choice_attempts": 2,
+              "generic_interaction_independent": true,
+              "generic_transfer_independent": true,
+              "speaking": {
+                "tries": 0,
+                "hint": 0,
+                "heard": false,
+                "done": false,
+                "recorded": false,
+                "replayed": false,
+                "compared": false,
+                "skill": "speaking",
+                "method": "not-recorded",
+                "independent": false
+              },
+              "later_interaction_independent": true,
+              "page_errors": []
+            },
+            {
+              "language": "es",
+              "gender": "m",
+              "protected_state_unchanged": true,
+              "blind_listening_choice_attempts": 1,
+              "generic_interaction_independent": true,
+              "generic_transfer_independent": true,
+              "speaking": {
+                "tries": 0,
+                "hint": 0,
+                "heard": false,
+                "done": false,
+                "recorded": false,
+                "replayed": false,
+                "compared": false,
+                "skill": "speaking",
+                "method": "not-recorded",
+                "independent": false
+              },
+              "later_interaction_independent": true,
+              "page_errors": []
+            },
+            {
+              "language": "es",
+              "gender": "f",
+              "protected_state_unchanged": true,
+              "blind_listening_choice_attempts": 2,
+              "generic_interaction_independent": true,
+              "generic_transfer_independent": true,
+              "speaking": {
+                "tries": 0,
+                "hint": 0,
+                "heard": false,
+                "done": false,
+                "recorded": false,
+                "replayed": false,
+                "compared": false,
+                "skill": "speaking",
+                "method": "not-recorded",
+                "independent": false
+              },
+              "later_interaction_independent": true,
+              "page_errors": []
+            }
+          ],
+          "observations": "output/judges/product/observations.json"
+        },
+        "screenshots": [
+          "output/judges/product/es-f-fixed-policy-interaction.png",
+          "output/judges/product/es-f-later-fixed-policy.png",
+          "output/judges/product/es-f-models.png",
+          "output/judges/product/es-f-summary.png",
+          "output/judges/product/es-m-fixed-policy-interaction.png",
+          "output/judges/product/es-m-later-fixed-policy.png",
+          "output/judges/product/es-m-models.png",
+          "output/judges/product/es-m-summary.png",
+          "output/judges/product/lt-f-fixed-policy-interaction.png",
+          "output/judges/product/lt-f-later-fixed-policy.png",
+          "output/judges/product/lt-f-models.png",
+          "output/judges/product/lt-f-summary.png",
+          "output/judges/product/lt-m-fixed-policy-interaction.png",
+          "output/judges/product/lt-m-later-fixed-policy.png",
+          "output/judges/product/lt-m-models.png",
+          "output/judges/product/lt-m-summary.png"
+        ],
+        "source_hashes_sha256": {
+          "teaching-pilot.js": "055e07ab7829d189e2cb6c9be85f4f733b7c13df980a060a23a2e1032f627a95",
+          "teaching-pilot-content.js": "71eccb1fab436e04d21a23a80b8ee01eb70b0ecaa97367fcfb399223214c9dad",
+          "index.html": "41747d496c3fba4ba8548d63f5a0a0d7f2a7313425865b99d34ebbc5ba6e9fa9",
+          "lang/lt.js": "8e247cee318a9a365e2192160976b12dde22708671122db9de06ca9ed73d27fc",
+          "lang/es.js": "2892fdc7e7f3bf3069a1d13900a3f0d77ad471af697635cb0ede6c837b006448",
+          "activity-core.js": "12ab4b15ab89e68c11c761130514920482cb2a26cad40892e589db31ed15dc3b",
+          "learning-design.js": "57b5c3d019daf18ed92022323843cde30d841da7b8b268f18e75b62b2d3042fa",
+          "course-path.js": "b30f23df30983f9a56df859102ac92b654939a098a50da7a0104ef6fa62e36bb",
+          "unit-progress.js": "da9d790a7342e8fd71cf147a7265225aaf85e8ee23b887961f580647d81e7049"
+        }
+      }
+    }
+  ],
+  "fresh_regression_checks": {
+    "check_data_safety": "passed",
+    "check_progress_ids": "passed",
+    "verify_semantic_art_changes": "passed",
+    "package_site_check": "passed"
+  },
+  "limits": [
+    "These are AI judges, not human learners or independent native-language examiners.",
+    "UI and source inspection cannot establish long-term retention, real-world fluency or pronunciation quality.",
+    "Earlier functional browser evidence is separate from these new judge reviews.",
+    "No production code changes or deployment were made during this review."
+  ],
+  "overall_recommendation": "Retain the optional pilot. Improve feedback visibility and the breadth of comprehension evidence before a broader teaching rollout.",
+  "consolidated_priorities": [
+    {
+      "priority": 1,
+      "title": "Keep corrective feedback visible on a phone-sized screen",
+      "findings": [
+        "NU-136-01"
+      ],
+      "action": "Put retry feedback next to the response area or bring it into view after checking; verify with accent keys visible."
+    },
+    {
+      "priority": 2,
+      "title": "Add listening checks whose meaning determines the response",
+      "findings": [
+        "PRODUCT-01"
+      ],
+      "action": "Keep natural generic greetings valid in teaching. Add a separate varied, audio-dependent check; completion of the fixed meeting script is not evidence of broader auditory comprehension."
+    },
+    {
+      "priority": 3,
+      "title": "Make reading and transfer require a new known detail",
+      "findings": [
+        "NU-136-02",
+        "PRODUCT-02",
+        "PRODUCT-03"
+      ],
+      "action": "Go beyond the same two-message order and substituted backgrounds. Use a few distinct, prepared meanings with an actual changed communicative need."
+    },
+    {
+      "priority": 4,
+      "title": "Keep learning claims bounded by the evidence",
+      "findings": [
+        "PRODUCT-02",
+        "PRODUCT-03"
+      ],
+      "action": "Report the practiced task and support used; simulated clock eligibility and first-time guesses do not demonstrate overnight retention or fluency."
+    }
+  ]
+}

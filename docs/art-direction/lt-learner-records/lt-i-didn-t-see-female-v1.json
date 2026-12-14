@@ -1,0 +1,19 @@
+{
+  "id": "lt-i-didn-t-see-female-v1",
+  "generator": "built-in image_gen",
+  "prompt": "Use case: precise-object-edit. Image 1 is the original Lithuanian course meaning illustration and edit target. Image 2 is the female learner identity reference. Replace ONLY the yellow-top learner with that SAME woman: warm brown shoulder-length wavy hair, warm skin, large oval eyes, golden yellow top, navy trousers and cream shoes for ordinary scenes. Preserve context-appropriate coats, scarf, blanket, headphones or other accessories. Preserve original posture, expression, gaze, gesture, action and every meaning cue. If the learner is depicted twice, replace both consistently. Preserve every OTHER person exactly, including the reservation receptionist. Preserve all objects, temporal arrows, flags, calendars, clocks, quantities, food, negation, pain markers, body location, medication, instruments and symbols. Keep the flat warm textured storybook style, complete uncropped scene and generous clear margins. Truly transparent background with clean edges: no halo, glow, outer shadow, haze, gradient or backdrop. Do not add text or objects. Asset: i-didn-t-see. Preserve the precise original meaning.",
+  "references": [
+    "pics/art-v2/i-didn-t-see.webp",
+    "docs/art-direction/masters/portrait-learner-female-v1.png"
+  ],
+  "status": "exported",
+  "scope": "Lithuanian remaining first-person learner artwork",
+  "master": "docs/art-direction/masters/lt-i-didn-t-see-female-v1.png",
+  "asset": "pics/art-v2/lt-i-didn-t-see-female-v1.webp",
+  "bytes": 34420,
+  "review_status": "approved",
+  "reviewer": "assistant visual review",
+  "reviewed_utc": "2026-11-30T19:12:45.238832+00:00",
+  "reviewed_sha256": "ad97d40a39afd4dfd10c0c3e90758ba3a9b6dd8f98dc4a1f38f6c212dd232475",
+  "review_reason": "Reviewed exported 112px/56px pictures on light and dark in output/lithuanian-learner-art/approved-second-sheet. Learner identity and original action, timeline, flags, other actor, health and body-location cues retained. Name/origin diagrams are actor-free and leave personalized words in the UI. Approval is for these artwork variants, not whole-course teaching or all abstract meanings."
+}

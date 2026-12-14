@@ -26,7 +26,7 @@ with sync_playwright() as p:
     again=d.get_by_role('button',name='Try a new visit',exact=True)
     (again if again.count() else d.get_by_role('button',name='Start activity',exact=True)).click()
     for step in range(6):
-     task=page.evaluate('([id,v,step])=>WordamiUnitApplicationContent.find(t=>t.id===id).build(v)[step]',[topic['topic'],variant,step])
+     task=page.evaluate('([id,v,step])=>{const s=JSON.parse(localStorage.getItem("wordami.topic.v1."+LANG.code+"."+id));return WordamiUnitApplicationContent.find(t=>t.id===id).build(s.variant,s.plan)[step];}',[topic['topic'],variant,step])
      if task['skill']=='listening':
       assert all(b.is_disabled() for b in d.locator('[data-topic-choice]').all())
       d.get_by_role('button',name='Play recording',exact=True).click()

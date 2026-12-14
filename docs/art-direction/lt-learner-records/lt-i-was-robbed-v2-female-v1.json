@@ -1,0 +1,19 @@
+{
+  "id": "lt-i-was-robbed-v2-female-v1",
+  "generator": "built-in image_gen",
+  "prompt": "Use case: precise-object-edit. Image 1 is the original Lithuanian course meaning illustration and edit target. Image 2 is the female learner identity reference. Replace ONLY the yellow-top learner with that SAME woman: warm brown shoulder-length wavy hair, warm skin, large oval eyes, golden yellow top, navy trousers and cream shoes for ordinary scenes. Preserve context-appropriate coats, scarf, blanket, headphones or other accessories. Preserve original posture, expression, gaze, gesture, action and every meaning cue. If the learner is depicted twice, replace both consistently. Preserve every OTHER person exactly, including the reservation receptionist. Preserve all objects, temporal arrows, flags, calendars, clocks, quantities, food, negation, pain markers, body location, medication, instruments and symbols. Keep the flat warm textured storybook style, complete uncropped scene and generous clear margins. Truly transparent background with clean edges: no halo, glow, outer shadow, haze, gradient or backdrop. Do not add text or objects. Asset: i-was-robbed-v2. Preserve the empty wallet, the red taking-hand diagram, money and backward arrow. These are essential theft/past cues.",
+  "references": [
+    "pics/art-v2/i-was-robbed-v2.webp",
+    "docs/art-direction/masters/portrait-learner-female-v1.png"
+  ],
+  "status": "exported",
+  "scope": "Lithuanian remaining first-person learner artwork",
+  "master": "docs/art-direction/masters/lt-i-was-robbed-v2-female-v1.png",
+  "asset": "pics/art-v2/lt-i-was-robbed-v2-female-v1.webp",
+  "bytes": 37504,
+  "review_status": "approved",
+  "reviewer": "assistant visual review",
+  "reviewed_utc": "2026-11-30T19:15:13.728650+00:00",
+  "reviewed_sha256": "b536d41ee1a170909fedb9a4b9b131027350b80dc4eacc62c18746321985d0a0",
+  "review_reason": "Reviewed exported 112px/56px pictures on light and dark in output/lithuanian-learner-art/approved-final-sheet. Female identity, coughing/pointing, red pain marks, precise body locations and the theft/empty-wallet cues are retained. Approval covers these gender variants; abstract phrases still rely on their authored learning context."
+}

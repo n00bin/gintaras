@@ -1,0 +1,214 @@
+{
+  "release": "3.152",
+  "build": 224,
+  "status": "asset and exact-script flow scope passed; teaching/layout/history findings OPEN",
+  "deployment": "local workspace only",
+  "generator": "built-in image_gen",
+  "assets": [
+    {
+      "id": "lt-river-arrival-v1",
+      "prompt": "Generate one illustrated language-course story panel using the provided images as character and style references, not as an edit target. Rūta must match reference1 exactly: young Lithuanian woman, warm peach skin, long straight dark-brown hair with blunt bangs, large expressive brown eyes, round yellow earrings, green sweater with dark-green leafy pattern, coral trousers and cream shoes. Match reference2 warm flat storybook artwork, rounded expressive shapes, subtle paper texture, navy/turquoise/amber/coral/cream palette. Setting throughout: the same wooden park bench beside the river in Vilnius, pale stone riverside path, turquoise flowing water, a low navy railing and a few distant leafy trees in soft daylight. Rūta is the only visible person, facing or looking back toward the first-person viewer at friendly eye level. No learner body, hands, reflection or gender marker. No writing, letters, labels, subtitles, signs, numbered icons, watermark, or frame. Transparent background outside the coherent scene silhouette; keep the main action large and readable on a phone. Rūta is beside the wooden bench, smiling warmly and waving hello toward the viewer. The empty near side of the bench and the river behind her establish a friendly meeting, not a farewell. A closed small book rests on the bench.",
+      "references": [
+        "pics/art-v2/portrait-ruta.webp",
+        "pics/art-v2/cafe2-introduces.webp"
+      ],
+      "generator": "built-in image_gen",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "First-person river conversation; learner outside frame",
+      "conversation": "cv16",
+      "master": "docs/art-direction/masters/lt-river-arrival-v1.png",
+      "asset": "pics/art-v2/lt-river-arrival-v1.webp",
+      "bytes": 70310,
+      "reviewer": "root assistant visual review",
+      "reviewed_sha256": "086ceda762857a58a8fc06ceb9c6200179c3734dad958a093ea3d731dc4f61e9",
+      "review_scope": "Reviewed full masters and170/112/56px light/dark exports. Rūta keeps her dark straight bangs/long hair, yellow earrings, green leafy sweater and coral trousers. River/bench/path and turquoise book remain coherent; the book is on the bench until she carries it for the walk. Greeting/chat/invitation/pause/walking/pointing/farewell support the dialogue. No learner body/gender marker or answer text. Primary scene size170px is required;56px is supplementary, not detailed instruction. These are schematic Vilnius scenery, not exact walking directions.",
+      "review_evidence": [
+        "output/river-story-3.152/art-light.png",
+        "output/river-story-3.152/art-dark.png"
+      ],
+      "generation_prompt": "Generate one illustrated language-course story panel using the provided images as character and style references, not as an edit target. RÅ«ta must match reference1 exactly: young Lithuanian woman, warm peach skin, long straight dark-brown hair with blunt bangs, large expressive brown eyes, round yellow earrings, green sweater with dark-green leafy pattern, coral trousers and cream shoes. Match reference2 warm flat storybook artwork, rounded expressive shapes, subtle paper texture, navy/turquoise/amber/coral/cream palette. Setting throughout: the same wooden park bench beside the river in Vilnius, pale stone riverside path, turquoise flowing water, a low navy railing and a few distant leafy trees in soft daylight. RÅ«ta is the only visible person, facing or looking back toward the first-person viewer at friendly eye level. No learner body, hands, reflection or gender marker. No writing, letters, labels, subtitles, signs, numbered icons, watermark, or frame. Transparent background outside the coherent scene silhouette; keep the main action large and readable on a phone. RÅ«ta is beside the wooden bench, smiling warmly and waving hello toward the viewer. The empty near side of the bench and the river behind her establish a friendly meeting, not a farewell. A closed small book rests on the bench.",
+      "prompt_input_encoding": "Generation calls read this UTF-8 request through legacy Windows PowerShell Get-Content. This field preserves the transmitted string; prompt retains the intended Unicode wording. Portrait/reference images supplied the visual identity."
+    },
+    {
+      "id": "lt-river-chat-v1",
+      "prompt": "Generate one illustrated language-course story panel using the provided images as character and style references, not as an edit target. Rūta must match reference1 exactly: young Lithuanian woman, warm peach skin, long straight dark-brown hair with blunt bangs, large expressive brown eyes, round yellow earrings, green sweater with dark-green leafy pattern, coral trousers and cream shoes. Match reference2 warm flat storybook artwork, rounded expressive shapes, subtle paper texture, navy/turquoise/amber/coral/cream palette. Setting throughout: the same wooden park bench beside the river in Vilnius, pale stone riverside path, turquoise flowing water, a low navy railing and a few distant leafy trees in soft daylight. Rūta is the only visible person, facing or looking back toward the first-person viewer at friendly eye level. No learner body, hands, reflection or gender marker. No writing, letters, labels, subtitles, signs, numbered icons, watermark, or frame. Transparent background outside the coherent scene silhouette; keep the main action large and readable on a phone. Rūta sits on the same bench and leans forward with curious friendly eye contact toward the viewer, one open hand inviting conversation. The book is now open on the empty near side of the bench, with blank cream pages and no markings. River and railing remain consistent. No speech bubble.",
+      "references": [
+        "pics/art-v2/portrait-ruta.webp",
+        "docs/art-direction/masters/lt-river-arrival-v1.png"
+      ],
+      "generator": "built-in image_gen",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "First-person river conversation; learner outside frame",
+      "conversation": "cv16",
+      "master": "docs/art-direction/masters/lt-river-chat-v1.png",
+      "asset": "pics/art-v2/lt-river-chat-v1.webp",
+      "bytes": 61674,
+      "reviewer": "root assistant visual review",
+      "reviewed_sha256": "78b3cc22c14302ce26934f8242328b62d8bf2d55d03887a408b90846547addc9",
+      "review_scope": "Reviewed full masters and170/112/56px light/dark exports. Rūta keeps her dark straight bangs/long hair, yellow earrings, green leafy sweater and coral trousers. River/bench/path and turquoise book remain coherent; the book is on the bench until she carries it for the walk. Greeting/chat/invitation/pause/walking/pointing/farewell support the dialogue. No learner body/gender marker or answer text. Primary scene size170px is required;56px is supplementary, not detailed instruction. These are schematic Vilnius scenery, not exact walking directions.",
+      "review_evidence": [
+        "output/river-story-3.152/art-light.png",
+        "output/river-story-3.152/art-dark.png"
+      ],
+      "generation_prompt": "Generate one illustrated language-course story panel using the provided images as character and style references, not as an edit target. RÅ«ta must match reference1 exactly: young Lithuanian woman, warm peach skin, long straight dark-brown hair with blunt bangs, large expressive brown eyes, round yellow earrings, green sweater with dark-green leafy pattern, coral trousers and cream shoes. Match reference2 warm flat storybook artwork, rounded expressive shapes, subtle paper texture, navy/turquoise/amber/coral/cream palette. Setting throughout: the same wooden park bench beside the river in Vilnius, pale stone riverside path, turquoise flowing water, a low navy railing and a few distant leafy trees in soft daylight. RÅ«ta is the only visible person, facing or looking back toward the first-person viewer at friendly eye level. No learner body, hands, reflection or gender marker. No writing, letters, labels, subtitles, signs, numbered icons, watermark, or frame. Transparent background outside the coherent scene silhouette; keep the main action large and readable on a phone. RÅ«ta sits on the same bench and leans forward with curious friendly eye contact toward the viewer, one open hand inviting conversation. The book is now open on the empty near side of the bench, with blank cream pages and no markings. River and railing remain consistent. No speech bubble.",
+      "prompt_input_encoding": "Generation calls read this UTF-8 request through legacy Windows PowerShell Get-Content. This field preserves the transmitted string; prompt retains the intended Unicode wording. Portrait/reference images supplied the visual identity."
+    },
+    {
+      "id": "lt-river-clarify-v1",
+      "prompt": "Generate one illustrated language-course story panel using the provided images as character and style references, not as an edit target. Rūta must match reference1 exactly: young Lithuanian woman, warm peach skin, long straight dark-brown hair with blunt bangs, large expressive brown eyes, round yellow earrings, green sweater with dark-green leafy pattern, coral trousers and cream shoes. Match reference2 warm flat storybook artwork, rounded expressive shapes, subtle paper texture, navy/turquoise/amber/coral/cream palette. Setting throughout: the same wooden park bench beside the river in Vilnius, pale stone riverside path, turquoise flowing water, a low navy railing and a few distant leafy trees in soft daylight. Rūta is the only visible person, facing or looking back toward the first-person viewer at friendly eye level. No learner body, hands, reflection or gender marker. No writing, letters, labels, subtitles, signs, numbered icons, watermark, or frame. Transparent background outside the coherent scene silhouette; keep the main action large and readable on a phone. Rūta pauses by the same bench, facing the viewer with a patient reassuring smile. She makes one calm open-palm slow-down gesture at chest level, relaxed shoulders and gentle eye contact. The river and path stay visible. No exaggerated question mark, no written explanation, no learner hands.",
+      "references": [
+        "pics/art-v2/portrait-ruta.webp",
+        "docs/art-direction/masters/lt-river-arrival-v1.png"
+      ],
+      "generator": "built-in image_gen",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "First-person river conversation; learner outside frame",
+      "conversation": "cv16",
+      "master": "docs/art-direction/masters/lt-river-clarify-v1.png",
+      "asset": "pics/art-v2/lt-river-clarify-v1.webp",
+      "bytes": 58248,
+      "reviewer": "root assistant visual review",
+      "reviewed_sha256": "5f1fdec606dbbcb8ed40e0287cea4d021d63defeb2202dd725f71703d1aa470f",
+      "review_scope": "Reviewed full masters and170/112/56px light/dark exports. Rūta keeps her dark straight bangs/long hair, yellow earrings, green leafy sweater and coral trousers. River/bench/path and turquoise book remain coherent; the book is on the bench until she carries it for the walk. Greeting/chat/invitation/pause/walking/pointing/farewell support the dialogue. No learner body/gender marker or answer text. Primary scene size170px is required;56px is supplementary, not detailed instruction. These are schematic Vilnius scenery, not exact walking directions.",
+      "review_evidence": [
+        "output/river-story-3.152/art-light.png",
+        "output/river-story-3.152/art-dark.png"
+      ],
+      "generation_prompt": "Generate one illustrated language-course story panel using the provided images as character and style references, not as an edit target. RÅ«ta must match reference1 exactly: young Lithuanian woman, warm peach skin, long straight dark-brown hair with blunt bangs, large expressive brown eyes, round yellow earrings, green sweater with dark-green leafy pattern, coral trousers and cream shoes. Match reference2 warm flat storybook artwork, rounded expressive shapes, subtle paper texture, navy/turquoise/amber/coral/cream palette. Setting throughout: the same wooden park bench beside the river in Vilnius, pale stone riverside path, turquoise flowing water, a low navy railing and a few distant leafy trees in soft daylight. RÅ«ta is the only visible person, facing or looking back toward the first-person viewer at friendly eye level. No learner body, hands, reflection or gender marker. No writing, letters, labels, subtitles, signs, numbered icons, watermark, or frame. Transparent background outside the coherent scene silhouette; keep the main action large and readable on a phone. RÅ«ta pauses by the same bench, facing the viewer with a patient reassuring smile. She makes one calm open-palm slow-down gesture at chest level, relaxed shoulders and gentle eye contact. The river and path stay visible. No exaggerated question mark, no written explanation, no learner hands.",
+      "prompt_input_encoding": "Generation calls read this UTF-8 request through legacy Windows PowerShell Get-Content. This field preserves the transmitted string; prompt retains the intended Unicode wording. Portrait/reference images supplied the visual identity."
+    },
+    {
+      "id": "lt-river-goodbye-v1",
+      "prompt": "Generate one illustrated language-course story panel using the provided images as character and style references, not as an edit target. Rūta must match reference1 exactly: young Lithuanian woman, warm peach skin, long straight dark-brown hair with blunt bangs, large expressive brown eyes, round yellow earrings, green sweater with dark-green leafy pattern, coral trousers and cream shoes. Match reference2 warm flat storybook artwork, rounded expressive shapes, subtle paper texture, navy/turquoise/amber/coral/cream palette. Setting throughout: the same wooden park bench beside the river in Vilnius, pale stone riverside path, turquoise flowing water, a low navy railing and a few distant leafy trees in soft daylight. Rūta is the only visible person, facing or looking back toward the first-person viewer at friendly eye level. No learner body, hands, reflection or gender marker. No writing, letters, labels, subtitles, signs, numbered icons, watermark, or frame. Transparent background outside the coherent scene silhouette; keep the main action large and readable on a phone. Rūta stands a little farther along the same riverside path, turning back toward the viewer with a warm farewell wave. The closed turquoise book is still tucked under her other arm. The empty bench and turquoise river remain visible behind her; her body is oriented to leave along the path. Cheerful daytime goodbye, no moon or sunset.",
+      "references": [
+        "pics/art-v2/portrait-ruta.webp",
+        "docs/art-direction/masters/lt-river-arrival-v1.png"
+      ],
+      "generator": "built-in image_gen",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "First-person river conversation; learner outside frame",
+      "conversation": "cv16",
+      "master": "docs/art-direction/masters/lt-river-goodbye-v1.png",
+      "asset": "pics/art-v2/lt-river-goodbye-v1.webp",
+      "bytes": 65010,
+      "reviewer": "root assistant visual review",
+      "reviewed_sha256": "eaa346886944c08b9ff6bdfc43e87639e7c81fcbbd331b54340d93e695a38937",
+      "review_scope": "Reviewed full masters and170/112/56px light/dark exports. Rūta keeps her dark straight bangs/long hair, yellow earrings, green leafy sweater and coral trousers. River/bench/path and turquoise book remain coherent; the book is on the bench until she carries it for the walk. Greeting/chat/invitation/pause/walking/pointing/farewell support the dialogue. No learner body/gender marker or answer text. Primary scene size170px is required;56px is supplementary, not detailed instruction. These are schematic Vilnius scenery, not exact walking directions.",
+      "review_evidence": [
+        "output/river-story-3.152/art-light.png",
+        "output/river-story-3.152/art-dark.png"
+      ],
+      "generation_prompt": "Generate one illustrated language-course story panel using the provided images as character and style references, not as an edit target. RÅ«ta must match reference1 exactly: young Lithuanian woman, warm peach skin, long straight dark-brown hair with blunt bangs, large expressive brown eyes, round yellow earrings, green sweater with dark-green leafy pattern, coral trousers and cream shoes. Match reference2 warm flat storybook artwork, rounded expressive shapes, subtle paper texture, navy/turquoise/amber/coral/cream palette. Setting throughout: the same wooden park bench beside the river in Vilnius, pale stone riverside path, turquoise flowing water, a low navy railing and a few distant leafy trees in soft daylight. RÅ«ta is the only visible person, facing or looking back toward the first-person viewer at friendly eye level. No learner body, hands, reflection or gender marker. No writing, letters, labels, subtitles, signs, numbered icons, watermark, or frame. Transparent background outside the coherent scene silhouette; keep the main action large and readable on a phone. RÅ«ta stands a little farther along the same riverside path, turning back toward the viewer with a warm farewell wave. The closed turquoise book is still tucked under her other arm. The empty bench and turquoise river remain visible behind her; her body is oriented to leave along the path. Cheerful daytime goodbye, no moon or sunset.",
+      "prompt_input_encoding": "Generation calls read this UTF-8 request through legacy Windows PowerShell Get-Content. This field preserves the transmitted string; prompt retains the intended Unicode wording. Portrait/reference images supplied the visual identity."
+    },
+    {
+      "id": "lt-river-invitation-v1",
+      "prompt": "Generate one illustrated language-course story panel using the provided images as character and style references, not as an edit target. Rūta must match reference1 exactly: young Lithuanian woman, warm peach skin, long straight dark-brown hair with blunt bangs, large expressive brown eyes, round yellow earrings, green sweater with dark-green leafy pattern, coral trousers and cream shoes. Match reference2 warm flat storybook artwork, rounded expressive shapes, subtle paper texture, navy/turquoise/amber/coral/cream palette. Setting throughout: the same wooden park bench beside the river in Vilnius, pale stone riverside path, turquoise flowing water, a low navy railing and a few distant leafy trees in soft daylight. Rūta is the only visible person, facing or looking back toward the first-person viewer at friendly eye level. No learner body, hands, reflection or gender marker. No writing, letters, labels, subtitles, signs, numbered icons, watermark, or frame. Transparent background outside the coherent scene silhouette; keep the main action large and readable on a phone. Rūta has stood up from the same bench and gestures animatedly along the riverside path, inviting the viewer to go for a walk. Her mouth is open mid-conversation; she looks enthusiastic rather than angry. The book is closed on the bench. Make the direction of the walk clear through her open-hand gesture and path, without arrows or words.",
+      "references": [
+        "pics/art-v2/portrait-ruta.webp",
+        "docs/art-direction/masters/lt-river-arrival-v1.png"
+      ],
+      "generator": "built-in image_gen",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "First-person river conversation; learner outside frame",
+      "conversation": "cv16",
+      "master": "docs/art-direction/masters/lt-river-invitation-v1.png",
+      "asset": "pics/art-v2/lt-river-invitation-v1.webp",
+      "bytes": 69664,
+      "reviewer": "root assistant visual review",
+      "reviewed_sha256": "617ee22babcf6ad4f9c04975725d80841e77b5d2491a1355d577ab835d56c677",
+      "review_scope": "Reviewed full masters and170/112/56px light/dark exports. Rūta keeps her dark straight bangs/long hair, yellow earrings, green leafy sweater and coral trousers. River/bench/path and turquoise book remain coherent; the book is on the bench until she carries it for the walk. Greeting/chat/invitation/pause/walking/pointing/farewell support the dialogue. No learner body/gender marker or answer text. Primary scene size170px is required;56px is supplementary, not detailed instruction. These are schematic Vilnius scenery, not exact walking directions.",
+      "review_evidence": [
+        "output/river-story-3.152/art-light.png",
+        "output/river-story-3.152/art-dark.png"
+      ],
+      "generation_prompt": "Generate one illustrated language-course story panel using the provided images as character and style references, not as an edit target. RÅ«ta must match reference1 exactly: young Lithuanian woman, warm peach skin, long straight dark-brown hair with blunt bangs, large expressive brown eyes, round yellow earrings, green sweater with dark-green leafy pattern, coral trousers and cream shoes. Match reference2 warm flat storybook artwork, rounded expressive shapes, subtle paper texture, navy/turquoise/amber/coral/cream palette. Setting throughout: the same wooden park bench beside the river in Vilnius, pale stone riverside path, turquoise flowing water, a low navy railing and a few distant leafy trees in soft daylight. RÅ«ta is the only visible person, facing or looking back toward the first-person viewer at friendly eye level. No learner body, hands, reflection or gender marker. No writing, letters, labels, subtitles, signs, numbered icons, watermark, or frame. Transparent background outside the coherent scene silhouette; keep the main action large and readable on a phone. RÅ«ta has stood up from the same bench and gestures animatedly along the riverside path, inviting the viewer to go for a walk. Her mouth is open mid-conversation; she looks enthusiastic rather than angry. The book is closed on the bench. Make the direction of the walk clear through her open-hand gesture and path, without arrows or words.",
+      "prompt_input_encoding": "Generation calls read this UTF-8 request through legacy Windows PowerShell Get-Content. This field preserves the transmitted string; prompt retains the intended Unicode wording. Portrait/reference images supplied the visual identity."
+    },
+    {
+      "id": "lt-river-river-v1",
+      "prompt": "Generate one illustrated language-course story panel using the provided images as character and style references, not as an edit target. Rūta must match reference1 exactly: young Lithuanian woman, warm peach skin, long straight dark-brown hair with blunt bangs, large expressive brown eyes, round yellow earrings, green sweater with dark-green leafy pattern, coral trousers and cream shoes. Match reference2 warm flat storybook artwork, rounded expressive shapes, subtle paper texture, navy/turquoise/amber/coral/cream palette. Setting throughout: the same wooden park bench beside the river in Vilnius, pale stone riverside path, turquoise flowing water, a low navy railing and a few distant leafy trees in soft daylight. Rūta is the only visible person, facing or looking back toward the first-person viewer at friendly eye level. No learner body, hands, reflection or gender marker. No writing, letters, labels, subtitles, signs, numbered icons, watermark, or frame. Transparent background outside the coherent scene silhouette; keep the main action large and readable on a phone. Now beside the same river railing, Rūta points with one hand clearly down toward the broad visible turquoise river water, looking toward the viewer as she explains its name. She holds the closed turquoise book tucked under her other arm. Her pointing must indicate the water itself, not a distant building or tree. A small river ripple/wave shape emphasizes the real referent without symbols, text or speech bubbles.",
+      "references": [
+        "pics/art-v2/portrait-ruta.webp",
+        "docs/art-direction/masters/lt-river-arrival-v1.png"
+      ],
+      "generator": "built-in image_gen",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "First-person river conversation; learner outside frame",
+      "conversation": "cv16",
+      "master": "docs/art-direction/masters/lt-river-river-v1.png",
+      "asset": "pics/art-v2/lt-river-river-v1.webp",
+      "bytes": 64002,
+      "reviewer": "root assistant visual review",
+      "reviewed_sha256": "d5c7a823851b80ac997edca3861637478f16448e2b3e58fbc68fe7c4f0472c85",
+      "review_scope": "Reviewed full masters and170/112/56px light/dark exports. Rūta keeps her dark straight bangs/long hair, yellow earrings, green leafy sweater and coral trousers. River/bench/path and turquoise book remain coherent; the book is on the bench until she carries it for the walk. Greeting/chat/invitation/pause/walking/pointing/farewell support the dialogue. No learner body/gender marker or answer text. Primary scene size170px is required;56px is supplementary, not detailed instruction. These are schematic Vilnius scenery, not exact walking directions.",
+      "review_evidence": [
+        "output/river-story-3.152/art-light.png",
+        "output/river-story-3.152/art-dark.png"
+      ],
+      "generation_prompt": "Generate one illustrated language-course story panel using the provided images as character and style references, not as an edit target. RÅ«ta must match reference1 exactly: young Lithuanian woman, warm peach skin, long straight dark-brown hair with blunt bangs, large expressive brown eyes, round yellow earrings, green sweater with dark-green leafy pattern, coral trousers and cream shoes. Match reference2 warm flat storybook artwork, rounded expressive shapes, subtle paper texture, navy/turquoise/amber/coral/cream palette. Setting throughout: the same wooden park bench beside the river in Vilnius, pale stone riverside path, turquoise flowing water, a low navy railing and a few distant leafy trees in soft daylight. RÅ«ta is the only visible person, facing or looking back toward the first-person viewer at friendly eye level. No learner body, hands, reflection or gender marker. No writing, letters, labels, subtitles, signs, numbered icons, watermark, or frame. Transparent background outside the coherent scene silhouette; keep the main action large and readable on a phone. Now beside the same river railing, RÅ«ta points with one hand clearly down toward the broad visible turquoise river water, looking toward the viewer as she explains its name. She holds the closed turquoise book tucked under her other arm. Her pointing must indicate the water itself, not a distant building or tree. A small river ripple/wave shape emphasizes the real referent without symbols, text or speech bubbles.",
+      "prompt_input_encoding": "Generation calls read this UTF-8 request through legacy Windows PowerShell Get-Content. This field preserves the transmitted string; prompt retains the intended Unicode wording. Portrait/reference images supplied the visual identity."
+    },
+    {
+      "id": "lt-river-walk-v1",
+      "prompt": "Generate one illustrated language-course story panel using the provided images as character and style references, not as an edit target. Rūta must match reference1 exactly: young Lithuanian woman, warm peach skin, long straight dark-brown hair with blunt bangs, large expressive brown eyes, round yellow earrings, green sweater with dark-green leafy pattern, coral trousers and cream shoes. Match reference2 warm flat storybook artwork, rounded expressive shapes, subtle paper texture, navy/turquoise/amber/coral/cream palette. Setting throughout: the same wooden park bench beside the river in Vilnius, pale stone riverside path, turquoise flowing water, a low navy railing and a few distant leafy trees in soft daylight. Rūta is the only visible person, facing or looking back toward the first-person viewer at friendly eye level. No learner body, hands, reflection or gender marker. No writing, letters, labels, subtitles, signs, numbered icons, watermark, or frame. Transparent background outside the coherent scene silhouette; keep the main action large and readable on a phone. Rūta is now taking a clear natural step along the same pale riverside path away from the bench, turning her head back toward the viewer with a welcoming smile and an inviting open hand. She has picked up the closed turquoise book and holds it tucked under her other arm. Show her full stepping posture so walking is understandable. Bench recedes behind her and is now empty; turquoise river flows beside the path.",
+      "references": [
+        "pics/art-v2/portrait-ruta.webp",
+        "docs/art-direction/masters/lt-river-arrival-v1.png"
+      ],
+      "generator": "built-in image_gen",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "First-person river conversation; learner outside frame",
+      "conversation": "cv16",
+      "master": "docs/art-direction/masters/lt-river-walk-v1.png",
+      "asset": "pics/art-v2/lt-river-walk-v1.webp",
+      "bytes": 73006,
+      "reviewer": "root assistant visual review",
+      "reviewed_sha256": "dbd54974e107309498e3d5962a0bf44a5fdf86488db16ded43ac36322b1470f9",
+      "review_scope": "Reviewed full masters and170/112/56px light/dark exports. Rūta keeps her dark straight bangs/long hair, yellow earrings, green leafy sweater and coral trousers. River/bench/path and turquoise book remain coherent; the book is on the bench until she carries it for the walk. Greeting/chat/invitation/pause/walking/pointing/farewell support the dialogue. No learner body/gender marker or answer text. Primary scene size170px is required;56px is supplementary, not detailed instruction. These are schematic Vilnius scenery, not exact walking directions.",
+      "review_evidence": [
+        "output/river-story-3.152/art-light.png",
+        "output/river-story-3.152/art-dark.png"
+      ],
+      "generation_prompt": "Generate one illustrated language-course story panel using the provided images as character and style references, not as an edit target. RÅ«ta must match reference1 exactly: young Lithuanian woman, warm peach skin, long straight dark-brown hair with blunt bangs, large expressive brown eyes, round yellow earrings, green sweater with dark-green leafy pattern, coral trousers and cream shoes. Match reference2 warm flat storybook artwork, rounded expressive shapes, subtle paper texture, navy/turquoise/amber/coral/cream palette. Setting throughout: the same wooden park bench beside the river in Vilnius, pale stone riverside path, turquoise flowing water, a low navy railing and a few distant leafy trees in soft daylight. RÅ«ta is the only visible person, facing or looking back toward the first-person viewer at friendly eye level. No learner body, hands, reflection or gender marker. No writing, letters, labels, subtitles, signs, numbered icons, watermark, or frame. Transparent background outside the coherent scene silhouette; keep the main action large and readable on a phone. RÅ«ta is now taking a clear natural step along the same pale riverside path away from the bench, turning her head back toward the viewer with a welcoming smile and an inviting open hand. She has picked up the closed turquoise book and holds it tucked under her other arm. Show her full stepping posture so walking is understandable. Bench recedes behind her and is now empty; turquoise river flows beside the path.",
+      "prompt_input_encoding": "Generation calls read this UTF-8 request through legacy Windows PowerShell Get-Content. This field preserves the transmitted string; prompt retains the intended Unicode wording. Portrait/reference images supplied the visual identity."
+    }
+  ],
+  "reports": [
+    "output/judges/river-story-new-user-3.152.json",
+    "output/judges/river-story-product-3.152.json"
+  ],
+  "sources_sha256": {
+    "index.html": "1c99cddf0fc029f83a069d0c00a4c8991ae9427f6d212fe820d27026e9da52cf",
+    "sw.js": "5af79b978478b585ddfe2711b5b77e17d6d1431b101e7dbb7cac31adf432d055",
+    "lithuanian-river-story.js": "07381a1756cc671abfd334ad96a7dd717a630f6db4f310b68fde09fdf2a08920",
+    "lang/lt.js": "8e247cee318a9a365e2192160976b12dde22708671122db9de06ca9ed73d27fc",
+    "lang/es.js": "2892fdc7e7f3bf3069a1d13900a3f0d77ad471af697635cb0ede6c837b006448",
+    "learning-design.js": "57b5c3d019daf18ed92022323843cde30d841da7b8b268f18e75b62b2d3042fa",
+    "activity-core.js": "12ab4b15ab89e68c11c761130514920482cb2a26cad40892e589db31ed15dc3b"
+  },
+  "proof": [
+    "Seven project-saved first-person panels preserve Rūta and contain no learner body/gender marker or answer text.",
+    "All six actual complete written branch/gender flows pass, including selected-branch reload and an English-help/draft reload.",
+    "Twelve typed phone-context geometry cases pass at390x844/360x740; all seven scenes and visual choice work offline.",
+    "Independent visual branch/history/portrait/help/durability/download/Spanish boundaries pass. Existing cafe/stairwell, source, data-safety and course checks pass."
+  ],
+  "open_findings": [
+    "RIVER-REPLY-01: generic prompts reject six context-appropriate shorter course-form replies because they omit hidden script clauses.",
+    "RIVER-CHOICE-02: short-phone mood selection can hide the current character image under the sticky goals, especially with tried-before text.",
+    "Existing accepted-alternative history: reload replaces the learner actual accepted wording with the canonical model."
+  ],
+  "limits": [
+    "The six exact-script flows do not establish spontaneous communication or human learning outcomes.",
+    "Native phone keyboard, delayed learners and native language review remain open.",
+    "Images are schematic Vilnius scenery rather than verified walking directions."
+  ],
+  "prompt_provenance_note": "Intended Unicode requests and actual legacy-decoded generation inputs are both retained. The name encoding difference did not change the reviewed visual identity; no asset or frozen application-source hash was replaced."
+}

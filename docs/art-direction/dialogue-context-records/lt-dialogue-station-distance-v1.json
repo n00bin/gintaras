@@ -1,0 +1,20 @@
+{
+  "id": "lt-dialogue-station-distance-v1",
+  "generator": "editable native SVG",
+  "native_source": "docs/art-direction/dialogue-context/lt-dialogue-station-distance-v1.svg",
+  "master": "docs/art-direction/dialogue-context/lt-dialogue-station-distance-v1.png",
+  "meaning": "An open question about the distance between the current position and railway station, without answering near/far or inventing a route.",
+  "status": "exported",
+  "review_status": "approved",
+  "role": "Actor-free scene/communicative-intent cue, not a universal lexical definition",
+  "asset": "pics/art-v2/lt-dialogue-station-distance-v1.webp",
+  "export_sha256": "195d72be128e883a1551e52f6f0abec8e24d95fe9dfdc717bff623caefbc40f4",
+  "bytes": 12672,
+  "reviewer": "root assistant native SVG/export visual review",
+  "reviewed_sha256": "195d72be128e883a1551e52f6f0abec8e24d95fe9dfdc717bff623caefbc40f4",
+  "review_scope": "Viewed170/112/56px light/dark WebP exports and authoring previews; full salt-request and left-route previews inspected. Shapes/arrows are scene-specific intentions alongside native speech. Route has one forward-then-left junction and railway icon; not geographic navigation. Actor-free cues contain no answer words or learner gender.56px is supplementary; primary scenes use170/112/96px.",
+  "review_evidence": [
+    "output/food-directions-art-review/export-light.png",
+    "output/food-directions-art-review/export-dark.png"
+  ]
+}

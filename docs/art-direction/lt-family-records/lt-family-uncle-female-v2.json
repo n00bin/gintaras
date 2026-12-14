@@ -1,0 +1,25 @@
+{
+  "id": "lt-family-uncle-female-v2",
+  "generator": "deterministic editable SVG",
+  "native_source": "docs/art-direction/lt-family/lt-family-uncle-female-v2.svg",
+  "prompt": "Use the existing family diagram with a female yellow-shirted self figure. The female self has the matching bob hairstyle. Remove the English YOU label entirely. The yellow shirt marks perspective; a separate accessible UI key explains the colors without naming the kinship answer. Preserve every relative, highlighted target, relationship line, scale and color. Do not change the gender of the sister, brother, aunt, uncle or cousin. No letters or words in the image.",
+  "references": [
+    "docs/art-direction/semantic-diagrams/semantic-a1x-dede-v2.svg",
+    "pics/art-v2/semantic-a1x-dede-v2.webp"
+  ],
+  "reference_sha256": "a2a0c3199c07d72c21455969abf4cc159a2f61f2b608dbba7ceb0d6ddca68b42",
+  "meaning": "uncle",
+  "gender": "female",
+  "review_status": "approved",
+  "status": "exported",
+  "master": "docs/art-direction/masters/lt-family-uncle-female-v2.png",
+  "asset": "pics/art-v2/lt-family-uncle-female-v2.webp",
+  "bytes": 9460,
+  "reviewer": "root assistant visual and native-source comparison",
+  "reviewed_sha256": "8394386313545c41446fa5e0eb89c58e70f1e4b769bd304ff2fad6f8912beefc",
+  "review_scope": "Compared matched male/female diagrams at170/112/56px in both themes. Self hairstyle follows learner choice; target gender and relationship topology remain identical. No baked-in English or letters. Yellow self and framed target are explained by a separate UI key that never names the kinship answer. Primary lessons use170px; small thumbnails are supplementary and cannot carry detailed interpretation alone.",
+  "review_evidence": [
+    "output/family-art-review/v2/light.png",
+    "output/family-art-review/v2/dark.png"
+  ]
+}

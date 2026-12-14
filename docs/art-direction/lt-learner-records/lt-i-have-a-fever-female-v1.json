@@ -1,0 +1,24 @@
+{
+  "id": "lt-i-have-a-fever-female-v1",
+  "generator": "built-in image_gen",
+  "prompt": "Use case: precise-object-edit. Image 1 is the edit target, an approved vocabulary illustration. Image 2 is the identity reference for the female learner. Replace only the yellow-shirted male learner in image 1 with this female learner: warm brown shoulder-length wavy hair, warm skin tone, large oval eyes, plain golden yellow top, navy trousers, cream shoes. Preserve the original pose, action, expression, layout, all meaning cues and all objects. Match the flat warm lightly textured storybook style and clean outlines. Keep every object comfortably inside the square frame. No lettering, words, labels, watermark or new characters. Preserve genuine transparent background. Keep the hand against the forehead, flushed cheeks, red heat marks and clearly high red thermometer. This means having a fever.",
+  "references": [
+    "pics/art-v2/i-have-a-fever.webp",
+    "docs/art-direction/masters/portrait-learner-female-v1.png"
+  ],
+  "status": "exported",
+  "scope": "Four independently reproduced missing Lithuanian first-person learner variants",
+  "bindings": [
+    "u18c-1:3"
+  ],
+  "generation_prompt": "Use case: precise-object-edit. Image 1 is the edit target, an approved vocabulary illustration. Image 2 is the identity reference for the female learner. Replace only the yellow-shirted male learner in image 1 with this female learner: warm brown shoulder-length wavy hair, warm skin tone, large oval eyes, plain golden yellow top, navy trousers, cream shoes. Preserve the original pose, action, expression, layout, all meaning cues and all objects. Match the flat warm lightly textured storybook style and clean outlines. Keep every object comfortably inside the square frame. No lettering, words, labels, watermark or new characters. Preserve genuine transparent background. Keep the hand against the forehead, flushed cheeks, red heat marks and clearly high red thermometer. This means having a fever.",
+  "prompt_input_encoding": "Read with explicit UTF8; actual prompt is ASCII-only.",
+  "master": "docs/art-direction/masters/lt-i-have-a-fever-female-v1.png",
+  "asset": "pics/art-v2/lt-i-have-a-fever-female-v1.webp",
+  "bytes": 31928,
+  "review_status": "approved",
+  "reviewer": "assistant visual review",
+  "reviewed_utc": "2026-12-02T04:26:14.324354+00:00",
+  "reviewed_sha256": "1aa889e05eb01d64a8eec6cebaa5ea7e0c27a848e63983b85c130e48ff2d19a0",
+  "review_reason": "Viewed original/edit/reference and each generated output; reviewed final112px/56px light/dark sheets. Female learner identity, original clock-negation/fever/indoor-rain/remembered-park meaning cues, transparency and margins preserved. No added wording; male originals retained."
+}

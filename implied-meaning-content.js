@@ -1,0 +1,19 @@
+/* Same utterance, contrasting situations. No changes to published course text or outcomes. */
+(()=>{'use strict';if(LANG.code!=='lt')return;
+const groups=[
+ {id:'solution',cardId:'u221a-1:1',literal:'The speaker admires an inventive solution.',ironic:'The speaker criticises a familiar idea as unoriginal.',
+  scenes:{literal:[{kind:'ideas',repeated:false,caption:'Two earlier methods failed. A colleague invents a different method, and it solves the problem.'},{kind:'ideas',repeated:false,caption:'A team has been stuck for days. Someone proposes an approach none of them had considered, and it works.'}],
+   ironic:[{kind:'ideas',repeated:true,caption:'Two identical attempts have failed. A colleague presents exactly the same method again as a new idea.'},{kind:'ideas',repeated:true,caption:'Everyone has already tried this familiar method. Someone announces it again as a completely original solution.'}]},
+  why:{literal:'The new approach really is different and useful. The positive words fit genuine admiration here.',ironic:'Calling a repeated, familiar idea original conflicts with what happened. In this scene the positive wording conveys criticism.'}},
+ {id:'certificate',cardId:'u221a-1:2',literal:'The additional certificate is welcome and useful.',ironic:'The speaker is frustrated by an unnecessary extra certificate.',
+  scenes:{literal:[{kind:'papers',duplicate:false,caption:'Several different documents are needed. The final missing certificate arrives, so the application can now be completed.'},{kind:'papers',duplicate:false,caption:'The applicant already has several qualifications. This additional certificate is the one an employer specifically requested.'}],
+   ironic:[{kind:'papers',duplicate:true,caption:'The office has already accepted this certificate twice. It now requests another identical copy without explaining why.'},{kind:'papers',duplicate:true,caption:'A person has supplied the complete set of documents. Another counter asks for the same certificate all over again.'}]},
+  why:{literal:'This additional document meets a real outstanding need, so the positive wording can be sincere.',ironic:'The extra document adds pointless work rather than solving a need. The praise is ironic in this scene.'}},
+ {id:'wait',cardId:'u221a-2:4',literal:'The speaker decides to order lunch during a genuinely short wait.',ironic:'The speaker expects the promised short wait to take much longer.',
+  scenes:{literal:[{kind:'clock',minutes:5,caption:'At a takeaway counter, lunch can be ready in five minutes. The hungry customer has enough time and decides to order.'},{kind:'clock',minutes:5,caption:'A cafe is reliably serving quick lunches. The speaker has time for its five-minute takeaway service and has not eaten.'}],
+   ironic:[{kind:'clock',minutes:45,caption:'The queue has not moved for forty-five minutes. Staff keep promising that the wait will be only five more minutes.'},{kind:'clock',minutes:35,caption:'A repair has already taken thirty-five minutes. After several missed promises, the worker again says it needs just five minutes.'}]},
+  why:{literal:'The situation supports the short time estimate and a practical decision to buy lunch. The words need not be ironic.',ironic:'Repeated delays make the new five-minute promise doubtful. Ordering a meal suggests the speaker expects another long wait.'}}
+];
+globalThis.WordamiImpliedMeaningContent=Object.freeze({version:2,language:'lt',groups,contrast:{directCardId:'u22a-1:0',positiveCardId:'u22a-1:1',directMeaning:'The speaker directly says they dislike the situation.',directWhy:'The negative evaluation is stated directly. These words do not use positive praise to imply dissatisfaction.'},
+ unknown:{caption:'You see only this sentence. There is no information about what happened before it or how it was said.',why:'Without the situation or tone, more than one interpretation is possible. Positive words alone do not establish irony.'}});
+})();

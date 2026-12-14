@@ -1,0 +1,667 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wordami teaching pilot re-review</title><style>body{max-width:1000px;margin:24px auto;padding:18px;background:#f1f5f2;color:#17342e;font:16px/1.55 system-ui}section{background:white;border:1px solid #cbdad0;border-radius:14px;padding:20px;margin:18px 0}dt{font-weight:700;margin-top:12px}dd{margin-left:16px;overflow-wrap:anywhere}li{margin:8px 0}a{color:#13644c}summary{cursor:pointer;font-weight:700}img{max-width:100%;max-height:500px}</style>
+<h1>Teaching pilot: follow-up judge reviews</h1><p>28 November 2026 · 3.137 / build 209 · Local implementation</p>
+<p>Read the role verdicts and remaining findings below. This optional pilot preserves existing CEFR progression, course progress and spaced review.</p>
+<section><h2>What changed</h2><ul><li>Corrective feedback sits beside the reply and scrolls into view.</li><li>Three shuffled listening checks compare audio with four picture meanings.</li><li>Two reading checks identify the author of a message matching a picture.</li><li>Three written responses require interpreting recordings in a neutral station scene.</li><li>Later recall checks listening, reading and written replies without repeating teaching stages.</li></ul></section>
+<section><h2>New-User judge</h2><dl><dt>judge</dt><dd>new-user</dd><dt>build</dt><dd>3.137 / teaching content v3</dd><dt>date</dt><dd>2026-11-28</dd><dt>scope</dt><dd><dl><dt>languages</dt><dd><ul><li>lt</li><li>es</li></ul></dd><dt>environment</dt><dd>Isolated headless Chrome, 390x844 and wrong-reply check at 390x640; private fresh contexts, local HTTP server, service workers blocked</dd><dt>entry</dt><dd>?lang=lt#teaching-pilot and ?lang=es#teaching-pilot</dd><dt>historical report preserved</dt><dd>output/judges/new-user-judge-3.136.json</dd></dl></dd><dt>tested</dt><dd><ul><li>Both languages: complete model→3 listening trials→2 reading message pairs→build→2-turn interaction→speaking skip→3 audio-dependent station replies→summary→ordinary course lesson. Actual UI buttons and fields; real model playback completed at normal speed.</li><li>Wrong listening image, wrong farewell greeting, invalid station reply, appropriate farewell alternatives, visible full/help tiers, reading resume and station full-example resume.</li><li>Denied microphone route; summary accurately reports Not recorded. No real recording captured.</li><li>Simulated time via Date.now override after completion; later recall button opens listening with no teaching models. Did not claim an elapsed day or actual retention.</li></ul></dd><dt>limits</dt><dd><ul><li>No claim of human learning, hearing quality, pronunciation assessment, native-language correctness certification, fluency, real spaced retention or ranking.</li><li>Headless viewport geometry is not real-phone testing; no onscreen keyboard was simulated. No screen reader, keyboard-only, desktop or offline pass.</li><li>Fresh profiles were used; unrelated onboarding dismissed through state setup. No real existing-account migration or mature-progress protection test. No production source edits or user browser/profile changes.</li><li>Supported answers were obtained through visible help in listening, reading, build and station trials; this tests usability and evidence honesty, not unaided learner difficulty.</li><li>Male profile only in full visits. Female model selection remains source-reviewed, not independently browser-tested here.</li><li>Recall entry was browser-tested; remaining recall transition listening→reading→transfer and omission of model/build/speaking stages were source-reviewed, not all replayed in recall mode.</li></ul></dd><dt>verdict</dt><dd><dl><dt>status</dt><dd>pass for a narrow supported beginner pilot</dd><dt>blocking failure observed</dt><dd>False</dd><dt>summary</dt><dd>The two prior medium findings are resolved in the tested scope. Feedback is visible after wrong replies at both viewport heights. Reading requires identifying written-message meaning rather than remembering greeting/farewell order, and station replies require audio interpretation with no scene-answer cue. This remains short greeting practice with honest task-level reporting, not proof of CEFR progress or retention.</dd></dl></dd><dt>strengths</dt><dd><ul><li><dl><dt>basis</dt><dd>firsthand browser</dd><dt>detail</dt><dd>Five meaningful image/audio models still precede first learning practice. English help is optional and graduated; restored help remains available on resume.</dd></dl></li><li><dl><dt>basis</dt><dd>firsthand browser</dd><dt>detail</dt><dd>Three listening recordings with four pictured meanings and two named-author message pairs create more distinct evidence than the previous single listening/sorted exchange.</dd></dl></li><li><dl><dt>basis</dt><dd>firsthand browser</dd><dt>detail</dt><dd>Neutral station encounter provides no sun or departure arrow: audio must distinguish the requested communicative function before typed reply is enabled.</dd></dl></li><li><dl><dt>basis</dt><dd>firsthand browser</dd><dt>detail</dt><dd>Wrong reply feedback is placed by the form and scrolled into view. Unsupported/retried work and unrecorded speaking are described accurately in summary.</dd></dl></li></ul></dd><dt>resolved findings</dt><dd><ul><li><dl><dt>id</dt><dd>NU-136-01</dd><dt>status</dt><dd>resolved in tested viewports</dd><dt>evidence</dt><dd><ul><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>farewell-wrong-844</dd><dt>hidden</dt><dd>False</dd><dt>text</dt><dd>The meeting is ending. Look at the doorway cue and try a farewell.</dd><dt>rect</dt><dd><dl><dt>x</dt><dd>43</dd><dt>y</dt><dd>753.265625</dd><dt>width</dt><dd>304</dd><dt>height</dt><dd>68.375</dd><dt>top</dt><dd>753.265625</dd><dt>right</dt><dd>347</dd><dt>bottom</dt><dd>821.640625</dd><dt>left</dt><dd>43</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>8</dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>farewell-wrong-640</dd><dt>hidden</dt><dd>False</dd><dt>text</dt><dd>The meeting is ending. Look at the doorway cue and try a farewell.</dd><dt>rect</dt><dd><dl><dt>x</dt><dd>43</dd><dt>y</dt><dd>360.265625</dd><dt>width</dt><dd>304</dd><dt>height</dt><dd>68.375</dd><dt>top</dt><dd>360.265625</dd><dt>right</dt><dd>347</dd><dt>bottom</dt><dd>428.640625</dd><dt>left</dt><dd>43</dd></dl></dd><dt>viewport</dt><dd>640</dd><dt>dialogScroll</dt><dd>401</dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>no-mic</dd><dt>hidden</dt><dd>False</dd><dt>text</dt><dd>The microphone could not open. You can practise aloud and continue without a recorded result.</dd><dt>rect</dt><dd><dl><dt>x</dt><dd>43</dd><dt>y</dt><dd>568.109375</dd><dt>width</dt><dd>304</dd><dt>height</dt><dd>91.5625</dd><dt>top</dt><dd>568.109375</dd><dt>right</dt><dd>347</dd><dt>bottom</dt><dd>659.671875</dd><dt>left</dt><dd>43</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>transfer-wrong</dd><dt>hidden</dt><dd>False</dd><dt>text</dt><dd>Replay the message and decide how to respond. A greeting and a farewell do different jobs.</dd><dt>rect</dt><dd><dl><dt>x</dt><dd>43</dd><dt>y</dt><dd>651.453125</dd><dt>width</dt><dd>304</dd><dt>height</dt><dd>91.5625</dd><dt>top</dt><dd>651.453125</dd><dt>right</dt><dd>347</dd><dt>bottom</dt><dd>743.015625</dd><dt>left</dt><dd>43</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>13</dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>farewell-wrong-844</dd><dt>hidden</dt><dd>False</dd><dt>text</dt><dd>The meeting is ending. Look at the doorway cue and try a farewell.</dd><dt>rect</dt><dd><dl><dt>x</dt><dd>43</dd><dt>y</dt><dd>753.265625</dd><dt>width</dt><dd>304</dd><dt>height</dt><dd>68.375</dd><dt>top</dt><dd>753.265625</dd><dt>right</dt><dd>347</dd><dt>bottom</dt><dd>821.640625</dd><dt>left</dt><dd>43</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>8</dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>farewell-wrong-640</dd><dt>hidden</dt><dd>False</dd><dt>text</dt><dd>The meeting is ending. Look at the doorway cue and try a farewell.</dd><dt>rect</dt><dd><dl><dt>x</dt><dd>43</dd><dt>y</dt><dd>360.265625</dd><dt>width</dt><dd>304</dd><dt>height</dt><dd>68.375</dd><dt>top</dt><dd>360.265625</dd><dt>right</dt><dd>347</dd><dt>bottom</dt><dd>428.640625</dd><dt>left</dt><dd>43</dd></dl></dd><dt>viewport</dt><dd>640</dd><dt>dialogScroll</dt><dd>401</dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>no-mic</dd><dt>hidden</dt><dd>False</dd><dt>text</dt><dd>The microphone could not open. You can practise aloud and continue without a recorded result.</dd><dt>rect</dt><dd><dl><dt>x</dt><dd>43</dd><dt>y</dt><dd>568.109375</dd><dt>width</dt><dd>304</dd><dt>height</dt><dd>91.5625</dd><dt>top</dt><dd>568.109375</dd><dt>right</dt><dd>347</dd><dt>bottom</dt><dd>659.671875</dd><dt>left</dt><dd>43</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>transfer-wrong</dd><dt>hidden</dt><dd>False</dd><dt>text</dt><dd>Replay the message and decide how to respond. A greeting and a farewell do different jobs.</dd><dt>rect</dt><dd><dl><dt>x</dt><dd>43</dd><dt>y</dt><dd>651.453125</dd><dt>width</dt><dd>304</dd><dt>height</dt><dd>91.5625</dd><dt>top</dt><dd>651.453125</dd><dt>right</dt><dd>347</dd><dt>bottom</dt><dd>743.015625</dd><dt>left</dt><dd>43</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>13</dd></dl></li></ul></dd><dt>screenshots</dt><dd><ul><li>output/judges/new-user-3.137/lt-farewell-wrong-844.png</li><li>output/judges/new-user-3.137/lt-farewell-wrong-640.png</li><li>output/judges/new-user-3.137/es-farewell-wrong-844.png</li><li>output/judges/new-user-3.137/es-farewell-wrong-640.png</li></ul></dd></dl></li><li><dl><dt>id</dt><dd>NU-136-02</dd><dt>status</dt><dd>resolved for the pilot stated scope</dd><dt>evidence</dt><dd>Browser walkthrough shows two picture-to-written-author tasks and three neutral-scene audio-to-typed-reply encounters. Source persists randomized phase plans and rotates trials, removing the former fixed greeting-before-farewell answer rule.</dd><dt>screenshots</dt><dd><ul><li>output/judges/new-user-3.137/lt-reading.png</li><li>output/judges/new-user-3.137/es-reading.png</li><li>output/judges/new-user-3.137/lt-transfer-1-before.png</li><li>output/judges/new-user-3.137/es-transfer-1-before.png</li></ul></dd></dl></li></ul></dd><dt>findings</dt><dd><ul></ul></dd><dt>recommendations</dt><dd><ul><li>Keep outcome wording limited to this short visit; summary already states no CEFR/pronunciation assessment.</li><li>Before broader release, validate real-phone keyboard behavior and actual delayed unaided recall with learners.</li><li>Retain protected-course-progress verification as a separate automated check; fresh-guest browser totals are limited evidence.</li></ul></dd><dt>firsthand observations</dt><dd><ul><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>models</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Observe and listen
+
+Meet the greetings. Look at each scene and listen. You can replay before moving on.
+
+Labas
+
+Listen
+English help
+
+Labas rytas
+
+Listen
+English help
+
+Laba diena
+
+Listen
+English help
+
+Labas vakaras
+
+Listen
+English help
+
+Iki
+
+Listen
+English help
+Try understanding them
+
+A greeting starts the meeting. A farewell ends it. Time-specific greetings fit the light shown in the scenes.</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>listen-1-before</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Understand what you hear
+
+Listen, then choose the picture that matches the message.
+
+1 of 3 recordings
+
+Listen to the message
+Need help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>listen-wrong</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Understand what you hear
+
+Listen, then choose the picture that matches the message.
+
+1 of 3 recordings
+
+Listen to the message
+
+Listen again and compare the meaning with the pictures. You can ask for a picture cue.
+
+Show a starting word</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>False</dd><dt>text</dt><dd>Listen again and compare the meaning with the pictures. You can ask for a picture cue.</dd><dt>rect</dt><dd><dl><dt>x</dt><dd>43</dd><dt>y</dt><dd>573.484375</dd><dt>width</dt><dd>304</dd><dt>height</dt><dd>91.5625</dd><dt>top</dt><dd>573.484375</dd><dt>right</dt><dd>347</dd><dt>bottom</dt><dd>665.046875</dd><dt>left</dt><dd>43</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>listen-2-before</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Understand what you hear
+
+Listen, then choose the picture that matches the message.
+
+2 of 3 recordings
+
+Listen to the message
+Need help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>listen-3-before</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Understand what you hear
+
+Listen, then choose the picture that matches the message.
+
+3 of 3 recordings
+
+Listen to the message
+Need help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>reading</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Read for meaning
+
+Read both messages. Which person wrote the message that matches this picture?
+
+1 of 2 message pairs
+
+Rūta
+
+Iki
+
+Jonas
+
+Labas vakaras
+
+Rūta
+Jonas
+Need help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>resume-read</dd><dt>same messages</dt><dd>True</dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>reading-resumed</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Read for meaning
+
+Read both messages. Which person wrote the message that matches this picture?
+
+1 of 2 message pairs
+
+Jonas
+
+Labas vakaras
+
+Rūta
+
+Iki
+
+Rūta
+Jonas
+Need help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>build</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Build a greeting
+
+At a café
+
+Put together a greeting for this scene.
+
+vakaras
+rytas
+Labas
+Laba
+diena
+Start the sentence againCheck greetingNeed help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>farewell-wrong-844</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Respond to someone
+
+→
+At a café
+
+Listen and respond to this person.
+
+2 of 2 turns
+
+Hear their next turn
+Check reply
+
+The meeting is ending. Look at the doorway cue and try a farewell.
+
+ą
+č
+ę
+ė
+į
+š
+ų
+ū
+ž
+Need help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>False</dd><dt>text</dt><dd>The meeting is ending. Look at the doorway cue and try a farewell.</dd><dt>rect</dt><dd><dl><dt>x</dt><dd>43</dd><dt>y</dt><dd>753.265625</dd><dt>width</dt><dd>304</dd><dt>height</dt><dd>68.375</dd><dt>top</dt><dd>753.265625</dd><dt>right</dt><dd>347</dd><dt>bottom</dt><dd>821.640625</dd><dt>left</dt><dd>43</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>8</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>farewell-wrong-640</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Respond to someone
+
+→
+At a café
+
+Listen and respond to this person.
+
+2 of 2 turns
+
+Hear their next turn
+Check reply
+
+The meeting is ending. Look at the doorway cue and try a farewell.
+
+ą
+č
+ę
+ė
+į
+š
+ų
+ū
+ž
+Need help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>False</dd><dt>text</dt><dd>The meeting is ending. Look at the doorway cue and try a farewell.</dd><dt>rect</dt><dd><dl><dt>x</dt><dd>43</dd><dt>y</dt><dd>360.265625</dd><dt>width</dt><dd>304</dd><dt>height</dt><dd>68.375</dd><dt>top</dt><dd>360.265625</dd><dt>right</dt><dd>347</dd><dt>bottom</dt><dd>428.640625</dd><dt>left</dt><dd>43</dd></dl></dd><dt>viewport</dt><dd>640</dd><dt>dialogScroll</dt><dd>401</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>no-mic</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Say it yourself
+
+In a park
+
+Say a reply for this scene. Record it, listen to yourself, then compare with an example.
+
+Your recording stays in this tab and is discarded when you leave this step.
+
+Record my greeting
+
+The microphone could not open. You can practise aloud and continue without a recorded result.
+
+Hear an exampleI listened and comparedContinue without recordingNeed help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>False</dd><dt>text</dt><dd>The microphone could not open. You can practise aloud and continue without a recorded result.</dd><dt>rect</dt><dd><dl><dt>x</dt><dd>43</dd><dt>y</dt><dd>568.109375</dd><dt>width</dt><dd>304</dd><dt>height</dt><dd>91.5625</dd><dt>top</dt><dd>568.109375</dd><dt>right</dt><dd>347</dd><dt>bottom</dt><dd>659.671875</dd><dt>left</dt><dd>43</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>transfer-1-before</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Use it somewhere new
+
+At a station
+
+Listen to this person, then write an appropriate reply.
+
+1 of 3 short encounters
+
+Hear the person
+Check reply
+ą
+č
+ę
+ė
+į
+š
+ų
+ū
+ž
+Need help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>13</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>transfer-wrong</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Use it somewhere new
+
+At a station
+
+Listen to this person, then write an appropriate reply.
+
+1 of 3 short encounters
+
+Hear the person
+Check reply
+
+Replay the message and decide how to respond. A greeting and a farewell do different jobs.
+
+ą
+č
+ę
+ė
+į
+š
+ų
+ū
+ž
+Need help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>False</dd><dt>text</dt><dd>Replay the message and decide how to respond. A greeting and a farewell do different jobs.</dd><dt>rect</dt><dd><dl><dt>x</dt><dd>43</dd><dt>y</dt><dd>651.453125</dd><dt>width</dt><dd>304</dd><dt>height</dt><dd>91.5625</dd><dt>top</dt><dd>651.453125</dd><dt>right</dt><dd>347</dd><dt>bottom</dt><dd>743.015625</dd><dt>left</dt><dd>43</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>13</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>transfer-resumed-help</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Use it somewhere new
+
+At a station
+
+Listen to this person, then write an appropriate reply.
+
+1 of 3 short encounters
+
+Hear the person
+Check reply
+ą
+č
+ę
+ė
+į
+š
+ų
+ū
+ž
+Example shown
+Iki</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>resume-transfer</dd><dt>same help</dt><dd>True</dd><dt>submit disabled until audio</dt><dd>True</dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>transfer-2-before</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Use it somewhere new
+
+At a station
+
+Listen to this person, then write an appropriate reply.
+
+2 of 3 short encounters
+
+Hear the person
+Check reply
+ą
+č
+ę
+ė
+į
+š
+ų
+ū
+ž
+Need help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>transfer-3-before</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Use it somewhere new
+
+At a station
+
+Listen to this person, then write an appropriate reply.
+
+3 of 3 short encounters
+
+Hear the person
+Check reply
+ą
+č
+ę
+ė
+į
+š
+ų
+ū
+ž
+Need help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>24</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>summary</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+Your first meeting · practised
+Listening · Practised with support or retries · 3 short tasks
+Reading · Practised with support or retries · 2 short tasks
+Guided writing · Practised with support or retries
+Interaction · Practised with support or retries
+Speaking · Not recorded
+Writing in a changed scene · Practised with support or retries · 3 short tasks
+
+These results describe this visit. They do not establish a CEFR level or assess pronunciation.
+
+Outside the app: greet someone today and listen to how they answer. If it feels comfortable, try again with another person.
+
+Come back tomorrow for a later recall check with changed scenes.
+
+Practise with changed scenesContinue my course</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>recall-start</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Understand what you hear
+
+Listen, then choose the picture that matches the message.
+
+1 of 3 recordings
+
+Listen to the message
+Need help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>stage</dt><dd>end</dd><dt>errors</dt><dd><ul></ul></dd><dt>saved</dt><dd><dl><dt>version</dt><dd>1</dd><dt>visits</dt><dd><ul><li><dl><dt>id</dt><dd>2628e81f-cc74-45b8-b420-408e9547cfc1</dd><dt>contentVersion</dt><dd>3</dd><dt>mode</dt><dd>learn</dd><dt>variant</dt><dd>1</dd><dt>step</dt><dd>7</dd><dt>startedAt</dt><dd>1795883532106</dd><dt>results</dt><dd><dl><dt>observe</dt><dd><dl><dt>tries</dt><dd>0</dd><dt>hint</dt><dd>0</dd><dt>heard</dt><dd>False</dd><dt>done</dt><dd>True</dd><dt>models</dt><dd><ul><li>hello</li><li>morning</li><li>day</li><li>evening</li><li>bye</li></ul></dd><dt>skill</dt><dd>learning</dd><dt>independent</dt><dd>False</dd></dl></dd><dt>listen</dt><dd><dl><dt>tries</dt><dd>4</dd><dt>hint</dt><dd>1</dd><dt>heard</dt><dd>True</dd><dt>done</dt><dd>True</dd><dt>plan</dt><dd><ul><li><dl><dt>kind</dt><dd>bye</dd><dt>voice</dt><dd>leonas</dd></dl></li><li><dl><dt>kind</dt><dd>day</dd><dt>voice</dt><dd>leonas</dd></dl></li><li><dl><dt>kind</dt><dd>morning</dd><dt>voice</dt><dd>ona</dd></dl></li></ul></dd><dt>cursor</dt><dd>2</dd><dt>turnHints</dt><dd><dl><dt>listen-0</dt><dd>1</dd><dt>listen-1</dt><dd>1</dd><dt>listen-2</dt><dd>1</dd></dl></dd><dt>trials</dt><dd><dl><dt>0</dt><dd><dl><dt>tries</dt><dd>2</dd><dt>correct</dt><dd>True</dd><dt>audioCompleted</dt><dd>True</dd></dl></dd><dt>1</dt><dd><dl><dt>tries</dt><dd>1</dd><dt>correct</dt><dd>True</dd><dt>audioCompleted</dt><dd>True</dd></dl></dd><dt>2</dt><dd><dl><dt>tries</dt><dd>1</dd><dt>correct</dt><dd>True</dd><dt>audioCompleted</dt><dd>True</dd></dl></dd></dl></dd><dt>skill</dt><dd>listening</dd><dt>method</dt><dd>audio-to-picture</dd><dt>samples</dt><dd>3</dd><dt>independent</dt><dd>False</dd></dl></dd><dt>read</dt><dd><dl><dt>tries</dt><dd>2</dd><dt>hint</dt><dd>4</dd><dt>heard</dt><dd>False</dd><dt>done</dt><dd>True</dd><dt>plan</dt><dd><ul><li><dl><dt>kind</dt><dd>evening</dd><dt>other</dt><dd>bye</dd><dt>person</dt><dd>1</dd></dl></li><li><dl><dt>kind</dt><dd>bye</dd><dt>other</dt><dd>morning</dd><dt>person</dt><dd>1</dd></dl></li></ul></dd><dt>cursor</dt><dd>1</dd><dt>turnHints</dt><dd><dl><dt>read-0</dt><dd>4</dd><dt>read-1</dt><dd>4</dd></dl></dd><dt>trials</dt><dd><dl><dt>0</dt><dd><dl><dt>tries</dt><dd>1</dd><dt>correct</dt><dd>True</dd></dl></dd><dt>1</dt><dd><dl><dt>tries</dt><dd>1</dd><dt>correct</dt><dd>True</dd></dl></dd></dl></dd><dt>skill</dt><dd>reading</dd><dt>method</dt><dd>written-message-to-person</dd><dt>samples</dt><dd>2</dd><dt>independent</dt><dd>False</dd></dl></dd><dt>build</dt><dd><dl><dt>tries</dt><dd>1</dd><dt>hint</dt><dd>4</dd><dt>heard</dt><dd>False</dd><dt>done</dt><dd>True</dd><dt>skill</dt><dd>guided writing</dd><dt>independent</dt><dd>False</dd></dl></dd><dt>interact</dt><dd><dl><dt>tries</dt><dd>4</dd><dt>hint</dt><dd>0</dd><dt>heard</dt><dd>True</dd><dt>done</dt><dd>True</dd><dt>turnResults</dt><dd><dl><dt>0</dt><dd><dl><dt>tries</dt><dd>1</dd><dt>correct</dt><dd>True</dd></dl></dd><dt>1</dt><dd><dl><dt>tries</dt><dd>3</dd><dt>correct</dt><dd>True</dd></dl></dd></dl></dd><dt>turnHints</dt><dd><dl></dl></dd><dt>turn</dt><dd>1</dd><dt>skill</dt><dd>interaction</dd><dt>method</dt><dd>supported-scene-exchange</dd><dt>independent</dt><dd>False</dd></dl></dd><dt>speak</dt><dd><dl><dt>tries</dt><dd>0</dd><dt>hint</dt><dd>0</dd><dt>heard</dt><dd>False</dd><dt>done</dt><dd>False</dd><dt>recorded</dt><dd>False</dd><dt>replayed</dt><dd>False</dd><dt>compared</dt><dd>False</dd><dt>skill</dt><dd>speaking</dd><dt>method</dt><dd>not-recorded</dd><dt>independent</dt><dd>False</dd></dl></dd><dt>transfer</dt><dd><dl><dt>tries</dt><dd>4</dd><dt>hint</dt><dd>4</dd><dt>heard</dt><dd>True</dd><dt>done</dt><dd>True</dd><dt>plan</dt><dd><ul><li><dl><dt>kind</dt><dd>bye</dd><dt>person</dt><dd>0</dd></dl></li><li><dl><dt>kind</dt><dd>bye</dd><dt>person</dt><dd>0</dd></dl></li><li><dl><dt>kind</dt><dd>day</dd><dt>person</dt><dd>0</dd></dl></li></ul></dd><dt>cursor</dt><dd>2</dd><dt>turnHints</dt><dd><dl><dt>transfer-0</dt><dd>4</dd><dt>transfer-1</dt><dd>4</dd><dt>transfer-2</dt><dd>4</dd></dl></dd><dt>trials</dt><dd><dl><dt>0</dt><dd><dl><dt>tries</dt><dd>2</dd><dt>correct</dt><dd>True</dd><dt>audioCompleted</dt><dd>True</dd></dl></dd><dt>1</dt><dd><dl><dt>tries</dt><dd>1</dd><dt>correct</dt><dd>True</dd><dt>audioCompleted</dt><dd>True</dd></dl></dd><dt>2</dt><dd><dl><dt>tries</dt><dd>1</dd><dt>correct</dt><dd>True</dd><dt>audioCompleted</dt><dd>True</dd></dl></dd></dl></dd><dt>skill</dt><dd>writing</dd><dt>method</dt><dd>heard-message-to-written-reply</dd><dt>samples</dt><dd>3</dd><dt>independent</dt><dd>False</dd></dl></dd></dl></dd><dt>completedAt</dt><dd>1795883562752</dd><dt>revisitAt</dt><dd>1795969962752</dd></dl></li><li><dl><dt>id</dt><dd>bf7d9c94-fd47-4d34-8703-1c14eb318fe8</dd><dt>contentVersion</dt><dd>3</dd><dt>mode</dt><dd>revisit</dd><dt>variant</dt><dd>2</dd><dt>step</dt><dd>1</dd><dt>startedAt</dt><dd>1795969968646</dd><dt>results</dt><dd><dl><dt>listen</dt><dd><dl><dt>tries</dt><dd>0</dd><dt>hint</dt><dd>0</dd><dt>heard</dt><dd>False</dd><dt>done</dt><dd>False</dd><dt>plan</dt><dd><ul><li><dl><dt>kind</dt><dd>bye</dd><dt>voice</dt><dd>ona</dd></dl></li><li><dl><dt>kind</dt><dd>morning</dd><dt>voice</dt><dd>ona</dd></dl></li><li><dl><dt>kind</dt><dd>evening</dd><dt>voice</dt><dd>ona</dd></dl></li></ul></dd><dt>cursor</dt><dd>0</dd></dl></dd></dl></dd></dl></li></ul></dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>models</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Observe and listen
+
+Meet the greetings. Look at each scene and listen. You can replay before moving on.
+
+Hola
+
+Listen
+English help
+
+Buenos días
+
+Listen
+English help
+
+Buenas tardes
+
+Listen
+English help
+
+Buenas noches
+
+Listen
+English help
+
+Adiós
+
+Listen
+English help
+Try understanding them
+
+A greeting starts the meeting. A farewell ends it. Time-specific greetings fit the light shown in the scenes.</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>listen-1-before</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Understand what you hear
+
+Listen, then choose the picture that matches the message.
+
+1 of 3 recordings
+
+Listen to the message
+Need help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>listen-wrong</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Understand what you hear
+
+Listen, then choose the picture that matches the message.
+
+1 of 3 recordings
+
+Listen to the message
+
+Listen again and compare the meaning with the pictures. You can ask for a picture cue.
+
+Show a starting word</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>False</dd><dt>text</dt><dd>Listen again and compare the meaning with the pictures. You can ask for a picture cue.</dd><dt>rect</dt><dd><dl><dt>x</dt><dd>43</dd><dt>y</dt><dd>573.484375</dd><dt>width</dt><dd>304</dd><dt>height</dt><dd>91.5625</dd><dt>top</dt><dd>573.484375</dd><dt>right</dt><dd>347</dd><dt>bottom</dt><dd>665.046875</dd><dt>left</dt><dd>43</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>listen-2-before</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Understand what you hear
+
+Listen, then choose the picture that matches the message.
+
+2 of 3 recordings
+
+Listen to the message
+Need help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>listen-3-before</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Understand what you hear
+
+Listen, then choose the picture that matches the message.
+
+3 of 3 recordings
+
+Listen to the message
+Need help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>reading</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Read for meaning
+
+Read both messages. Which person wrote the message that matches this picture?
+
+1 of 2 message pairs
+
+Mariana
+
+Buenas noches
+
+Diego
+
+Adiós
+
+Diego
+Mariana
+Need help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>resume-read</dd><dt>same messages</dt><dd>True</dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>reading-resumed</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Read for meaning
+
+Read both messages. Which person wrote the message that matches this picture?
+
+1 of 2 message pairs
+
+Diego
+
+Adiós
+
+Mariana
+
+Buenas noches
+
+Mariana
+Diego
+Need help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>build</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Build a greeting
+
+At a café
+
+Put together a greeting for this scene.
+
+noches
+Buenos
+Buenas
+días
+tardes
+Start the sentence againCheck greetingNeed help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>farewell-wrong-844</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Respond to someone
+
+→
+At a café
+
+Listen and respond to this person.
+
+2 of 2 turns
+
+Hear their next turn
+Check reply
+
+The meeting is ending. Look at the doorway cue and try a farewell.
+
+á
+é
+í
+ó
+ú
+ñ
+ü
+Need help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>False</dd><dt>text</dt><dd>The meeting is ending. Look at the doorway cue and try a farewell.</dd><dt>rect</dt><dd><dl><dt>x</dt><dd>43</dd><dt>y</dt><dd>753.265625</dd><dt>width</dt><dd>304</dd><dt>height</dt><dd>68.375</dd><dt>top</dt><dd>753.265625</dd><dt>right</dt><dd>347</dd><dt>bottom</dt><dd>821.640625</dd><dt>left</dt><dd>43</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>8</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>farewell-wrong-640</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Respond to someone
+
+→
+At a café
+
+Listen and respond to this person.
+
+2 of 2 turns
+
+Hear their next turn
+Check reply
+
+The meeting is ending. Look at the doorway cue and try a farewell.
+
+á
+é
+í
+ó
+ú
+ñ
+ü
+Need help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>False</dd><dt>text</dt><dd>The meeting is ending. Look at the doorway cue and try a farewell.</dd><dt>rect</dt><dd><dl><dt>x</dt><dd>43</dd><dt>y</dt><dd>360.265625</dd><dt>width</dt><dd>304</dd><dt>height</dt><dd>68.375</dd><dt>top</dt><dd>360.265625</dd><dt>right</dt><dd>347</dd><dt>bottom</dt><dd>428.640625</dd><dt>left</dt><dd>43</dd></dl></dd><dt>viewport</dt><dd>640</dd><dt>dialogScroll</dt><dd>401</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>no-mic</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Say it yourself
+
+In a park
+
+Say a reply for this scene. Record it, listen to yourself, then compare with an example.
+
+Your recording stays in this tab and is discarded when you leave this step.
+
+Record my greeting
+
+The microphone could not open. You can practise aloud and continue without a recorded result.
+
+Hear an exampleI listened and comparedContinue without recordingNeed help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>False</dd><dt>text</dt><dd>The microphone could not open. You can practise aloud and continue without a recorded result.</dd><dt>rect</dt><dd><dl><dt>x</dt><dd>43</dd><dt>y</dt><dd>568.109375</dd><dt>width</dt><dd>304</dd><dt>height</dt><dd>91.5625</dd><dt>top</dt><dd>568.109375</dd><dt>right</dt><dd>347</dd><dt>bottom</dt><dd>659.671875</dd><dt>left</dt><dd>43</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>transfer-1-before</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Use it somewhere new
+
+At a station
+
+Listen to this person, then write an appropriate reply.
+
+1 of 3 short encounters
+
+Hear the person
+Check reply
+á
+é
+í
+ó
+ú
+ñ
+ü
+Need help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>13</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>transfer-wrong</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Use it somewhere new
+
+At a station
+
+Listen to this person, then write an appropriate reply.
+
+1 of 3 short encounters
+
+Hear the person
+Check reply
+
+Replay the message and decide how to respond. A greeting and a farewell do different jobs.
+
+á
+é
+í
+ó
+ú
+ñ
+ü
+Need help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>False</dd><dt>text</dt><dd>Replay the message and decide how to respond. A greeting and a farewell do different jobs.</dd><dt>rect</dt><dd><dl><dt>x</dt><dd>43</dd><dt>y</dt><dd>651.453125</dd><dt>width</dt><dd>304</dd><dt>height</dt><dd>91.5625</dd><dt>top</dt><dd>651.453125</dd><dt>right</dt><dd>347</dd><dt>bottom</dt><dd>743.015625</dd><dt>left</dt><dd>43</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>13</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>transfer-resumed-help</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Use it somewhere new
+
+At a station
+
+Listen to this person, then write an appropriate reply.
+
+1 of 3 short encounters
+
+Hear the person
+Check reply
+á
+é
+í
+ó
+ú
+ñ
+ü
+Example shown
+Buenas tardes</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>resume-transfer</dd><dt>same help</dt><dd>True</dd><dt>submit disabled until audio</dt><dd>True</dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>transfer-2-before</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Use it somewhere new
+
+At a station
+
+Listen to this person, then write an appropriate reply.
+
+2 of 3 short encounters
+
+Hear the person
+Check reply
+á
+é
+í
+ó
+ú
+ñ
+ü
+Need help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>transfer-3-before</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Use it somewhere new
+
+At a station
+
+Listen to this person, then write an appropriate reply.
+
+3 of 3 short encounters
+
+Hear the person
+Check reply
+á
+é
+í
+ó
+ú
+ñ
+ü
+Need help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>24</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>summary</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+Your first meeting · practised
+Listening · Practised with support or retries · 3 short tasks
+Reading · Practised with support or retries · 2 short tasks
+Guided writing · Practised with support or retries
+Interaction · Practised with support or retries
+Speaking · Not recorded
+Writing in a changed scene · Practised with support or retries · 3 short tasks
+
+These results describe this visit. They do not establish a CEFR level or assess pronunciation.
+
+Outside the app: greet someone today and listen to how they answer. If it feels comfortable, try again with another person.
+
+Come back tomorrow for a later recall check with changed scenes.
+
+Practise with changed scenesContinue my course</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>recall-start</dd><dt>text</dt><dd>Your first meeting
+Save &amp; close
+
+Understand what you hear
+
+Listen, then choose the picture that matches the message.
+
+1 of 3 recordings
+
+Listen to the message
+Need help?</dd><dt>feedback</dt><dd><dl><dt>hidden</dt><dd>True</dd><dt>text</dt><dd></dd><dt>rect</dt><dd><dl><dt>x</dt><dd>0</dd><dt>y</dt><dd>0</dd><dt>width</dt><dd>0</dd><dt>height</dt><dd>0</dd><dt>top</dt><dd>0</dd><dt>right</dt><dd>0</dd><dt>bottom</dt><dd>0</dd><dt>left</dt><dd>0</dd></dl></dd><dt>viewport</dt><dd>844</dd><dt>dialogScroll</dt><dd>0</dd></dl></dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>stage</dt><dd>end</dd><dt>errors</dt><dd><ul></ul></dd><dt>saved</dt><dd><dl><dt>version</dt><dd>1</dd><dt>visits</dt><dd><ul><li><dl><dt>id</dt><dd>ac5974b5-f5ec-47fc-8460-d798154db781</dd><dt>contentVersion</dt><dd>3</dd><dt>mode</dt><dd>learn</dd><dt>variant</dt><dd>2</dd><dt>step</dt><dd>7</dd><dt>startedAt</dt><dd>1795883570806</dd><dt>results</dt><dd><dl><dt>observe</dt><dd><dl><dt>tries</dt><dd>0</dd><dt>hint</dt><dd>0</dd><dt>heard</dt><dd>False</dd><dt>done</dt><dd>True</dd><dt>models</dt><dd><ul><li>hello</li><li>morning</li><li>day</li><li>evening</li><li>bye</li></ul></dd><dt>skill</dt><dd>learning</dd><dt>independent</dt><dd>False</dd></dl></dd><dt>listen</dt><dd><dl><dt>tries</dt><dd>4</dd><dt>hint</dt><dd>1</dd><dt>heard</dt><dd>True</dd><dt>done</dt><dd>True</dd><dt>plan</dt><dd><ul><li><dl><dt>kind</dt><dd>evening</dd><dt>voice</dt><dd>ona</dd></dl></li><li><dl><dt>kind</dt><dd>bye</dd><dt>voice</dt><dd>ona</dd></dl></li><li><dl><dt>kind</dt><dd>morning</dd><dt>voice</dt><dd>leonas</dd></dl></li></ul></dd><dt>cursor</dt><dd>2</dd><dt>turnHints</dt><dd><dl><dt>listen-0</dt><dd>1</dd><dt>listen-1</dt><dd>1</dd><dt>listen-2</dt><dd>1</dd></dl></dd><dt>trials</dt><dd><dl><dt>0</dt><dd><dl><dt>tries</dt><dd>2</dd><dt>correct</dt><dd>True</dd><dt>audioCompleted</dt><dd>True</dd></dl></dd><dt>1</dt><dd><dl><dt>tries</dt><dd>1</dd><dt>correct</dt><dd>True</dd><dt>audioCompleted</dt><dd>True</dd></dl></dd><dt>2</dt><dd><dl><dt>tries</dt><dd>1</dd><dt>correct</dt><dd>True</dd><dt>audioCompleted</dt><dd>True</dd></dl></dd></dl></dd><dt>skill</dt><dd>listening</dd><dt>method</dt><dd>audio-to-picture</dd><dt>samples</dt><dd>3</dd><dt>independent</dt><dd>False</dd></dl></dd><dt>read</dt><dd><dl><dt>tries</dt><dd>2</dd><dt>hint</dt><dd>4</dd><dt>heard</dt><dd>False</dd><dt>done</dt><dd>True</dd><dt>plan</dt><dd><ul><li><dl><dt>kind</dt><dd>bye</dd><dt>other</dt><dd>evening</dd><dt>person</dt><dd>1</dd></dl></li><li><dl><dt>kind</dt><dd>morning</dd><dt>other</dt><dd>bye</dd><dt>person</dt><dd>0</dd></dl></li></ul></dd><dt>cursor</dt><dd>1</dd><dt>turnHints</dt><dd><dl><dt>read-0</dt><dd>4</dd><dt>read-1</dt><dd>4</dd></dl></dd><dt>trials</dt><dd><dl><dt>0</dt><dd><dl><dt>tries</dt><dd>1</dd><dt>correct</dt><dd>True</dd></dl></dd><dt>1</dt><dd><dl><dt>tries</dt><dd>1</dd><dt>correct</dt><dd>True</dd></dl></dd></dl></dd><dt>skill</dt><dd>reading</dd><dt>method</dt><dd>written-message-to-person</dd><dt>samples</dt><dd>2</dd><dt>independent</dt><dd>False</dd></dl></dd><dt>build</dt><dd><dl><dt>tries</dt><dd>1</dd><dt>hint</dt><dd>4</dd><dt>heard</dt><dd>False</dd><dt>done</dt><dd>True</dd><dt>skill</dt><dd>guided writing</dd><dt>independent</dt><dd>False</dd></dl></dd><dt>interact</dt><dd><dl><dt>tries</dt><dd>4</dd><dt>hint</dt><dd>0</dd><dt>heard</dt><dd>True</dd><dt>done</dt><dd>True</dd><dt>turnResults</dt><dd><dl><dt>0</dt><dd><dl><dt>tries</dt><dd>1</dd><dt>correct</dt><dd>True</dd></dl></dd><dt>1</dt><dd><dl><dt>tries</dt><dd>3</dd><dt>correct</dt><dd>True</dd></dl></dd></dl></dd><dt>turnHints</dt><dd><dl></dl></dd><dt>turn</dt><dd>1</dd><dt>skill</dt><dd>interaction</dd><dt>method</dt><dd>supported-scene-exchange</dd><dt>independent</dt><dd>False</dd></dl></dd><dt>speak</dt><dd><dl><dt>tries</dt><dd>0</dd><dt>hint</dt><dd>0</dd><dt>heard</dt><dd>False</dd><dt>done</dt><dd>False</dd><dt>recorded</dt><dd>False</dd><dt>replayed</dt><dd>False</dd><dt>compared</dt><dd>False</dd><dt>skill</dt><dd>speaking</dd><dt>method</dt><dd>not-recorded</dd><dt>independent</dt><dd>False</dd></dl></dd><dt>transfer</dt><dd><dl><dt>tries</dt><dd>4</dd><dt>hint</dt><dd>4</dd><dt>heard</dt><dd>True</dd><dt>done</dt><dd>True</dd><dt>plan</dt><dd><ul><li><dl><dt>kind</dt><dd>day</dd><dt>person</dt><dd>1</dd></dl></li><li><dl><dt>kind</dt><dd>bye</dd><dt>person</dt><dd>1</dd></dl></li><li><dl><dt>kind</dt><dd>day</dd><dt>person</dt><dd>0</dd></dl></li></ul></dd><dt>cursor</dt><dd>2</dd><dt>turnHints</dt><dd><dl><dt>transfer-0</dt><dd>4</dd><dt>transfer-1</dt><dd>4</dd><dt>transfer-2</dt><dd>4</dd></dl></dd><dt>trials</dt><dd><dl><dt>0</dt><dd><dl><dt>tries</dt><dd>2</dd><dt>correct</dt><dd>True</dd><dt>audioCompleted</dt><dd>True</dd></dl></dd><dt>1</dt><dd><dl><dt>tries</dt><dd>1</dd><dt>correct</dt><dd>True</dd><dt>audioCompleted</dt><dd>True</dd></dl></dd><dt>2</dt><dd><dl><dt>tries</dt><dd>1</dd><dt>correct</dt><dd>True</dd><dt>audioCompleted</dt><dd>True</dd></dl></dd></dl></dd><dt>skill</dt><dd>writing</dd><dt>method</dt><dd>heard-message-to-written-reply</dd><dt>samples</dt><dd>3</dd><dt>independent</dt><dd>False</dd></dl></dd></dl></dd><dt>completedAt</dt><dd>1795883597291</dd><dt>revisitAt</dt><dd>1795969997291</dd></dl></li><li><dl><dt>id</dt><dd>c54aa82d-7042-49f9-b3f0-2835308dfe06</dd><dt>contentVersion</dt><dd>3</dd><dt>mode</dt><dd>revisit</dd><dt>variant</dt><dd>0</dd><dt>step</dt><dd>1</dd><dt>startedAt</dt><dd>1795970001322</dd><dt>results</dt><dd><dl><dt>listen</dt><dd><dl><dt>tries</dt><dd>0</dd><dt>hint</dt><dd>0</dd><dt>heard</dt><dd>False</dd><dt>done</dt><dd>False</dd><dt>plan</dt><dd><ul><li><dl><dt>kind</dt><dd>evening</dd><dt>voice</dt><dd>leonas</dd></dl></li><li><dl><dt>kind</dt><dd>bye</dd><dt>voice</dt><dd>leonas</dd></dl></li><li><dl><dt>kind</dt><dd>day</dd><dt>voice</dt><dd>ona</dd></dl></li></ul></dd><dt>cursor</dt><dd>0</dd></dl></dd></dl></dd></dl></li></ul></dd></dl></dd></dl></li></ul></dd><dt>source derived</dt><dd><ul><li>listenForMeaning makes three stored trials with two time greetings plus a farewell; choices shuffle four meanings.</li><li>readExchange persists two pairs with randomized author/alternative, each requiring matching a pictured meaning to a written message.</li><li>changedMessage stores three audio-dependent encounters with no time/departure scene cues. Generic hello and configured farewell alternatives remain allowed.</li><li>begin(revisit) starts at listening; next skips from reading to transfer; completion schedules another due date one day later.</li></ul></dd><dt>screenshots</dt><dd><ul><li>output/judges/new-user-3.137/es-build.png</li><li>output/judges/new-user-3.137/es-course-return.png</li><li>output/judges/new-user-3.137/es-farewell-wrong-640.png</li><li>output/judges/new-user-3.137/es-farewell-wrong-844.png</li><li>output/judges/new-user-3.137/es-listen-1-before.png</li><li>output/judges/new-user-3.137/es-listen-2-before.png</li><li>output/judges/new-user-3.137/es-listen-3-before.png</li><li>output/judges/new-user-3.137/es-listen-wrong.png</li><li>output/judges/new-user-3.137/es-models.png</li><li>output/judges/new-user-3.137/es-no-mic.png</li><li>output/judges/new-user-3.137/es-reading-resumed.png</li><li>output/judges/new-user-3.137/es-reading.png</li><li>output/judges/new-user-3.137/es-recall-start.png</li><li>output/judges/new-user-3.137/es-summary.png</li><li>output/judges/new-user-3.137/es-transfer-1-before.png</li><li>output/judges/new-user-3.137/es-transfer-2-before.png</li><li>output/judges/new-user-3.137/es-transfer-3-before.png</li><li>output/judges/new-user-3.137/es-transfer-resumed-help.png</li><li>output/judges/new-user-3.137/es-transfer-wrong.png</li><li>output/judges/new-user-3.137/lt-build.png</li><li>output/judges/new-user-3.137/lt-course-return.png</li><li>output/judges/new-user-3.137/lt-farewell-wrong-640.png</li><li>output/judges/new-user-3.137/lt-farewell-wrong-844.png</li><li>output/judges/new-user-3.137/lt-listen-1-before.png</li><li>output/judges/new-user-3.137/lt-listen-2-before.png</li><li>output/judges/new-user-3.137/lt-listen-3-before.png</li><li>output/judges/new-user-3.137/lt-listen-wrong.png</li><li>output/judges/new-user-3.137/lt-models.png</li><li>output/judges/new-user-3.137/lt-no-mic.png</li><li>output/judges/new-user-3.137/lt-reading-resumed.png</li><li>output/judges/new-user-3.137/lt-reading.png</li><li>output/judges/new-user-3.137/lt-recall-start.png</li><li>output/judges/new-user-3.137/lt-summary.png</li><li>output/judges/new-user-3.137/lt-transfer-1-before.png</li><li>output/judges/new-user-3.137/lt-transfer-2-before.png</li><li>output/judges/new-user-3.137/lt-transfer-3-before.png</li><li>output/judges/new-user-3.137/lt-transfer-resumed-help.png</li><li>output/judges/new-user-3.137/lt-transfer-wrong.png</li></ul></dd><dt>artifacts</dt><dd><dl><dt>script</dt><dd>output/judges/new-user-3.137/walkthrough.py</dd><dt>observations</dt><dd>output/judges/new-user-3.137/walkthrough.json</dd></dl></dd><dt>source hashes</dt><dd><dl><dt>teaching-pilot.js</dt><dd>ccdcc4d4361bb2940a9b7106dd494a7fdeded16c2584be31cedc6df3fef7bb9c</dd><dt>teaching-pilot-content.js</dt><dd>5153b9dfb406eb4c2fe7cb5484cb0a81403d5424ddcdc4b28d756e84467fd7bd</dd></dl></dd></dl></section>
+<section><h2>Product judge</h2><dl><dt>scope</dt><dd><dl><dt>product</dt><dd>Wordami optional first-meeting teaching pilot</dd><dt>release</dt><dd>3.137</dd><dt>build</dt><dd>209</dd><dt>content version</dt><dd>3</dd><dt>boundary</dt><dd>Local frozen pilot and its normal-course progress boundary; no whole-course evaluation or competitor ranking.</dd></dl></dd><dt>verdict</dt><dd><dl><dt>ready for broader optional pilot</dt><dd>Yes, for a broader optional pilot with novice learners; no product blocker found in this review.</dd><dt>ready as validated replacement method</dt><dd>Not established. No human learning, native accuracy, or actual delayed retention outcomes were measured.</dd><dt>reason</dt><dd>The changes separate supported social practice from audio-dependent checks. Multiple randomized messages now test greeting/farewell meaning and time-of-day recognition, and the prior picture-driven policy no longer passes distinct listening or transfer independently. This is a substantive instructional and measurement improvement.</dd><dt>next step</dt><dd>Run novice observation and actual next-day checks while retaining course progress separation and conservative evidence language.</dd></dl></dd><dt>tested</dt><dd><ul><li>Fresh isolated headless Chrome contexts at 390x844: Lithuanian male/female and Spanish male/female. Own local HTTP server; user browser untouched.</li><li>Four complete normal visits and four complete simulated-eligible later checks.</li><li>Actual HTMLAudioElement playing events, playback accelerated to 3x; no inference of human hearing or comprehension.</li><li>Constant morning picture selection in all listening trials, followed by source-aware correct recovery.</li><li>Prior visual-policy transfer: generic hello in the neutral station with no departure cue; farewell rejection then correct source-aware recovery.</li><li>Two written-message→author trials per normal and later visit, completed with source-aware oracle to inspect routing and evidence.</li><li>Supported generic greeting/farewell conversation, full-example construction hint, microphone denied and not-recorded continuation.</li><li>Later route directly listening→reading→transfer; no models, construction, supported conversation or speaking results attributed to that visit.</li><li>Protected items, lessons, conversations, checks, placement, epoch, activity summary, course path and learning-design goals compared within each visit.</li><li>Source SHA256 before/after; exact unchanged hashes included.</li><li>Visible local feedback inspected in screenshots; transfer rejection status bounding box verified inside 390x844 viewport.</li></ul></dd><dt>before findings disposition</dt><dd><ul><li><dl><dt>id</dt><dd>PRODUCT-01</dd><dt>before</dt><dd>Fixed valid response policy cannot discriminate listening comprehension</dd><dt>disposition</dt><dd>Addressed for the distinct listening evidence; supported conversation intentionally retained.</dd><dt>evidence</dt><dd>Each listening plan has three randomized recordings (two different time greetings plus farewell), four randomized meaning pictures, and a playback gate per trial. Constant morning selection produced misses; all four normal and all four later listening results were not independent after retries. Conversation stores method:supported-scene-exchange, while listening stores audio-to-picture. Generic hello/farewell remains appropriate for the narrow social goal and is not treated as a defect.</dd></dl></li><li><dl><dt>id</dt><dd>PRODUCT-02</dd><dt>before</dt><dd>Changed scenes provide limited transfer and no demonstrated retention</dd><dt>disposition</dt><dd>Prior picture-driven transfer shortcut addressed; real retention remains untested.</dd><dt>evidence</dt><dd>The station scene now shows only place and partner, without time/departure cues. Every three-encounter plan includes greeting and farewell, in varied order. Generic hello was rejected for farewell trials in all four normal and later visits. The later route samples listening, reading and transfer before model teaching. Clock eligibility simulation confirms mechanics only, not retention.</dd></dl></li><li><dl><dt>id</dt><dd>PRODUCT-03</dd><dt>before</dt><dd>Reading and listening evidence is one narrow item each</dd><dt>disposition</dt><dd>Addressed for the reported narrow tasks.</dd><dt>evidence</dt><dd>Listening now has three trials, reading has two written-message-to-person trials with randomized author assignment, transfer has three encounters. Summaries disclose short task counts. Reading now requires mapping a written phrase to a meaningful picture and its named author, rather than arranging the invariant greeting-before-farewell sequence.</dd></dl></li></ul></dd><dt>strengths</dt><dd><ul><li>Useful novice phrases remain paired with meaningful images, target text and playable models before checks.</li><li>Hints remain optional and progressive; source tracks scoped trial hints and retries across the phase, preventing independent status after support or misses.</li><li>Transfer now requires at least distinguishing auditory greeting from farewell; it does not require an unnaturally specific reply when a generic greeting is legitimate.</li><li>All denied-microphone normal visits report Speaking · Not recorded; none count recording as done or independent.</li><li>Summary says practised and describes this visit, explicitly disclaims CEFR establishment and pronunciation assessment, and now shows sample counts.</li><li>Both normal and later visits left tested protected course state unchanged across all four states.</li><li>Local retry feedback explains the distinction between greeting and farewell and remains visibly near the form.</li></ul></dd><dt>findings</dt><dd><ul><li><dl><dt>id</dt><dd>PRODUCT-137-01</dd><dt>severity</dt><dd>limitation</dd><dt>title</dt><dd>Transfer demonstrates a narrow auditory distinction, not broad usable-language mastery</dd><dt>evidence</dt><dd>A generic hello remains valid for any greeting; a farewell answers any farewell. New random ordering removes the prior fixed visual policy, but this is still a two-intent first-meeting task with familiar phrases, not an open conversation or broad new-context task.</dd><dt>steps to reproduce</dt><dd><ul><li>Reach the neutral-station encounters.</li><li>Respond to any recognized greeting with generic hello, and any recognized farewell with a valid farewell.</li></ul></dd><dt>fix</dt><dd>Retain these natural replies. Describe the outcome as greeting/farewell response practice; extend future pilots with another taught meaning or communicative need before making broader transfer claims.</dd></dl></li><li><dl><dt>id</dt><dd>PRODUCT-137-02</dd><dt>severity</dt><dd>limitation</dd><dt>title</dt><dd>Learning and retention claims still require novice and real delayed evidence</dd><dt>evidence</dt><dd>This review used source-aware recovery and timestamp simulation. No person learned from the materials during the test, and no overnight interval elapsed. Multiple trials improve discrimination but do not demonstrate learning gains or real-world retention. The current summary appropriately avoids those claims.</dd><dt>steps to reproduce</dt><dd><ul><li>Complete scripted visits with source-aware answers.</li><li>Move only pilot revisit eligibility to the past and run the delayed route.</li></ul></dd><dt>fix</dt><dd>Observe novices using the sequence unaided, then repeat randomized checks after an actual delay. Keep test success and learner outcomes separate.</dd></dl></li></ul></dd><dt>priorities</dt><dd><ul><li>Broaden optional pilot testing with real novice learners and actual delayed checks.</li><li>Preserve the distinction between supported exchange, audio-to-picture recognition and heard-message-to-written-reply evidence.</li><li>Continue reporting local task results without CEFR, pronunciation or learning-gain claims.</li></ul></dd><dt>coverage</dt><dd><ul><li><dl><dt>language</dt><dd>lt</dd><dt>gender</dt><dd>m</dd><dt>normal protected</dt><dd>True</dd><dt>later protected</dt><dd>True</dd><dt>normal listening independent</dt><dd>False</dd><dt>normal transfer independent</dt><dd>False</dd><dt>later listening independent</dt><dd>False</dd><dt>later transfer independent</dt><dd>False</dd><dt>normal speaking method</dt><dd>not-recorded</dd><dt>normal speaking done</dt><dd>False</dd><dt>later phases</dt><dd><ul><li>listen</li><li>read</li><li>transfer</li></ul></dd><dt>page errors</dt><dd><ul></ul></dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>gender</dt><dd>f</dd><dt>normal protected</dt><dd>True</dd><dt>later protected</dt><dd>True</dd><dt>normal listening independent</dt><dd>False</dd><dt>normal transfer independent</dt><dd>False</dd><dt>later listening independent</dt><dd>False</dd><dt>later transfer independent</dt><dd>False</dd><dt>normal speaking method</dt><dd>not-recorded</dd><dt>normal speaking done</dt><dd>False</dd><dt>later phases</dt><dd><ul><li>listen</li><li>read</li><li>transfer</li></ul></dd><dt>page errors</dt><dd><ul></ul></dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>gender</dt><dd>m</dd><dt>normal protected</dt><dd>True</dd><dt>later protected</dt><dd>True</dd><dt>normal listening independent</dt><dd>False</dd><dt>normal transfer independent</dt><dd>False</dd><dt>later listening independent</dt><dd>False</dd><dt>later transfer independent</dt><dd>False</dd><dt>normal speaking method</dt><dd>not-recorded</dd><dt>normal speaking done</dt><dd>False</dd><dt>later phases</dt><dd><ul><li>listen</li><li>read</li><li>transfer</li></ul></dd><dt>page errors</dt><dd><ul></ul></dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>gender</dt><dd>f</dd><dt>normal protected</dt><dd>True</dd><dt>later protected</dt><dd>True</dd><dt>normal listening independent</dt><dd>False</dd><dt>normal transfer independent</dt><dd>False</dd><dt>later listening independent</dt><dd>False</dd><dt>later transfer independent</dt><dd>False</dd><dt>normal speaking method</dt><dd>not-recorded</dd><dt>normal speaking done</dt><dd>False</dd><dt>later phases</dt><dd><ul><li>listen</li><li>read</li><li>transfer</li></ul></dd><dt>page errors</dt><dd><ul></ul></dd></dl></li></ul></dd><dt>limits</dt><dd><ul><li>Headless automation cannot certify a human heard the audio, semantic listening competence, native language quality or pronunciation.</li><li>Source-aware reading/build/correct-recovery responses validate task execution and evidence accounting; they are not blind human comprehension evidence.</li><li>No real microphone recording, offline, sign-in, desktop, full accessibility, whole-course or production deployment assessment.</li><li>Randomized plans observed in eight visits do not mathematically eliminate chance success; random trial selection and source logic were also inspected.</li></ul></dd><dt>evidence</dt><dd><dl><dt>observations</dt><dd>output/judges/product-3.137/observations.json</dd><dt>screenshots</dt><dd><ul><li>output/judges/product-3.137/es-f-later-listening-feedback.png</li><li>output/judges/product-3.137/es-f-later-transfer-rejection-0.png</li><li>output/judges/product-3.137/es-f-later-transfer-rejection-1.png</li><li>output/judges/product-3.137/es-f-summary.png</li><li>output/judges/product-3.137/es-f-transfer-rejection-0.png</li><li>output/judges/product-3.137/es-m-later-listening-feedback.png</li><li>output/judges/product-3.137/es-m-later-transfer-rejection-0.png</li><li>output/judges/product-3.137/es-m-later-transfer-rejection-1.png</li><li>output/judges/product-3.137/es-m-listening-feedback.png</li><li>output/judges/product-3.137/es-m-summary.png</li><li>output/judges/product-3.137/es-m-transfer-rejection-2.png</li><li>output/judges/product-3.137/lt-f-later-transfer-rejection-0.png</li><li>output/judges/product-3.137/lt-f-later-transfer-rejection-1.png</li><li>output/judges/product-3.137/lt-f-listening-feedback.png</li><li>output/judges/product-3.137/lt-f-summary.png</li><li>output/judges/product-3.137/lt-f-transfer-rejection-0.png</li><li>output/judges/product-3.137/lt-m-later-transfer-rejection-1.png</li><li>output/judges/product-3.137/lt-m-later-transfer-rejection-2.png</li><li>output/judges/product-3.137/lt-m-listening-feedback.png</li><li>output/judges/product-3.137/lt-m-summary.png</li><li>output/judges/product-3.137/lt-m-transfer-rejection-0.png</li><li>output/judges/product-3.137/lt-m-transfer-rejection-1.png</li></ul></dd><dt>source hashes sha256</dt><dd><dl><dt>before</dt><dd><dl><dt>teaching-pilot.js</dt><dd>ccdcc4d4361bb2940a9b7106dd494a7fdeded16c2584be31cedc6df3fef7bb9c</dd><dt>teaching-pilot-content.js</dt><dd>5153b9dfb406eb4c2fe7cb5484cb0a81403d5424ddcdc4b28d756e84467fd7bd</dd><dt>index.html</dt><dd>3c17f5b4a02a57a1c5d6d74bd3d715cf9f80ddcc82c566ffb8733d95773a47bc</dd><dt>lang/lt.js</dt><dd>8e247cee318a9a365e2192160976b12dde22708671122db9de06ca9ed73d27fc</dd><dt>lang/es.js</dt><dd>2892fdc7e7f3bf3069a1d13900a3f0d77ad471af697635cb0ede6c837b006448</dd><dt>activity-core.js</dt><dd>12ab4b15ab89e68c11c761130514920482cb2a26cad40892e589db31ed15dc3b</dd><dt>learning-design.js</dt><dd>57b5c3d019daf18ed92022323843cde30d841da7b8b268f18e75b62b2d3042fa</dd><dt>course-path.js</dt><dd>b30f23df30983f9a56df859102ac92b654939a098a50da7a0104ef6fa62e36bb</dd><dt>unit-progress.js</dt><dd>da9d790a7342e8fd71cf147a7265225aaf85e8ee23b887961f580647d81e7049</dd></dl></dd><dt>after</dt><dd><dl><dt>teaching-pilot.js</dt><dd>ccdcc4d4361bb2940a9b7106dd494a7fdeded16c2584be31cedc6df3fef7bb9c</dd><dt>teaching-pilot-content.js</dt><dd>5153b9dfb406eb4c2fe7cb5484cb0a81403d5424ddcdc4b28d756e84467fd7bd</dd><dt>index.html</dt><dd>3c17f5b4a02a57a1c5d6d74bd3d715cf9f80ddcc82c566ffb8733d95773a47bc</dd><dt>lang/lt.js</dt><dd>8e247cee318a9a365e2192160976b12dde22708671122db9de06ca9ed73d27fc</dd><dt>lang/es.js</dt><dd>2892fdc7e7f3bf3069a1d13900a3f0d77ad471af697635cb0ede6c837b006448</dd><dt>activity-core.js</dt><dd>12ab4b15ab89e68c11c761130514920482cb2a26cad40892e589db31ed15dc3b</dd><dt>learning-design.js</dt><dd>57b5c3d019daf18ed92022323843cde30d841da7b8b268f18e75b62b2d3042fa</dd><dt>course-path.js</dt><dd>b30f23df30983f9a56df859102ac92b654939a098a50da7a0104ef6fa62e36bb</dd><dt>unit-progress.js</dt><dd>da9d790a7342e8fd71cf147a7265225aaf85e8ee23b887961f580647d81e7049</dd></dl></dd><dt>unchanged</dt><dd>True</dd></dl></dd><dt>prior report</dt><dd>output/judges/product-judge-3.136.json</dd></dl></dd></dl></section>
+<section><h2>Functional verification</h2><dl><dt>passed</dt><dd>True</dd><dt>checks</dt><dd><ul><li><dl><dt>language</dt><dd>lt</dd><dt>completed stages</dt><dd><ul><li>observe</li><li>listen</li><li>read</li><li>build</li><li>interact</li><li>speak</li><li>transfer</li></ul></dd><dt>page errors</dt><dd><ul></ul></dd><dt>protected progress unchanged</dt><dd>True</dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>gender</dt><dd>m</dd><dt>audio failure gated</dt><dd>True</dd><dt>denied microphone skippable</dt><dd>True</dd><dt>help tiers tracked</dt><dd>True</dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>offline reload images and downloaded audio</dt><dd>True</dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>completed stages</dt><dd><ul><li>observe</li><li>listen</li><li>read</li><li>build</li><li>interact</li><li>speak</li><li>transfer</li></ul></dd><dt>page errors</dt><dd><ul></ul></dd><dt>protected progress unchanged</dt><dd>True</dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>gender</dt><dd>m</dd><dt>audio failure gated</dt><dd>True</dd><dt>denied microphone skippable</dt><dd>True</dd><dt>help tiers tracked</dt><dd>True</dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>offline reload images and downloaded audio</dt><dd>True</dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>gender</dt><dd>m</dd><dt>partner voice matches portrait</dt><dd>True</dd><dt>speaking example matches saved gender</dt><dd>True</dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>gender</dt><dd>f</dd><dt>partner voice matches portrait</dt><dd>True</dd><dt>speaking example matches saved gender</dt><dd>True</dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>gender</dt><dd>m</dd><dt>partner voice matches portrait</dt><dd>True</dd><dt>speaking example matches saved gender</dt><dd>True</dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>gender</dt><dd>f</dd><dt>partner voice matches portrait</dt><dd>True</dd><dt>speaking example matches saved gender</dt><dd>True</dd></dl></li><li><dl><dt>language</dt><dd>lt</dd><dt>farewell requires different response</dt><dd>True</dd><dt>farewell alternatives accepted</dt><dd>True</dd><dt>picture hint restored</dt><dd>True</dd><dt>earlier visits retained</dt><dd>True</dd><dt>protected progress unchanged</dt><dd>True</dd></dl></li><li><dl><dt>language</dt><dd>es</dd><dt>farewell requires different response</dt><dd>True</dd><dt>farewell alternatives accepted</dt><dd>True</dd><dt>picture hint restored</dt><dd>True</dd><dt>earlier visits retained</dt><dd>True</dd><dt>protected progress unchanged</dt><dd>True</dd></dl></li></ul></dd></dl></section>
+<section><h2>Protected systems</h2><ul><li>Both language course checks passed.</li><li>Published IDs and data-safety checks passed.</li><li>Session builder, language packs, CEFR design, course path, activity recorder and unit progress are byte-identical to HEAD.</li><li>Semantic art boundary and site-package checks passed.</li></ul><h2>Limits</h2><ul><li>AI judge reviews do not establish human learning gains, fluency, native accuracy or overnight retention.</li><li>The pilot covers greetings and farewells only. The image-audit repair queue and broader teaching rollout remain open.</li><li>Automated mobile-size browser tests do not reproduce a real phone keyboard.</li><li>This report describes local files; no deployment was performed.</li></ul></section>
+<details><summary>Source hashes</summary><dl><dt>index.html</dt><dd>3c17f5b4a02a57a1c5d6d74bd3d715cf9f80ddcc82c566ffb8733d95773a47bc</dd><dt>sw.js</dt><dd>093576eb4e2144f151118dcf32f8ce54ad2252de0226ccefd94c641eb9694231</dd><dt>teaching-pilot.js</dt><dd>ccdcc4d4361bb2940a9b7106dd494a7fdeded16c2584be31cedc6df3fef7bb9c</dd><dt>teaching-pilot-content.js</dt><dd>5153b9dfb406eb4c2fe7cb5484cb0a81403d5424ddcdc4b28d756e84467fd7bd</dd><dt>learning-design.js</dt><dd>57b5c3d019daf18ed92022323843cde30d841da7b8b268f18e75b62b2d3042fa</dd><dt>activity-core.js</dt><dd>12ab4b15ab89e68c11c761130514920482cb2a26cad40892e589db31ed15dc3b</dd><dt>lang/lt.js</dt><dd>8e247cee318a9a365e2192160976b12dde22708671122db9de06ca9ed73d27fc</dd><dt>lang/es.js</dt><dd>2892fdc7e7f3bf3069a1d13900a3f0d77ad471af697635cb0ede6c837b006448</dd><dt>course-path.js</dt><dd>b30f23df30983f9a56df859102ac92b654939a098a50da7a0104ef6fa62e36bb</dd><dt>unit-progress.js</dt><dd>da9d790a7342e8fd71cf147a7265225aaf85e8ee23b887961f580647d81e7049</dd></dl></details>
+<p><a href="2026-11-28-teaching-pilot-judges-3.137.json">Full JSON evidence</a></p></html>

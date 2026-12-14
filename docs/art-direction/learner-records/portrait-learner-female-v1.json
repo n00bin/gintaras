@@ -1,0 +1,18 @@
+{
+  "id": "portrait-learner-female-v1",
+  "generator": "built-in image_gen",
+  "prompt": "Use case: identity-preserve. Edit target: the supplied portrait-learner.webp, a transparent cartoon bust used for the language learner. Create its matching female learner variant: a cheerful young adult woman with warm brown wavy shoulder-length hair, the same warm skin tone, large friendly oval eyes, and the same plain golden yellow crew-neck top. Preserve the original charming flat storybook illustration style, subtle paper texture, palette, face scale, three-quarter leftward gaze, bust framing and generous transparent margins. Only the learner's gender presentation and hair change. Exactly one person. No jewelry, no text, no logos, no additional scenery. Genuine transparent background; no opaque rectangle or checkerboard. Square image.",
+  "references": [
+    "pics/art-v2/portrait-learner.webp"
+  ],
+  "finding": "G01",
+  "status": "exported",
+  "master": "docs/art-direction/masters/portrait-learner-female-v1.png",
+  "asset": "pics/art-v2/portrait-learner-female-v1.webp",
+  "bytes": 16524,
+  "review_status": "approved",
+  "reviewer": "assistant visual review",
+  "reviewed_utc": "2026-11-28T19:01:51.041999+00:00",
+  "reviewed_sha256": "04335df9d3bd59dbbd26edc8c2e27dd5f4991f2498f5d6205372c8a978f43e65",
+  "review_reason": "Reviewed generated master and exported 112px/56px light and dark sheets. Female learner identity, named cast, gesture and meaning cues retained; no blocking clipping or cue mismatch at reviewed sizes."
+}

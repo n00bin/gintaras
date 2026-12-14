@@ -1,0 +1,25 @@
+{
+  "id": "lt-river-chat-v1",
+  "prompt": "Generate one illustrated language-course story panel using the provided images as character and style references, not as an edit target. Rūta must match reference1 exactly: young Lithuanian woman, warm peach skin, long straight dark-brown hair with blunt bangs, large expressive brown eyes, round yellow earrings, green sweater with dark-green leafy pattern, coral trousers and cream shoes. Match reference2 warm flat storybook artwork, rounded expressive shapes, subtle paper texture, navy/turquoise/amber/coral/cream palette. Setting throughout: the same wooden park bench beside the river in Vilnius, pale stone riverside path, turquoise flowing water, a low navy railing and a few distant leafy trees in soft daylight. Rūta is the only visible person, facing or looking back toward the first-person viewer at friendly eye level. No learner body, hands, reflection or gender marker. No writing, letters, labels, subtitles, signs, numbered icons, watermark, or frame. Transparent background outside the coherent scene silhouette; keep the main action large and readable on a phone. Rūta sits on the same bench and leans forward with curious friendly eye contact toward the viewer, one open hand inviting conversation. The book is now open on the empty near side of the bench, with blank cream pages and no markings. River and railing remain consistent. No speech bubble.",
+  "references": [
+    "pics/art-v2/portrait-ruta.webp",
+    "docs/art-direction/masters/lt-river-arrival-v1.png"
+  ],
+  "generator": "built-in image_gen",
+  "status": "exported",
+  "review_status": "approved",
+  "role": "First-person river conversation; learner outside frame",
+  "conversation": "cv16",
+  "master": "docs/art-direction/masters/lt-river-chat-v1.png",
+  "asset": "pics/art-v2/lt-river-chat-v1.webp",
+  "bytes": 61674,
+  "reviewer": "root assistant visual review",
+  "reviewed_sha256": "78b3cc22c14302ce26934f8242328b62d8bf2d55d03887a408b90846547addc9",
+  "review_scope": "Reviewed full masters and170/112/56px light/dark exports. Rūta keeps her dark straight bangs/long hair, yellow earrings, green leafy sweater and coral trousers. River/bench/path and turquoise book remain coherent; the book is on the bench until she carries it for the walk. Greeting/chat/invitation/pause/walking/pointing/farewell support the dialogue. No learner body/gender marker or answer text. Primary scene size170px is required;56px is supplementary, not detailed instruction. These are schematic Vilnius scenery, not exact walking directions.",
+  "review_evidence": [
+    "output/river-story-3.152/art-light.png",
+    "output/river-story-3.152/art-dark.png"
+  ],
+  "generation_prompt": "Generate one illustrated language-course story panel using the provided images as character and style references, not as an edit target. RÅ«ta must match reference1 exactly: young Lithuanian woman, warm peach skin, long straight dark-brown hair with blunt bangs, large expressive brown eyes, round yellow earrings, green sweater with dark-green leafy pattern, coral trousers and cream shoes. Match reference2 warm flat storybook artwork, rounded expressive shapes, subtle paper texture, navy/turquoise/amber/coral/cream palette. Setting throughout: the same wooden park bench beside the river in Vilnius, pale stone riverside path, turquoise flowing water, a low navy railing and a few distant leafy trees in soft daylight. RÅ«ta is the only visible person, facing or looking back toward the first-person viewer at friendly eye level. No learner body, hands, reflection or gender marker. No writing, letters, labels, subtitles, signs, numbered icons, watermark, or frame. Transparent background outside the coherent scene silhouette; keep the main action large and readable on a phone. RÅ«ta sits on the same bench and leans forward with curious friendly eye contact toward the viewer, one open hand inviting conversation. The book is now open on the empty near side of the bench, with blank cream pages and no markings. River and railing remain consistent. No speech bubble.",
+  "prompt_input_encoding": "Generation calls read this UTF-8 request through legacy Windows PowerShell Get-Content. This field preserves the transmitted string; prompt retains the intended Unicode wording. Portrait/reference images supplied the visual identity."
+}

@@ -1,0 +1,43 @@
+"""Record round47 only after final train, milestone and independent app checks."""
+import hashlib,html,json
+from pathlib import Path
+R=Path(__file__).resolve().parents[1];O=R/'output/train-context-3.184'
+def read(p):return json.loads((R/p).read_text(encoding='utf8'))
+def write(p,d):(R/p).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+t=read('output/train-context-3.184/verification.json');f=read('output/train-context-3.184/flows-verification.json');g=read('output/train-context-3.184/choice-goals-verification.json');n=read('output/train-reply-note-3.184/verification.json')
+assert t['passed'] and len(t['cases'])==56 and t['offline_files']==135
+assert f['passed'] and len(f['stories'])==4 and g['passed'] and len(g['cases'])==19 and n['passed'] and len(n['cases'])==23
+for report in (t,f,g,n):
+ for p,h in report['sources_sha256'].items():assert hashlib.sha256((R/p).read_bytes()).hexdigest()==h,p
+hashes=t['sources_sha256'];judges=['output/judges/train-context-learning-reviewed-3.184.json','output/judges/train-context-product-reviewed-3.184.json']
+for p in judges:
+ j=read(p);assert j['status']=='PASS_BOUNDED' and hashes['index.html'] in json.dumps(j),p
+art='output/judges/train-context-art-3.183.json';assert read(art)['status']=='PASS_BOUNDED_ART'
+coverage=read('output/story-needs-3.184/census.json')['quick_picture_coverage'];assert coverage['supported']==220 and coverage['total']==505
+cp=dict(status='COMPLETE_BOUNDED_TRAIN_CONTEXT_AND_CHOICE_MILESTONES',build='3.184/256',sources_sha256=hashes,art_review=art,independent_reports=judges,
+ baselines=['output/judges/train-duration-design-3.181.json','output/judges/conversation-choice-goals-3.183.json','output/train-context-3.184/outgoing-layout-baseline.json'],
+ resolved_findings=['CONVERSATION-CHOICE-GOAL-01','TRAIN-STORY-OUTGOING-CUE-CLIPPED'],
+ proof=[
+  'Train cv26 gains seven reviewed editable diagrams and two scoped reuses. Free-seat permission, unknown reason/workplace/opinion, current saved work/study role, fictional job-search/interesting-work choices, unknown finishing clock time and train-stop closure remain distinct.',
+  'Fifty-six root controls cover38phone states at320×568and390×844, current learner gender/job and fixed female Agne, five wrong-reply no-award cases, hidden incoming work details, three offline role/unknown-time help-and-Unicode-draft snapshots,135decoded/cache-planned cue files, prior luggage/narrator-age contexts and Spanish isolation.',
+  'Four complete authored paths cover both learner genders and both work-role branches. Twenty-three post-reply clarification/keyboard/history/no-award controls still pass on final source.',
+  'Eight scene goals pointed to choice objects removed by normal branch expansion. Display-only source-choice/selected-immediate-reply inference now marks them after that reply advances, never from selection alone or historic tried paths. Nineteen controls cover every current goal-bearing branch, genuine reload and renderer/no-award checks; no nested source choice exists in this corpus.',
+  'Initial outgoing-story reframing placed the current train clock around an older question, leaving a later learner reply below it and clipping the picture. Preserved baseline records picY36againstgoalsbottom110on320. Explicit outgoing story intentions now append a unique standalone cue after prior replies with no fabricated partner bubble/audio. Final geometry checks require the whole112pxpicture below the goal bar.',
+  'Both final independent reviews pass their recorded bounded actual-app checks. Exact failed/intermediate reports and pre-layout evidence are retained. Original finish-time question/duration non-answer stays exact, with optional guided explanation after reading or explicit meaning reveal; native source-quality follow-up stays open.',
+  'Both-language structure, published-ID/data safety,125curated alternatives with250gender bindings and1798-file packaging pass. Native packs/audio, original translations, grading/credit rules, CEFR path, FSRS and earned progress remain preserved against3.183.'
+ ],open_findings=[
+  'Continue actual PATH order with cv27 Jauskis kaip namie, cv7 Ką veiki savaitgalį and cv6 Making plans; inspect complete source/roles before art or reply changes.',
+  'Whole-reference varied-skill, writing and transfer review remains open. Picture metadata reaches220of505Quickcards across20chapters, not approval of the remaining285cards.',
+  'Retain the native train duration-versus-finishing-time source-quality follow-up; optional explanation is not evidence of learner noticing, clarification skill or an aligned native answer.'
+ ],limits=t['limits']+g['limits']+n['limits']+['Bounded scripted software checks and AI judges do not prove native acoustics, spontaneous human transfer, delayed retention or fluency.','Complete CEFR release remains not ready. No commit, push or deployment.'])
+write('output/train-context-3.184/checkpoint.json',cp)
+assets=read('output/train-context-art-review/bound.json')['assets'];assert len(assets)==7
+for a in assets:
+ assert hashlib.sha256((R/a['asset']).read_bytes()).hexdigest()==a['export_sha256'];a.update(status='bound-reviewed-with-required-context',app_review_reports=judges)
+stem='lithuanian-train-context-2026-12-11';write('docs/art-direction/'+stem+'.json',dict(**cp,assets=assets,offline_dialogue_files=t['offline_files']))
+e=lambda x:html.escape(str(x))
+page='<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Train picture review</title><style>body{max-width:1100px;margin:32px auto;padding:0 18px;background:#fff8ee;color:#14264e;font:16px/1.5 system-ui}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}article{padding:16px;background:white;border:1px solid #d6cbb6;border-radius:18px}img{width:190px;height:190px;display:block;margin:auto}h2{font-size:18px}</style><h1>Train context pictures</h1><p>'+e(cp['status'])+' · '+e(cp['build'])+'</p><p>Actor-free diagrams require visible situation and practice-role context. The unknown clock supplies no finishing hour or duration. Review notes below are private art meanings, not product alternative text.</p><div class="grid">'+''.join('<article><img alt="" src="../../'+e(a['asset'])+'"><h2>'+e(a['id'])+'</h2><p>'+e(a['meaning'])+'</p><a href="../../'+e(a['native_source'])+'">Editable SVG</a></article>' for a in assets)+'</div><ul>'+''.join('<li>'+e(x)+'</li>' for x in cp['proof']+cp['open_findings']+cp['limits'])+'</ul><a href="'+stem+'.json">Exact hashes and evidence</a>'
+(R/'docs/art-direction'/(stem+'.html')).write_text(page,encoding='utf8')
+p='docs/review/lithuanian-release-loop-2026-11-29.json';d=read(p);assert not any(v.get('round')==47 for v in d['review_rounds']);d['current_review_build']=cp['build'];d['review_rounds'].append(dict(round=47,**cp,checkpoint='output/train-context-3.184/checkpoint.json'));d['independent_dispositions']['train_context_app']=judges;d['independent_dispositions']['train_context_art']=art;d['independent_dispositions']['conversation_choice_goals']='output/judges/conversation-choice-goals-3.183.json';d['current_picture_coverage']=dict(**coverage,evidence='output/story-needs-3.184/census.json');d['open_work'][:2]=cp['open_findings'][:2];write(p,d)
+p=R/'README.md';s=p.read_text(encoding='utf8');i=s.index('Local **3.183/255**');s=s[:i]+'Local **3.184/256** adds seven reviewed train-context diagrams and clear saved-role/fictional-role choices. Unknown finishing time stays unknown, while optional after-reply support explains the duration non-answer. Outgoing story cues stay beside the current response, and completed choice goals now update without extra credit. Fifty-six focused controls, four full paths, nineteen choice-goal checks, twenty-three clarification regressions and two final independent reviews pass. Whole-reference review continues.\n\n'+s[i:];p.write_text(s,encoding='utf8')
+p=R/'CHANGELOG.md';s=p.read_text(encoding='utf8');i=s.index('\n\n');s=s[:i]+'\n\n- **3.184 / build256** (local; bounded independent pass) Train practice gains seven reviewed diagrams, saved work/study and fictional job-search context, and an unknown finishing-time cue. Standalone outgoing story cues stay fully visible after prior replies. Eight choice-based goals now recognize the completed selected reply without adding awards. 56 focused controls, four full paths, nineteen goal checks, twenty-three clarification checks and two final independent reviews pass; native sources, grading, CEFR, FSRS and earned progress remain intact.'+s[i:];p.write_text(s,encoding='utf8');print('Recorded round47 train context and displayed choice milestones; whole-reference work remains open.')

@@ -2,14 +2,19 @@
 (()=>{
 'use strict';
 if(!COURSE_V2)return;
-const key='wordami.activities.v1.'+LANG.code,definitions=new Map(),studyGates=new Map();
+const key='wordami.activities.v1.'+LANG.code,definitions=new Map(),studyGates=new Map(),phraseCards=new Map();
 const skills=['reading','listening','speaking','writing'];
 let data={schema:1,attempts:[]},storageOK=true;
 try{const saved=JSON.parse(localStorage.getItem(key));if(saved?.schema===1&&Array.isArray(saved.attempts))data.attempts=saved.attempts.filter(a=>a&&typeof a.id==='string'&&a.language===LANG.code&&a.tasks&&typeof a.tasks==='object').slice(-200);}catch(e){}
 function persist(){try{localStorage.setItem(key,JSON.stringify(data));storageOK=true;}catch(e){storageOK=false;}window.dispatchEvent(new Event('wordami:practice'));}
-function define(d){if(!d||!d.id||!Number.isInteger(d.version)||!(d.requiredPhrases?.length||d.requiredStudy?.length)||!d.tasks?.length||d.tasks.some(t=>!t.id||!skills.includes(t.skill)||!['constrained_response','comprehension','self_recording','portfolio_revision','transcript_response','guided_composition'].includes(t.method))||new Set(d.tasks.map(t=>t.id)).size!==d.tasks.length)throw Error('Invalid activity definition');if(definitions.has(d.id))throw Error('Duplicate activity');definitions.set(d.id,JSON.parse(JSON.stringify(d)));}
+function define(d){if(!d||!d.id||!Number.isInteger(d.version)||!(d.requiredPhrases?.length||d.requiredStudy?.length)||!d.tasks?.length||d.tasks.some(t=>!t.id||!skills.includes(t.skill)||!['constrained_response','comprehension','self_recording','portfolio_revision','transcript_response','guided_composition'].includes(t.method))||new Set(d.tasks.map(t=>t.id)).size!==d.tasks.length)throw Error('Invalid activity definition');if(definitions.has(d.id))throw Error('Duplicate activity');const copy=JSON.parse(JSON.stringify(d));definitions.set(d.id,copy);phraseCards.set(d.id,(copy.requiredPhrases||[]).map(text=>ITEMS.filter(i=>i.lt===text)));}
 function definition(id){const d=definitions.get(id);return d?JSON.parse(JSON.stringify(d)):null;}
-function requirements(id){const d=definitions.get(id);if(!d)return {ready:false,missing:[],studyMissing:[],error:'Activity unavailable'};const missing=(d.requiredPhrases||[]).filter(text=>!ITEMS.some(i=>i.lt===text&&(taught(i)||window.WordamiUnitSkills?.canAssess(id)))),studyMissing=(d.requiredStudy||[]).filter(id=>{try{return studyGates.get(id)?.()!==true;}catch(e){return true;}});return {ready:missing.length===0&&studyMissing.length===0,missing,studyMissing,lessons:[...new Set(missing.map(text=>ITEMS.find(i=>i.lt===text)?.lesson).filter(Boolean).concat(studyMissing.some(s=>s.startsWith('unit-application-teaching.'))?(UNIT_BY[d.ownerUnit]?.lessons||[]).filter(l=>!l.speak&&crowns(l.id)<1):[]))]};}
+// Bind each authored requirement to its cards when registered. About me changes their wording, not their learning records.
+function requirements(id){const d=definitions.get(id);if(!d)return {ready:false,missing:[],studyMissing:[],error:'Activity unavailable'};
+ const unresolved=(d.requiredPhrases||[]).map((text,index)=>{const bound=phraseCards.get(id)?.[index];return {text,items:bound?.length?bound:ITEMS.filter(i=>i.lt===text)};}).filter(row=>!row.items.some(i=>taught(i)||window.WordamiUnitSkills?.canAssess(id)));
+ const missing=unresolved.map(row=>row.items[0]?.lt||row.text),studyMissing=(d.requiredStudy||[]).filter(id=>{try{return studyGates.get(id)?.()!==true;}catch(e){return true;}});
+ return {ready:missing.length===0&&studyMissing.length===0,missing,studyMissing,lessons:[...new Set(unresolved.map(row=>row.items[0]?.lesson).filter(Boolean).concat(studyMissing.some(s=>s.startsWith('unit-application-teaching.'))?(UNIT_BY[d.ownerUnit]?.lessons||[]).filter(l=>!l.speak&&crowns(l.id)<1):[]))]};}
+
 function find(id){return data.attempts.find(a=>a.id===id);}
 function valid(a){return a&&a.language===LANG.code&&definitions.get(a.activityId)?.version===a.version;}
 function begin(activityId,resumeId){if(!requirements(activityId).ready)return null;const old=find(resumeId);if(valid(old)&&old.activityId===activityId&&!old.completedAt)return old.id;const d=definitions.get(activityId),id=crypto.randomUUID?crypto.randomUUID():Date.now()+'-'+Math.random();data.attempts.push({id,language:LANG.code,activityId,version:d.version,objectiveId:d.objectiveId,startedAt:new Date().toISOString(),assessment:!!window.WordamiUnitSkills?.canAssess(activityId),tasks:{}});data.attempts=data.attempts.slice(-200);persist();return id;}

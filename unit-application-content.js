@@ -38,22 +38,55 @@ window.WordamiUnitApplicationContent=[
   write('You have finished your drink. Ask for the bill, please.',['bill'])
  ]}
 ];
+
+// New visits vary reception targets independently; no-plan visits retain their exact authored tasks.
+const introSelection=Object.freeze({create:()=>Array.from({length:4},()=>Math.random()<.5?0:1),valid:p=>Array.isArray(p)&&p.length===4&&p.every(v=>v===0||v===1)});
+const introTasks={
+ 'first-meeting':p=>[
+  read('What does this greeting mean?',[p[0]?'evening':'morning'],[choice('morning','Good morning'),choice('evening','Good evening')],p[0]?'evening':'morning'),
+  read('What does the speaker communicate?',[p[1]?'bye':'name'],[choice('name','Their name'),choice('bye','They are leaving')],p[1]?'bye':'name'),
+  listen('What does the speaker do?',p[2]?'bye':'ask',[choice('ask','Ask your name'),choice('bye','Say goodbye')],p[2]?'bye':'ask'),
+  listen('Is the speaker greeting you or saying goodbye?',p[3]?'bye':'hello',[choice('hello','Greeting you'),choice('bye','Saying goodbye')],p[3]?'bye':'hello'),
+  write('You meet a new friend. Write the informal word for “Hello”.',['hello']),
+  write('They ask your name. Introduce yourself with “My name is …”, using the name in your course.',['name'])
+ ],
+ 'small-talk':p=>[
+  read('What does this reply mean?',[p[0]?'so':'fine'],[choice('fine','Fine, thanks'),choice('so','So-so')],p[0]?'so':'fine'),
+  read('What does this reply mean?',[p[1]?'got':'nothing'],[choice('nothing','Nothing special'),choice('got','I understood')],p[1]?'got':'nothing'),
+  listen('What does the speaker communicate?',p[2]?'nothing':'upto',[choice('upto','Ask what you are up to'),choice('nothing','Nothing special')],p[2]?'nothing':'upto'),
+  listen('What does the speaker communicate now?',p[3]?'got':'repeat',[choice('repeat','Ask you to repeat something'),choice('got','They understood')],p[3]?'got':'repeat'),
+  write('Tell your friend “I don’t quite understand”, using the phrase you learned.',['understand']),
+  write('Ask your friend “Can you repeat that?”, using the phrase you learned.',['repeat'])
+ ],
+ 'food-order':p=>[
+  read('Which of these menu words means '+(p[0]?'coffee':'tea')+'?',['menu','coffee','tea'],[choice('coffee','kava'),choice('tea','arbata')],p[0]?'coffee':'tea'),
+  read('Which drink does the customer want?',[p[1]?'teaOrder':'coffeeOrder'],[choice('coffee','Coffee'),choice('tea','Tea')],p[1]?'tea':'coffee'),
+  listen('Which drink does the customer want?',p[2]?'teaOrder':'coffeeOrder',[choice('coffee','Coffee'),choice('tea','Tea')],p[2]?'tea':'coffee'),
+  listen('What is the customer asking for?',p[3]?'teaOrder':'bill',[choice('bill','The bill'),choice('tea','Tea')],p[3]?'tea':'bill'),
+  write('Order '+(p[0]?'tea':'coffee')+' using the “I want …” phrase you learned.',[p[0]?'teaOrder':'coffeeOrder']),
+  write('You have finished your drink. Ask for the bill, please.',['bill'])
+ ]
+};
+for(const topic of WordamiUnitApplicationContent){const legacy=topic.build;topic.selection=introSelection;topic.build=(variant,plan)=>introSelection.valid(plan)?introTasks[topic.id](plan):legacy(variant);}
 })();
 
 (()=>{
 'use strict';
 const rows=window.WordamiNativeApplicationBlueprints?.[LANG.code];if(!rows||!window.WordamiActivities)return;
 if(LANG.code==='lt')WordamiUnitApplicationContent.forEach((t,i)=>t.unitId=['u1','u21','u3'][i]);
+// Four independently drawn source selections: two reading and two listening targets.
+// Visits without a plan keep their original variant so saved work never changes.
+const selection=LANG.code==='lt'?Object.freeze({create:()=>Array.from({length:4},()=>Math.random()<.5?0:1),valid:p=>Array.isArray(p)&&p.length===4&&p.every(v=>v===0||v===1)}):null;
 for(const row of rows){
  const keys=['a','b','c','d'],cards=row.cards.map(c=>BYID[c.id]);if(cards.some(c=>!c))throw Error('Application source unavailable: '+row.unitId);
  const options=pair=>pair.map(i=>({value:keys[i],label:row.cards[i].meaning}));
- WordamiUnitApplicationContent.push({id:'unit-'+row.unitId,unitId:row.unitId,objective:'apply-'+row.unitId,title:row.title,brief:row.brief,sources:Object.fromEntries(keys.map((key,i)=>[key,{cardId:cards[i].id}])),speech:'a',build:v=>{
-  const first=v?1:0,second=v?3:2;
+ WordamiUnitApplicationContent.push({id:'unit-'+row.unitId,unitId:row.unitId,objective:'apply-'+row.unitId,title:row.title,brief:row.brief,sources:Object.fromEntries(keys.map((key,i)=>[key,{cardId:cards[i].id}])),speech:'a',selection,build:(v,plan)=>{
+  const chosen=selection?.valid(plan)?plan:null,first=chosen?chosen[0]:v?1:0,second=chosen?2+chosen[1]:v?3:2,heardFirst=chosen?chosen[2]:1-first,heardSecond=chosen?2+chosen[3]:5-second;
   return [
    {skill:'reading',prompt:row.questions[0],lines:[keys[first]],options:options([0,1]),answer:keys[first]},
    {skill:'reading',prompt:row.questions[1],lines:[keys[second]],options:options([2,3]),answer:keys[second]},
-   {skill:'listening',prompt:row.questions[0],audio:keys[1-first],options:options([0,1]),answer:keys[1-first]},
-   {skill:'listening',prompt:row.questions[1],audio:keys[5-second],options:options([2,3]),answer:keys[5-second]},
+   {skill:'listening',prompt:row.questions[0],audio:keys[heardFirst],options:options([0,1]),answer:keys[heardFirst]},
+   {skill:'listening',prompt:row.questions[1],audio:keys[heardSecond],options:options([2,3]),answer:keys[heardSecond]},
    {skill:'writing',prompt:row.brief+' Use the learned wording for: “'+row.cards[first].meaning+'”.',accept:[keys[first]],policy:'one'},
    {skill:'writing',prompt:'Continue the same situation. Use the learned wording for: “'+row.cards[second].meaning+'”.',accept:[keys[second]],policy:'one'}
   ];

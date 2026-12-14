@@ -8,17 +8,37 @@
    - Fonts and the sign-in library from CDNs: saved copy first.
    - Supabase (accounts, leaderboard) is never touched.
    - Notifications: a push shows on the phone, unless the app is open on screen, which then shows it itself. */
-const SHELL = 'gintaras-shell-v206';
+const SHELL = 'gintaras-shell-v283';
 const AUDIO = 'gintaras-audio-v2';
 const CDN = 'gintaras-cdn-v1';
 const PICS = 'gintaras-pics-v1';
 const KEEP = [SHELL, AUDIO, CDN, PICS];
 // recordings come from a site per language (audio-host.js) but are saved under the app's own address
 importScripts('audio-host.js');
+importScripts('learner-art.js');
+importScripts('lithuanian-learner-art.js');
+importScripts('lithuanian-stairwell-story.js');
+importScripts('lithuanian-river-story.js');
+importScripts('lithuanian-language-evening-story.js');
+importScripts('lithuanian-dialogue-context.js');
+importScripts('lithuanian-dialogue-audio.js');
+importScripts('market-writing-cues.js');
 const HOST = WordamiAudioHost.create(self.registration.scope);
 const CORE = ['./', 'index.html', 'audio-host.js', 'lang/lt.js', 'lang/es.js', 'avatars.js', 'cloud.js', 'config.js', 'manifest.json', 'icon.svg', 'gem.svg', 'icon-192.png', 'icon-512.png'];
+CORE.push('teaching-pilot-content.js','teaching-pilot.js');
+CORE.push('learner-art.js');
+CORE.push('lithuanian-learner-art.js');
+CORE.push('model-situation-checks.js');
+CORE.push('function-word-cues.js');
+CORE.push('written-picture-cues.js');
+CORE.push('market-writing-cues.js',...WordamiMarketWriting.files());
+CORE.push('lithuanian-dialogue-audio.js','lithuanian-partner-preparation.js');
+CORE.push('lithuanian-stairwell-story.js', 'lithuanian-river-story.js',...WordamiStairwellStory.files(), ...WordamiRiverStory.files());
+CORE.push('lithuanian-language-evening-story.js',...WordamiLanguageEveningStory.files());
+CORE.push('pattern-application-content.js','pattern-application.js');
+CORE.push('implied-meaning-content.js','implied-meaning.js');
 CORE.push('written-interaction-content.js','written-interaction.js','form-practice-content.js','form-practice.js','document-reading-content.js','document-reading.js','extended-reading-content.js','extended-reading.js');
-CORE.push('pics/1f1f1-1f1f9.svg','pics/1f1f2-1f1fd.svg');
+CORE.push('pics/1f1f1-1f1f9.svg','pics/1f1f2-1f1fd.svg','pics/1f1e8-1f1f3.svg','pics/1f1ee-1f1f3.svg','pics/1f30d.svg','pics/1f1eb-1f1f7.svg','pics/1f1e7-1f1e9.svg');
 CORE.push('adventures.js','pics/art-v2/portrait-danute.webp','pics/art-v2/coffee.webp','pics/art-v2/tea.webp','pics/art-v2/menu.webp');
 CORE.push('pics/art-v2/portrait-agne.webp','pics/art-v2/portrait-aldona.webp','pics/art-v2/portrait-andrius.webp','pics/art-v2/portrait-antanas.webp','pics/art-v2/portrait-birute.webp','pics/art-v2/portrait-daiva.webp','pics/art-v2/portrait-darius.webp','pics/art-v2/portrait-egle.webp','pics/art-v2/portrait-inga.webp','pics/art-v2/portrait-irena.webp','pics/art-v2/portrait-jonas.webp','pics/art-v2/portrait-jurgita.webp','pics/art-v2/portrait-laura.webp','pics/art-v2/portrait-learner.webp','pics/art-v2/portrait-mindaugas.webp','pics/art-v2/portrait-paulius.webp','pics/art-v2/portrait-petras.webp','pics/art-v2/portrait-rasa.webp','pics/art-v2/portrait-ruta.webp','pics/art-v2/portrait-vytautas.webp');
 CORE.push('activity-core.js','activities.js','native-application-content.js','unit-application-content.js','unit-application.js','unit-progress.js','unit-application-path.js','course-path.js','assessment-portfolio.js');
@@ -50,10 +70,17 @@ CORE.push('interaction-practice-audio.js');
 CORE.push("pics/art-v2/cafe-bill-v2.webp","pics/art-v2/cafe-counter.webp","pics/art-v2/cafe-empty-cup.webp","pics/art-v2/cafe-empty-table.webp","pics/art-v2/cafe-payment-terminal.webp","pics/art-v2/free-seat-v2.webp","pics/art-v2/semantic-a-tall-man-v2.webp","pics/art-v2/semantic-a1x-dede-v2.webp","pics/art-v2/semantic-a1x-grindys-v2.webp","pics/art-v2/semantic-a1x-popiete.webp","pics/art-v2/semantic-a1x-pusbrolis-v2.webp","pics/art-v2/semantic-a1x-pussesere-v2.webp","pics/art-v2/semantic-a1x-stogas.webp","pics/art-v2/semantic-a1x-teta-v2.webp","pics/art-v2/semantic-bedroom.webp","pics/art-v2/semantic-bird.webp","pics/art-v2/semantic-books.webp","pics/art-v2/semantic-breakfast-v2.webp","pics/art-v2/semantic-brother-v2.webp","pics/art-v2/semantic-bye.webp","pics/art-v2/semantic-cake.webp","pics/art-v2/semantic-cat-v2.webp","pics/art-v2/semantic-child.webp","pics/art-v2/semantic-coffee.webp","pics/art-v2/semantic-es-chair-v2.webp","pics/art-v2/semantic-es-city-block.webp","pics/art-v2/semantic-es-dog.webp","pics/art-v2/semantic-es-hotel-room.webp","pics/art-v2/semantic-es-wake-up.webp","pics/art-v2/semantic-far.webp","pics/art-v2/semantic-fish.webp","pics/art-v2/semantic-good-evening.webp","pics/art-v2/semantic-hello-formal.webp","pics/art-v2/semantic-house.webp","pics/art-v2/semantic-how-are-you.webp","pics/art-v2/semantic-i-get-dressed.webp","pics/art-v2/semantic-milk.webp","pics/art-v2/semantic-money.webp","pics/art-v2/semantic-offer-help.webp","pics/art-v2/semantic-personal-name.webp","pics/art-v2/semantic-personal-origin.webp","pics/art-v2/semantic-please.webp","pics/art-v2/semantic-please-help.webp","pics/art-v2/semantic-shampoo.webp","pics/art-v2/semantic-sister-v2.webp","pics/art-v2/semantic-some-coffee.webp","pics/art-v2/semantic-some-tea.webp","pics/art-v2/semantic-table.webp","pics/art-v2/semantic-tea.webp","pics/art-v2/semantic-white-v5.webp","pics/art-v2/semantic-wife.webp");
 CORE.push("pics/art-v2/ruta-greets.webp","pics/art-v2/ruta-points-seat.webp","pics/art-v2/cafe2-introduces.webp","pics/art-v2/cafe2-handshake.webp","pics/art-v2/cafe2-how-are-you.webp","pics/art-v2/cafe2-asks-where.webp","pics/art-v2/cafe2-darius-arrives.webp","pics/art-v2/cafe2-offers-coffee.webp","pics/art-v2/cafe2-offers-tea.webp","pics/art-v2/cafe2-two-cups.webp","pics/art-v2/cafe2-phone-rings.webp","pics/art-v2/cafe2-sorry-phone.webp","pics/art-v2/cafe2-hurry.webp","pics/art-v2/cafe2-bye.webp","pics/art-v2/cup-tea.webp","pics/art-v2/cup-coffee.webp");
 // END SEMANTIC IMAGE CACHE
+// The pilot uses object/time cues and named partners; no fixed learner portrait.
+for(const file of ['morning','day','evening','hello','semantic-how-are-you','semantic-bye','es-door-v3','cafe','station','a1x-parkas','es-park','portrait-mariana','portrait-diego'].map(n=>'pics/art-v2/'+n+'.webp'))if(!CORE.includes(file))CORE.push(file);
+for(const file of WordamiLearnerArt.files('lt'))if(!CORE.includes(file))CORE.push(file);
+for(const file of WordamiLithuanianArt.files())if(!CORE.includes(file))CORE.push(file);
+for(const file of ['lithuanian-dialogue-context.js',...WordamiDialogueCues.files()])if(!CORE.includes(file))CORE.push(file);
 self.addEventListener('install', e => {
   e.waitUntil(Promise.all([
     // (3.129) no recordings here: each one is saved when it plays or when the app saves the lessons ahead
     caches.open(SHELL).then(c => c.addAll(CORE)),
+    // Paired question correction is tiny and must remain audible after a profile change offline.
+    caches.open(AUDIO).then(c => c.addAll(WordamiDialogueAudio.files())),
     caches.open(PICS).then(c => c.addAll(AMI_FILES)),
     caches.open(CDN).then(c => Promise.all(CDN_CORE.map(async url => {const response=await fetchRemote(url);if(response.ok||response.type==='opaque')await c.put(url,response);}))).catch(() => {}),
     saveFonts().catch(() => {}),

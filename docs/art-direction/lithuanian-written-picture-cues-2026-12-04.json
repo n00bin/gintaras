@@ -1,0 +1,143 @@
+{
+  "build": "3.168 / 240",
+  "status": "PIC-WRITE-01 independently resolved within ten reviewed food meanings; whole-reference cue/activity work continues.",
+  "sources_sha256": {
+    "index.html": "1d96ee87c769f0234ba199f761ed34a534c4f653d7e5a7bdd854f26a3ae7e8d3",
+    "sw.js": "8c2eb1f9740bd9b50ede0d27faaf17cf667c981564e548f36a51eb0c35d05056",
+    "written-picture-cues.js": "ccaed7d83aac898233873e5f0a59c8d574b5b08ed28be4217353c6ae3772b18a",
+    "lang/lt.js": "8e247cee318a9a365e2192160976b12dde22708671122db9de06ca9ed73d27fc",
+    "lang/es.js": "2892fdc7e7f3bf3069a1d13900a3f0d77ad471af697635cb0ede6c837b006448"
+  },
+  "finding": "PIC-WRITE-01",
+  "independent_report": "output/judges/written-picture-learning-3.168.json",
+  "verification": "output/written-picture-3.168/verification.json",
+  "offline_verification": "output/written-picture-3.168/offline-verification.json",
+  "implemented": [
+    "Ten already-taught Lithuanian food/action meanings use140px short-phone/170px normal primary pictures, matched to saved learner gender, a scene caption and a written response. English meaning and native model are optional support.",
+    "Requested support and unfinished text stay saved. Supported attempts are contextual practice only, with no positive word/reply interval credit and no unaided-accuracy/perfect claim. Initial definitions, unit checks/placement, Spanish and unreviewed/abstract meanings retain existing prompts.",
+    "Unaided answers use the existing grading/scheduler. Saved writing feedback commits word/log/results before reload and avoids counting the same result again; wrong/IDK feedback and the existing local correction action recover too. Retry cards clear the old draft/result.",
+    "Twenty existing matched assets are reused without regeneration; the new small module and all pictures work offline. No course IDs, CEFR progression, earned milestones or FSRS formulas change."
+  ],
+  "proof": [
+    "Thirty root controls pass:20male/female primary-cue/normal-recall/phone controls plus help/model drafts and results, supported accuracy boundaries, wrong/IDK and local correction recovery, fresh/check/place/unreviewed/Spanish guards.",
+    "Offline shell/module, all20images, and a saved assisted female draft recover in a cached browser.",
+    "Independent six-case bounded follow-up resolves the original large-English/tiny-image finding, verifies actual unaided recall/reload, saved meaning support/no memory boost, representative want-vs-action pictures and preserved fresh/abstract prompts; no findings. Root-only scopes remain explicitly separate.",
+    "Existing contextual feedback five, ordinary speech eight and protected contextual regressions pass; both course checks, data/ID safety, required curriculum structure audit and1730-file package preflight pass."
+  ],
+  "limits": [
+    "Ten reviewed meanings and their20matched assets only; this is not automatic approval of all pictures or all writing prompts.",
+    "The independent follow-up does not claim the root-only model/offline/correction/check-place/Spanish cases as its own tests.",
+    "Headless phone geometry does not cover a native software keyboard. Actual learner language, pronunciation, long-term retention and complete CEFR assessment validation remain separate."
+  ],
+  "art_scope": {
+    "assets": [
+      {
+        "id": "u3c-1:0",
+        "meaning": "i-want-coffee",
+        "male": "pics/art-v2/i-want-coffee.webp",
+        "female": "pics/art-v2/lt-i-want-coffee-female-v1.webp",
+        "sha256": {
+          "male": "6c554e1e112922cbb5ac711ae96ce5b257cca75b8e34c9e749dea4b39638da8c",
+          "female": "a3356d7547c0e6d8d7562dbc36f6dd02cc21b8d96fc507911899e11ea82dbd00"
+        }
+      },
+      {
+        "id": "u3c-1:1",
+        "meaning": "i-am-eating-bread",
+        "male": "pics/art-v2/i-am-eating-bread.webp",
+        "female": "pics/art-v2/lt-i-am-eating-bread-female-v1.webp",
+        "sha256": {
+          "male": "4dddd3b5836704651008efe5dbe936249f424866ac825c52f09b00241d2ef162",
+          "female": "45358c9eb3b1aaca021a234b9b5c9b9848f7839e9af3106ba00a3d2ab4e432c4"
+        }
+      },
+      {
+        "id": "u3c-1:2",
+        "meaning": "i-am-drinking-water",
+        "male": "pics/art-v2/i-am-drinking-water.webp",
+        "female": "pics/art-v2/lt-i-am-drinking-water-female-v1.webp",
+        "sha256": {
+          "male": "60891ca15b2a2e96944cc2f7c82b9292450703ca259e36215178bb5dc3013d77",
+          "female": "969b6dd39d6c295e8eaae26dd4adab49f5a80613762523291d5adb5594624424"
+        }
+      },
+      {
+        "id": "u3c-1:4",
+        "meaning": "i-am-hungry",
+        "male": "pics/art-v2/i-am-hungry.webp",
+        "female": "pics/art-v2/lt-i-am-hungry-female-v1.webp",
+        "sha256": {
+          "male": "edaefff7fbc04929e12afbbf94b6ceee4cfe9270dbc528f09f9b557d8598e62f",
+          "female": "8c504a24fa0dee60ba3a09c795c4bb9ef2c9c0febc3344ea721314e5f3fd22ff"
+        }
+      },
+      {
+        "id": "u3d-1:1",
+        "meaning": "i-want-tea",
+        "male": "pics/art-v2/i-want-tea.webp",
+        "female": "pics/art-v2/lt-i-want-tea-female-v1.webp",
+        "sha256": {
+          "male": "fd6323b0bac0a33d7f07faa47bc00579c9a815ae43b15e2689f99b95716ee102",
+          "female": "a80dd7c8ff31458844b5ae50e6a9308d135aad461a52dd59ac51e7990dab7548"
+        }
+      },
+      {
+        "id": "u3d-1:2",
+        "meaning": "i-eat-meat",
+        "male": "pics/art-v2/i-eat-meat.webp",
+        "female": "pics/art-v2/lt-i-eat-meat-female-v1.webp",
+        "sha256": {
+          "male": "ddd7a93de578ccf35a77f21f47c5dacbc6a92d0eb217b95f5afb9b8fcbafcacb",
+          "female": "ea478a3f75dd440cbf42b2914ba4d2810fa1f8605ec559ccab6eac427f6d6d41"
+        }
+      },
+      {
+        "id": "u3d-1:3",
+        "meaning": "i-eat-fish",
+        "male": "pics/art-v2/i-eat-fish.webp",
+        "female": "pics/art-v2/lt-i-eat-fish-female-v1.webp",
+        "sha256": {
+          "male": "466b7e4860eedb3245828ad3bc71314bd4fff337dafd3990da78cf97689fde86",
+          "female": "5a07debfe43b5dc792eb26fc7766daf3d97db2a146b026f56a3089e457abd2ad"
+        }
+      },
+      {
+        "id": "u3d-2:1",
+        "meaning": "i-m-full",
+        "male": "pics/art-v2/i-m-full.webp",
+        "female": "pics/art-v2/lt-i-m-full-female-v1.webp",
+        "sha256": {
+          "male": "4bef856b07a7580531dbbbf1cdb5a1af86a1d91eafeb47a1d10c91b78a90387b",
+          "female": "bf7bcf42eaec4a26c6f33d6076400a159df9bb74e16718476439f6e1a5322c37"
+        }
+      },
+      {
+        "id": "u15a-2:0",
+        "meaning": "i-don-t-eat-meat",
+        "male": "pics/art-v2/i-don-t-eat-meat.webp",
+        "female": "pics/art-v2/lt-i-don-t-eat-meat-female-v1.webp",
+        "sha256": {
+          "male": "8b5cbae840c01a9c67f1e6e94397f2aaaa34b637818f67f4c6ff31de1ceb378d",
+          "female": "5c4fa10ea613a647e2c776d8b433868a1f3d04e60221dccb1b861a5da07d7fc0"
+        }
+      },
+      {
+        "id": "u15b-1:4",
+        "meaning": "i-m-allergic-to-nuts",
+        "male": "pics/art-v2/i-m-allergic-to-nuts.webp",
+        "female": "pics/art-v2/lt-i-m-allergic-to-nuts-female-v1.webp",
+        "sha256": {
+          "male": "84ae6d879ea508e1f12bafe7cb4cc3b506a049017421c26f6a40e88e9f0e72c2",
+          "female": "9b35f7401ffe6e022e5e19207a3d64dca86d4b489b309e2f23d71d85b232f92e"
+        }
+      }
+    ],
+    "review_status": "approved-for-bounded-primary-written-use",
+    "reviewer": "root assistant visual/role review",
+    "review_scope": "Viewed20existing matched male/female assets at170px on light/dark. Ten first-person food meanings only: want/eat/drink,hungry/full,no meat and nut allergy. Thought bubbles distinguish wanting from consuming; object/action/empty/full cues support these taught meanings. Tea has a tag/leaf cue versus coffee. Food preferences/allergy are practice roles, not real learner data. Existing assets are reused without regeneration or replacement. Primary phone geometry is separately verified at140px; ambiguous/abstract meanings and assessments keep their existing prompts.",
+    "evidence": [
+      "output/written-picture-art-review/light.png",
+      "output/written-picture-art-review/dark.png"
+    ]
+  }
+}

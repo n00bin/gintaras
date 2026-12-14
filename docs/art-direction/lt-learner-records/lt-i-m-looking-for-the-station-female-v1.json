@@ -1,0 +1,19 @@
+{
+  "id": "lt-i-m-looking-for-the-station-female-v1",
+  "generator": "built-in image_gen",
+  "prompt": "Use case: precise-object-edit. Image 1 is the edit target: an existing Lithuanian course meaning illustration. Image 2 is the identity reference for the female learner. Replace ONLY the learner with this same warm brown, shoulder-length wavy-haired woman, keeping the original posture, action, emotion, gaze, gestures and every meaning cue. Retain the gold yellow top, navy trousers and cream shoes for ordinary scenes; preserve context-appropriate original clothing, swimwear, goggles, blankets, coats or accessories when required by the original action. If the learner appears twice, change both depictions consistently. Preserve every OTHER person exactly, including named cast, shop staff, and the taller sister in purple when present. Preserve object positions and meaning distinctions: arrows/direction, negation, clocks/time, quantities, food, tools, books, buildings and symbols. Do not replace target relatives or objects with the learner. Match flat warm textured storybook style. Complete uncropped scene, generous clear margins. No new text or labels, no added objects. Genuine transparent background with clean edges: NO halo, NO glow, NO shadows outside the subject, NO haze, NO gradient, NO backdrop. Asset: i-m-looking-for-the-station.",
+  "references": [
+    "pics/art-v2/i-m-looking-for-the-station.webp",
+    "docs/art-direction/masters/portrait-learner-female-v1.png"
+  ],
+  "status": "exported",
+  "scope": "Lithuanian remaining first-person learner artwork",
+  "master": "docs/art-direction/masters/lt-i-m-looking-for-the-station-female-v1.png",
+  "asset": "pics/art-v2/lt-i-m-looking-for-the-station-female-v1.webp",
+  "bytes": 37476,
+  "review_status": "approved",
+  "reviewer": "assistant visual review",
+  "reviewed_utc": "2026-11-30T19:06:22.494665+00:00",
+  "reviewed_sha256": "c306b94b833747f4aac2127fe405494f44c2c5f3cb59536206b8e5aa6e65cb0d",
+  "review_reason": "Generated output and final 112px/56px contact sheets reviewed on light and dark. Female identity, original actions, other cast, quantities, time/negation and body cues retained. This approves the gender variant; broader abstract-meaning and teaching-context work remains open."
+}

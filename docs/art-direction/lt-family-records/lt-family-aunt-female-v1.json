@@ -1,0 +1,25 @@
+{
+  "id": "lt-family-aunt-female-v1",
+  "generator": "deterministic editable SVG",
+  "native_source": "docs/art-direction/lt-family/lt-family-aunt-female-v1.svg",
+  "prompt": "Use the existing family diagram with a female yellow-shirted self figure. The female self has the matching bob hairstyle. Add a cream backing to the self-position label so it remains visible in both themes. Preserve every relative, highlighted target, relationship line, scale and color. Do not change the gender of the sister, brother, aunt, uncle or cousin. The self label identifies perspective, not the answer.",
+  "references": [
+    "docs/art-direction/semantic-diagrams/semantic-a1x-teta-v2.svg",
+    "pics/art-v2/semantic-a1x-teta-v2.webp"
+  ],
+  "reference_sha256": "6e6c62a0599977f0d9adcdbc107113bd8f9e01d0306fea0c80639cdde5b43b68",
+  "meaning": "aunt",
+  "gender": "female",
+  "review_status": "approved",
+  "status": "exported",
+  "master": "docs/art-direction/masters/lt-family-aunt-female-v1.png",
+  "asset": "pics/art-v2/lt-family-aunt-female-v1.webp",
+  "bytes": 10152,
+  "reviewer": "root assistant visual and native-source comparison",
+  "reviewed_sha256": "d99d00b9dc8a3c8958e43d992c9eb6dad6eff145fa645b7cfcee4f0ea21f9afc",
+  "review_scope": "Compared matched male/female diagrams at170/112/56px in both themes. Self hairstyle follows learner choice; target gender and relationship topology remain identical. Cream self-label backing fixes dark-theme legibility. At56px the relationship silhouette remains visible, but detailed hairstyle/label reading requires the larger lesson image. The English YOU label denotes perspective and does not reveal the Lithuanian kinship answer.",
+  "review_evidence": [
+    "output/family-art-review/v1/light.png",
+    "output/family-art-review/v1/dark.png"
+  ]
+}

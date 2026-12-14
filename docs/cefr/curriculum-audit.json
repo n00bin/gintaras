@@ -9,7 +9,7 @@
         "id": "A1",
         "band": "A1",
         "theme": "Meet and make a plan",
-        "contentHash": "2cc49c59475605d4138a934755fb848d8ab5644356eb4ca73653581951ea1c89",
+        "contentHash": "f11ebb15d5de7cc66bcd9ab964cc498856bb2b8fdced24d96e440381a9a51af1",
         "prerequisite": null,
         "outcomes": {
           "reading": {
@@ -186,7 +186,7 @@
         "id": "A1-shopping",
         "band": "A1",
         "theme": "Buy everyday things",
-        "contentHash": "3b84eaf1cc3f99169bd8c77f3eb8c1209ae77bc6369eac87e9b0fe02b6d8e5c8",
+        "contentHash": "73aab79462610a0c95e17c7b21a2028e195d362c9257b1726ed9e4a0031ac26d",
         "prerequisite": "A1",
         "outcomes": {
           "reading": {
@@ -390,7 +390,7 @@
         "id": "A1-home",
         "band": "A1",
         "theme": "Welcome someone to your home",
-        "contentHash": "1f68ba78786792dc72a5b054c41d8d125e1dae9a23a6615324d4723de7cc2667",
+        "contentHash": "40155fe28eeeb3f95eae6b51f4f0dbba20ae940e6a5ba4e3e5431828d7e14fc0",
         "prerequisite": "A1-shopping",
         "outcomes": {
           "reading": {
@@ -599,7 +599,7 @@
         "id": "A1-travel",
         "band": "A1",
         "theme": "Find a stop and buy a ticket",
-        "contentHash": "fd860d5f10854ace031ffc5605834aabfced45cfda52339db1f2424ef35ef301",
+        "contentHash": "d7ecb35a6742e6d938907f290f3fed57e955400f40771a8bad9473796c09c03b",
         "prerequisite": "A1-home",
         "outcomes": {
           "reading": {
@@ -789,7 +789,7 @@
         "id": "A1-capstone",
         "band": "A1",
         "theme": "Two useful messages",
-        "contentHash": "6782940a915c8b9e587b8254eda936ba6a9b1ec57a3b296c15792bdb8ce35298",
+        "contentHash": "52512a37bb375eb3fd39b29f0416391dabf0e03f1abeafe07eeff8f12e35fc98",
         "prerequisite": "A1-travel",
         "outcomes": {
           "reading": {
@@ -1021,7 +1021,7 @@
         "id": "A2",
         "band": "A2",
         "theme": "Change an everyday plan",
-        "contentHash": "d81392b7e7d0faa75462beac8dbc9dedb03a33784c3cec76bf1b791070375a22",
+        "contentHash": "969b7ec9ab3fd6c087d2dc7a4745ed90811e370e96c3fb8f0e4f9ddb720cab6f",
         "prerequisite": "A1-capstone",
         "outcomes": {
           "reading": {
@@ -1282,7 +1282,7 @@
         "id": "A2-services",
         "band": "A2",
         "theme": "Arrange and change an appointment",
-        "contentHash": "50a7cfd871327abfe1e7611b33536337447f552ffa4faa30a8add0aac42222d1",
+        "contentHash": "3221726e159c37a6b3d9b346f5016b151df2b731b8f80f1984cebed54587ca83",
         "prerequisite": "A2",
         "outcomes": {
           "reading": {
@@ -1552,7 +1552,7 @@
         "id": "A2-work",
         "band": "A2",
         "theme": "Plan a working day",
-        "contentHash": "444a3b1e5c3124fbd6c31391f2e7f0574e36e2ceae316fd54a0263e94815e173",
+        "contentHash": "86f73d960421b1c68454678cb6afbbbd7909539a40c8e4d28666bfeb861c9e5f",
         "prerequisite": "A2-services",
         "outcomes": {
           "reading": {
@@ -1821,7 +1821,7 @@
         "id": "A2-meals",
         "band": "A2",
         "theme": "Plan a meal for a group",
-        "contentHash": "112de9e76b7df0674fecdd70b4983f79f30af893643ccc1b6995d4fccda947c0",
+        "contentHash": "255c70a333535fe9d2c64230b69e01d5e22a8729cc362181ad4f6279924c3e6f",
         "prerequisite": "A2-work",
         "outcomes": {
           "reading": {
@@ -2090,7 +2090,7 @@
         "id": "A2-capstone",
         "band": "A2",
         "theme": "Coordinate two arrangements",
-        "contentHash": "0f1021c1cd62e4d331bbfb9f8c8381d16b4b5ee72f07704de7d6a4aa29be1e63",
+        "contentHash": "af57eb746c875bd63441d84db75c81792c240382999f649f66ef6cedf7b1ef5f",
         "prerequisite": "A2-meals",
         "outcomes": {
           "reading": {
@@ -2447,7 +2447,7 @@
         "id": "B1",
         "band": "B1",
         "theme": "Handle a travel complication",
-        "contentHash": "ed711949010ddadf79ffbedb090f4915aab405fc2ce5078ac3e709612aae5c5b",
+        "contentHash": "fd38ac9e95475dabe0baf544bd3c82c65c9eb9eb3c70bc034076fdd2cbcc4eb5",
         "prerequisite": "A2-capstone",
         "outcomes": {
           "reading": {
@@ -2714,7 +2714,7 @@
         "id": "B1-appointments",
         "band": "B1",
         "theme": "Solve an access problem",
-        "contentHash": "17898f96ee0e785bb3fabb3276f1568522a050d46e8419bb892db64dc01710a0",
+        "contentHash": "1c2e7dea4c75c657c974232092665e93fd63a3ac53cf38c1f07a2c56158c1dc1",
         "prerequisite": "B1",
         "outcomes": {
           "reading": {
@@ -2931,7 +2931,7 @@
         "id": "B1-community",
         "band": "B1",
         "theme": "Organise a community event",
-        "contentHash": "7f47867b7b9b11a057b14a9efd27ef297904418ffe9124cfa350a4689e739cd5",
+        "contentHash": "f92ddda31e516afe063519a4fb2c70493b88a94274ba5bfc0b2a120596d2a70a",
         "prerequisite": "B1-appointments",
         "outcomes": {
           "reading": {
@@ -3155,7 +3155,7 @@
         "id": "B1-housing",
         "band": "B1",
         "theme": "Arrange a household repair",
-        "contentHash": "3a20c82ffa815bab4396a8c22688c1eb51b23c9fa2a07492bdfd9a1025f34591",
+        "contentHash": "241e4b555dc6484b1e4d235a227bb758961ab194153d0ee1be49334ad5819ade",
         "prerequisite": "B1-community",
         "outcomes": {
           "reading": {
@@ -3360,7 +3360,7 @@
         "id": "B1-capstone",
         "band": "B1",
         "theme": "Explain a problem and a next step",
-        "contentHash": "7a2dbf1a2964d7dd1bcfa2f2070b9e5d9caf8099b57251797e6bbd7a1de7d0dc",
+        "contentHash": "a929a9dfd28bf262d2597fb0a4796b1de3b222da1547e071e4c54e30495a2180",
         "prerequisite": "B1-housing",
         "outcomes": {
           "reading": {
@@ -3663,7 +3663,7 @@
         "id": "B2",
         "band": "B2",
         "theme": "Weigh a public-service decision",
-        "contentHash": "41afb73716fd169dad0c59751c05ed1515f8e1e2cdab7a2a723a597160d8c255",
+        "contentHash": "52a9db4e25d46250b69cd0067fe463a844f037c736f070ac13193ca1ad615720",
         "prerequisite": "B1-capstone",
         "outcomes": {
           "reading": {
@@ -3930,7 +3930,7 @@
         "id": "B2-workplace",
         "band": "B2",
         "theme": "Negotiate a working arrangement",
-        "contentHash": "4f6eb0610db8bb07d91e22b6e603ab8a9e5142c9a3fdea93fe4c687bcb49e4d7",
+        "contentHash": "ca6af73306ea4aa21013d0cb4f3dbc84ce1ece0be267ddc68597f301ea1b58f4",
         "prerequisite": "B2",
         "outcomes": {
           "reading": {
@@ -4159,7 +4159,7 @@
         "id": "B2-media",
         "band": "B2",
         "theme": "Read a report critically",
-        "contentHash": "6366bbe7b9231827ce84d722c0272cf89ce0f9d03ffde768f0393900632ae7f3",
+        "contentHash": "4286f68ed86ffb5c672ba292fe4605237afa5dffc39af6ab234c97ef2d9b9ad4",
         "prerequisite": "B2-workplace",
         "outcomes": {
           "reading": {
@@ -4389,7 +4389,7 @@
         "id": "B2-mobility",
         "band": "B2",
         "theme": "Balance access in a public space",
-        "contentHash": "7bd4d3fafe1d17d1d47c41a241e15ed2c805a5e9ab0dc7bdb0e5708a5a9d9160",
+        "contentHash": "d0a58c73f59dc515dfd18af0c4ae906656c63c148406eb493b37a00cc0290f18",
         "prerequisite": "B2-media",
         "outcomes": {
           "reading": {
@@ -4612,7 +4612,7 @@
         "id": "B2-capstone",
         "band": "B2",
         "theme": "Compare two negotiated solutions",
-        "contentHash": "5b106d1d19e3db33a325a3bdf0e87ad21c028de015f986ce8412aa8873c86e86",
+        "contentHash": "af114c8f24e038785841bb3dfbd3329033625257de13dd8e1bec4a1d3d9af402",
         "prerequisite": "B2-mobility",
         "outcomes": {
           "reading": {
@@ -4939,7 +4939,7 @@
         "id": "C1",
         "band": "C1",
         "theme": "Separate evidence from inference",
-        "contentHash": "ad8afa3619a6ef91629d8cc884132688374ec1d9e4fc0c4ec6b6333dd80f81a1",
+        "contentHash": "036ff6841c7d750df8ebc4f88030c840a61b65530d82c0a5d4a7ef67f8d9ab2d",
         "prerequisite": "B2-capstone",
         "outcomes": {
           "reading": {
@@ -5254,7 +5254,7 @@
         "id": "C1-academic",
         "band": "C1",
         "theme": "Evaluate competing explanations",
-        "contentHash": "6b012a2decdc7cb67d5daba8c6893ae38da97c3bcfe1ca5c9ae4ea4f684abd30",
+        "contentHash": "174a4e7024048d83c41ced8f43a2d119ff3558e58f0a6d09df2ea9c24f854cf1",
         "prerequisite": "C1",
         "outcomes": {
           "reading": {
@@ -5520,7 +5520,7 @@
         "id": "C1-culture",
         "band": "C1",
         "theme": "Interpret a cultural dispute",
-        "contentHash": "7ca2ae78abbdd519ff1058ff61dc47e416862d6c6b831ff2a1cd2adcfd9d604d",
+        "contentHash": "4821f2a029b08ec0c0cc850240ab2781713880c193f9713fb107730711808d02",
         "prerequisite": "C1-academic",
         "outcomes": {
           "reading": {
@@ -5767,7 +5767,7 @@
         "id": "C1-professional",
         "band": "C1",
         "theme": "Clarify a professional commitment",
-        "contentHash": "b59a920cac74d74e6e061af5de8fb482578355029ca8010313a51deaf12fef18",
+        "contentHash": "4a9b9ec1aef3777c7a88cd6229d784d7f393da4b24c2e89e4ceed82eb3c13853",
         "prerequisite": "C1-culture",
         "outcomes": {
           "reading": {
@@ -5984,7 +5984,7 @@
         "id": "C1-capstone",
         "band": "C1",
         "theme": "Keep evidence and commitments distinct",
-        "contentHash": "e7e45e565ff79873fadc43b0b135589dfab426564d0423d3a6ab218ec3e6fc40",
+        "contentHash": "f5d041d105100d93d82efa873c8d7124ff3ad7ff1baf6627761e5b71a1c8f3f5",
         "prerequisite": "C1-professional",
         "outcomes": {
           "reading": {
@@ -6341,7 +6341,7 @@
         "id": "C2",
         "band": "C2",
         "theme": "Preserve nuance under challenge",
-        "contentHash": "0cfc3a27b14e6823e09e634688c2e7618ff2d962b9c08d2965130d2f314564aa",
+        "contentHash": "a32a81e5bff8b9ace0909684e33a0d6205be5a6139788a26d332e7bd3e9d8282",
         "prerequisite": "C1-capstone",
         "outcomes": {
           "reading": {
@@ -6728,7 +6728,7 @@
         "id": "C2-science",
         "band": "C2",
         "theme": "Communicate uncertainty precisely",
-        "contentHash": "761b3d3033f55f6e46aa47890d0733053f033b2bc315cba94ae4ea9896c8b338",
+        "contentHash": "d164671af433b8ace96cd9082296ab21a8dcbcf00dbf9ea826106ac657e9b4db",
         "prerequisite": "C2",
         "outcomes": {
           "reading": {
@@ -6994,7 +6994,7 @@
         "id": "C2-literature",
         "band": "C2",
         "theme": "Interpret voice and ambiguity",
-        "contentHash": "3ee67bd3b72937cf63e759c4ec5d74df18ccfcd2403fd787cce28c2344bab826",
+        "contentHash": "67f4d904eab9130c70a6701bd5c5cfbda6bf68231c246359d470b90711ebd8e0",
         "prerequisite": "C2-science",
         "outcomes": {
           "reading": {
@@ -7253,7 +7253,7 @@
         "id": "C2-register",
         "band": "C2",
         "theme": "Change register without changing force",
-        "contentHash": "d9f95a828b7f4cdd5a197bedb307af4b8fad57aadcc034edcb1903bc04144d75",
+        "contentHash": "6a2b99ef984a3c97c4349f02fb5a20b054259ffa97117e71e3498f55f7469a6e",
         "prerequisite": "C2-literature",
         "outcomes": {
           "reading": {
@@ -7482,7 +7482,7 @@
         "id": "C2-capstone",
         "band": "C2",
         "theme": "Synthesize without losing force",
-        "contentHash": "bb686bd05105e78ab3ea60b332f1c8ba8f2b0e65d842b6bea4815b5f7d4cd83a",
+        "contentHash": "97d8cf8bd5bdaefc1b23d9489709a546dca686bcf791a2c92f10e4058a712e39",
         "prerequisite": "C2-register",
         "outcomes": {
           "reading": {
@@ -7847,7 +7847,7 @@
         "id": "A1",
         "band": "A1",
         "theme": "Meet and make a plan",
-        "contentHash": "9909d53ddb57340c175e4aa51a104f585ee007922e7c778037ac3fb7816b7d63",
+        "contentHash": "69ba78a95675e688f5c6fcdb05f246c09fe98c368f847a704a0c0f4434adce4d",
         "prerequisite": null,
         "outcomes": {
           "reading": {
@@ -8024,7 +8024,7 @@
         "id": "A1-shopping",
         "band": "A1",
         "theme": "Buy everyday things",
-        "contentHash": "caa220aec43f149f8a625251d5e92d5f4e19d58a5d7a2303ee096eebb3e0adc4",
+        "contentHash": "1e3c050902d79a37b06b840e5545f34a7ce96827eae24a1ede817abd85e399f4",
         "prerequisite": "A1",
         "outcomes": {
           "reading": {
@@ -8208,7 +8208,7 @@
         "id": "A1-home",
         "band": "A1",
         "theme": "Welcome someone to your home",
-        "contentHash": "899c20c201242ce72d70ac4307a9b1d2600b6cabc4bb2d2447955199b4f897db",
+        "contentHash": "73a50a0610f783e143a9d3f3185c1441feedf40f3f3daedb339641d7d824337a",
         "prerequisite": "A1-shopping",
         "outcomes": {
           "reading": {
@@ -8402,7 +8402,7 @@
         "id": "A1-travel",
         "band": "A1",
         "theme": "Find a stop and buy a ticket",
-        "contentHash": "7c368d949f539516846acf764c1b10a9c6891a89e11bc6db4097cbf820236926",
+        "contentHash": "6d0de0e4147c667430bb0f915956886a2da50221b41fbfff9a3b455d791cfc6a",
         "prerequisite": "A1-home",
         "outcomes": {
           "reading": {
@@ -8592,7 +8592,7 @@
         "id": "A1-capstone",
         "band": "A1",
         "theme": "Two useful messages",
-        "contentHash": "3264d04980616621f1e63e9ce1ea87c7a3c496f10af9c9774b768853d9a171f6",
+        "contentHash": "e1bbe36d8f08a82284ee406714056150249d14035fd7d80675caf51c7cf01432",
         "prerequisite": "A1-travel",
         "outcomes": {
           "reading": {
@@ -8794,7 +8794,7 @@
         "id": "A2",
         "band": "A2",
         "theme": "Change an everyday plan",
-        "contentHash": "3ba29cbaaf2f8f3cc354981b2821e73a00f0cbd935d717900ab6820b6c688017",
+        "contentHash": "1385d680bff4769205576e14390f5b96100817c9f50d7335554fd62dade1a29b",
         "prerequisite": "A1-capstone",
         "outcomes": {
           "reading": {
@@ -9035,7 +9035,7 @@
         "id": "A2-services",
         "band": "A2",
         "theme": "Arrange and change an appointment",
-        "contentHash": "c74117bca48b0671a9d4e95d0fa78cb8cc2ea364c2e186e40e6b427e11841c45",
+        "contentHash": "13ed1648c9653e925f7ba0ca8e7f45cfde2974e5966ff26722db4e44883d5827",
         "prerequisite": "A2",
         "outcomes": {
           "reading": {
@@ -9270,7 +9270,7 @@
         "id": "A2-work",
         "band": "A2",
         "theme": "Plan a working day",
-        "contentHash": "768d86062c6895a316f2a85fe1553e9a23bc99ec10a48bc8bcf4ed84b26304d3",
+        "contentHash": "59cbdc50625c107e2da9c4350ac109c5ac9e274581b8cb3a48bd8ce8ff1817fd",
         "prerequisite": "A2-services",
         "outcomes": {
           "reading": {
@@ -9469,7 +9469,7 @@
         "id": "A2-meals",
         "band": "A2",
         "theme": "Plan a meal for a group",
-        "contentHash": "3c7d09ac5a9f0659471346ab42b1d6ca019ebba8592a0515ad688dae2aa756b7",
+        "contentHash": "8ce61e81fc3ef488ae6a1dca9e135ac8c32f727567e9c4e96a83969726f6004f",
         "prerequisite": "A2-work",
         "outcomes": {
           "reading": {
@@ -9708,7 +9708,7 @@
         "id": "A2-capstone",
         "band": "A2",
         "theme": "Coordinate two arrangements",
-        "contentHash": "3747a635c6e22401a07cfbddf9e325f506b3beb7b4859ef53350882120cca373",
+        "contentHash": "17ac05dee577c83485065c6223ed3a41231e4c8ca53695ac07f2960bd15e5dd7",
         "prerequisite": "A2-meals",
         "outcomes": {
           "reading": {
@@ -9990,7 +9990,7 @@
         "id": "B1",
         "band": "B1",
         "theme": "Handle a travel complication",
-        "contentHash": "ebee0240d99305da6f78bfebeec5af8fcd784d0747013f1416a45882fcc5e260",
+        "contentHash": "72021cd1bd34d8b0c6fd7484d16d1ea7339ab27ecfa15cd001b3fc6237ab3071",
         "prerequisite": "A2-capstone",
         "outcomes": {
           "reading": {
@@ -10251,7 +10251,7 @@
         "id": "B1-appointments",
         "band": "B1",
         "theme": "Solve an access problem",
-        "contentHash": "e0d11957f332ba47f31b79d3825bbd8ebe1d66e6b9c27deae9b7123b01758a0b",
+        "contentHash": "1363c93bd146bddff14fb58c00008080963b775dead5743112c39d8cfb4503b5",
         "prerequisite": "B1",
         "outcomes": {
           "reading": {
@@ -10468,7 +10468,7 @@
         "id": "B1-community",
         "band": "B1",
         "theme": "Organise a community event",
-        "contentHash": "42844e99703360706a636c88623c2a52f3278d9927e5b4059b1c84ab7ffb09d4",
+        "contentHash": "66642c4fad6a246108892a2a90d15146b0fb9c9a8f6782225a3063871ce9bcf3",
         "prerequisite": "B1-appointments",
         "outcomes": {
           "reading": {
@@ -10686,7 +10686,7 @@
         "id": "B1-housing",
         "band": "B1",
         "theme": "Arrange a household repair",
-        "contentHash": "68a89ce25a501317b42a71cceb7c0e4f9dba1bf441f454138ab4da6be2ff101e",
+        "contentHash": "4fec72dc1084a67cc4e9e50971a5f2205cd8a1591a80f93c836d947009e41cb3",
         "prerequisite": "B1-community",
         "outcomes": {
           "reading": {
@@ -10873,7 +10873,7 @@
         "id": "B1-capstone",
         "band": "B1",
         "theme": "Explain a problem and a next step",
-        "contentHash": "794ceabcc750a8ded6b7b008391f9e76b6a810b71a22066d587af28ec465c4a8",
+        "contentHash": "246cb62278343303e0dfe8865a7419b2975dd61537ffaad1dd08243260c6d119",
         "prerequisite": "B1-housing",
         "outcomes": {
           "reading": {
@@ -11146,7 +11146,7 @@
         "id": "B2",
         "band": "B2",
         "theme": "Weigh a public-service decision",
-        "contentHash": "0e5f5e5d34d71618783c200bd2d1e1c4a312d384c7fdec773d32fa4b41fb0115",
+        "contentHash": "25aff3334376cb225ad4825462e1279792ffce838afac9a9f69701e782f37417",
         "prerequisite": "B1-capstone",
         "outcomes": {
           "reading": {
@@ -11419,7 +11419,7 @@
         "id": "B2-workplace",
         "band": "B2",
         "theme": "Negotiate a working arrangement",
-        "contentHash": "24ec4bc66a48259ceabbb46ecc2263fd436858acb0aaeae31371b0b9c1d877c7",
+        "contentHash": "0e89861a8707fef4942a22051cc91d7a6f4dd1f0afeb279957f6a59efa9a6865",
         "prerequisite": "B2",
         "outcomes": {
           "reading": {
@@ -11642,7 +11642,7 @@
         "id": "B2-media",
         "band": "B2",
         "theme": "Read a report critically",
-        "contentHash": "9232c470e9d8aec27792e740b66f20c6e863e4cccc9f1680d89625f39d6cb7dc",
+        "contentHash": "42377353ed3dc39a94a2457ac7be9af193dccd7e0498f84ffda05b93279d26a6",
         "prerequisite": "B2-workplace",
         "outcomes": {
           "reading": {
@@ -11866,7 +11866,7 @@
         "id": "B2-mobility",
         "band": "B2",
         "theme": "Balance access in a public space",
-        "contentHash": "13cd591fc6d8190a8ec93ea17b460e9a8a4bfee9895b99a66f899cc13b7f5dbd",
+        "contentHash": "0dfce71e1f6c4ba9116afbee86ce474d42bf562b4d113fa34669b48e62fe2093",
         "prerequisite": "B2-media",
         "outcomes": {
           "reading": {
@@ -12083,7 +12083,7 @@
         "id": "B2-capstone",
         "band": "B2",
         "theme": "Compare two negotiated solutions",
-        "contentHash": "b9c2621aaa7c8a0f10e54618e8e5102efdcde36b77d6b91c52fc7010b425899a",
+        "contentHash": "f5a3699d96e67d58158b66178f32eebb315aa1e9dfeafa43c94fa94c1d868dc1",
         "prerequisite": "B2-mobility",
         "outcomes": {
           "reading": {
@@ -12398,7 +12398,7 @@
         "id": "C1",
         "band": "C1",
         "theme": "Separate evidence from inference",
-        "contentHash": "a34216764e0ba641f6ede545f062cdf67b18bdc13ae4f046940fbbcd130d2d78",
+        "contentHash": "582d67a42552cbd44ac77833ef121e3b1abf84e9deb38f7c226fc63ea05055be",
         "prerequisite": "B2-capstone",
         "outcomes": {
           "reading": {
@@ -12713,7 +12713,7 @@
         "id": "C1-academic",
         "band": "C1",
         "theme": "Evaluate competing explanations",
-        "contentHash": "ccb5cac0ea019aede0695b79a33791cf792cd89511bb68f997ee324720cc2e8b",
+        "contentHash": "c396b932038443793f0a0a9e43fa2179e52d40694c28d9aa75f50b3fd1e3e325",
         "prerequisite": "C1",
         "outcomes": {
           "reading": {
@@ -12985,7 +12985,7 @@
         "id": "C1-culture",
         "band": "C1",
         "theme": "Interpret a cultural dispute",
-        "contentHash": "b1870d3ecd665c0bc33f7102462a0ff37ab7f6c8299a29919fc819cf62f384b7",
+        "contentHash": "eaad644640508d30b9d14fe2599c06225c9d0fea333d98b09e4bfa69927a154b",
         "prerequisite": "C1-academic",
         "outcomes": {
           "reading": {
@@ -13226,7 +13226,7 @@
         "id": "C1-professional",
         "band": "C1",
         "theme": "Clarify a professional commitment",
-        "contentHash": "f6374fcb7637f3a2f596b0fc56922708c92f6311eae65b530a406a81b1eaab5e",
+        "contentHash": "225f76ba9c3deb81d97c658d19894cd7e2c44cba9e41df6041d09e583e5b86e2",
         "prerequisite": "C1-culture",
         "outcomes": {
           "reading": {
@@ -13449,7 +13449,7 @@
         "id": "C1-capstone",
         "band": "C1",
         "theme": "Keep evidence and commitments distinct",
-        "contentHash": "b77ce0205e2567363c93ffd90806038d9c344c3efc1f5c07611e9e6a65caf5b7",
+        "contentHash": "ebcd7d0d1b797c59d7f4a5385fa851deeeb61043d7260b448d2577f5c770f9d5",
         "prerequisite": "C1-professional",
         "outcomes": {
           "reading": {
@@ -13812,7 +13812,7 @@
         "id": "C2",
         "band": "C2",
         "theme": "Preserve nuance under challenge",
-        "contentHash": "f671805a1d28856138e177258cf51b454329c0dc2cbd529b109e93b9a8d0d746",
+        "contentHash": "58dd1f04a98d81c302f1b4b72741806c7c078752b4d826eb9e98e5ed3b16dfc7",
         "prerequisite": "C1-capstone",
         "outcomes": {
           "reading": {
@@ -14187,7 +14187,7 @@
         "id": "C2-science",
         "band": "C2",
         "theme": "Communicate uncertainty precisely",
-        "contentHash": "18b1e0b70865ee4c02e036a96a50a2f311d8b89265ec99dc4c20ff98263c3967",
+        "contentHash": "336abe4f5e4bdb82fadbb8ae270c8a008c5aa46dcacae7fe8b422bd5a93deb6b",
         "prerequisite": "C2",
         "outcomes": {
           "reading": {
@@ -14453,7 +14453,7 @@
         "id": "C2-literature",
         "band": "C2",
         "theme": "Interpret voice and ambiguity",
-        "contentHash": "7ce17fd511df56a794a8cecd87b23a16f3da8ab716373bc51fc465e07a345498",
+        "contentHash": "530595771b7c08b97d6ed5db60fa89faff06e4e7797026e30daea740c6dd0591",
         "prerequisite": "C2-science",
         "outcomes": {
           "reading": {
@@ -14712,7 +14712,7 @@
         "id": "C2-register",
         "band": "C2",
         "theme": "Change register without changing force",
-        "contentHash": "ee3d130bfdabb4267c36de36f22a03b8fc2362be2efaf4ec0dfc752b1d94b2d3",
+        "contentHash": "bc8e873af3dae6ab03465e9aaa6e1d8fb8d001e1cd822a10c909c0a1bd0a7607",
         "prerequisite": "C2-literature",
         "outcomes": {
           "reading": {
@@ -14947,7 +14947,7 @@
         "id": "C2-capstone",
         "band": "C2",
         "theme": "Synthesize without losing force",
-        "contentHash": "b3521a7bccce73563791766d19ec86f1b22ca1f644b5598b3f47ec3c517b870e",
+        "contentHash": "e20415218d76f6c13c24a9bde6d3a157a10c37383ffac3171afd181f413e6918",
         "prerequisite": "C2-register",
         "outcomes": {
           "reading": {
@@ -22224,14 +22224,16 @@
     }
   },
   "structurePassed": true,
+  "localCourseEnabled": true,
+  "readinessScope": "Teaching structure is checked separately from complete CEFR curriculum/assessment validation. This audit does not determine general software publication readiness or learner proficiency.",
   "releaseBlockers": [
     "Language and teaching-prerequisite review is not approved for every exact unit version.",
     "Selected CEFR scale goals are design targets; descriptor coverage and level demands need review.",
     "Main comprehension checks reuse prepared sources. Controlled A1–C2 transfer adds 96 reading documents and 96 separate recorded messages; broader genres, discourse and higher-level assessments remain unfinished.",
     "A1 speaking replay notes and writing now have local prepared-pattern coaching. Speaking, interaction, mediation and writing still lack calibrated independent assessment.",
     "Four workshops and a prepared-source capstone per target band do not establish a complete syllabus; breadth, variety and repeated transfer remain to be demonstrated.",
-    "The new course remains preview-only. The packaged build and an update from the current live build pass; full-course activation, manual accessibility review and deployment verification remain pending."
+    "Current source enables the course by default. This source audit does not verify complete manual accessibility coverage or the deployed build."
   ],
-  "localBuild": 198,
-  "savedRemoteReferenceBuild": 197
+  "localBuild": 283,
+  "savedRemoteReferenceBuild": 206
 }

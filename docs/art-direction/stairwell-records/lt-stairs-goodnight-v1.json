@@ -1,0 +1,23 @@
+{
+  "id": "lt-stairs-goodnight-v1",
+  "prompt": "Edit the Danute portrait reference into one new illustrated language-course story panel. Preserve this exact elderly Lithuanian neighbour: warm peach skin, short soft silver-grey bob, round thin dark glasses, yellow round earrings, expressive big brown eyes, coral red hoodie with cream drawstrings. Extend her naturally with navy trousers and cream comfortable shoes. Match the second reference warm flat storybook illustration style: rounded friendly shapes, clean edges, restrained subtle texture, navy, turquoise, amber, coral and cream palette. Setting throughout: one modest Vilnius apartment stair landing, warm cream wall, turquoise stairs and navy handrail, coral apartment door, small window showing dusk and a crescent moon. First-person learner viewpoint at friendly eye level: Danute is the only visible person, facing the viewer. No learner body, hands, reflection or gender marker. No writing, words, letters, speech bubbles, labels, watermark or border. Keep the scene simple and the central action large and legible at a phone story-panel size. Transparent background around the scene silhouette, not a solid rectangular backdrop. Danute stands at her open coral apartment doorway on the same landing, smiling and waving goodbye towards the viewer. The grocery bag is safely on a small table just inside the doorway, the stairs are clear. Warm light from her apartment and a crescent moon through the landing window make the goodnight departure clear. No bed or sleeping person.",
+  "references": [
+    "pics/art-v2/portrait-danute.webp",
+    "docs/art-direction/masters/lt-stairs-arrival-v1.png"
+  ],
+  "generator": "built-in image_gen",
+  "status": "exported",
+  "review_status": "approved",
+  "role": "first-person story panel; learner is outside frame",
+  "conversation": "cv0",
+  "master": "docs/art-direction/masters/lt-stairs-goodnight-v1.png",
+  "asset": "pics/art-v2/lt-stairs-goodnight-v1.webp",
+  "bytes": 42576,
+  "reviewer": "root assistant visual review",
+  "reviewed_sha256": "150b6ae9dea584141d1a8f51788c033642e877905df7aa64af67b64719a19504",
+  "review_evidence": [
+    "output/stairwell-story-3.145/light.png",
+    "output/stairwell-story-3.145/dark.png"
+  ],
+  "review_scope": "Same Danute, landing, clothes and first-person learner view across six action states, reviewed on light/dark at story and thumbnail sizes. Arrival/curious gesture, torn bag with moving/still apples, supported refilled bag and doorway goodbye remain distinct. The number of visible apples varies as the spill progresses; this is not a counting task. Learner remains outside frame for both gender choices."
+}

@@ -1,0 +1,295 @@
+{
+  "status": "COMPLETE_BOUNDED_MOVING_SHOPPING_CONTEXT",
+  "build": "3.180/252",
+  "sources_sha256": {
+    "index.html": "ca50fe93ec4fa66ef945013047448ae9d4361d1725cb796a77ded6fe70745230",
+    "sw.js": "50b6a009082d00f6ca948e871a16f59e01c86836dd7a9b3653a298b73646ae7d",
+    "lithuanian-dialogue-context.js": "68601daebb6b77d6eaecadf75c84bedf4ee80724e89a50720f3bff1572af4749",
+    "lang/lt.js": "8e247cee318a9a365e2192160976b12dde22708671122db9de06ca9ed73d27fc",
+    "lang/es.js": "2892fdc7e7f3bf3069a1d13900a3f0d77ad471af697635cb0ede6c837b006448"
+  },
+  "baseline": "output/judges/next-conversation-context-3.178.json",
+  "art_review": "output/judges/moving-shopping-art-3.178.json",
+  "initial_independent_reports": [
+    "output/judges/moving-shopping-learning-3.180.json",
+    "output/judges/moving-shopping-product-3.180.json"
+  ],
+  "intermediate_reports": [
+    "output/judges/moving-shopping-learning-followup-3.180.json",
+    "output/judges/moving-shopping-product-followup-3.180.json"
+  ],
+  "independent_reports": [
+    "output/judges/moving-shopping-learning-final-3.180.json",
+    "output/judges/moving-shopping-product-final-3.180.json"
+  ],
+  "resolved_findings": [
+    "QUICK-CARD-PERMISSION-CUE-01",
+    "QUICK-CARD-PERMISSION-PRIMARY-01"
+  ],
+  "proof": [
+    "Moving help cv28, market shopping cv5 and jacket shopping cv12 now pair native partner messages with reviewed picture/context intentions and explicit practice choices. Twelve new diagrams and eight scoped reused files retain required context.",
+    "Six shorter replies are finite contiguous fragments of existing native models, with revised communicative goals. Forty-six focused controls verify required captions, actual supplied-word credit, strict wrong product/quantity/size/payment/action/selected-role negatives, gender/fixed cast and hidden incoming audio details.",
+    "Seventy-two phone states, eight selected Quick-role states and six full representative paths pass. Both values of every authored choice are covered; all combinations of the three moving decisions are not claimed.",
+    "The first phone matrix exposed selected-role clipping. Scoped spacing now preserves112px pictures, visible goals, native messages, captions and usable choices/input on320×568and390×844.",
+    "Money refusal is explicitly an outgoing practice goal alongside the native offer, not a cash-ban sign. Two-kilogram weight, medium size, fit and purchase choices are practice facts; gendered consideration art follows the learner while Jonas/Aldona/Inga stay fixed.",
+    "The quantity diagram has three symbolic fruit shapes and a2kglabel, avoiding an item-count shortcut. Hidden100-euro/10-percent/market-total/change details are not printed by the pictures.",
+    "The product judge confirmed one lost Quick intention after a branch. An explicit outgoing card-payment cue now renders without inventing a partner message/audio. Thirty-six additional controls cover all31newQuickintentions, both phone sizes, actual answer/negative credit and cached help/draft recovery.",
+    "Selected consider-purchase role, optional English support and draft survive offline recovery without awards/profile edits; all dialogue cue files decode and occur in cache plans. Spanish isolation, both-language structure/IDs/data safety, required-unit real-media gates and1773-file packaging pass.",
+    "Native language packs/audio, CEFR path, core validators, independent lesson shuffles, application runner, FSRS formulas and earned-progress rules remain preserved against3.179."
+  ],
+  "open_findings": [
+    "Continue source-bound conversation review after cv28/cv5/cv12 in actual path order.",
+    "Continue picture/context writing, varied skills/transfer and exact native/CEFR assessment review for the full Lithuanian reference."
+  ],
+  "limits": [
+    "Synthetic taught/profile fixtures and actual UI, not human proficiency or delayed recall.",
+    "Practice roles assign outgoing intentions. Quick preserves existing alternate-choice policy; strict role negatives are tested in story.",
+    "Picture goals are not a formal listening-comprehension test; essential context remains visible.",
+    "Taught/overdue fixtures, controlled authored replies and browser/fake-microphone media checks are bounded software evidence, not human comprehension, pronunciation, long-term retention or fluency proof.",
+    "Private art has context conditions; actual app approval applies only to independently sampled states and recorded root matrices.",
+    "Complete CEFR release remains not ready. No commit, push or deployment."
+  ],
+  "assets": [
+    {
+      "id": "lt-context-move-sofa-v1",
+      "native_source": "docs/art-direction/moving-shopping/lt-context-move-sofa-v1.svg",
+      "master": "docs/art-direction/moving-shopping/lt-context-move-sofa-v1.png",
+      "meaning": "Help with the heavy sofa during Jonas’s flat move. House/box and lifting arrows distinguish moving house from waking up; no learner or fixed actor is drawn.",
+      "candidate_asset": "pics/art-v2/lt-context-move-sofa-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/moving-shopping-art-review/exports/lt-context-move-sofa-v1.webp",
+      "export_sha256": "0e8c1a0f865ba94f8b63475c75b504d63071bd80265e9065ad9f8e864ae6ebcc",
+      "native_source_sha256": "f526e8492e4cadc99752ce63b51afe7a239026b05821dae580132723d67f965c",
+      "master_sha256": "e616572f1dab1a9f59bb07737ed4f89fce4e6f8ee88068024fcbba72f1b9f674",
+      "bytes": 10398,
+      "asset": "pics/art-v2/lt-context-move-sofa-v1.webp",
+      "app_review_reports": [
+        "output/judges/moving-shopping-learning-final-3.180.json",
+        "output/judges/moving-shopping-product-final-3.180.json"
+      ]
+    },
+    {
+      "id": "lt-context-decline-money-v1",
+      "native_source": "docs/art-direction/moving-shopping/lt-context-decline-money-v1.svg",
+      "master": "docs/art-direction/moving-shopping/lt-context-decline-money-v1.png",
+      "meaning": "A neutral open hand declines the offered taxi money. Needs the native offer and the visible practice goal; not a shop cash prohibition or real learner finances.",
+      "candidate_asset": "pics/art-v2/lt-context-decline-money-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/moving-shopping-art-review/exports/lt-context-decline-money-v1.webp",
+      "export_sha256": "8f903a2aff89371a7c7d4ed3e694e7ab3ccae6913156dd53899230845e56bea3",
+      "native_source_sha256": "c41f5bd71dbecf4167770a345601b1580c250f1f3d5b0315cb4a0ea708146dd4",
+      "master_sha256": "dff2f513aaccb011548bd154beb2d131e1b9806ad5bb75dfb08225f0d8301cd2",
+      "bytes": 9384,
+      "asset": "pics/art-v2/lt-context-decline-money-v1.webp",
+      "app_review_reports": [
+        "output/judges/moving-shopping-learning-final-3.180.json",
+        "output/judges/moving-shopping-product-final-3.180.json"
+      ]
+    },
+    {
+      "id": "lt-context-select-apple-v2",
+      "native_source": "docs/art-direction/moving-shopping/lt-context-select-apple-v2.svg",
+      "master": "docs/art-direction/moving-shopping/lt-context-select-apple-v2.png",
+      "meaning": "Point at the green apple variety in the practice; this is choosing which kind, not the eventual kilogram quantity.",
+      "candidate_asset": "pics/art-v2/lt-context-select-apple-v2.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/moving-shopping-art-review/exports/lt-context-select-apple-v2.webp",
+      "export_sha256": "807c92edd88d57a8ed860b90c8411c73c7a30fc785f9722f9a53b3a0d59f6766",
+      "native_source_sha256": "0feb29205b59893a7cfb628516f7bf657048d705c273ed0e8dfda3e8358dbdec",
+      "master_sha256": "41aae588e980ca1bc85ec09f536dcc70cea6a31e68d46377eb6c9ae02283c0fb",
+      "bytes": 10094,
+      "asset": "pics/art-v2/lt-context-select-apple-v2.webp",
+      "app_review_reports": [
+        "output/judges/moving-shopping-learning-final-3.180.json",
+        "output/judges/moving-shopping-product-final-3.180.json"
+      ]
+    },
+    {
+      "id": "lt-context-two-kg-apples-v2",
+      "native_source": "docs/art-direction/moving-shopping/lt-context-two-kg-apples-v2.svg",
+      "master": "docs/art-direction/moving-shopping/lt-context-two-kg-apples-v2.png",
+      "meaning": "The assigned apple purchase is two kilograms. The basket contains a symbolic collection of three apples, so counting fruit does not yield the weight answer. The printed2kg label assigns weight; no actual fruit weight is claimed.",
+      "candidate_asset": "pics/art-v2/lt-context-two-kg-apples-v2.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/moving-shopping-art-review/exports/lt-context-two-kg-apples-v2.webp",
+      "export_sha256": "6d30f69237a21dbbc36dd2f8e7e9428a43e2b8b9e84723cded452409845c711c",
+      "native_source_sha256": "eb8a52aa7e8441ce32d3f2c847c51db041f7e5dd2ffb9a9454e0830b963cadc8",
+      "master_sha256": "1d669dc0679db351b4f893181993e8762749a697d4de002cf0c3ff12e2529093",
+      "bytes": 12300,
+      "asset": "pics/art-v2/lt-context-two-kg-apples-v2.webp",
+      "app_review_reports": [
+        "output/judges/moving-shopping-learning-final-3.180.json",
+        "output/judges/moving-shopping-product-final-3.180.json"
+      ]
+    },
+    {
+      "id": "lt-context-cheese-price-v1",
+      "native_source": "docs/art-direction/moving-shopping/lt-context-cheese-price-v1.svg",
+      "master": "docs/art-direction/moving-shopping/lt-context-cheese-price-v1.png",
+      "meaning": "Ask the missing cheese price after the apples. No amount, apple unit price or calculated change is printed.",
+      "candidate_asset": "pics/art-v2/lt-context-cheese-price-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/moving-shopping-art-review/exports/lt-context-cheese-price-v1.webp",
+      "export_sha256": "49fc3c3b4c18fb9de39fd0639feb4f45ead2ecf2835af2abe27d4946f3335d37",
+      "native_source_sha256": "54579bf06503d63c422dfa9c4b3602f345548b2b2861996d77719b36e9272e28",
+      "master_sha256": "2faf85dc29bcca76425e6aa371186c0fe8ea6de264510719919dddf95d71d564",
+      "bytes": 11014,
+      "asset": "pics/art-v2/lt-context-cheese-price-v1.webp",
+      "app_review_reports": [
+        "output/judges/moving-shopping-learning-final-3.180.json",
+        "output/judges/moving-shopping-product-final-3.180.json"
+      ]
+    },
+    {
+      "id": "lt-context-browse-jacket-v2",
+      "native_source": "docs/art-direction/moving-shopping/lt-context-browse-jacket-v2.svg",
+      "master": "docs/art-direction/moving-shopping/lt-context-browse-jacket-v2.png",
+      "meaning": "Browse jackets before deciding; actor-free eye/clothing context interpreted with the shop assistant’s native offer.",
+      "candidate_asset": "pics/art-v2/lt-context-browse-jacket-v2.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/moving-shopping-art-review/exports/lt-context-browse-jacket-v2.webp",
+      "export_sha256": "afee9581a91f5707b0c09b59b72aed0450a7ce6d766c97b8b2f00064c0f77813",
+      "native_source_sha256": "e06ca7301671c73112725fbac1bfeb53d92a002281491c4d21f9040e827dc6d5",
+      "master_sha256": "e15415e84e456559279fee5e88036140999d3f3b25f7f45b18021729938a0a8d",
+      "bytes": 11358,
+      "asset": "pics/art-v2/lt-context-browse-jacket-v2.webp",
+      "app_review_reports": [
+        "output/judges/moving-shopping-learning-final-3.180.json",
+        "output/judges/moving-shopping-product-final-3.180.json"
+      ]
+    },
+    {
+      "id": "lt-context-like-jacket-v1",
+      "native_source": "docs/art-direction/moving-shopping/lt-context-like-jacket-v1.svg",
+      "master": "docs/art-direction/moving-shopping/lt-context-like-jacket-v1.png",
+      "meaning": "Express liking the jacket; no learner appearance, size or gender is drawn.",
+      "candidate_asset": "pics/art-v2/lt-context-like-jacket-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/moving-shopping-art-review/exports/lt-context-like-jacket-v1.webp",
+      "export_sha256": "3061273155b9ca59e3b8250c524bc76db1ae47372654b155c89c8df6d27150dd",
+      "native_source_sha256": "4325b006c4f0e83b7bbce6d2498c10f0dabbf7a1b0adf59b4993f1a199eeac9e",
+      "master_sha256": "bc29979ce0a8617236d5a5518bb887e7221e3c8d634a9033e2f3deb5372290e0",
+      "bytes": 10442,
+      "asset": "pics/art-v2/lt-context-like-jacket-v1.webp",
+      "app_review_reports": [
+        "output/judges/moving-shopping-learning-final-3.180.json",
+        "output/judges/moving-shopping-product-final-3.180.json"
+      ]
+    },
+    {
+      "id": "lt-context-medium-jacket-v1",
+      "native_source": "docs/art-direction/moving-shopping/lt-context-medium-jacket-v1.svg",
+      "master": "docs/art-direction/moving-shopping/lt-context-medium-jacket-v1.png",
+      "meaning": "Medium is an assigned practice clothing size, shown on the M tag; not the saved learner’s actual size.",
+      "candidate_asset": "pics/art-v2/lt-context-medium-jacket-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/moving-shopping-art-review/exports/lt-context-medium-jacket-v1.webp",
+      "export_sha256": "0dd952980c108e2a1ef386b919d29201e103ae0be04220a179aa8bc2ee769fad",
+      "native_source_sha256": "aaef7e2e9fdd2f15d9f746518c11c14f0f1a5694ea094ef3f53d705d0668353f",
+      "master_sha256": "76e86334e6f347d09547cea1d1849ebb8ab88a96dd9f642e0f07f50a97c7f0f4",
+      "bytes": 10268,
+      "asset": "pics/art-v2/lt-context-medium-jacket-v1.webp",
+      "app_review_reports": [
+        "output/judges/moving-shopping-learning-final-3.180.json",
+        "output/judges/moving-shopping-product-final-3.180.json"
+      ]
+    },
+    {
+      "id": "lt-context-larger-jacket-v3",
+      "native_source": "docs/art-direction/moving-shopping/lt-context-larger-jacket-v3.svg",
+      "master": "docs/art-direction/moving-shopping/lt-context-larger-jacket-v3.png",
+      "meaning": "Request a larger jacket after the first does not fit. Rejected smaller jacket, smaller-to-larger arrow; no body judgement or gender is shown.",
+      "candidate_asset": "pics/art-v2/lt-context-larger-jacket-v3.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/moving-shopping-art-review/exports/lt-context-larger-jacket-v3.webp",
+      "export_sha256": "4ebc6e3420c199f4793d23d4f7371c75088976534d76e006a119e1ae514eca36",
+      "native_source_sha256": "ed8cca3e7ba124e6c735671ac51a4aa586aafa7bdac81bda0b3bf9a4b6ebf1cc",
+      "master_sha256": "80ed39d937a548a64d41a924ebf61c0e77ad91359e8b0ec1106c6baa546d3673",
+      "bytes": 12260,
+      "asset": "pics/art-v2/lt-context-larger-jacket-v3.webp",
+      "app_review_reports": [
+        "output/judges/moving-shopping-learning-final-3.180.json",
+        "output/judges/moving-shopping-product-final-3.180.json"
+      ]
+    },
+    {
+      "id": "lt-context-jacket-price-v2",
+      "native_source": "docs/art-direction/moving-shopping/lt-context-jacket-price-v2.svg",
+      "master": "docs/art-direction/moving-shopping/lt-context-jacket-price-v2.png",
+      "meaning": "Ask the missing jacket price after finding a fit. The partner’s otherwise-hidden100-euro answer is not printed.",
+      "candidate_asset": "pics/art-v2/lt-context-jacket-price-v2.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/moving-shopping-art-review/exports/lt-context-jacket-price-v2.webp",
+      "export_sha256": "534f47cf9fa2d18d2189bf55ceba42e18ea992a4ba63d0f19c832019eca62c4f",
+      "native_source_sha256": "c38c1ce80e491fec7f4e8a902be121d814a7be5024cd5f946eafe9954a141b11",
+      "master_sha256": "65a339a01b75d0b070c890762f6851ed40825bd30c4b0c158f58e8d23f6a2f55",
+      "bytes": 10144,
+      "asset": "pics/art-v2/lt-context-jacket-price-v2.webp",
+      "app_review_reports": [
+        "output/judges/moving-shopping-learning-final-3.180.json",
+        "output/judges/moving-shopping-product-final-3.180.json"
+      ]
+    },
+    {
+      "id": "lt-context-card-question-v1",
+      "native_source": "docs/art-direction/moving-shopping/lt-context-card-question-v1.svg",
+      "master": "docs/art-direction/moving-shopping/lt-context-card-question-v1.png",
+      "meaning": "Ask whether card payment is possible. No permission or cash-only answer is exposed; actor-free card and terminal question.",
+      "candidate_asset": "pics/art-v2/lt-context-card-question-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/moving-shopping-art-review/exports/lt-context-card-question-v1.webp",
+      "export_sha256": "a47d3ac825a51704b2c2e26768b09aaf4ef921cd814064566772f99d4625cfde",
+      "native_source_sha256": "a50c7534cef3ec6d07c6ec3fb171e95f9d6a7461d063fe85048c99416f2cbc9e",
+      "master_sha256": "0f8fd86018b810ff4fafc344b18727347af5262306b1fd302e2bb6d2467afad8",
+      "bytes": 6860,
+      "asset": "pics/art-v2/lt-context-card-question-v1.webp",
+      "app_review_reports": [
+        "output/judges/moving-shopping-learning-final-3.180.json",
+        "output/judges/moving-shopping-product-final-3.180.json"
+      ]
+    },
+    {
+      "id": "lt-context-cash-payment-v1",
+      "native_source": "docs/art-direction/moving-shopping/lt-context-cash-payment-v1.svg",
+      "master": "docs/art-direction/moving-shopping/lt-context-cash-payment-v1.png",
+      "meaning": "Hand over cash in the assigned market payment role. No note value, apple price, total or change amount is invented.",
+      "candidate_asset": "pics/art-v2/lt-context-cash-payment-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/moving-shopping-art-review/exports/lt-context-cash-payment-v1.webp",
+      "export_sha256": "9db017ef8b243111169dff337dba60fba74ddfd2723538adb8232787b57aa6be",
+      "native_source_sha256": "f27209fa8d043b477c7d4df23a00f634800051c99415e5fe470081ed7010851c",
+      "master_sha256": "7f2db2f3b71f57d4ee7031af5b64e9822e5a51c34be93c342b760fef9d3a9ae1",
+      "bytes": 6748,
+      "asset": "pics/art-v2/lt-context-cash-payment-v1.webp",
+      "app_review_reports": [
+        "output/judges/moving-shopping-learning-final-3.180.json",
+        "output/judges/moving-shopping-product-final-3.180.json"
+      ]
+    }
+  ],
+  "offline_dialogue_files": 109
+}

@@ -1,0 +1,21 @@
+{
+  "id": "lt-i-speak-a-little-lithuanian-female-v1",
+  "generator": "built-in image_gen",
+  "prompt": "Create a square transparent cutout illustration for a Lithuanian language-learning card, using image 1 ONLY for its meaning and image 2 for the woman's identity. A cheerful woman with warm brown wavy shoulder-length hair, golden yellow top, navy trousers and cream shoes gestures while speaking; a small contained speech bubble above her contains only the Lithuanian flag with three horizontal equal stripes yellow, green, red. Match the clean flat warm storybook style of the references. Exactly two isolated illustrated elements: the person and the contained speech bubble. Keep ALL other pixels completely transparent, with wide completely clear margins on every side. Absolutely NO shadow, NO glow, NO haze, NO halo, NO blur around edges, NO background paint, NO backdrop, NO gradient. Do not copy any background artifact. No text. Portrait character on left, small speech bubble upper right. Square framing, complete shoes visible.",
+  "references": [
+    "pics/art-v2/i-speak-a-little-lithuanian.webp",
+    "docs/art-direction/masters/portrait-learner-female-v1.png"
+  ],
+  "status": "exported",
+  "scope": "Lithuanian first-person learner artwork",
+  "revision_reason": "Two prior outputs rejected for background haze/halo; regenerated clean cutout from original references.",
+  "initial_prompt": "Use case: precise-object-edit. Image 1 is an approved Lithuanian course illustration and the edit target. Image 2 is the identity reference for the female learner. Replace ONLY the yellow-shirted male learner in image 1 with that female learner: warm brown shoulder-length wavy hair, warm skin tone, friendly large oval eyes, plain golden yellow top, navy trousers and cream shoes. If the same learner appears twice, replace both depictions consistently. Preserve the original action, gesture, expression and all essential meaning cues exactly, including food, drink, containers, allergy/negation symbols, country flags, question marks, furniture and books. Keep all other people and their roles unchanged. In two-person scenes the long dark straight-haired woman in green is Rūta; preserve her, replace only the yellow-shirted learner. Do not add new characters or arbitrary objects. Preserve composition, generous margins, flat warm textured storybook style and transparent background. No written words, labels or watermark. Asset: i-speak-a-little-lithuanian.",
+  "master": "docs/art-direction/masters/lt-i-speak-a-little-lithuanian-female-v1.png",
+  "asset": "pics/art-v2/lt-i-speak-a-little-lithuanian-female-v1.webp",
+  "bytes": 31692,
+  "review_status": "approved",
+  "reviewer": "assistant visual review",
+  "reviewed_utc": "2026-11-29T01:57:02.204854+00:00",
+  "reviewed_sha256": "6c521b39c3859f27309726a3730f990e17452f4546edf69c7c80ba7f4b16d35a",
+  "review_reason": "Reviewed generated outputs and final exported 112px/56px sheets on light/dark. Female identity and original picture meanings retained; clean transparent margins. Initial flag-picture haze and halo rejected before integration."
+}

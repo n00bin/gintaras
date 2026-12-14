@@ -1,0 +1,19 @@
+{
+  "id": "lt-i-sleep-eight-hours-female-v1",
+  "generator": "built-in image_gen",
+  "prompt": "Use case: precise-object-edit. Image 1 is the existing Lithuanian course illustration and edit target. Image 2 is the female learner identity reference. Replace ONLY the learner with the same woman: warm brown shoulder-length wavy hair, warm skin, large oval eyes, golden yellow ordinary top, navy trousers, cream shoes. Preserve the exact original action, posture, emotion, gaze and ALL meaning cues. Preserve context-appropriate swimwear, goggles, blankets and accessories rather than ordinary clothes when context requires them. Change duplicate depictions of the learner consistently. Preserve all OTHER people exactly, especially the taller sister in purple and teal. Preserve furniture, food, tools, arrows, negation signs, flags, quantities and exact clock times. Match the flat warm textured storybook style. Complete uncropped scene and clean generous margins. Truly transparent background: no halo, glow, shadow outside subject, haze, gradient or backdrop. No new text. Asset: i-sleep-eight-hours. Keep the 8h badge exactly and the sleeping pose and bedding.",
+  "references": [
+    "pics/art-v2/i-sleep-eight-hours.webp",
+    "docs/art-direction/masters/portrait-learner-female-v1.png"
+  ],
+  "status": "exported",
+  "scope": "Lithuanian remaining first-person learner artwork",
+  "master": "docs/art-direction/masters/lt-i-sleep-eight-hours-female-v1.png",
+  "asset": "pics/art-v2/lt-i-sleep-eight-hours-female-v1.webp",
+  "bytes": 28052,
+  "review_status": "approved",
+  "reviewer": "assistant visual review",
+  "reviewed_utc": "2026-11-30T19:06:22.829167+00:00",
+  "reviewed_sha256": "91119a91e418ed6f1abdfb192796b79afc16ddaa5b076aae9f4531be24f04f1d",
+  "review_reason": "Generated output and final 112px/56px contact sheets reviewed on light and dark. Female identity, original actions, other cast, quantities, time/negation and body cues retained. This approves the gender variant; broader abstract-meaning and teaching-context work remains open."
+}

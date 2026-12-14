@@ -1,0 +1,424 @@
+{
+  "status": "COMPLETE_BOUNDED_LUGGAGE_FAMILY_CONTEXT",
+  "build": "3.182/254",
+  "sources_sha256": {
+    "index.html": "f58f22d9ee09e64bca3fc2fee9d7e0605cb93c68cd56f334e7e1a9a3b4d7e1c9",
+    "sw.js": "291dd99a4f90196b03d54a5c7cf2b5e22e2eff6a56799b0c8a300ee8be6c22a1",
+    "lithuanian-dialogue-context.js": "73c8b249251644c2d859ae85455a15294e2fe99dab978895550a4d94926ff7fb",
+    "lang/lt.js": "8e247cee318a9a365e2192160976b12dde22708671122db9de06ca9ed73d27fc",
+    "lang/es.js": "2892fdc7e7f3bf3069a1d13900a3f0d77ad471af697635cb0ede6c837b006448"
+  },
+  "baseline": "output/judges/next-conversation-context-3.180.json",
+  "art_review": "output/judges/luggage-family-art-3.181.json",
+  "independent_reports": [
+    "output/judges/luggage-family-learning-reviewed-3.182.json",
+    "output/judges/luggage-family-product-reviewed-3.182.json"
+  ],
+  "accessibility_scope_reports": [
+    "output/judges/dialogue-alt-followup-3.182.json",
+    "output/judges/dialogue-alt-ax-3.182.json"
+  ],
+  "preserved_findings": [
+    "output/judges/luggage-family-learning-3.182.json",
+    "output/judges/luggage-family-product-3.182.json",
+    "output/judges/luggage-family-learning-final-3.182.json",
+    "output/judges/dialogue-alt-baseline-3.182.json"
+  ],
+  "resolved_findings": [
+    "LUGGAGE-REFERENT-01",
+    "LUGGAGE-COLOUR-ROLE-REVERSAL-01",
+    "LUGGAGE-REFERENT-TYPO-01"
+  ],
+  "proof": [
+    "Lost luggage cv24 and family photos cv25 now use eighteen new diagrams, one reviewed name-badge reuse and seven finite existing-source shorter replies. Assigned suitcase facts, fixed named photo owners and fictional learner family roles remain explicit.",
+    "132 root controls include98phone states, seven short replies in story and Quick, actual supplied-word credit, wrong-meaning negatives, gender/name/relative roles, prior Birute age context, hidden incoming details and offline help/Unicode-draft recovery. All128dialogue cue files decode and belong to cache plans; Spanish remains isolated.",
+    "Six complete representative paths cover both luggage branch values and all three family decision values; every family choice cross-product is not claimed.",
+    "The outgoing small-suitcase cue survives Quick branch rejoining without fabricated partner speech. Opt-in replacement of photo context removes stale ownership only where learner practice-role graphs replace it; earlier essential captions remain.",
+    "Independent judges exposed reversed suitcase-colour roles and then a one-edit typo bypass. A finite source-bound meaning-order guard now rejects both without word/reply/log awards, while meaningful reordered clauses and existing spelling forgiveness remain accepted. Twenty-eight root controls include actual injected-recognizer scoring callbacks and unrelated Lithuanian/Spanish matching comparisons.",
+    "118 curated visual alternatives replace private audit notes. Seven root DOM/accessibility snapshots and bounded independent reviews verify sampled hidden-answer removal and retained assigned facts; a Chromium accessibility tree confirms a sampled image description is exposed. Packaging checks catalog coverage and known leaks.",
+    "Both final independent judges pass eight actual story/Quick typo controls each. Earlier findings and intermediate evidence remain available rather than being relabelled as passing.",
+    "Both language structures, ID/data safety, required-unit media gates and1791-file packaging pass. Native packs/audio, published IDs, CEFR progression, FSRS formulas and earned progress remain preserved. Shared answer matching intentionally gains the narrow meaning guard; validators are not byte-identical."
+  ],
+  "open_findings": [
+    "Implement cv26 train context with an honest post-reply distinction between work duration and an unanswered finishing-time question, then continue actual PATH order.",
+    "Continue whole-reference varied-skill, image/context, writing and transfer review. Metadata coverage211of505Quickcards across19chapters is not approval of the remaining294cards."
+  ],
+  "limits": [
+    "Mature taught/overdue fixtures and actual authored UI states, not human comprehension, pronunciation or fluency.",
+    "Quick keeps existing alternative-choice acceptance; strict selected-role negatives are story controls.",
+    "Three offline role snapshots preserve help/drafts; native phone keyboards and full accessibility conformance are outside this matrix.",
+    "Controlled source-bound semantic blocks; not a general natural-language meaning parser.",
+    "Synthetic recognizer callbacks exercise real speech scoring/UI, not human acoustic accuracy.",
+    "Differential short-phrase permutations check unchanged old grading outcomes elsewhere; they are not native approval of those permutations.",
+    "Browser DOM and Playwright accessibility snapshots, not actual screen-reader speech or whole accessibility conformance.",
+    "Three future-answer leaks and four assigned-outgoing-fact controls; cue semantics retain their own art/context requirements.",
+    "Static packaging preflight enforces explicit curated alternatives for each registered cue and both gender bindings.",
+    "The train design is conditional: no12-hour duration may be treated as12:00, and explanatory noticing must follow the native reply/audio boundary.",
+    "Browser accessibility snapshots and one Chromium AX-tree sample do not prove screen-reader speech or whole-product accessibility compliance.",
+    "Representative authored paths, injected recognition and AI judges do not prove native acoustics, human transfer, delayed retention or fluency.",
+    "Complete CEFR release remains not ready. No commit, push or deployment."
+  ],
+  "assets": [
+    {
+      "id": "lt-context-luggage-where-v1",
+      "native_source": "docs/art-direction/luggage-family/lt-context-luggage-where-v1.svg",
+      "master": "docs/art-direction/luggage-family/lt-context-luggage-where-v1.png",
+      "meaning": "Ask where your suitcase is at the lost-luggage desk. The location remains unknown; no airport directions or real baggage claim are invented.",
+      "candidate_asset": "pics/art-v2/lt-context-luggage-where-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/luggage-family-art-review/exports/lt-context-luggage-where-v1.webp",
+      "export_sha256": "15ff230ac648652a2507e154e724cf4c988fcdb0e959cee98064382dada874c8",
+      "native_source_sha256": "5294b476dd7ff5c4c1b49000a48f5fcb7a4efdd30429377ef1db12d04fe9aa2a",
+      "master_sha256": "1577d8129eb72c3d62f60c39d37de8bbebf6c992b87bed568364a235ff2d3d4d",
+      "bytes": 6704,
+      "asset": "pics/art-v2/lt-context-luggage-where-v1.webp",
+      "app_review_reports": [
+        "output/judges/luggage-family-learning-reviewed-3.182.json",
+        "output/judges/luggage-family-product-reviewed-3.182.json"
+      ]
+    },
+    {
+      "id": "lt-context-luggage-big-black-v1",
+      "native_source": "docs/art-direction/luggage-family/lt-context-luggage-big-black-v1.svg",
+      "master": "docs/art-direction/luggage-family/lt-context-luggage-big-black-v1.png",
+      "meaning": "The assigned owned suitcase is big and black. A small neutral reference shape supports size; no dimensions or weight are supplied.",
+      "candidate_asset": "pics/art-v2/lt-context-luggage-big-black-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/luggage-family-art-review/exports/lt-context-luggage-big-black-v1.webp",
+      "export_sha256": "797935c565e70a1e98038167ebe74d33d692822d242a714b4eb18b0a185a6174",
+      "native_source_sha256": "754ba21932a48598220d29c955c80908ff239c066ae5c11931f7d15dc3d9e6ba",
+      "master_sha256": "9fafcc2db1224c089b165037f2f3f1a245116e556202cbb0b08b45ffc8008001",
+      "bytes": 6670,
+      "asset": "pics/art-v2/lt-context-luggage-big-black-v1.webp",
+      "app_review_reports": [
+        "output/judges/luggage-family-learning-reviewed-3.182.json",
+        "output/judges/luggage-family-product-reviewed-3.182.json"
+      ]
+    },
+    {
+      "id": "lt-context-luggage-offer-small-v1",
+      "native_source": "docs/art-direction/luggage-family/lt-context-luggage-offer-small-v1.svg",
+      "master": "docs/art-direction/luggage-family/lt-context-luggage-offer-small-v1.png",
+      "meaning": "The clerk offers the pointed-at small neutral suitcase on the left; the practice owner’s big black reference bag is on the right. English referent labels distinguish offered from yours, not full target replies.",
+      "candidate_asset": "pics/art-v2/lt-context-luggage-offer-small-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/luggage-family-art-review/exports/lt-context-luggage-offer-small-v1.webp",
+      "export_sha256": "5cb24b8758851b63cb32c3cbf54654b67e36fb3e0ee42d51f4d170d9fea48089",
+      "native_source_sha256": "1909162197442b1933270a94eacf6f7b4a87438e1ee580873e4e37103e5a408a",
+      "master_sha256": "28906bc778f4a149c71ff12bd32bf8e73cb0a24ad97725d76a3f8cc7efd97421",
+      "bytes": 8652,
+      "asset": "pics/art-v2/lt-context-luggage-offer-small-v1.webp",
+      "app_review_reports": [
+        "output/judges/luggage-family-learning-reviewed-3.182.json",
+        "output/judges/luggage-family-product-reviewed-3.182.json"
+      ]
+    },
+    {
+      "id": "lt-context-luggage-offer-blue-v1",
+      "native_source": "docs/art-direction/luggage-family/lt-context-luggage-offer-blue-v1.svg",
+      "master": "docs/art-direction/luggage-family/lt-context-luggage-offer-blue-v1.png",
+      "meaning": "The clerk now offers the pointed-at big blue suitcase on the left; the owned practice bag remains big black on the right. Size is equal, color differs; labels ground this/my.",
+      "candidate_asset": "pics/art-v2/lt-context-luggage-offer-blue-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/luggage-family-art-review/exports/lt-context-luggage-offer-blue-v1.webp",
+      "export_sha256": "e39f5b4d9cd3ead258cffbad01736b0330f9542022d7e62110cfe3927426cd32",
+      "native_source_sha256": "894c3906d396cebc72bdfb82c34a4ba53caea6106d449b3b7538b42dcf5e5656",
+      "master_sha256": "a9296d14fb9d149ba0ce493772acd137a0f9dbbebed504505a253825e0504f0c",
+      "bytes": 9358,
+      "asset": "pics/art-v2/lt-context-luggage-offer-blue-v1.webp",
+      "app_review_reports": [
+        "output/judges/luggage-family-learning-reviewed-3.182.json",
+        "output/judges/luggage-family-product-reviewed-3.182.json"
+      ]
+    },
+    {
+      "id": "lt-context-luggage-claim-black-v1",
+      "native_source": "docs/art-direction/luggage-family/lt-context-luggage-claim-black-v1.svg",
+      "master": "docs/art-direction/luggage-family/lt-context-luggage-claim-black-v1.png",
+      "meaning": "Identify the big black suitcase as the assigned owner’s bag. No name, weight, new/old condition or incoming heavy description is printed.",
+      "candidate_asset": "pics/art-v2/lt-context-luggage-claim-black-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/luggage-family-art-review/exports/lt-context-luggage-claim-black-v1.webp",
+      "export_sha256": "e13eea315eb7991b903b638e5fe0c6910dfa13379ebe69570481e330a3a78b91",
+      "native_source_sha256": "6130c3d403423f1d3dd2f52c1555968dc3e875133b15f1a5a00adb9ab39fe599",
+      "master_sha256": "5d748abf77080537a7ff9c7953a3422d24f22448609fbb9f90904b3e2569fefe",
+      "bytes": 5890,
+      "asset": "pics/art-v2/lt-context-luggage-claim-black-v1.webp",
+      "app_review_reports": [
+        "output/judges/luggage-family-learning-reviewed-3.182.json",
+        "output/judges/luggage-family-product-reviewed-3.182.json"
+      ]
+    },
+    {
+      "id": "lt-context-luggage-new-v1",
+      "native_source": "docs/art-direction/luggage-family/lt-context-luggage-new-v1.svg",
+      "master": "docs/art-direction/luggage-family/lt-context-luggage-new-v1.png",
+      "meaning": "New-looking big black suitcase assigned by the practice choice; shine is a mnemonic, not a real learner possession claim.",
+      "candidate_asset": "pics/art-v2/lt-context-luggage-new-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/luggage-family-art-review/exports/lt-context-luggage-new-v1.webp",
+      "export_sha256": "3190cd884993338d2a485ade6226c740008e56ce3b05aa986fde25a494cd5d54",
+      "native_source_sha256": "726ec26bb5414ab64f95bb0a3d0ffa2c1e0d6f027367876bf8429860506a2e00",
+      "master_sha256": "49ecaa39d04aadfb26478e11a55e88db53d1c813c829a055221bd0005090f9b5",
+      "bytes": 5868,
+      "asset": "pics/art-v2/lt-context-luggage-new-v1.webp",
+      "app_review_reports": [
+        "output/judges/luggage-family-learning-reviewed-3.182.json",
+        "output/judges/luggage-family-product-reviewed-3.182.json"
+      ]
+    },
+    {
+      "id": "lt-context-luggage-old-v1",
+      "native_source": "docs/art-direction/luggage-family/lt-context-luggage-old-v1.svg",
+      "master": "docs/art-direction/luggage-family/lt-context-luggage-old-v1.png",
+      "meaning": "Worn big black suitcase with patches assigned by the practice choice; not a real learner possession or financial-status claim.",
+      "candidate_asset": "pics/art-v2/lt-context-luggage-old-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/luggage-family-art-review/exports/lt-context-luggage-old-v1.webp",
+      "export_sha256": "7fbf6da674341c0c38addc7eadea47485e1c1c98e1a01f45efe23442e0efcd9f",
+      "native_source_sha256": "9120261066744de0d0199deb8ab0aaddb7b2832d9c68660428d37c4be0957b6f",
+      "master_sha256": "8eb5993a1fd4e8a8c94d729b1de3db8b6c236f2d0ea5eae24839bbdaf7a73454",
+      "bytes": 5822,
+      "asset": "pics/art-v2/lt-context-luggage-old-v1.webp",
+      "app_review_reports": [
+        "output/judges/luggage-family-learning-reviewed-3.182.json",
+        "output/judges/luggage-family-product-reviewed-3.182.json"
+      ]
+    },
+    {
+      "id": "lt-context-family-phone-man-who-v1",
+      "native_source": "docs/art-direction/luggage-family/lt-context-family-phone-man-who-v1.svg",
+      "master": "docs/art-direction/luggage-family/lt-context-family-phone-man-who-v1.png",
+      "meaning": "A man in Jonas’s family photo; ask who he is. His name/relationship/traits are not printed; visible Jonas-phone ownership context is required.",
+      "candidate_asset": "pics/art-v2/lt-context-family-phone-man-who-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/luggage-family-art-review/exports/lt-context-family-phone-man-who-v1.webp",
+      "export_sha256": "6d5b24fc1abe4118b838517fad7b55617ece955386f62a17f3f2851f9b6e3875",
+      "native_source_sha256": "58b5f686dcb1887c03813148cc2456ea241af6046dffe9797905b841c78cdcde",
+      "master_sha256": "4fd5cffc7c4df3fecaa0f07c9b9b77423cd2d17ea39a6140f8f4720952c86516",
+      "bytes": 9404,
+      "asset": "pics/art-v2/lt-context-family-phone-man-who-v1.webp",
+      "app_review_reports": [
+        "output/judges/luggage-family-learning-reviewed-3.182.json",
+        "output/judges/luggage-family-product-reviewed-3.182.json"
+      ]
+    },
+    {
+      "id": "lt-context-family-phone-man-traits-v1",
+      "native_source": "docs/art-direction/luggage-family/lt-context-family-phone-man-traits-v1.svg",
+      "master": "docs/art-direction/luggage-family/lt-context-family-phone-man-traits-v1.png",
+      "meaning": "Ask for a description of the same man in Jonas’s photo. The question/ruler placeholders do not supply his incoming cheerful/clever/tall answers or name.",
+      "candidate_asset": "pics/art-v2/lt-context-family-phone-man-traits-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/luggage-family-art-review/exports/lt-context-family-phone-man-traits-v1.webp",
+      "export_sha256": "266422bc9076bbbdd3e4d792304a7d91172ab50857a00da7b1f1fb3ba681ba78",
+      "native_source_sha256": "20e247a3defff50a2a952e2b53af4fbcba86361bd0bb3f60ec618a64736ea389",
+      "master_sha256": "dea5ea3c071521a25c0451c5034962a200e1b6e60de734c88aeef7119feffac6",
+      "bytes": 10114,
+      "asset": "pics/art-v2/lt-context-family-phone-man-traits-v1.webp",
+      "app_review_reports": [
+        "output/judges/luggage-family-learning-reviewed-3.182.json",
+        "output/judges/luggage-family-product-reviewed-3.182.json"
+      ]
+    },
+    {
+      "id": "lt-context-family-phone-woman-who-v1",
+      "native_source": "docs/art-direction/luggage-family/lt-context-family-phone-woman-who-v1.svg",
+      "master": "docs/art-direction/luggage-family/lt-context-family-phone-woman-who-v1.png",
+      "meaning": "The next woman in Jonas’s family photo; ask who she is. Do not print the incoming sister relation, name or town before listening.",
+      "candidate_asset": "pics/art-v2/lt-context-family-phone-woman-who-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/luggage-family-art-review/exports/lt-context-family-phone-woman-who-v1.webp",
+      "export_sha256": "4c50c0f60eba7406432b905bb9d0534760eeb36ee233328938369f426a602b3d",
+      "native_source_sha256": "4a7cf933df956bd5f73a09348ad1297815abc7f01d4b04537768e2c9098c5633",
+      "master_sha256": "b77624d13e41bafbf5a2064032695858ed219d3a60ceea64a5c6e2fba0aa4534",
+      "bytes": 9012,
+      "asset": "pics/art-v2/lt-context-family-phone-woman-who-v1.webp",
+      "app_review_reports": [
+        "output/judges/luggage-family-learning-reviewed-3.182.json",
+        "output/judges/luggage-family-product-reviewed-3.182.json"
+      ]
+    },
+    {
+      "id": "lt-context-family-phone-woman-name-v2",
+      "native_source": "docs/art-direction/luggage-family/lt-context-family-phone-woman-name-v2.svg",
+      "master": "docs/art-direction/luggage-family/lt-context-family-phone-woman-name-v2.png",
+      "meaning": "Ask the pictured woman’s name; the blank name badge and pencil do not show Gintarė, Kaunas or a learner name. Requires visible Jonas-photo context.",
+      "candidate_asset": "pics/art-v2/lt-context-family-phone-woman-name-v2.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/luggage-family-art-review/exports/lt-context-family-phone-woman-name-v2.webp",
+      "export_sha256": "13ab7eab12586bbb9412fe14f2486c6a491dfab68dd1e660fce23901e1375111",
+      "native_source_sha256": "a69a1ad8df84ce004a3e817abbe184aa23e0794aed421e7ba2f9a13a2060c9a4",
+      "master_sha256": "55d77a6b1b79263fce7fc30509a9d4a0c137f82651e5972747883c08166aea9d",
+      "bytes": 9810,
+      "asset": "pics/art-v2/lt-context-family-phone-woman-name-v2.webp",
+      "app_review_reports": [
+        "output/judges/luggage-family-learning-reviewed-3.182.json",
+        "output/judges/luggage-family-product-reviewed-3.182.json"
+      ]
+    },
+    {
+      "id": "lt-context-family-practice-brother-cheerful-v1",
+      "native_source": "docs/art-direction/luggage-family/lt-context-family-practice-brother-cheerful-v1.svg",
+      "master": "docs/art-direction/luggage-family/lt-context-family-practice-brother-cheerful-v1.png",
+      "meaning": "A fictional learner sibling relation and cheerful mnemonic. Requires visible practice brother/cheerful assignment; do not infer a real person’s lasting character from a smile or confuse with Jonas’s brother.",
+      "candidate_asset": "pics/art-v2/lt-context-family-practice-brother-cheerful-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/luggage-family-art-review/exports/lt-context-family-practice-brother-cheerful-v1.webp",
+      "export_sha256": "e0429e70d463ca9b2ece92e69c49ce17fce56426ece692edcf3a5abbca69dc1c",
+      "native_source_sha256": "41200676c50eb82e9e2875079fc0d07dbb632a0afb8f802f6034657d784ed41c",
+      "master_sha256": "6273184a0c14d7a35a281b79a025306e0b7c86a809d8a8436f60d4ce43f0b91c",
+      "bytes": 12462,
+      "asset": "pics/art-v2/lt-context-family-practice-brother-cheerful-v1.webp",
+      "app_review_reports": [
+        "output/judges/luggage-family-learning-reviewed-3.182.json",
+        "output/judges/luggage-family-product-reviewed-3.182.json"
+      ]
+    },
+    {
+      "id": "lt-context-family-practice-sister-clever-v1",
+      "native_source": "docs/art-direction/luggage-family/lt-context-family-practice-sister-clever-v1.svg",
+      "master": "docs/art-direction/luggage-family/lt-context-family-practice-sister-clever-v1.png",
+      "meaning": "A fictional learner sibling relation plus solved-puzzle mnemonic. Requires visible assigned sister/very-clever context; appearance does not prove intelligence, and this is not Jonas’s sister.",
+      "candidate_asset": "pics/art-v2/lt-context-family-practice-sister-clever-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/luggage-family-art-review/exports/lt-context-family-practice-sister-clever-v1.webp",
+      "export_sha256": "ea5eed5314665dae4539337804c07d1ac331df8a48bebc73b510b02765e4ff80",
+      "native_source_sha256": "65ef5f713cb7a03194aee689e13fa2fdd05d85cb698a2ab2d85c94bbeae664b0",
+      "master_sha256": "9f5a101e36a503c48c1487a67f02dcc796481c13cd198de509047c16678ca9c6",
+      "bytes": 11112,
+      "asset": "pics/art-v2/lt-context-family-practice-sister-clever-v1.webp",
+      "app_review_reports": [
+        "output/judges/luggage-family-learning-reviewed-3.182.json",
+        "output/judges/luggage-family-product-reviewed-3.182.json"
+      ]
+    },
+    {
+      "id": "lt-context-family-practice-two-children-v1",
+      "native_source": "docs/art-direction/luggage-family/lt-context-family-practice-two-children-v1.svg",
+      "master": "docs/art-direction/luggage-family/lt-context-family-practice-two-children-v1.png",
+      "meaning": "Fictional learner parent relation with exactly two lower child nodes. Both child figures are neutral; do not invent their gender or imply real learner children.",
+      "candidate_asset": "pics/art-v2/lt-context-family-practice-two-children-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/luggage-family-art-review/exports/lt-context-family-practice-two-children-v1.webp",
+      "export_sha256": "d92dd823ac0732e5fc58ea8b71415e47873201b522dd50d2968183d6d40f6b1d",
+      "native_source_sha256": "bea4db7c3c45472cc34c92a2c62232a1cc823a973242eee3810b9a9b836a8e06",
+      "master_sha256": "0c18e46bff1a815de3807a1b981347a29f4fb1c0960225bd54bcaffff7a594f0",
+      "bytes": 9220,
+      "asset": "pics/art-v2/lt-context-family-practice-two-children-v1.webp",
+      "app_review_reports": [
+        "output/judges/luggage-family-learning-reviewed-3.182.json",
+        "output/judges/luggage-family-product-reviewed-3.182.json"
+      ]
+    },
+    {
+      "id": "lt-context-family-practice-daughter-v1",
+      "native_source": "docs/art-direction/luggage-family/lt-context-family-practice-daughter-v1.svg",
+      "master": "docs/art-direction/luggage-family/lt-context-family-practice-daughter-v1.png",
+      "meaning": "Fictional learner parent relation with one lower daughter node. Requires explicit practice-daughter context; not a sister at peer level or real family disclosure.",
+      "candidate_asset": "pics/art-v2/lt-context-family-practice-daughter-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/luggage-family-art-review/exports/lt-context-family-practice-daughter-v1.webp",
+      "export_sha256": "72d38c6a3ab8a3c7b49a346987c9d38a65911e70180f5cd2013a2d738fe15e9a",
+      "native_source_sha256": "8d929c4bf4467853422106fc03bbc575963826d73ce2352d69af402b0f173ae4",
+      "master_sha256": "8f9340808fa4f02ab1a679529b663099e91ba252a18a3fe234bf94d61449d91a",
+      "bytes": 7752,
+      "asset": "pics/art-v2/lt-context-family-practice-daughter-v1.webp",
+      "app_review_reports": [
+        "output/judges/luggage-family-learning-reviewed-3.182.json",
+        "output/judges/luggage-family-product-reviewed-3.182.json"
+      ]
+    },
+    {
+      "id": "lt-context-family-practice-none-v1",
+      "native_source": "docs/art-direction/luggage-family/lt-context-family-practice-none-v1.svg",
+      "master": "docs/art-direction/luggage-family/lt-context-family-practice-none-v1.png",
+      "meaning": "Zero is an explicit no-children practice role; no crossed-out/deceased child is drawn. Do not reuse as a no-siblings graph without appropriate separate role framing.",
+      "candidate_asset": "pics/art-v2/lt-context-family-practice-none-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/luggage-family-art-review/exports/lt-context-family-practice-none-v1.webp",
+      "export_sha256": "ce478aa8d5bb045365088200594b1c04cd2f4e638086454ad43413f79e1d38e4",
+      "native_source_sha256": "632e7581e6b5cc1d7b297e93e4b7c4d9c98e38f8229322e4940423bdd7548fa1",
+      "master_sha256": "9196e9ee01a89a67801096da936ee17db06458265c6282be761141f25248c19f",
+      "bytes": 6968,
+      "asset": "pics/art-v2/lt-context-family-practice-none-v1.webp",
+      "app_review_reports": [
+        "output/judges/luggage-family-learning-reviewed-3.182.json",
+        "output/judges/luggage-family-product-reviewed-3.182.json"
+      ]
+    },
+    {
+      "id": "lt-context-family-phone-parents-warm-v1",
+      "native_source": "docs/art-direction/luggage-family/lt-context-family-phone-parents-warm-v1.svg",
+      "master": "docs/art-direction/luggage-family/lt-context-family-phone-parents-warm-v1.png",
+      "meaning": "Warm reaction to two adults in Jonas’s family photo. Requires visible owner and warm-response context; no real personality, names or learner-parent identity is established by the faces.",
+      "candidate_asset": "pics/art-v2/lt-context-family-phone-parents-warm-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/luggage-family-art-review/exports/lt-context-family-phone-parents-warm-v1.webp",
+      "export_sha256": "7860c45eab10e9fe0a0ba796c326f0c01814c724812f0413ce1f464f1f534b2f",
+      "native_source_sha256": "bd5c83f3096399123510bdf23cd41a3b2c90b8ed5c991312006ecef989b94936",
+      "master_sha256": "c1dde27451df1a3d4e695029c30ef42220fdc7291760ca75ef18f5ef01b23fa4",
+      "bytes": 11138,
+      "asset": "pics/art-v2/lt-context-family-phone-parents-warm-v1.webp",
+      "app_review_reports": [
+        "output/judges/luggage-family-learning-reviewed-3.182.json",
+        "output/judges/luggage-family-product-reviewed-3.182.json"
+      ]
+    },
+    {
+      "id": "lt-context-accept-more-coffee-v1",
+      "native_source": "docs/art-direction/luggage-family/lt-context-accept-more-coffee-v1.svg",
+      "master": "docs/art-direction/luggage-family/lt-context-accept-more-coffee-v1.png",
+      "meaning": "Accept more coffee offered in the native question. Cup, receiving arrow and check supply outgoing intention; not a price, real learner preference or unsupported tea/coffee discrimination test.",
+      "candidate_asset": "pics/art-v2/lt-context-accept-more-coffee-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/luggage-family-art-review/exports/lt-context-accept-more-coffee-v1.webp",
+      "export_sha256": "98cda11c38d420941e365b3419a44d0e0cef95537e27435fb86fc569aea074cb",
+      "native_source_sha256": "9a4078f8da545783f65710ff7abf02604ae6e5a85862c76958905ef5ed960847",
+      "master_sha256": "6133c229001e591dd1b9fda02a6d42255f65016a66ebeee1220534d41f39ad12",
+      "bytes": 9228,
+      "asset": "pics/art-v2/lt-context-accept-more-coffee-v1.webp",
+      "app_review_reports": [
+        "output/judges/luggage-family-learning-reviewed-3.182.json",
+        "output/judges/luggage-family-product-reviewed-3.182.json"
+      ]
+    }
+  ],
+  "offline_dialogue_files": 128
+}

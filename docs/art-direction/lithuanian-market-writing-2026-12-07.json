@@ -1,0 +1,126 @@
+{
+  "status": "COMPLETE_BOUNDED_MARKET_PICTURE_WRITING_REPAIR",
+  "build": "3.176/248",
+  "sources_sha256": {
+    "index.html": "8170f0d2c0e230909c107272ad0d86b8aa81f3c278ee4bc72b61e6f33f0b7dd1",
+    "sw.js": "cb23bf03ea10d4a7ea935507657bc1e6e23cc18a8e3c34f7e205a4329e177989",
+    "unit-application.js": "95e2b116021c21c7686ce9367f619074f38a9c093003a929345e93043facb76e",
+    "market-writing-cues.js": "bcf2caa8cc0582b8a1974e6e73969f1dd8c3e9edc870731b60644da2464ca8cb",
+    "activity-core.js": "6654209298ba11f1aee387f0b3f84fb3bb74389ed1c925b86b98d945fcff111e",
+    "unit-application-content.js": "75d5fa8c963b83b961083210c66732f5c0f1c0f3b684f2660467cbde12a79bc8",
+    "lang/lt.js": "8e247cee318a9a365e2192160976b12dde22708671122db9de06ca9ed73d27fc",
+    "lang/es.js": "2892fdc7e7f3bf3069a1d13900a3f0d77ad471af697635cb0ede6c837b006448"
+  },
+  "independent_report": "output/judges/market-writing-learning-3.176.json",
+  "independent_art_report": "output/judges/market-writing-art-3.175.json",
+  "baseline": "output/judges/market-writing-next-3.175.json",
+  "proof": [
+    "Four reviewed actor-free diagrams replace full-English primary prompts for the existing market availability, apple-price and cash-only confirmation questions. Short speech-act goals keep the pictured question fair without printing the target wording.",
+    "Meaning hint and Course example are separate optional supports. Their visibility and drafts survive reload, and requested help keeps the original assisted evidence boundary. Legacy combined-hint records restore their previously exposed help.",
+    "Twenty-four root controls cover sixteen male/female phone states, separate/legacy help recovery and assisted results, two full real-audio reception-to-writing paths, strict-check wrong-product/no-help, four-file offline recovery and Spanish isolation.",
+    "Independent visual review and learner-flow review are separate passes; native validators, course/source IDs, activity evidence, memory formulas and CEFR order remain unchanged.",
+    "The required ordinary-unit/test-out/media regression and bilingual course/data/ID, CEFR structure and 1746-file packaging checks pass."
+  ],
+  "resolved_findings": [
+    "MARKET-WRITE-01"
+  ],
+  "open_findings": [
+    "Continue native/picture conversation cues in actual PATH order beyond the four full books and completed context chapters.",
+    "Extend reviewed image/context-led required writing beyond the four market questions and earlier written-word scopes."
+  ],
+  "limits": [
+    "These are prepared constrained-response questions, not free-production, oral-intonation or fluency assessments. Cash statement/question punctuation remains governed by the unchanged validator.",
+    "The learner is outside the artwork, so no personal traits or gender are invented; existing personalised language and saved profile remain intact.",
+    "Two white-box stock drafts remain unapproved and unbound outside public assets. Only four final diagrams are reviewed; no broader image approval is implied.",
+    "Software checks and AI judges do not establish human delayed retention, native accuracy or guaranteed fluency."
+  ],
+  "artwork": {
+    "assets": [
+      {
+        "id": "lt-market-stock-apples-v2",
+        "card": "u16c-1:0",
+        "goal": "Check stock.",
+        "description": "A shopper question about apples is directed toward the stall’s covered wooden stock crate. No price or availability answer is supplied.",
+        "native_source": "docs/art-direction/market-writing/lt-market-stock-apples-v2.svg",
+        "master": "docs/art-direction/market-writing/lt-market-stock-apples-v2.png",
+        "candidate_asset": "pics/art-v2/lt-market-stock-apples-v2.webp",
+        "status": "bound-to-reviewed-source",
+        "review_status": "bounded independent art pass",
+        "learner": "Outside the frame; no learner gender or personal trait is invented.",
+        "generator": "editable native SVG; rendered with Chrome",
+        "export": "output/market-writing-art-review/exports/lt-market-stock-apples-v2.webp",
+        "export_sha256": "3523d21595b3b31f9d7d614f1e6847ddeb3529fcb79b912798aa6fc3a3b2c720",
+        "bytes": 13842,
+        "review_report": "output/judges/market-writing-art-3.175.json",
+        "asset": "pics/art-v2/lt-market-stock-apples-v2.webp"
+      },
+      {
+        "id": "lt-market-stock-cheese-v2",
+        "card": "u16c-1:1",
+        "goal": "Check stock.",
+        "description": "A shopper question about cheese is directed toward the stall’s covered wooden stock crate. No price or availability answer is supplied.",
+        "native_source": "docs/art-direction/market-writing/lt-market-stock-cheese-v2.svg",
+        "master": "docs/art-direction/market-writing/lt-market-stock-cheese-v2.png",
+        "candidate_asset": "pics/art-v2/lt-market-stock-cheese-v2.webp",
+        "status": "bound-to-reviewed-source",
+        "review_status": "bounded independent art pass",
+        "learner": "Outside the frame; no learner gender or personal trait is invented.",
+        "generator": "editable native SVG; rendered with Chrome",
+        "export": "output/market-writing-art-review/exports/lt-market-stock-cheese-v2.webp",
+        "export_sha256": "5ecd9ee72fa720461b10eb5f61f864926108aca3e9290ccc9f9a1ace37981485",
+        "bytes": 14144,
+        "review_report": "output/judges/market-writing-art-3.175.json",
+        "asset": "pics/art-v2/lt-market-stock-cheese-v2.webp"
+      },
+      {
+        "id": "lt-market-apple-price-v1",
+        "card": "u16c-1:2",
+        "goal": "Ask for the missing price.",
+        "description": "Apples are on the stall. The shopper asks about their tag marked with a question and euro symbol; no amount or weight is supplied.",
+        "native_source": "docs/art-direction/market-writing/lt-market-apple-price-v1.svg",
+        "master": "docs/art-direction/market-writing/lt-market-apple-price-v1.png",
+        "candidate_asset": "pics/art-v2/lt-market-apple-price-v1.webp",
+        "status": "bound-to-reviewed-source",
+        "review_status": "bounded independent art pass",
+        "learner": "Outside the frame; no learner gender or personal trait is invented.",
+        "generator": "editable native SVG; rendered with Chrome",
+        "export": "output/market-writing-art-review/exports/lt-market-apple-price-v1.webp",
+        "export_sha256": "a962bdcfe37b14c3d884be9f7ed611c3b3408386870b3f6e6b1f2e5b05c4347f",
+        "bytes": 17160,
+        "review_report": "output/judges/market-writing-art-3.175.json",
+        "asset": "pics/art-v2/lt-market-apple-price-v1.webp"
+      },
+      {
+        "id": "lt-market-cash-only-confirmation-v1",
+        "card": "u16c-1:4",
+        "goal": "Confirm the payment notice.",
+        "description": "A shopper question points toward a notice allowing banknotes and crossing out a payment card. Confirm the restriction; the learner is not declaring a shop policy.",
+        "native_source": "docs/art-direction/market-writing/lt-market-cash-only-confirmation-v1.svg",
+        "master": "docs/art-direction/market-writing/lt-market-cash-only-confirmation-v1.png",
+        "candidate_asset": "pics/art-v2/lt-market-cash-only-confirmation-v1.webp",
+        "status": "bound-to-reviewed-source",
+        "review_status": "bounded independent art pass",
+        "learner": "Outside the frame; no learner gender or personal trait is invented.",
+        "generator": "editable native SVG; rendered with Chrome",
+        "export": "output/market-writing-art-review/exports/lt-market-cash-only-confirmation-v1.webp",
+        "export_sha256": "0d6c5d3563129596ca57307014c7af67d64b9569d69fc57b84f7f8ab1c35febd",
+        "bytes": 12156,
+        "review_report": "output/judges/market-writing-art-3.175.json",
+        "asset": "pics/art-v2/lt-market-cash-only-confirmation-v1.webp"
+      }
+    ],
+    "production_bindings_changed": false,
+    "approval": "bounded independent visual pass",
+    "unbound_drafts": [
+      {
+        "ids": [
+          "lt-market-stock-apples-v1",
+          "lt-market-stock-cheese-v1"
+        ],
+        "reason": "Plain white stock container resembled a checkout register; v2 uses a covered slatted wooden crate."
+      }
+    ],
+    "review_report": "output/judges/market-writing-art-3.175.json",
+    "production_build": "3.176/248"
+  }
+}

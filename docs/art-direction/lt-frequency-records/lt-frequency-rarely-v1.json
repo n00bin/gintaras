@@ -1,0 +1,23 @@
+{
+  "id": "lt-frequency-rarely-v1",
+  "generator": "deterministic editable SVG",
+  "native_source": "docs/art-direction/lt-frequency/lt-frequency-rarely-v1.svg",
+  "prompt": "Matched frequency cue: rarely. Eight comparable occasions; 1 marked. No English, actor or gender marker. Counts are schematic contrasts, not exact definitions or a calendar week.",
+  "references": [
+    "pics/art-v2/rarely.webp"
+  ],
+  "marked_occasions": 1,
+  "total_occasions": 8,
+  "status": "exported",
+  "review_status": "approved",
+  "master": "docs/art-direction/masters/lt-frequency-rarely-v1.png",
+  "asset": "pics/art-v2/lt-frequency-rarely-v1.webp",
+  "bytes": 11028,
+  "reviewer": "root assistant visual review",
+  "reviewed_sha256": "c50dfbd59d10126c15e2bfae7c580b49235f0891adcb2195b9615bac99f97255",
+  "review_scope": "Compared all four matching exports at 170, 112 and 56 pixels on light and dark backgrounds. All/some/one/zero marks remain distinct, with no actor or English labels. Schematic contrasts do not define numerical word-frequency thresholds.",
+  "review_evidence": [
+    "output/frequency-art-3.144/light.png",
+    "output/frequency-art-3.144/dark.png"
+  ]
+}

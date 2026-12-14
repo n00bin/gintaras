@@ -1,0 +1,19 @@
+{
+  "id": "lt-i-am-eating-bread-female-v1",
+  "generator": "built-in image_gen",
+  "prompt": "Use case: precise-object-edit. Image 1 is an approved Lithuanian course illustration and the edit target. Image 2 is the identity reference for the female learner. Replace ONLY the yellow-shirted male learner in image 1 with that female learner: warm brown shoulder-length wavy hair, warm skin tone, friendly large oval eyes, plain golden yellow top, navy trousers and cream shoes. If the same learner appears twice, replace both depictions consistently. Preserve the original action, gesture, expression and all essential meaning cues exactly, including food, drink, containers, allergy/negation symbols, country flags, question marks, furniture and books. Keep all other people and their roles unchanged. In two-person scenes the long dark straight-haired woman in green is Rūta; preserve her, replace only the yellow-shirted learner. Do not add new characters or arbitrary objects. Preserve composition, generous margins, flat warm textured storybook style and transparent background. No written words, labels or watermark. Asset: i-am-eating-bread.",
+  "references": [
+    "pics/art-v2/i-am-eating-bread.webp",
+    "docs/art-direction/masters/portrait-learner-female-v1.png"
+  ],
+  "status": "exported",
+  "scope": "Lithuanian first-person learner artwork",
+  "master": "docs/art-direction/masters/lt-i-am-eating-bread-female-v1.png",
+  "asset": "pics/art-v2/lt-i-am-eating-bread-female-v1.webp",
+  "bytes": 23702,
+  "review_status": "approved",
+  "reviewer": "assistant visual review",
+  "reviewed_utc": "2026-11-29T01:57:02.204854+00:00",
+  "reviewed_sha256": "45358c9eb3b1aaca021a234b9b5c9b9848f7839e9af3106ba00a3d2ab4e432c4",
+  "review_reason": "Reviewed generated outputs and final exported 112px/56px sheets on light/dark. Female identity and original picture meanings retained; clean transparent margins. Initial flag-picture haze and halo rejected before integration."
+}

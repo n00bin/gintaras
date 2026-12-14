@@ -4,10 +4,14 @@ from functools import partial
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 from check_skills_studio import FAST_AUDIO
+from curriculum_fixtures import FOUNDATIONS_SEED
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'output'/'phrase-review'
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self,*a):pass
+def reveal_unit_activities(dialog):
+    summary=dialog.locator('details[data-all-unit-activities] > summary')
+    if summary.count() and not dialog.get_by_role('button',name='Learn the language',exact=True).count():summary.click()
 CLOCK="""(()=>{const NativeDate=Date;window.__reviewNow=Number(sessionStorage.getItem('test.review.clock'))||NativeDate.UTC(2026,10,6,18);window.Date=class extends NativeDate{constructor(...args){super(...(args.length?args:[window.__reviewNow]));}static now(){return window.__reviewNow;}};window.__advanceReviewTime=ms=>{window.__reviewNow+=ms;sessionStorage.setItem('test.review.clock',String(window.__reviewNow));};})();"""
 def answer(page,d,text):
     d.get_by_role('textbox',name='Your recalled wording').fill(text)
@@ -31,9 +35,12 @@ def main():
             assert page.evaluate('WordamiStudyMemory.summary().learned')==0
             assert not page.evaluate("WordamiActivities.begin('grammar.C2')")
             page.evaluate("()=>{S.welcomed=true;S.toured=true;S.meAsked=1;S.signinAsked='test';S.seenVersion=APP_VERSION;save();}")
+            page.evaluate(FOUNDATIONS_SEED)
+            page.evaluate("()=>{S.coursePathAccess=[...new Set([...(S.coursePathAccess||[]),'course.A1'])];save();}")
             page.goto(url+f'?preview=1&lang={lang}#skills-A1')
             baseline=page.evaluate('JSON.stringify(S)')
-            d=page.locator('#skills-studio');d.get_by_role('button',name='Learn the language',exact=True).click()
+            d=page.locator('#skills-studio');reveal_unit_activities(d)
+            d.get_by_role('button',name='Learn the language',exact=True).click()
             phrases=page.evaluate('WordamiVocabularyContent.units.A1')
             for phrase in phrases[:3]:
                 d.get_by_role('button',name='Practise this word').click();d.get_by_role('button',name=phrase['meaning'],exact=True).click()
@@ -69,7 +76,9 @@ def main():
             correct(page,d);d.get_by_role('button',name='Continue review',exact=True).click()
             assert '1 of 3' in d.inner_text()
             assert page.evaluate('WordamiStudyMemory.summary().lapses')==2
-            assert page.evaluate('JSON.stringify(S)')==baseline
+            current=page.evaluate('S');before=json.loads(baseline)
+            current.pop('gamesOpen',None);before.pop('gamesOpen',None)
+            assert current==before
             # The next day all three cards are due; each gets a learning-step follow-up.
             page.evaluate('__advanceReviewTime(86400001)')
             d.get_by_role('button',name='Review summary',exact=True).click()

@@ -1,0 +1,365 @@
+{
+  "status": "COMPLETE_BOUNDED_NUMBER_TIME_ROUTINE_CONTEXT",
+  "build": "3.178/250",
+  "sources_sha256": {
+    "index.html": "6fd254f11853535a00e5ad761e5a6707d41f2d0c2cf05d51318d993bed577eb4",
+    "sw.js": "46dbff34de78228e4d78c9da73dfe8ac812f0846c62ea09a104c9e26ae06ac16",
+    "lithuanian-dialogue-context.js": "707318d31548df6c6364c7263b9e67c5915aa31e1f7cb8fce2239ab79bd9e8db",
+    "lang/lt.js": "8e247cee318a9a365e2192160976b12dde22708671122db9de06ca9ed73d27fc",
+    "lang/es.js": "2892fdc7e7f3bf3069a1d13900a3f0d77ad471af697635cb0ede6c837b006448"
+  },
+  "independent_reports": [
+    "output/judges/number-time-routine-learning-3.178.json",
+    "output/judges/number-time-routine-product-3.178.json"
+  ],
+  "baseline": "output/judges/next-conversation-context-3.176.json",
+  "art_reviews": [
+    "output/judges/number-time-routine-art-3.177.json",
+    "output/judges/number-time-routine-art-context-3.177.json",
+    "output/judges/number-time-routine-reuse-3.177.json"
+  ],
+  "proof": [
+    "Kiosk cv20, meeting-time cv21 and routine cv11 now use native partner messages, reviewed situation pictures and explicit assigned roles instead of full English model instructions. Fifteen new diagrams and eight approved reused files support 25 primary checkpoints and their branches.",
+    "Eight finite shorter replies come directly from existing native models. Forty-two focused controls include actual supplied-word credit, strict quantity/day/time/duration negatives, caption and gender checks, reload and hidden incoming-audio safeguards.",
+    "Sixty-eight phone states, eight Quick-role states and all six authored branches pass. Chosen adult ages, weekdays and work settings survive resumed story and shuffled Quick; real learner profile and named actors remain distinct.",
+    "The weekday role picker has enlarged sixth/seventh-day badges and a visible Monday-first instruction at320×568. Required Lukas/always-on-time captions stay visible in story and Quick, including role overrides.",
+    "Birutė remains the recorded narrator relaying Lukas’s words. The original ambiguous uncaptioned age draft is not approved as a standalone cue; the exact final art requires the recorded visible-caption contract.",
+    "Offline selected-role/help/draft recovery and all90 dialogue cue files pass. Spanish cue isolation, both-language structure/published IDs, learner-data safety, required-unit media gates and1761-file packaging pass.",
+    "Native packs, course/CEFR order, audio, core grading/FSRS, application runner and earned-progress rules are unchanged against3.177. Optional English Jonas attribution is corrected to He in runtime metadata."
+  ],
+  "resolved_findings": [
+    "NEXT-CONTEXT-CV20-CV21-CV11",
+    "LUKAS-AGE-ICON-01-CONTEXTUAL-REMEDY",
+    "RESUMED-STORY-SELECTED-ROLE",
+    "SHORT-PHONE-WEEKDAY-CHOICE"
+  ],
+  "open_findings": [
+    "Continue source-bound conversation context review beyond cv20/cv21/cv11 in actual course order.",
+    "Continue broader Lithuanian teaching, picture-writing and varied-skill review before treating it as the reference for other languages."
+  ],
+  "limits": [
+    "Synthetic taught/overdue fixtures and actual browser/media interactions establish bounded software behavior, not spontaneous fluency, native accuracy, pronunciation or delayed retention.",
+    "Conditional diagram interpretation depends on visible goals/native context. Incoming listening answers remain hidden; selected roles assign what the learner should communicate.",
+    "Quick retains its existing alternate-choice acceptance policy; strict selected weekday negatives are verified in story. No validator or credit-policy expansion is claimed.",
+    "The legacy live-art comparison script still targets an older isolated teaching layout (u1 versus u21). This predates this batch: current native packs/course/IDs are byte-preserved against3.177; no live-compatibility pass is claimed.",
+    "Complete CEFR release remains not ready. No deployment, commit or push is part of this checkpoint."
+  ],
+  "assets": [
+    {
+      "id": "lt-context-coffee-price-v1",
+      "native_source": "docs/art-direction/number-time-routine/lt-context-coffee-price-v1.svg",
+      "master": "docs/art-direction/number-time-routine/lt-context-coffee-price-v1.png",
+      "meaning": "Ask about the coffee price; no amount or full native reply is printed.",
+      "candidate_asset": "pics/art-v2/lt-context-coffee-price-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "bounded app integration pass; caption contract remains required",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/number-time-routine-art-review/exports/lt-context-coffee-price-v1.webp",
+      "export_sha256": "7ad46730fdd65a2f525e6756ff3888673d16b7dcd235bbead093dfa2d6165f9a",
+      "native_source_sha256": "cd31c8d8a56780b080c2ec62925eacd413192188e272121c94d84f2f8506f2e5",
+      "master_sha256": "54ae0558aa06fa7c5f1a08bab9c71ac8d08a518e6bfe7834b7a6bafdc0333280",
+      "bytes": 9782,
+      "asset": "pics/art-v2/lt-context-coffee-price-v1.webp",
+      "review_report": "output/judges/number-time-routine-art-context-3.177.json",
+      "app_review_reports": [
+        "output/judges/number-time-routine-learning-3.178.json",
+        "output/judges/number-time-routine-product-3.178.json"
+      ]
+    },
+    {
+      "id": "lt-context-cake-price-v1",
+      "native_source": "docs/art-direction/number-time-routine/lt-context-cake-price-v1.svg",
+      "master": "docs/art-direction/number-time-routine/lt-context-cake-price-v1.png",
+      "meaning": "Ask about cake after coffee. The tag is an open euro price question, not an availability question.",
+      "candidate_asset": "pics/art-v2/lt-context-cake-price-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "bounded app integration pass; caption contract remains required",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/number-time-routine-art-review/exports/lt-context-cake-price-v1.webp",
+      "export_sha256": "636868a898c03ddffcb85468d21928711dbab84c319817b3ec488026e8f68a43",
+      "native_source_sha256": "96100335464d0cd19e1643eb30090681f1e5628271007f66a5f54d552ce677fd",
+      "master_sha256": "77d6f69c993e114c89d9d158902405c2f83a26af19131b814c5f584610e73eee",
+      "bytes": 9558,
+      "asset": "pics/art-v2/lt-context-cake-price-v1.webp",
+      "review_report": "output/judges/number-time-routine-art-context-3.177.json",
+      "app_review_reports": [
+        "output/judges/number-time-routine-learning-3.178.json",
+        "output/judges/number-time-routine-product-3.178.json"
+      ]
+    },
+    {
+      "id": "lt-context-three-cakes-coffee-v1",
+      "native_source": "docs/art-direction/number-time-routine/lt-context-three-cakes-coffee-v1.svg",
+      "master": "docs/art-direction/number-time-routine/lt-context-three-cakes-coffee-v1.png",
+      "meaning": "The assigned order contains three cakes and one coffee; count the cakes, not thirty or three coffees.",
+      "candidate_asset": "pics/art-v2/lt-context-three-cakes-coffee-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "bounded app integration pass; caption contract remains required",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/number-time-routine-art-review/exports/lt-context-three-cakes-coffee-v1.webp",
+      "export_sha256": "d2d0e284055f0b58a3c9b547a512e29407438f6029972a7b28ec4a5856aaccc2",
+      "native_source_sha256": "84deebe061d46cacf2cf9a2ffb561cbcb06d76df1f9af7e4d3239142503f1422",
+      "master_sha256": "839e987e5a2308f303521667e879543935d0bb06a1d37d1b7e733822f15b9d00",
+      "bytes": 11862,
+      "asset": "pics/art-v2/lt-context-three-cakes-coffee-v1.webp",
+      "review_report": "output/judges/number-time-routine-art-context-3.177.json",
+      "app_review_reports": [
+        "output/judges/number-time-routine-learning-3.178.json",
+        "output/judges/number-time-routine-product-3.178.json"
+      ]
+    },
+    {
+      "id": "lt-context-clarify-money-v1",
+      "native_source": "docs/art-direction/number-time-routine/lt-context-clarify-money-v1.svg",
+      "master": "docs/art-direction/number-time-routine/lt-context-clarify-money-v1.png",
+      "meaning": "Ask for the amount again. The amount spoken by the partner is not exposed visually.",
+      "candidate_asset": "pics/art-v2/lt-context-clarify-money-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "bounded app integration pass; caption contract remains required",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/number-time-routine-art-review/exports/lt-context-clarify-money-v1.webp",
+      "export_sha256": "d0eb27da49eb4dcf5116bfb0c2184fe9af67a0989b8b283ff8e9e551ee297b1f",
+      "native_source_sha256": "15015fa319b767467fb30ee892a46c546ad9cf3d543a2b6122813ea6c62ad99b",
+      "master_sha256": "c470d4e73740d701a489d9905657a5dfd4deb029cf861eedbae00d14ab724c37",
+      "bytes": 8582,
+      "asset": "pics/art-v2/lt-context-clarify-money-v1.webp",
+      "review_report": "output/judges/number-time-routine-art-context-3.177.json",
+      "app_review_reports": [
+        "output/judges/number-time-routine-learning-3.178.json",
+        "output/judges/number-time-routine-product-3.178.json"
+      ]
+    },
+    {
+      "id": "lt-context-pay-ten-v1",
+      "native_source": "docs/art-direction/number-time-routine/lt-context-pay-ten-v1.svg",
+      "master": "docs/art-direction/number-time-routine/lt-context-pay-ten-v1.png",
+      "meaning": "The shopper offers a ten-euro note toward the counter. This is assigned payment, not the change received or the partner’s spoken total.",
+      "candidate_asset": "pics/art-v2/lt-context-pay-ten-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "bounded app integration pass; caption contract remains required",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/number-time-routine-art-review/exports/lt-context-pay-ten-v1.webp",
+      "export_sha256": "7ba67130e49f95f9ec5e78dcdb45a478ce966318685b990826b19e131e7c6f16",
+      "native_source_sha256": "258758ae01e0a21c4c78df3a36e395766780696160b92c6aa5df9b8e7c83b3ef",
+      "master_sha256": "a39ebc88dad9a3ead1e0e63886ea210921ba0eb8c2978c5c867e459a204b7b28",
+      "bytes": 6042,
+      "asset": "pics/art-v2/lt-context-pay-ten-v1.webp",
+      "review_report": "output/judges/number-time-routine-art-context-3.177.json",
+      "app_review_reports": [
+        "output/judges/number-time-routine-learning-3.178.json",
+        "output/judges/number-time-routine-product-3.178.json"
+      ]
+    },
+    {
+      "id": "lt-context-lukas-age-question-v2",
+      "native_source": "docs/art-direction/number-time-routine/lt-context-lukas-age-question-v2.svg",
+      "master": "docs/art-direction/number-time-routine/lt-context-lukas-age-question-v2.png",
+      "meaning": "Fixed boy Lukas and a cake marked with an unknown-age question, not counted candles, an actual birthday event or the learner’s age. Birutė remains the narrator/recorded voice; no numeric child age is exposed.",
+      "candidate_asset": "pics/art-v2/lt-context-lukas-age-question-v2.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "bounded app integration pass; caption contract remains required",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/number-time-routine-art-review/exports/lt-context-lukas-age-question-v2.webp",
+      "export_sha256": "3643b35333108249428f36e2cecf4b977dd3403e3c1ec8828a9618627a7166dc",
+      "native_source_sha256": "3e8a90c6dcbc61eceffacab6911d83f20508a6a95fa576b534441128b0fc8304",
+      "master_sha256": "986beca0aedc388dcede45d226e6743e2d0bada1e50cdce06d37ba9a5014c2b0",
+      "bytes": 11840,
+      "asset": "pics/art-v2/lt-context-lukas-age-question-v2.webp",
+      "review_report": "output/judges/number-time-routine-art-context-3.177.json",
+      "app_review_reports": [
+        "output/judges/number-time-routine-learning-3.178.json",
+        "output/judges/number-time-routine-product-3.178.json"
+      ]
+    },
+    {
+      "id": "lt-context-work-now-v1",
+      "native_source": "docs/art-direction/number-time-routine/lt-context-work-now-v1.svg",
+      "master": "docs/art-direction/number-time-routine/lt-context-work-now-v1.png",
+      "meaning": "In the assigned practice schedule, the currently marked day is highlighted for working now; another work day follows. No full-day exclusivity or specific hours are implied.",
+      "candidate_asset": "pics/art-v2/lt-context-work-now-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "bounded app integration pass; caption contract remains required",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/number-time-routine-art-review/exports/lt-context-work-now-v1.webp",
+      "export_sha256": "46b7d14b028583b3141eed001f3bb38d2c433aa54e5a77d5d63b92bb4b51de7a",
+      "native_source_sha256": "ca1bae954167bd85df47a920e8448fce3c69e5c09c62f35e64f95e54fa0fc514",
+      "master_sha256": "e16c6d86123d11cf9e4c02d67285d58f7cecf850b285edf18cfea7f6fc93c0db",
+      "bytes": 12154,
+      "asset": "pics/art-v2/lt-context-work-now-v1.webp",
+      "review_report": "output/judges/number-time-routine-art-context-3.177.json",
+      "app_review_reports": [
+        "output/judges/number-time-routine-learning-3.178.json",
+        "output/judges/number-time-routine-product-3.178.json"
+      ]
+    },
+    {
+      "id": "lt-context-work-next-day-v1",
+      "native_source": "docs/art-direction/number-time-routine/lt-context-work-next-day-v1.svg",
+      "master": "docs/art-direction/number-time-routine/lt-context-work-next-day-v1.png",
+      "meaning": "The same practice schedule highlights the next work day, relative to the marked current day. No real date or hours are invented.",
+      "candidate_asset": "pics/art-v2/lt-context-work-next-day-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "bounded app integration pass; caption contract remains required",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/number-time-routine-art-review/exports/lt-context-work-next-day-v1.webp",
+      "export_sha256": "ab6b6df3e8a21cd07d048599c4728e9f482b9d17f0f1e79463a775945aebf8d2",
+      "native_source_sha256": "5c760b4999f47cbfa81b7ae830221cf0e3ac6050fe0e2dbf3489f0d9dedf2406",
+      "master_sha256": "22c4694318355b42499b19d3e03629fc80e0204139a8a2e32af0575d8277c161",
+      "bytes": 12112,
+      "asset": "pics/art-v2/lt-context-work-next-day-v1.webp",
+      "review_report": "output/judges/number-time-routine-art-context-3.177.json",
+      "app_review_reports": [
+        "output/judges/number-time-routine-learning-3.178.json",
+        "output/judges/number-time-routine-product-3.178.json"
+      ]
+    },
+    {
+      "id": "lt-context-study-today-lt-v1",
+      "native_source": "docs/art-direction/number-time-routine/lt-context-study-today-lt-v1.svg",
+      "master": "docs/art-direction/number-time-routine/lt-context-study-today-lt-v1.png",
+      "meaning": "The current practice day includes Lithuanian study as well as work. The language flag is a course-language cue, not learner nationality; no full target words are printed.",
+      "candidate_asset": "pics/art-v2/lt-context-study-today-lt-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "bounded app integration pass; caption contract remains required",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/number-time-routine-art-review/exports/lt-context-study-today-lt-v1.webp",
+      "export_sha256": "1f73c551ca9d5fee4e934198c034c99ba0ea72d8456180bbc8ad7879caad9737",
+      "native_source_sha256": "f66d293cccd6da20c1affb56286ce2ea6db031865ac1d62e3da744675df2da41",
+      "master_sha256": "4918d3844341be65ec75fcdeb80b75bdecf1bcc639a5f8d97fd0a8c37a221a2b",
+      "bytes": 13560,
+      "asset": "pics/art-v2/lt-context-study-today-lt-v1.webp",
+      "review_report": "output/judges/number-time-routine-art-context-3.177.json",
+      "app_review_reports": [
+        "output/judges/number-time-routine-learning-3.178.json",
+        "output/judges/number-time-routine-product-3.178.json"
+      ]
+    },
+    {
+      "id": "lt-context-meeting-place-question-v1",
+      "native_source": "docs/art-direction/number-time-routine/lt-context-meeting-place-question-v1.svg",
+      "master": "docs/art-direction/number-time-routine/lt-context-meeting-place-question-v1.png",
+      "meaning": "Ask where the meeting will be. No incoming proposed time or place answer is exposed.",
+      "candidate_asset": "pics/art-v2/lt-context-meeting-place-question-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "bounded app integration pass; caption contract remains required",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/number-time-routine-art-review/exports/lt-context-meeting-place-question-v1.webp",
+      "export_sha256": "0a2c475f1fb31d878ed97cb8a45ae4f31e0a5d48c35c86747f73b68d26539150",
+      "native_source_sha256": "beb9b81a44c651a257e3a60b628cb19c980dd0947fabef9e79f9ef940adc576c",
+      "master_sha256": "46e882246ec21640af088fe8950264932c2e9371ddf20c79468646ce8604c43f",
+      "bytes": 12118,
+      "asset": "pics/art-v2/lt-context-meeting-place-question-v1.webp",
+      "review_report": "output/judges/number-time-routine-art-context-3.177.json",
+      "app_review_reports": [
+        "output/judges/number-time-routine-learning-3.178.json",
+        "output/judges/number-time-routine-product-3.178.json"
+      ]
+    },
+    {
+      "id": "lt-context-hurry-cafe-time-question-v1",
+      "native_source": "docs/art-direction/number-time-routine/lt-context-hurry-cafe-time-question-v1.svg",
+      "master": "docs/art-direction/number-time-routine/lt-context-hurry-cafe-time-question-v1.png",
+      "meaning": "The source explicitly has the learner hurry to the café. An open clock question supplies the response goal without exposing the incoming 12:30 or proposed 12:00.",
+      "candidate_asset": "pics/art-v2/lt-context-hurry-cafe-time-question-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "bounded app integration pass; caption contract remains required",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/number-time-routine-art-review/exports/lt-context-hurry-cafe-time-question-v1.webp",
+      "export_sha256": "7dae3b184b4a3dc21979296648abc9152872aff5bc898f92e02bb43ac0cc36d7",
+      "native_source_sha256": "8c3fa2ee1b800a74db697df8560797e477f34cacd929ebf57839ce44a001f705",
+      "master_sha256": "cb096255cf27ad9625dd8a04875b550ae9e37edba935778add6b713ba34683be",
+      "bytes": 14900,
+      "asset": "pics/art-v2/lt-context-hurry-cafe-time-question-v1.webp",
+      "review_report": "output/judges/number-time-routine-art-context-3.177.json",
+      "app_review_reports": [
+        "output/judges/number-time-routine-learning-3.178.json",
+        "output/judges/number-time-routine-product-3.178.json"
+      ]
+    },
+    {
+      "id": "lt-context-wake-seven-v2",
+      "native_source": "docs/art-direction/number-time-routine/lt-context-wake-seven-v2.svg",
+      "master": "docs/art-direction/number-time-routine/lt-context-wake-seven-v2.png",
+      "meaning": "An assigned seven-o’clock wake-up routine, with correct short hour hand, numeric7:00, rising arrow and morning sun. This is a response goal, not a real learner habit or bedtime.",
+      "candidate_asset": "pics/art-v2/lt-context-wake-seven-v2.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "bounded app integration pass; caption contract remains required",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/number-time-routine-art-review/exports/lt-context-wake-seven-v2.webp",
+      "export_sha256": "aacaf822556d65d30d127ed41ecbfdceecad0764fae25adb227b064b59715364",
+      "native_source_sha256": "9b2185ee25ae77e248b7ede4d457acae77e275f2fad7d2687e14a3b952abcf3e",
+      "master_sha256": "1996565866071877576007bcffbb335e28ab180ca5a8b5d0742b009ebfb1369f",
+      "bytes": 12808,
+      "asset": "pics/art-v2/lt-context-wake-seven-v2.webp",
+      "review_report": "output/judges/number-time-routine-art-context-3.177.json",
+      "app_review_reports": [
+        "output/judges/number-time-routine-learning-3.178.json",
+        "output/judges/number-time-routine-product-3.178.json"
+      ]
+    },
+    {
+      "id": "lt-context-wash-coffee-v2",
+      "native_source": "docs/art-direction/number-time-routine/lt-context-wash-coffee-v2.svg",
+      "master": "docs/art-direction/number-time-routine/lt-context-wash-coffee-v2.png",
+      "meaning": "A neutral face-washing symbol followed by coffee in the assigned morning routine; no learner identity or gender trait is drawn.",
+      "candidate_asset": "pics/art-v2/lt-context-wash-coffee-v2.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "bounded app integration pass; caption contract remains required",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/number-time-routine-art-review/exports/lt-context-wash-coffee-v2.webp",
+      "export_sha256": "0c68e04cb44bfe3a62aede2200c4d69179f8c72328c0a3c67086850717112bc5",
+      "native_source_sha256": "de9a21eb152fdd10feaf7b88930b8bed62dc3c36b03efcd9c40b6b4b8df48e15",
+      "master_sha256": "7eb2b2330b5ecc237b7f2d2d1aa189f269256b6ded4373653e3dbb09cc32d997",
+      "bytes": 10696,
+      "asset": "pics/art-v2/lt-context-wash-coffee-v2.webp",
+      "review_report": "output/judges/number-time-routine-art-context-3.177.json",
+      "app_review_reports": [
+        "output/judges/number-time-routine-learning-3.178.json",
+        "output/judges/number-time-routine-product-3.178.json"
+      ]
+    },
+    {
+      "id": "lt-context-home-cook-dinner-v1",
+      "native_source": "docs/art-direction/number-time-routine/lt-context-home-cook-dinner-v1.svg",
+      "master": "docs/art-direction/number-time-routine/lt-context-home-cook-dinner-v1.png",
+      "meaning": "Return home and then cook the evening meal in the assigned routine; no exact home address or meal preference is invented.",
+      "candidate_asset": "pics/art-v2/lt-context-home-cook-dinner-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "bounded app integration pass; caption contract remains required",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/number-time-routine-art-review/exports/lt-context-home-cook-dinner-v1.webp",
+      "export_sha256": "c39f0f238605a00ef54a093763a048ee8e9d32e869a9b98e4d8018b388c934ea",
+      "native_source_sha256": "39a04bc8eed79590ce0dbf7f6c7435ca27a6e7f005dcd8204569fcb4f391aa80",
+      "master_sha256": "ccc72bbcc30b1e9a25d60834b857361c7687fbb7db4041fcb785b2c58485c800",
+      "bytes": 10112,
+      "asset": "pics/art-v2/lt-context-home-cook-dinner-v1.webp",
+      "review_report": "output/judges/number-time-routine-art-context-3.177.json",
+      "app_review_reports": [
+        "output/judges/number-time-routine-learning-3.178.json",
+        "output/judges/number-time-routine-product-3.178.json"
+      ]
+    },
+    {
+      "id": "lt-context-never-late-v2",
+      "native_source": "docs/art-direction/number-time-routine/lt-context-never-late-v2.svg",
+      "master": "docs/art-direction/number-time-routine/lt-context-never-late-v2.png",
+      "meaning": "The assigned arrival record is consistently on time: checked clock symbols and an always marker. It is interpreted with the native question about lateness; no real learner record or specific appointment time is claimed.",
+      "candidate_asset": "pics/art-v2/lt-context-never-late-v2.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "bounded app integration pass; caption contract remains required",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/number-time-routine-art-review/exports/lt-context-never-late-v2.webp",
+      "export_sha256": "4ec68ff81c04d33273738d9b1174cacd5180878aedc94cacb7c26703b27d8329",
+      "native_source_sha256": "17c7261e31f8f367e0290096ca7185cdda33a4c6fd82d211f2650788a188d5ab",
+      "master_sha256": "7b4ff9ebe4602e44f04ac936c14ef82fd1e8de59e5641a6915c5a47d6f7a9781",
+      "bytes": 15186,
+      "asset": "pics/art-v2/lt-context-never-late-v2.webp",
+      "review_report": "output/judges/number-time-routine-art-context-3.177.json",
+      "app_review_reports": [
+        "output/judges/number-time-routine-learning-3.178.json",
+        "output/judges/number-time-routine-product-3.178.json"
+      ]
+    }
+  ],
+  "essential_caption_contract": "output/number-time-routine-art-review/binding-conditions.json"
+}

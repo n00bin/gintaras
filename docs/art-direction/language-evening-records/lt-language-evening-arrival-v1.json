@@ -1,0 +1,31 @@
+{
+  "id": "lt-language-evening-arrival-v1",
+  "conversation": "cv17",
+  "role": "First-person language evening; named Laura, learner outside frame",
+  "prompt": "Create one new illustrated language-course story panel using the supplied images as character/style references. Laura must match the portrait: short wavy dark-brown bob, warm medium peach skin, large brown eyes, round yellow earrings, dark-brown long-sleeved top with a cream collar, turquoise pinafore with one cream flower and coral centre. She is a participant at a language evening, not staff. Match the existing warm flat storybook artwork, rounded expressive shapes, subtle paper texture, navy/turquoise/amber/coral/cream palette. The same small round cream cafe table and amber chair recur in a cosy evening cafe, with a subtle window and warm lamp. First-person seated viewer: Laura is the only visible person and looks toward the viewer where appropriate. No learner body, hands, reflection or gender marker. No text, letters, labels, flags, subtitles, speech bubbles, watermark or frame. Keep actions large and readable at170px on a phone. Transparent background outside the coherent scene silhouette. Laura has just arrived beside the table, smiling warmly with one small greeting wave. An empty near-side place faces her. No cups or book yet.",
+  "references": [
+    "pics/art-v2/portrait-laura.webp",
+    "pics/art-v2/cafe2-introduces.webp"
+  ],
+  "generator": "built-in image_gen",
+  "status": "exported",
+  "review_status": "approved",
+  "master": "docs/art-direction/masters/lt-language-evening-arrival-v1.png",
+  "asset": "pics/art-v2/lt-language-evening-arrival-v1.webp",
+  "generation_prompt": "Create one new illustrated language-course story panel using the supplied images as character/style references. Laura must match the portrait: short wavy dark-brown bob, warm medium peach skin, large brown eyes, round yellow earrings, dark-brown long-sleeved top with a cream collar, turquoise pinafore with one cream flower and coral centre. She is a participant at a language evening, not staff. Match the existing warm flat storybook artwork, rounded expressive shapes, subtle paper texture, navy/turquoise/amber/coral/cream palette. The same small round cream cafe table and amber chair recur in a cosy evening cafe, with a subtle window and warm lamp. First-person seated viewer: Laura is the only visible person and looks toward the viewer where appropriate. No learner body, hands, reflection or gender marker. No text, letters, labels, flags, subtitles, speech bubbles, watermark or frame. Keep actions large and readable at170px on a phone. Transparent background outside the coherent scene silhouette. Laura has just arrived beside the table, smiling warmly with one small greeting wave. An empty near-side place faces her. No cups or book yet.",
+  "generated_source": "C:\\Users\\N00Bin\\.codex\\generated_images\\01a21eba-697b-7cf2-bb97-81fd2bd462f0\\exec-496e293e-ee02-4614-90dc-ccd02dbf7c89.png",
+  "master_sha256": "0b14d20ba0b1b7aaf1e14c9d12951536eeaf01908026f9a96b82d4437beadc92",
+  "export_sha256": "e6214a91576434c6bbead9005f1ee67d34c19318629a508bae3e0f892004cd20",
+  "bytes": 52884,
+  "reviewer": "root assistant visual review",
+  "reviewed_sha256": "e6214a91576434c6bbead9005f1ee67d34c19318629a508bae3e0f892004cd20",
+  "review_scope": "Viewed all six full generated masters and170/112/56px light/dark export sheets. Laura retains the portrait identity, outfit, bob and earrings; room, round table and amber chairs remain coherent. The offer has tea/coffee/water on a side tray; the later table has exactly two matching cups without asserting a chosen drink. Open book appears for reading and closes at departure. No learner body, gender marker or answer text. Scenes display at170px on normal phones,112px on short phones and96px in short-phone choices. Current chapter phone review verifies the whole scene alongside the native question and reply controls.56px is supplementary and does not carry all drink distinctions. Arrival/cups use an already-seated/end-of-action pose, which supports their dialogue moments without requiring a motion sequence.",
+  "review_evidence": [
+    "output/language-evening-art-review/art-light.png",
+    "output/language-evening-art-review/art-dark.png"
+  ],
+  "mobile_review_evidence": [
+    "output/language-evening-3.162/verification.json",
+    "output/language-evening-3.162/layout-verification.json"
+  ]
+}

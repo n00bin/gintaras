@@ -1,0 +1,19 @@
+{
+  "id": "lt-my-sister-is-tall-female-v1",
+  "generator": "built-in image_gen",
+  "prompt": "Use case: precise-object-edit. Image 1 is the existing Lithuanian course illustration and edit target. Image 2 is the female learner identity reference. Replace ONLY the learner with the same woman: warm brown shoulder-length wavy hair, warm skin, large oval eyes, golden yellow ordinary top, navy trousers, cream shoes. Preserve the exact original action, posture, emotion, gaze and ALL meaning cues. Preserve context-appropriate swimwear, goggles, blankets and accessories rather than ordinary clothes when context requires them. Change duplicate depictions of the learner consistently. Preserve all OTHER people exactly, especially the taller sister in purple and teal. Preserve furniture, food, tools, arrows, negation signs, flags, quantities and exact clock times. Match the flat warm textured storybook style. Complete uncropped scene and clean generous margins. Truly transparent background: no halo, glow, shadow outside subject, haze, gradient or backdrop. No new text. Asset: my-sister-is-tall. Replace ONLY the shorter yellow-top learner at left. Preserve the taller ponytailed sister in purple top and teal trousers at right; preserve the height difference and pointing.",
+  "references": [
+    "pics/art-v2/my-sister-is-tall.webp",
+    "docs/art-direction/masters/portrait-learner-female-v1.png"
+  ],
+  "status": "exported",
+  "scope": "Lithuanian remaining first-person learner artwork",
+  "master": "docs/art-direction/masters/lt-my-sister-is-tall-female-v1.png",
+  "asset": "pics/art-v2/lt-my-sister-is-tall-female-v1.webp",
+  "bytes": 38720,
+  "review_status": "approved",
+  "reviewer": "assistant visual review",
+  "reviewed_utc": "2026-11-30T19:06:23.064836+00:00",
+  "reviewed_sha256": "ea760dc52cfae856048c540b657ca7a9222684508c88c71987826323b37e164c",
+  "review_reason": "Generated output and final 112px/56px contact sheets reviewed on light and dark. Female identity, original actions, other cast, quantities, time/negation and body cues retained. This approves the gender variant; broader abstract-meaning and teaching-context work remains open."
+}

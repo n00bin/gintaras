@@ -1,0 +1,195 @@
+{
+  "status": "COMPLETE_BOUNDED_TRAIN_CONTEXT_AND_CHOICE_MILESTONES",
+  "build": "3.184/256",
+  "sources_sha256": {
+    "index.html": "9e5d2a9a330b278772658216746e76dc0b16b3b0382f07d33eefd9cb424990f3",
+    "sw.js": "b549cde2b4efdfd549fe9988f6c74f854699932ef79e79449dffcb9a20de58e9",
+    "lithuanian-dialogue-context.js": "6db9bce3f78d11fe7cf0550a9754fc6aa850b6c86819498f1201a86b9c1d1da5",
+    "tools/dialogue_cue_alt_text.json": "6133bdf2d7bf79d7dd1549d958f98ab85a509389b80e31b4441e468aa00ebc09",
+    "lang/lt.js": "8e247cee318a9a365e2192160976b12dde22708671122db9de06ca9ed73d27fc",
+    "lang/es.js": "2892fdc7e7f3bf3069a1d13900a3f0d77ad471af697635cb0ede6c837b006448"
+  },
+  "art_review": "output/judges/train-context-art-3.183.json",
+  "independent_reports": [
+    "output/judges/train-context-learning-reviewed-3.184.json",
+    "output/judges/train-context-product-reviewed-3.184.json"
+  ],
+  "baselines": [
+    "output/judges/train-duration-design-3.181.json",
+    "output/judges/conversation-choice-goals-3.183.json",
+    "output/train-context-3.184/outgoing-layout-baseline.json"
+  ],
+  "resolved_findings": [
+    "CONVERSATION-CHOICE-GOAL-01",
+    "TRAIN-STORY-OUTGOING-CUE-CLIPPED"
+  ],
+  "proof": [
+    "Train cv26 gains seven reviewed editable diagrams and two scoped reuses. Free-seat permission, unknown reason/workplace/opinion, current saved work/study role, fictional job-search/interesting-work choices, unknown finishing clock time and train-stop closure remain distinct.",
+    "Fifty-six root controls cover38phone states at320×568and390×844, current learner gender/job and fixed female Agne, five wrong-reply no-award cases, hidden incoming work details, three offline role/unknown-time help-and-Unicode-draft snapshots,135decoded/cache-planned cue files, prior luggage/narrator-age contexts and Spanish isolation.",
+    "Four complete authored paths cover both learner genders and both work-role branches. Twenty-three post-reply clarification/keyboard/history/no-award controls still pass on final source.",
+    "Eight scene goals pointed to choice objects removed by normal branch expansion. Display-only source-choice/selected-immediate-reply inference now marks them after that reply advances, never from selection alone or historic tried paths. Nineteen controls cover every current goal-bearing branch, genuine reload and renderer/no-award checks; no nested source choice exists in this corpus.",
+    "Initial outgoing-story reframing placed the current train clock around an older question, leaving a later learner reply below it and clipping the picture. Preserved baseline records picY36againstgoalsbottom110on320. Explicit outgoing story intentions now append a unique standalone cue after prior replies with no fabricated partner bubble/audio. Final geometry checks require the whole112pxpicture below the goal bar.",
+    "Both final independent reviews pass their recorded bounded actual-app checks. Exact failed/intermediate reports and pre-layout evidence are retained. Original finish-time question/duration non-answer stays exact, with optional guided explanation after reading or explicit meaning reveal; native source-quality follow-up stays open.",
+    "Both-language structure, published-ID/data safety,125curated alternatives with250gender bindings and1798-file packaging pass. Native packs/audio, original translations, grading/credit rules, CEFR path, FSRS and earned progress remain preserved against3.183."
+  ],
+  "open_findings": [
+    "Continue actual PATH order with cv27 Jauskis kaip namie, cv7 Ką veiki savaitgalį and cv6 Making plans; inspect complete source/roles before art or reply changes.",
+    "Whole-reference varied-skill, writing and transfer review remains open. Picture metadata reaches220of505Quickcards across20chapters, not approval of the remaining285cards.",
+    "Retain the native train duration-versus-finishing-time source-quality follow-up; optional explanation is not evidence of learner noticing, clarification skill or an aligned native answer."
+  ],
+  "limits": [
+    "Authored mature/taught fixtures and browser geometry/recovery, not human comprehension or native pronunciation.",
+    "The optional post-reply explanation remains guided support; this image batch does not turn the non-answer into an aligned finishing-time answer.",
+    "Full keyboard/native-device accessibility and spontaneous transfer remain beyond the scoped checks.",
+    "Displayed scene milestone inference only; no new course completion, memory or CEFR award.",
+    "All currently authored eight choice-goal targets and their branches; no nested choice exists in this source, so future nested authoring requires separate review.",
+    "Explicit transcript/meaning reveal is guided explanation, not an independent duration-versus-time comprehension test.",
+    "Authored-resume fixtures verify history and no hearing credit; real acoustic quality, every device and human delayed recall are unproven.",
+    "Full cv26 picture/context approval requires separate evidence; this note acknowledges a native source non-answer rather than rewriting or certifying it.",
+    "Bounded scripted software checks and AI judges do not prove native acoustics, spontaneous human transfer, delayed retention or fluency.",
+    "Complete CEFR release remains not ready. No commit, push or deployment."
+  ],
+  "assets": [
+    {
+      "id": "lt-context-train-seat-permission-v1",
+      "native_source": "docs/art-direction/train-context/lt-context-train-seat-permission-v1.svg",
+      "master": "docs/art-direction/train-context/lt-context-train-seat-permission-v1.png",
+      "meaning": "Allow the incoming passenger to use the free seat in this authored train scene. Check and arrow assign permission, not a real seat reservation or whole reply.",
+      "candidate_asset": "pics/art-v2/lt-context-train-seat-permission-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/train-context-art-review/exports/lt-context-train-seat-permission-v1.webp",
+      "export_sha256": "144d4c015e6e037db9ecc0aef109f065fc33b0885494cc12181acece79a5e645",
+      "native_source_sha256": "6ef9e7e81e07d24d6c168c44b59b8296f5892ae9f2e0c2a8057dc61fc411299d",
+      "master_sha256": "715984e294d68404bf3b1bbad0a977a5da8e35c25aa6d3b8c2eef296b8ffc850",
+      "bytes": 6316,
+      "asset": "pics/art-v2/lt-context-train-seat-permission-v1.webp",
+      "app_review_reports": [
+        "output/judges/train-context-learning-reviewed-3.184.json",
+        "output/judges/train-context-product-reviewed-3.184.json"
+      ]
+    },
+    {
+      "id": "lt-context-train-fatigue-why-v1",
+      "native_source": "docs/art-direction/train-context/lt-context-train-fatigue-why-v1.svg",
+      "master": "docs/art-direction/train-context/lt-context-train-fatigue-why-v1.png",
+      "meaning": "Agnė has said she is tired; ask why. The face is a fatigue mnemonic, not a diagnosis. No work, hospital or duration cause is supplied before her next reply.",
+      "candidate_asset": "pics/art-v2/lt-context-train-fatigue-why-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/train-context-art-review/exports/lt-context-train-fatigue-why-v1.webp",
+      "export_sha256": "268f669de22e2720547a3e9b2efd97cad785989a256a1932ea55233b5fd379b0",
+      "native_source_sha256": "ab9908bb2b15350b8c5c9b86fd3de8471ba420c3dacf3644261b3b9e1fcf4947",
+      "master_sha256": "ade7c39ecf042cebf589c5d1b026130cd7c455d605d7e7037f989964fe468c47",
+      "bytes": 10886,
+      "asset": "pics/art-v2/lt-context-train-fatigue-why-v1.webp",
+      "app_review_reports": [
+        "output/judges/train-context-learning-reviewed-3.184.json",
+        "output/judges/train-context-product-reviewed-3.184.json"
+      ]
+    },
+    {
+      "id": "lt-context-train-workplace-question-v2",
+      "native_source": "docs/art-direction/train-context/lt-context-train-workplace-question-v2.svg",
+      "master": "docs/art-direction/train-context/lt-context-train-workplace-question-v2.png",
+      "meaning": "Ask the location of Agnė’s work. Briefcase plus location question stays unknown; no hospital, nurse or address is supplied before incoming audio. V2 moves the question fully inside the location pin for small-screen legibility.",
+      "candidate_asset": "pics/art-v2/lt-context-train-workplace-question-v2.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/train-context-art-review/exports/lt-context-train-workplace-question-v2.webp",
+      "export_sha256": "e9979c717fa2d49a992e44761bd19e43a2e656143bd168bc9d4d75b5c1e3e425",
+      "native_source_sha256": "e5cbf9b60895aadf97dda3777b46eb9a20e551d0f73a46305268ec91f56528f6",
+      "master_sha256": "9eae4e1826b32228b4a6afb6b868b90fba2414159c9013d9264405b75b8735b7",
+      "bytes": 8636,
+      "asset": "pics/art-v2/lt-context-train-workplace-question-v2.webp",
+      "app_review_reports": [
+        "output/judges/train-context-learning-reviewed-3.184.json",
+        "output/judges/train-context-product-reviewed-3.184.json"
+      ]
+    },
+    {
+      "id": "lt-context-train-job-search-v1",
+      "native_source": "docs/art-direction/train-context/lt-context-train-job-search-v1.svg",
+      "master": "docs/art-direction/train-context/lt-context-train-job-search-v1.png",
+      "meaning": "Choose a fictional looking-for-work practice role. Search and briefcase do not establish the learner’s real employment or alter their saved profile.",
+      "candidate_asset": "pics/art-v2/lt-context-train-job-search-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/train-context-art-review/exports/lt-context-train-job-search-v1.webp",
+      "export_sha256": "15f743143261b2adb0aeca828d42c91590d89928143513dab267f24d30a88826",
+      "native_source_sha256": "f9a91d88c1cc21e9670000e0dac39a4f0646363ebae784208daee3024261dd9b",
+      "master_sha256": "49f8c0f8bb15feefc881ccbb2be9d40ebacbcb1d2cdbc3aff7b198cb48ffbd69",
+      "bytes": 10182,
+      "asset": "pics/art-v2/lt-context-train-job-search-v1.webp",
+      "app_review_reports": [
+        "output/judges/train-context-learning-reviewed-3.184.json",
+        "output/judges/train-context-product-reviewed-3.184.json"
+      ]
+    },
+    {
+      "id": "lt-context-train-interesting-work-v1",
+      "native_source": "docs/art-direction/train-context/lt-context-train-interesting-work-v1.svg",
+      "master": "docs/art-direction/train-context/lt-context-train-interesting-work-v1.png",
+      "meaning": "Assigned positive/interesting work reaction in the chosen practice branch. A star is a mnemonic; it does not imply the learner’s real job satisfaction.",
+      "candidate_asset": "pics/art-v2/lt-context-train-interesting-work-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/train-context-art-review/exports/lt-context-train-interesting-work-v1.webp",
+      "export_sha256": "07ec5fc4f43b7d890bc6e5cd575e0e5d1f220339386b8cd284d9d63213c53d3b",
+      "native_source_sha256": "d4c366d73a24d7891698755795608cbeea0245c49d256886aa34abd7a551372c",
+      "master_sha256": "2bda345ef8bc3dce649b4dd54c22fe0269387da6cfa10f5d4daf82cb116dd32e",
+      "bytes": 9394,
+      "asset": "pics/art-v2/lt-context-train-interesting-work-v1.webp",
+      "app_review_reports": [
+        "output/judges/train-context-learning-reviewed-3.184.json",
+        "output/judges/train-context-product-reviewed-3.184.json"
+      ]
+    },
+    {
+      "id": "lt-context-train-work-finish-question-v1",
+      "native_source": "docs/art-direction/train-context/lt-context-train-work-finish-question-v1.svg",
+      "master": "docs/art-direction/train-context/lt-context-train-work-finish-question-v1.png",
+      "meaning": "Ask for the unknown time when Agnė finishes work. Clock has no hands, numerals, twelve-hour duration or proposed answer. Duration/finish-time mismatch must be explained after her reply, never by this leading cue.",
+      "candidate_asset": "pics/art-v2/lt-context-train-work-finish-question-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/train-context-art-review/exports/lt-context-train-work-finish-question-v1.webp",
+      "export_sha256": "2ddf55fb3d4cc70da33c69f64edead9ee465dd670f7d0f3daaf6b5bf2adaf61d",
+      "native_source_sha256": "ecad2f07c7fad51c3cd63a1528ace68fe6419786f4de092efdff092a41f2c81f",
+      "master_sha256": "a629a617a13b2668cf1e301de2593ded36e5a6a7aac4ff3f5ff64e1697ef6ed1",
+      "bytes": 11754,
+      "asset": "pics/art-v2/lt-context-train-work-finish-question-v1.webp",
+      "app_review_reports": [
+        "output/judges/train-context-learning-reviewed-3.184.json",
+        "output/judges/train-context-product-reviewed-3.184.json"
+      ]
+    },
+    {
+      "id": "lt-context-train-stop-farewell-v1",
+      "native_source": "docs/art-direction/train-context/lt-context-train-stop-farewell-v1.svg",
+      "master": "docs/art-direction/train-context/lt-context-train-stop-farewell-v1.png",
+      "meaning": "Agnė reaches her train stop and the exchange closes warmly. Train, platform marker and positive speech reaction do not supply a shift end, duration, elapsed twenty-minute answer or real travel timetable.",
+      "candidate_asset": "pics/art-v2/lt-context-train-stop-farewell-v1.webp",
+      "status": "bound-reviewed-with-required-context",
+      "review_status": "pending",
+      "generator": "editable native SVG rendered in Chrome",
+      "export": "output/train-context-art-review/exports/lt-context-train-stop-farewell-v1.webp",
+      "export_sha256": "6369cc2e787e6a165070b140de2f7c221ac1ce266047f69681eaf4d322c989db",
+      "native_source_sha256": "d68952da7c2118154482d9594559ba2082d067be0b5b63f99a169846e1874635",
+      "master_sha256": "7f710a531b665d6eabbe149a7bc4ace52ebb436b21563c22dd0205844073ff02",
+      "bytes": 6958,
+      "asset": "pics/art-v2/lt-context-train-stop-farewell-v1.webp",
+      "app_review_reports": [
+        "output/judges/train-context-learning-reviewed-3.184.json",
+        "output/judges/train-context-product-reviewed-3.184.json"
+      ]
+    }
+  ],
+  "offline_dialogue_files": 135
+}

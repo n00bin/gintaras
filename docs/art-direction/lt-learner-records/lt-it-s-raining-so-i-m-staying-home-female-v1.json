@@ -1,0 +1,24 @@
+{
+  "id": "lt-it-s-raining-so-i-m-staying-home-female-v1",
+  "generator": "built-in image_gen",
+  "prompt": "Use case: precise-object-edit. Image 1 is the edit target, an approved vocabulary illustration. Image 2 is the identity reference for the female learner. Replace only the yellow-shirted male learner in image 1 with this female learner: warm brown shoulder-length wavy hair, warm skin tone, large oval eyes, plain golden yellow top, navy trousers, cream shoes. Preserve the original pose, action, expression, layout, all meaning cues and all objects. Match the flat warm lightly textured storybook style and clean outlines. Keep every object comfortably inside the square frame. No lettering, words, labels, watermark or new characters. Preserve genuine transparent background. Replace only the seated learner inside the cutaway red house. Keep the blue chair, turquoise book, window, and the outdoor cloud with falling raindrops. The learner stays inside because it is raining.",
+  "references": [
+    "pics/art-v2/it-s-raining-so-i-m-staying-home.webp",
+    "docs/art-direction/masters/portrait-learner-female-v1.png"
+  ],
+  "status": "exported",
+  "scope": "Four independently reproduced missing Lithuanian first-person learner variants",
+  "bindings": [
+    "u35b-1:4"
+  ],
+  "generation_prompt": "Use case: precise-object-edit. Image 1 is the edit target, an approved vocabulary illustration. Image 2 is the identity reference for the female learner. Replace only the yellow-shirted male learner in image 1 with this female learner: warm brown shoulder-length wavy hair, warm skin tone, large oval eyes, plain golden yellow top, navy trousers, cream shoes. Preserve the original pose, action, expression, layout, all meaning cues and all objects. Match the flat warm lightly textured storybook style and clean outlines. Keep every object comfortably inside the square frame. No lettering, words, labels, watermark or new characters. Preserve genuine transparent background. Replace only the seated learner inside the cutaway red house. Keep the blue chair, turquoise book, window, and the outdoor cloud with falling raindrops. The learner stays inside because it is raining.",
+  "prompt_input_encoding": "Read with explicit UTF8; actual prompt is ASCII-only.",
+  "master": "docs/art-direction/masters/lt-it-s-raining-so-i-m-staying-home-female-v1.png",
+  "asset": "pics/art-v2/lt-it-s-raining-so-i-m-staying-home-female-v1.webp",
+  "bytes": 25036,
+  "review_status": "approved",
+  "reviewer": "assistant visual review",
+  "reviewed_utc": "2026-12-02T04:26:14.324354+00:00",
+  "reviewed_sha256": "ffd26f84d1c74e76884af7a26c09dc878aa64f61e48f0fc8f1bfbd7a57720893",
+  "review_reason": "Viewed original/edit/reference and each generated output; reviewed final112px/56px light/dark sheets. Female learner identity, original clock-negation/fever/indoor-rain/remembered-park meaning cues, transparency and margins preserved. No added wording; male originals retained."
+}

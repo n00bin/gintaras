@@ -7602,7 +7602,37 @@ Object.assign(PICTURE_ASSETS,{
   "Me llamo Tomás": "art-v2/semantic-personal-name"
 });
 // END SEMANTIC IMAGE FIXES
-function picFor(lt){if(Object.prototype.hasOwnProperty.call(PERSONAL_PICTURES,lt))return PERSONAL_PICTURES[lt];return PICTURE_ASSETS[lt]||EMOJI[lt]||'';}
+/* Self-referential art follows the learner profile. Named partners and other
+   people (for example the doctor) keep their own pictures. Matching scenes use
+   reviewed shared female art; Spanish-only variants avoid false extra details. */
+const SPANISH_FEMALE_SELF_ART={
+  'Yo':'art-v2/lt-i-as-in-i-am-female-v1',
+  'Estoy aprendiendo':'art-v2/lt-i-m-learning-female-v1',
+  'Soy estudiante':'art-v2/lt-i-m-learning-female-v1',
+  'Bebo agua':'art-v2/lt-i-am-drinking-water-female-v1',
+  'Tengo hambre':'art-v2/lt-i-am-hungry-female-v1',
+  'Termino a las cinco':'art-v2/lt-i-work-until-five-female-v1',
+  'Tengo fiebre':'art-v2/lt-i-have-a-fever-female-v1',
+  'Tengo tos':'art-v2/lt-i-m-coughing-female-v1',
+  'Tengo calor':'art-v2/lt-i-m-hot-female-v1',
+  'No entiendo':'art-v2/lt-i-don-t-understand-female-v1',
+  'No como carne':'art-v2/lt-i-don-t-eat-meat-female-v1',
+  'Me visto':'art-v2/lt-semantic-i-get-dressed-female-v1',
+  'duermo':'art-v2/es-i-sleep-female-v1',
+  'Tengo frío':'art-v2/es-i-am-cold-female-v1',
+  'Estoy triste':'art-v2/es-i-am-sad-female-v1',
+  'Estoy enfermo':'art-v2/lt-i-am-sick-female-v1',
+  'Estoy enferma':'art-v2/lt-i-am-sick-female-v1'
+};
+const SPANISH_MALE_SELF_ART={'duermo':'art-v2/es-i-sleep-male-v1'};
+function picFor(lt){
+  if(LANG.code==='es'&&typeof S!=='undefined'){
+    const profile=S.me?.g==='f'?'f':'m',image=(profile==='f'?SPANISH_FEMALE_SELF_ART:SPANISH_MALE_SELF_ART)[lt];
+    if(image)return image;
+  }
+  if(Object.prototype.hasOwnProperty.call(PERSONAL_PICTURES,lt))return PERSONAL_PICTURES[lt];
+  return PICTURE_ASSETS[lt]||EMOJI[lt]||'';
+}
 function picFile(e){if(e.startsWith('art-v2/'))return 'pics/'+e+'.webp';let cps=[...e].map(ch=>ch.codePointAt(0).toString(16));if(!cps.includes('200d'))cps=cps.filter(c=>c!=='fe0f');return 'pics/'+cps.join('-')+'.svg';}
 function picHtml(lt,cls){const v=picFor(lt);if(!v)return '';cls=cls||'';
   if(v[0]==='#')return '<span class="pic tile '+cls+'" aria-hidden="true">'+esc(v.slice(1))+'</span>';
@@ -13110,7 +13140,7 @@ const wordRe=w=>new RegExp('(?<!\\p{L})'+w+'(?!\\p{L})','gu');
 function nameForms(n){return {nom:n,voc:n,ins:n};}
 const HAS_NAME=/(?<!\p{L})Tomás(?!\p{L})/u;
 /* What the app needs to put you into the course (see personalise() in index.html). */
-const PERS={nameLine:n=>'Me llamo '+n,fromRe:/de Estados Unidos/,femDefault:'',baseNames:['tomás','tomas'],studentLine:'Soy estudiante.',
+const PERS={nameLine:n=>'Me llamo '+n,fromRe:/de Estados Unidos/,femDefault:'Ana',baseNames:['tomás','tomas'],studentLine:'Soy estudiante.',
   jobLine:(j,g)=>(/^sin /.test(j[2])?'Estoy ':'Soy ')+(g==='f'?j[3]:j[2])+'.'};
 /* o: {name, g:'m'|'f', from:country code, au:true for the recording (which leaves the name out)} */
 function persText(t,role,o){

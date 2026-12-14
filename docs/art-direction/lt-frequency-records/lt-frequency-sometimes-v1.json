@@ -1,0 +1,23 @@
+{
+  "id": "lt-frequency-sometimes-v1",
+  "generator": "deterministic editable SVG",
+  "native_source": "docs/art-direction/lt-frequency/lt-frequency-sometimes-v1.svg",
+  "prompt": "Matched frequency cue: sometimes. Eight comparable occasions; 4 marked. No English, actor or gender marker. Counts are schematic contrasts, not exact definitions or a calendar week.",
+  "references": [
+    "pics/art-v2/sometimes.webp"
+  ],
+  "marked_occasions": 4,
+  "total_occasions": 8,
+  "status": "exported",
+  "review_status": "approved",
+  "master": "docs/art-direction/masters/lt-frequency-sometimes-v1.png",
+  "asset": "pics/art-v2/lt-frequency-sometimes-v1.webp",
+  "bytes": 12320,
+  "reviewer": "root assistant visual review",
+  "reviewed_sha256": "c4814ec9ff571ab21184962ab1104d68a07f0fb0d2e6c4b4733621fb94abb80e",
+  "review_scope": "Compared all four matching exports at 170, 112 and 56 pixels on light and dark backgrounds. All/some/one/zero marks remain distinct, with no actor or English labels. Schematic contrasts do not define numerical word-frequency thresholds.",
+  "review_evidence": [
+    "output/frequency-art-3.144/light.png",
+    "output/frequency-art-3.144/dark.png"
+  ]
+}

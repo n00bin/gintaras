@@ -131,15 +131,18 @@ def main():
                          'independentAssessment': False, 'evidence': plan['evidence']})
         report['languages'][lang] = rows
     report['structurePassed'] = not errors
+    html = (ROOT / 'index.html').read_text(encoding='utf8')
+    activation = re.search(r'const COURSE_V2\s*=\s*(true|false)\s*;', html)
+    report['localCourseEnabled'] = bool(activation and activation.group(1) == 'true')
+    report['readinessScope'] = 'Teaching structure is checked separately from complete CEFR curriculum/assessment validation. This audit does not determine general software publication readiness or learner proficiency.'
     report['releaseBlockers'] = [
         'Language and teaching-prerequisite review is not approved for every exact unit version.',
         'Selected CEFR scale goals are design targets; descriptor coverage and level demands need review.',
         'Main comprehension checks reuse prepared sources. Controlled A1–C2 transfer adds 96 reading documents and 96 separate recorded messages; broader genres, discourse and higher-level assessments remain unfinished.',
         'A1 speaking replay notes and writing now have local prepared-pattern coaching. Speaking, interaction, mediation and writing still lack calibrated independent assessment.',
         'Four workshops and a prepared-source capstone per target band do not establish a complete syllabus; breadth, variety and repeated transfer remain to be demonstrated.',
-        'The new course remains preview-only. The packaged build and an update from the current live build pass; full-course activation, manual accessibility review and deployment verification remain pending.'
+        ('Current source enables the course by default. This source audit does not verify complete manual accessibility coverage or the deployed build.' if report['localCourseEnabled'] else 'Current source does not enable the course by default. Activation, complete manual accessibility coverage and deployment verification require separate evidence.')
     ]
-    html = (ROOT / 'index.html').read_text(encoding='utf8')
     report['localBuild'] = int(re.search(r'const APP_VERSION=(\d+)', html).group(1))
     try:
         reference = subprocess.check_output(['git', 'show', 'origin/main:index.html'], cwd=ROOT,
@@ -154,6 +157,7 @@ def main():
              'Scope: all 60 connected units in the local Lithuanian and Mexican Spanish build. This is a source and workflow audit, not external validation or a learner proficiency result.', '',
              '**Teaching structure: ' + ('passed automated checks.**' if report['structurePassed'] else 'errors found.**'),
              '**Complete CEFR-course release: not ready.**', '',
+             report['readinessScope'], '',
              'The selected learning goals are authored interpretations linked to named scales in the [Council of Europe Companion volume](https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4). They are not official quotations or proof of full coverage.', '',
              '## Required learning sequence', '',
              'Vocabulary in source sentences → sentence patterns and explanations → supported source study → grammar and prepared-source comprehension → recorded speaking/interaction/mediation → writing, revision and scheduled recall.', '',

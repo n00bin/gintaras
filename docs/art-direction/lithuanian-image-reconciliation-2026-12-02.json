@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-02",
+  "release": "3.162",
+  "status": "Scoped reconciliation; current independent reference reviews pending",
+  "baseline": "docs/art-direction/bilingual-image-audit-2026-11-27.json",
+  "sources_sha256": {
+    "index.html": "76aa914b7af2f31f0a39a07184ca0134d163be03c310816a285bfba04009d475",
+    "sw.js": "890c26e0c20fdc4d91872e0c72c1c82dda1b02c85abd4f164d7863c8892d1924",
+    "lithuanian-learner-art.js": "db2e284ac1f9505000ef8de69da62951196f3e9139aa0039222ef2998b77abbe",
+    "lithuanian-stairwell-story.js": "d4e6b49c5900e524744d797916f823126a2740aa887a1e8c0d7387e3a7addfdb",
+    "lithuanian-river-story.js": "c203dbac2f07e39c6a08de101e2d34d6f9d64535100e646bc7ff23fc76777dcf",
+    "lithuanian-language-evening-story.js": "424b00aa462cbdc46a8eff9f519e9a867498d91013e4a37c5ea10df960c7e132",
+    "function-word-cues.js": "0030bcdfb59c879407da97911bb6357138e9c57b94e3b603131fa324b3a6e695",
+    "lang/lt.js": "8e247cee318a9a365e2192160976b12dde22708671122db9de06ca9ed73d27fc",
+    "lang/es.js": "2892fdc7e7f3bf3069a1d13900a3f0d77ad471af697635cb0ede6c837b006448"
+  },
+  "findings": [
+    {
+      "id": "G01",
+      "title": "The default learner portrait ignores the selected gender",
+      "original_languages": [
+        "lt",
+        "es"
+      ],
+      "current_scope_status": "Implemented in both languages",
+      "scope_note": "Default portrait follows saved learner gender; custom avatar choice is retained.",
+      "evidence": "output/learner-art-3.138/verification.json"
+    },
+    {
+      "id": "G02",
+      "title": "The café storybook hardcodes a male learner",
+      "original_languages": [
+        "lt"
+      ],
+      "current_scope_status": "Implemented for Lithuanian; Spanish deferred",
+      "scope_note": "Cafe male/female scene variants were added without changing named cast.",
+      "evidence": "docs/art-direction/learner-art-repairs-2026-11-28.json"
+    },
+    {
+      "id": "G03",
+      "title": "Feminine personalization loses illustrations or falls back to emoji",
+      "original_languages": [
+        "lt",
+        "es"
+      ],
+      "current_scope_status": "Reviewed Lithuanian candidate set implemented; broader claims withheld",
+      "scope_note": "Current registry covers64 female meanings/71stable IDs, plus separate identity/family/frequency cues. This is the reviewed candidate set, not proof for every possible sentence.",
+      "evidence": "output/lithuanian-learner-art-3.162/verification.json"
+    },
+    {
+      "id": "G04",
+      "title": "Some feminine or gender-neutral first-person phrases retain male artwork",
+      "original_languages": [
+        "lt",
+        "es"
+      ],
+      "current_scope_status": "Reviewed Lithuanian candidate set implemented; Spanish deferred",
+      "scope_note": "Original male art, fixed named/third-person identities and female variants are retained. Four later missing learner cases were repaired separately.",
+      "evidence": "docs/art-direction/lithuanian-missing-learner-batch-2026-12-01.json"
+    },
+    {
+      "id": "G05",
+      "title": "Personal identity and family diagrams still encode a male YOU",
+      "original_languages": [
+        "lt",
+        "es"
+      ],
+      "current_scope_status": "Lithuanian identity/family repairs implemented; Spanish deferred",
+      "scope_note": "Actor-free identity cues and six paired family meanings avoid a fixed male self while relatives retain their own gender.",
+      "evidence": "docs/art-direction/lithuanian-family-batch-2026-12-01.json"
+    },
+    {
+      "id": "M01",
+      "title": "My brother is tall no longer conveys height",
+      "original_languages": [
+        "es"
+      ],
+      "current_scope_status": "Spanish-only finding deferred",
+      "scope_note": "The original brother/height issue was scoped to Spanish. No Lithuanian repair is inferred from that finding.",
+      "evidence": "docs/art-direction/bilingual-image-audit-2026-11-27.json"
+    },
+    {
+      "id": "Q01",
+      "title": "Tiny family diagrams are weaker than the storybook artwork",
+      "original_languages": [
+        "lt",
+        "es"
+      ],
+      "current_scope_status": "Lithuanian family batch implemented; Spanish deferred",
+      "scope_note": "Six family meanings use matched self/relative diagrams with current v2 exports and phone review.",
+      "evidence": "docs/art-direction/lithuanian-family-batch-2026-12-01.json"
+    },
+    {
+      "id": "Q02",
+      "title": "Several discourse and frequency illustrations need clearer contrasts",
+      "original_languages": [
+        "lt",
+        "es"
+      ],
+      "current_scope_status": "Lithuanian contrasts implemented; latest independent cue review pending",
+      "scope_note": "Four frequency diagrams use a consistent occasion scale. Jau/kad/Tiesiog use paired examples and prerequisite-gated native context, with optional tracked help.",
+      "evidence": "output/function-words-3.162/verification.json"
+    },
+    {
+      "id": "R01",
+      "title": "Resumed conversation history omits story panels",
+      "original_languages": [
+        "lt"
+      ],
+      "current_scope_status": "Resume repairs implemented; scoped current controls recorded",
+      "scope_note": "Current Laura branch/help/draft recovery and prior cafe/stairwell/river recovery evidence remain separate, with original hashes.",
+      "evidence": "output/language-evening-3.162/verification.json"
+    },
+    {
+      "id": "S01",
+      "title": "Storybook coverage is limited to one conversation",
+      "original_languages": [
+        "lt",
+        "es"
+      ],
+      "current_scope_status": "Four Lithuanian picture-led chapters; further targeted review open",
+      "scope_note": "Current runtime has71 conversations and scene metadata for cv0,cv1,cv16,cv17. Missing metadata alone does not require a new picture for every line.",
+      "evidence": "output/story-needs-3.162/census.json"
+    },
+    {
+      "id": "S02",
+      "title": "Object and phrase reuse needs role-aware review",
+      "original_languages": [
+        "lt",
+        "es"
+      ],
+      "current_scope_status": "Named generic-object sample reconciled; broader role review open",
+      "scope_note": "Current BYID resolution maps the five named generic water/ticket/passport/suitcase/telephone assets to noun cards only. The drinking-water phrase uses its own action art. This does not certify all shared images or context-only cues.",
+      "evidence": "output/story-needs-3.162/census.json"
+    }
+  ],
+  "limits": [
+    "This reconciles historical findings with hash-bound repair evidence. It is not a fresh visual approval of every asset from the864-image bilingual baseline.",
+    "Current local profile/offline checks and chapter tests are separate from older independent reviews. New independent reference reviews are pending.",
+    "Spanish-specific work remains deferred until Lithuanian is the finished reference. No Spanish finding is closed merely because a Lithuanian counterpart changed.",
+    "Named people and third-person targets keep their own identity; saved learner gender is not applied indiscriminately to every person.",
+    "Software checks and AI review do not establish human fluency, native usage accuracy or delayed retention."
+  ]
+}

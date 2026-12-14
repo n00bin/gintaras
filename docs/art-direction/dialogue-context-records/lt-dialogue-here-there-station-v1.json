@@ -1,0 +1,20 @@
+{
+  "id": "lt-dialogue-here-there-station-v1",
+  "generator": "editable native SVG",
+  "native_source": "docs/art-direction/dialogue-context/lt-dialogue-here-there-station-v1.svg",
+  "master": "docs/art-direction/dialogue-context/lt-dialogue-here-there-station-v1.png",
+  "meaning": "The same forward-then-left schematic, with separate current-position and station markers; native speech supplies here and there. Not geographic navigation.",
+  "status": "exported",
+  "review_status": "approved",
+  "role": "Actor-free scene/communicative-intent cue, not a universal lexical definition",
+  "asset": "pics/art-v2/lt-dialogue-here-there-station-v1.webp",
+  "export_sha256": "eb119cb2169bcb7285e52fdbb0ebcf74d9e8076b9751c12e3730a6c29af27baa",
+  "bytes": 10778,
+  "reviewer": "root assistant native SVG/export visual review",
+  "reviewed_sha256": "eb119cb2169bcb7285e52fdbb0ebcf74d9e8076b9751c12e3730a6c29af27baa",
+  "review_scope": "Viewed170/112/56px light/dark WebP exports and authoring previews; full salt-request and left-route previews inspected. Shapes/arrows are scene-specific intentions alongside native speech. Route has one forward-then-left junction and railway icon; not geographic navigation. Actor-free cues contain no answer words or learner gender.56px is supplementary; primary scenes use170/112/96px.",
+  "review_evidence": [
+    "output/food-directions-art-review/export-light.png",
+    "output/food-directions-art-review/export-dark.png"
+  ]
+}

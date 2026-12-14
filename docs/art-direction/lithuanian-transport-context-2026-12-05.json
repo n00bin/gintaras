@@ -1,0 +1,240 @@
+{
+  "build": "3.169 / 241",
+  "status": "Bus/taxi story cue upgrade and two scoped form-preparation cases independently passed; broader Quick preparation/intent findings remain next.",
+  "sources_sha256": {
+    "index.html": "a04baf6b7b8dd9981e2be9555924082951ee4e8904ade297e1babf1596f12181",
+    "sw.js": "5ac6d034941698547769ab71fb42b8e2a323738f78b2a1b3a3517d51fe7f2d7c",
+    "lithuanian-dialogue-context.js": "05823865e0357269a83e5beddc4151ffe5526843908ecf1efe8d78bdf8bcb6fc",
+    "lang/lt.js": "8e247cee318a9a365e2192160976b12dde22708671122db9de06ca9ed73d27fc",
+    "lang/es.js": "2892fdc7e7f3bf3069a1d13900a3f0d77ad471af697635cb0ede6c837b006448"
+  },
+  "independent_report": "output/judges/transport-cues-product-3.169.json",
+  "next_baselines": [
+    "output/judges/quick-preparation-next-3.169.json",
+    "output/judges/quick-picture-context-next-3.169.json"
+  ],
+  "implemented": [
+    "cv23 bus-ticket then taxi chapter uses native/context pictures at14primary checkpoints, a visual practice visitor role, six finite shorter replies and ten new native SVG/WebP scene cues.",
+    "Departure and arrival have distinct clock/question endpoints; the boarding bay is LEFT, followed by hotel/address/fare/start/stop taxi intentions. Named Irena/Mindaugas and selected learner origin remain intact.",
+    "Two explicitly defined no-card partner forms,važiuojate and pirmą, become locally prepared after completed chapter exposure; ordinary/unseen card words and unlisted forms remain gated. Global vocabulary levels and records do not change.",
+    "Three rejected drafts were archived outside public assets. Original native/audio packs, stable IDs, CEFR content/order, earned progress and FSRS formulas remain intact."
+  ],
+  "proof": [
+    "Root38focused checks pass:14primary checkpoints, profiles/roles,12story/Quick shorter-reply actual-word/history/reload cases, five meaning/English negatives, saved help/draft and four exposure/ordinary-word boundaries.",
+    "Root28phone positions, two full selected chapter branches,67cached picture files and nine controlled recognizer-output cases pass. Actual fullUIcompletion checks confirm the two authored forms become locally prepared afterward.",
+    "Independent21bounded checks pass with stable hashes: seven small-phone cues, two visitor/profile controls, three preparation/scope boundaries, six shorter replies with credit/reload and three negatives. Root-only full-flow/offline/speech scopes remain separate.",
+    "Both courses, data/ID safety, required curriculum structure audit and1740-file public package preflight pass."
+  ],
+  "open_findings": [
+    "QUICK-PREP-01: wider all-taught/all-chapters-completed census has165of505Quick cards held out per gender. The two-form cv23 fix is not a general preparation repair; minučių still holds cv23:7 out.",
+    "CV10-GREETING-GLOSS-01: Sveikas in a greeting is incorrectly associated with healthy; female Sveika has no definition. Repair the greeting sense in context without borrowing the health card.",
+    "QUICK-INTENT-CONTEXT-01: Quick chat does not reuse story beat/choice pictures, so expected salt/arrival/water intentions can remain unclear without script memory or English help."
+  ],
+  "limits": [
+    "Story cues and scoped readiness passes do not approve allQuick preparation or picture support; the next audits explicitly preserve those gaps.",
+    "Schematic route/clock/address pictures are not real schedules or geographic directions. Original brief native time fragments remain unchanged.",
+    "Known-word/overdue fixtures, generated assets and injected recognition are not human proficiency, native pronunciation or long-term retention evidence."
+  ],
+  "assets": [
+    {
+      "id": "lt-dialogue-bus-ticket-kaunas-v1",
+      "generator": "editable native SVG",
+      "native_source": "docs/art-direction/dialogue-context/lt-dialogue-bus-ticket-kaunas-v1.svg",
+      "master": "docs/art-direction/dialogue-context/lt-dialogue-bus-ticket-kaunas-v1.png",
+      "meaning": "A bus ticket destination is Kaunas. The native place label supplies the destination; it does not print the request or assign learner gender.",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "Actor-free bus-ticket/taxi context cue, not geographic navigation",
+      "asset": "pics/art-v2/lt-dialogue-bus-ticket-kaunas-v1.webp",
+      "export_sha256": "982d096745ef00a2d41ef3fe4bbdaa4f98d0a9566c8eacb75cec40a4e194e152",
+      "bytes": 9796,
+      "reviewer": "root assistant native SVG/export semantic review",
+      "reviewed_sha256": "982d096745ef00a2d41ef3fe4bbdaa4f98d0a9566c8eacb75cec40a4e194e152",
+      "review_scope": "Viewed170/112/56px light/dark WebP sheets, full departure/arrival clock and open-palm stop previews. The10cues distinguish bus-ticket/time/bay from later taxi/hotel/address/fare/start/stop. Native Vilnius/Kaunas labels supply route facts, not a full reply. Clock ticks show a time question at origin versus destination without inventing an actual time; bay direction is LEFT. Open palm uses the rendered standard stop glyph, not the rejected first outline. No learner appearance, train/running scene, real address or geographic route is invented. Primary170/112/96px cues are supported by native messages;56px is supplementary.",
+      "review_evidence": [
+        "output/transport-context-art-review/export-light.png",
+        "output/transport-context-art-review/export-dark.png"
+      ]
+    },
+    {
+      "id": "lt-dialogue-bus-departure-time-v2",
+      "generator": "editable native SVG",
+      "native_source": "docs/art-direction/dialogue-context/lt-dialogue-bus-departure-time-v2.svg",
+      "master": "docs/art-direction/dialogue-context/lt-dialogue-bus-departure-time-v2.png",
+      "meaning": "Ask about the time at the start of the Vilnius-to-Kaunas bus journey. The clock/question is at the origin, not arrival; no answer time is printed.",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "Actor-free bus-ticket/taxi context cue, not geographic navigation",
+      "asset": "pics/art-v2/lt-dialogue-bus-departure-time-v2.webp",
+      "export_sha256": "646bc9ea73d3ff939b7c4a8583692ecadf9e4d531e437a9a6f37080374625804",
+      "bytes": 13100,
+      "reviewer": "root assistant native SVG/export semantic review",
+      "reviewed_sha256": "646bc9ea73d3ff939b7c4a8583692ecadf9e4d531e437a9a6f37080374625804",
+      "review_scope": "Viewed170/112/56px light/dark WebP sheets, full departure/arrival clock and open-palm stop previews. The10cues distinguish bus-ticket/time/bay from later taxi/hotel/address/fare/start/stop. Native Vilnius/Kaunas labels supply route facts, not a full reply. Clock ticks show a time question at origin versus destination without inventing an actual time; bay direction is LEFT. Open palm uses the rendered standard stop glyph, not the rejected first outline. No learner appearance, train/running scene, real address or geographic route is invented. Primary170/112/96px cues are supported by native messages;56px is supplementary.",
+      "review_evidence": [
+        "output/transport-context-art-review/export-light.png",
+        "output/transport-context-art-review/export-dark.png"
+      ]
+    },
+    {
+      "id": "lt-dialogue-bus-arrival-time-v2",
+      "generator": "editable native SVG",
+      "native_source": "docs/art-direction/dialogue-context/lt-dialogue-bus-arrival-time-v2.svg",
+      "master": "docs/art-direction/dialogue-context/lt-dialogue-bus-arrival-time-v2.png",
+      "meaning": "Ask about the time at the Kaunas end of the same bus journey. The clock/question is at the destination, not departure; no answer time is printed.",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "Actor-free bus-ticket/taxi context cue, not geographic navigation",
+      "asset": "pics/art-v2/lt-dialogue-bus-arrival-time-v2.webp",
+      "export_sha256": "7a148a25614e071207eb887237b601dac50396674f48114e664299587d046f3b",
+      "bytes": 13146,
+      "reviewer": "root assistant native SVG/export semantic review",
+      "reviewed_sha256": "7a148a25614e071207eb887237b601dac50396674f48114e664299587d046f3b",
+      "review_scope": "Viewed170/112/56px light/dark WebP sheets, full departure/arrival clock and open-palm stop previews. The10cues distinguish bus-ticket/time/bay from later taxi/hotel/address/fare/start/stop. Native Vilnius/Kaunas labels supply route facts, not a full reply. Clock ticks show a time question at origin versus destination without inventing an actual time; bay direction is LEFT. Open palm uses the rendered standard stop glyph, not the rejected first outline. No learner appearance, train/running scene, real address or geographic route is invented. Primary170/112/96px cues are supported by native messages;56px is supplementary.",
+      "review_evidence": [
+        "output/transport-context-art-review/export-light.png",
+        "output/transport-context-art-review/export-dark.png"
+      ]
+    },
+    {
+      "id": "lt-dialogue-bus-bay-question-v1",
+      "generator": "editable native SVG",
+      "native_source": "docs/art-direction/dialogue-context/lt-dialogue-bus-bay-question-v1.svg",
+      "master": "docs/art-direction/dialogue-context/lt-dialogue-bus-bay-question-v1.png",
+      "meaning": "An open location question about the bus boarding bay. No left/right answer is supplied before the clerk speaks.",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "Actor-free bus-ticket/taxi context cue, not geographic navigation",
+      "asset": "pics/art-v2/lt-dialogue-bus-bay-question-v1.webp",
+      "export_sha256": "6741be3770e1da471e5b369b0f91604fb383adf8b4fc93dba895a25b95904daa",
+      "bytes": 8728,
+      "reviewer": "root assistant native SVG/export semantic review",
+      "reviewed_sha256": "6741be3770e1da471e5b369b0f91604fb383adf8b4fc93dba895a25b95904daa",
+      "review_scope": "Viewed170/112/56px light/dark WebP sheets, full departure/arrival clock and open-palm stop previews. The10cues distinguish bus-ticket/time/bay from later taxi/hotel/address/fare/start/stop. Native Vilnius/Kaunas labels supply route facts, not a full reply. Clock ticks show a time question at origin versus destination without inventing an actual time; bay direction is LEFT. Open palm uses the rendered standard stop glyph, not the rejected first outline. No learner appearance, train/running scene, real address or geographic route is invented. Primary170/112/96px cues are supported by native messages;56px is supplementary.",
+      "review_evidence": [
+        "output/transport-context-art-review/export-light.png",
+        "output/transport-context-art-review/export-dark.png"
+      ]
+    },
+    {
+      "id": "lt-dialogue-bus-bay-left-v1",
+      "generator": "editable native SVG",
+      "native_source": "docs/art-direction/dialogue-context/lt-dialogue-bus-bay-left-v1.svg",
+      "master": "docs/art-direction/dialogue-context/lt-dialogue-bus-bay-left-v1.png",
+      "meaning": "After the native direction, the bus boarding bays are to the left. This is a schematic direction cue, not a geographic station plan.",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "Actor-free bus-ticket/taxi context cue, not geographic navigation",
+      "asset": "pics/art-v2/lt-dialogue-bus-bay-left-v1.webp",
+      "export_sha256": "90ffa26664aadf9382aeaf05141aca1fc5b10d806a902aef35b295bf46aee9fb",
+      "bytes": 8460,
+      "reviewer": "root assistant native SVG/export semantic review",
+      "reviewed_sha256": "90ffa26664aadf9382aeaf05141aca1fc5b10d806a902aef35b295bf46aee9fb",
+      "review_scope": "Viewed170/112/56px light/dark WebP sheets, full departure/arrival clock and open-palm stop previews. The10cues distinguish bus-ticket/time/bay from later taxi/hotel/address/fare/start/stop. Native Vilnius/Kaunas labels supply route facts, not a full reply. Clock ticks show a time question at origin versus destination without inventing an actual time; bay direction is LEFT. Open palm uses the rendered standard stop glyph, not the rejected first outline. No learner appearance, train/running scene, real address or geographic route is invented. Primary170/112/96px cues are supported by native messages;56px is supplementary.",
+      "review_evidence": [
+        "output/transport-context-art-review/export-light.png",
+        "output/transport-context-art-review/export-dark.png"
+      ]
+    },
+    {
+      "id": "lt-dialogue-taxi-hotel-request-v1",
+      "generator": "editable native SVG",
+      "native_source": "docs/art-direction/dialogue-context/lt-dialogue-taxi-hotel-request-v1.svg",
+      "master": "docs/art-direction/dialogue-context/lt-dialogue-taxi-hotel-request-v1.png",
+      "meaning": "A taxi ride is requested toward the hotel/bed symbol. No hotel name or learner appearance is invented.",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "Actor-free bus-ticket/taxi context cue, not geographic navigation",
+      "asset": "pics/art-v2/lt-dialogue-taxi-hotel-request-v1.webp",
+      "export_sha256": "961db1320d80d734626dfa86f622215134dc411bda590b56532f6f46ac5414d2",
+      "bytes": 10668,
+      "reviewer": "root assistant native SVG/export semantic review",
+      "reviewed_sha256": "961db1320d80d734626dfa86f622215134dc411bda590b56532f6f46ac5414d2",
+      "review_scope": "Viewed170/112/56px light/dark WebP sheets, full departure/arrival clock and open-palm stop previews. The10cues distinguish bus-ticket/time/bay from later taxi/hotel/address/fare/start/stop. Native Vilnius/Kaunas labels supply route facts, not a full reply. Clock ticks show a time question at origin versus destination without inventing an actual time; bay direction is LEFT. Open palm uses the rendered standard stop glyph, not the rejected first outline. No learner appearance, train/running scene, real address or geographic route is invented. Primary170/112/96px cues are supported by native messages;56px is supplementary.",
+      "review_evidence": [
+        "output/transport-context-art-review/export-light.png",
+        "output/transport-context-art-review/export-dark.png"
+      ]
+    },
+    {
+      "id": "lt-dialogue-show-hotel-address-v1",
+      "generator": "editable native SVG",
+      "native_source": "docs/art-direction/dialogue-context/lt-dialogue-show-hotel-address-v1.svg",
+      "master": "docs/art-direction/dialogue-context/lt-dialogue-show-hotel-address-v1.png",
+      "meaning": "The hotel address card is available to show the driver; lines stand for an address without inventing a real personal address.",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "Actor-free bus-ticket/taxi context cue, not geographic navigation",
+      "asset": "pics/art-v2/lt-dialogue-show-hotel-address-v1.webp",
+      "export_sha256": "37ddfa850bb0670e167f25782de60ca33769d04c34f3b6b291d0965578ced4f3",
+      "bytes": 7364,
+      "reviewer": "root assistant native SVG/export semantic review",
+      "reviewed_sha256": "37ddfa850bb0670e167f25782de60ca33769d04c34f3b6b291d0965578ced4f3",
+      "review_scope": "Viewed170/112/56px light/dark WebP sheets, full departure/arrival clock and open-palm stop previews. The10cues distinguish bus-ticket/time/bay from later taxi/hotel/address/fare/start/stop. Native Vilnius/Kaunas labels supply route facts, not a full reply. Clock ticks show a time question at origin versus destination without inventing an actual time; bay direction is LEFT. Open palm uses the rendered standard stop glyph, not the rejected first outline. No learner appearance, train/running scene, real address or geographic route is invented. Primary170/112/96px cues are supported by native messages;56px is supplementary.",
+      "review_evidence": [
+        "output/transport-context-art-review/export-light.png",
+        "output/transport-context-art-review/export-dark.png"
+      ]
+    },
+    {
+      "id": "lt-dialogue-taxi-fare-question-v1",
+      "generator": "editable native SVG",
+      "native_source": "docs/art-direction/dialogue-context/lt-dialogue-taxi-fare-question-v1.svg",
+      "master": "docs/art-direction/dialogue-context/lt-dialogue-taxi-fare-question-v1.png",
+      "meaning": "Ask about the price of the taxi ride before an amount is given. The banknote has no numeric answer.",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "Actor-free bus-ticket/taxi context cue, not geographic navigation",
+      "asset": "pics/art-v2/lt-dialogue-taxi-fare-question-v1.webp",
+      "export_sha256": "e7c3e31946bed3096a19251b7a8ec2fc61e1ff59384456326dd15682dc56a509",
+      "bytes": 11726,
+      "reviewer": "root assistant native SVG/export semantic review",
+      "reviewed_sha256": "e7c3e31946bed3096a19251b7a8ec2fc61e1ff59384456326dd15682dc56a509",
+      "review_scope": "Viewed170/112/56px light/dark WebP sheets, full departure/arrival clock and open-palm stop previews. The10cues distinguish bus-ticket/time/bay from later taxi/hotel/address/fare/start/stop. Native Vilnius/Kaunas labels supply route facts, not a full reply. Clock ticks show a time question at origin versus destination without inventing an actual time; bay direction is LEFT. Open palm uses the rendered standard stop glyph, not the rejected first outline. No learner appearance, train/running scene, real address or geographic route is invented. Primary170/112/96px cues are supported by native messages;56px is supplementary.",
+      "review_evidence": [
+        "output/transport-context-art-review/export-light.png",
+        "output/transport-context-art-review/export-dark.png"
+      ]
+    },
+    {
+      "id": "lt-dialogue-taxi-start-v1",
+      "generator": "editable native SVG",
+      "native_source": "docs/art-direction/dialogue-context/lt-dialogue-taxi-start-v1.svg",
+      "master": "docs/art-direction/dialogue-context/lt-dialogue-taxi-start-v1.png",
+      "meaning": "The fare has been given and the taxi is ready to begin moving. Vehicle motion, not running or catching a train.",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "Actor-free bus-ticket/taxi context cue, not geographic navigation",
+      "asset": "pics/art-v2/lt-dialogue-taxi-start-v1.webp",
+      "export_sha256": "c5616bb8deca17d8732e8d97a02d5dc59b2e6f13980632a13be189286edf32f3",
+      "bytes": 11222,
+      "reviewer": "root assistant native SVG/export semantic review",
+      "reviewed_sha256": "c5616bb8deca17d8732e8d97a02d5dc59b2e6f13980632a13be189286edf32f3",
+      "review_scope": "Viewed170/112/56px light/dark WebP sheets, full departure/arrival clock and open-palm stop previews. The10cues distinguish bus-ticket/time/bay from later taxi/hotel/address/fare/start/stop. Native Vilnius/Kaunas labels supply route facts, not a full reply. Clock ticks show a time question at origin versus destination without inventing an actual time; bay direction is LEFT. Open palm uses the rendered standard stop glyph, not the rejected first outline. No learner appearance, train/running scene, real address or geographic route is invented. Primary170/112/96px cues are supported by native messages;56px is supplementary.",
+      "review_evidence": [
+        "output/transport-context-art-review/export-light.png",
+        "output/transport-context-art-review/export-dark.png"
+      ]
+    },
+    {
+      "id": "lt-dialogue-taxi-stop-here-v2",
+      "generator": "editable native SVG",
+      "native_source": "docs/art-direction/dialogue-context/lt-dialogue-taxi-stop-here-v2.svg",
+      "master": "docs/art-direction/dialogue-context/lt-dialogue-taxi-stop-here-v2.png",
+      "meaning": "Ask the taxi to stop at the indicated current place. A clear open-palm stop glyph and marker do not invent a traffic sign or exact street location.",
+      "status": "exported",
+      "review_status": "approved",
+      "role": "Actor-free bus-ticket/taxi context cue, not geographic navigation",
+      "asset": "pics/art-v2/lt-dialogue-taxi-stop-here-v2.webp",
+      "export_sha256": "0a3494293c6764933dba91b9327c9ae3a0602513273135be5af017e1b878901b",
+      "bytes": 11958,
+      "reviewer": "root assistant native SVG/export semantic review",
+      "reviewed_sha256": "0a3494293c6764933dba91b9327c9ae3a0602513273135be5af017e1b878901b",
+      "review_scope": "Viewed170/112/56px light/dark WebP sheets, full departure/arrival clock and open-palm stop previews. The10cues distinguish bus-ticket/time/bay from later taxi/hotel/address/fare/start/stop. Native Vilnius/Kaunas labels supply route facts, not a full reply. Clock ticks show a time question at origin versus destination without inventing an actual time; bay direction is LEFT. Open palm uses the rendered standard stop glyph, not the rejected first outline. No learner appearance, train/running scene, real address or geographic route is invented. Primary170/112/96px cues are supported by native messages;56px is supplementary.",
+      "review_evidence": [
+        "output/transport-context-art-review/export-light.png",
+        "output/transport-context-art-review/export-dark.png"
+      ]
+    }
+  ]
+}

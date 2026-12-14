@@ -1,0 +1,19 @@
+{
+  "id": "lt-i-tidy-up-female-v1",
+  "generator": "built-in image_gen",
+  "prompt": "Use case: precise-object-edit. Image 1 is the existing Lithuanian course illustration and edit target. Image 2 is the female learner identity reference. Replace ONLY the learner with the same woman: warm brown shoulder-length wavy hair, warm skin, large oval eyes, golden yellow ordinary top, navy trousers, cream shoes. Preserve the exact original action, posture, emotion, gaze and ALL meaning cues. Preserve context-appropriate swimwear, goggles, blankets and accessories rather than ordinary clothes when context requires them. Change duplicate depictions of the learner consistently. Preserve all OTHER people exactly, especially the taller sister in purple and teal. Preserve furniture, food, tools, arrows, negation signs, flags, quantities and exact clock times. Match the flat warm textured storybook style. Complete uncropped scene and clean generous margins. Truly transparent background: no halo, glow, shadow outside subject, haze, gradient or backdrop. No new text. Asset: i-tidy-up. Preserve the original meaning without adding anything.",
+  "references": [
+    "pics/art-v2/i-tidy-up.webp",
+    "docs/art-direction/masters/portrait-learner-female-v1.png"
+  ],
+  "status": "exported",
+  "scope": "Lithuanian remaining first-person learner artwork",
+  "master": "docs/art-direction/masters/lt-i-tidy-up-female-v1.png",
+  "asset": "pics/art-v2/lt-i-tidy-up-female-v1.webp",
+  "bytes": 32570,
+  "review_status": "approved",
+  "reviewer": "assistant visual review",
+  "reviewed_utc": "2026-11-30T19:06:22.779892+00:00",
+  "reviewed_sha256": "2b83ef75f02f89a02c908f978de75f94e0c76e7915511249e4d95e1fd2c95920",
+  "review_reason": "Generated output and final 112px/56px contact sheets reviewed on light and dark. Female identity, original actions, other cast, quantities, time/negation and body cues retained. This approves the gender variant; broader abstract-meaning and teaching-context work remains open."
+}
