@@ -67,6 +67,14 @@ diagramNames.push('cv49-patience-listen-v1','cv49-delegate-v1','cv49-lead-team-v
 Object.assign(descriptions,{"cv49-patience-listen-v1": "An hourglass for patience, an ear for listening, and two people calming a conflict.", "cv49-delegate-v1": "A person with too many tasks, and an arrow handing work to a team.", "cv49-lead-team-v1": "A person above a team with an upward arrow: more responsibility, leading a team.", "cv49-dept-learn-v1": "An office building for a department, an open book and an upward arrow: keep learning."});
 diagramNames.push('cv50-back-week-v1','cv50-furniture-v1','cv50-lower-here-v1','cv50-work-computer-v1');
 Object.assign(descriptions,{"cv50-back-week-v1": "A sore back, a calendar marked 7, and a morning sun.", "cv50-furniture-v1": "An arrow back in time and a person carrying a sofa.", "cv50-lower-here-v1": "A no mark and a person with a pain mark low on the back.", "cv50-work-computer-v1": "A laptop with a question mark."});
+diagramNames.push('cv51-beach-mountains-v1','cv51-both-v1','cv51-croatia-day-v1','cv51-deal-hotel-v1');
+Object.assign(descriptions,{"cv51-beach-mountains-v1": "The Greek flag and a beach with a bored face, and mountains with a check: you prefer the mountains.", "cv51-both-v1": "Sea and mountains together with a question mark.", "cv51-croatia-day-v1": "Mountains with the morning sun, then the sea with the afternoon sun.", "cv51-deal-hotel-v1": "A check mark, the evening moon, a phone and a hotel: you will look for a hotel tonight."});
+diagramNames.push('cv52-too-much-v1','cv52-check-tables-v1','cv52-tomorrow-help-v1');
+Object.assign(descriptions,{"cv52-too-much-v1": "A tall pile of work, a report and a calendar marked Friday.", "cv52-check-tables-v1": "A table of figures with a check and a question mark: could you check the figures?", "cv52-tomorrow-help-v1": "A calendar pointing to tomorrow with a check, and help passed back to the colleague next time."});
+diagramNames.push('cv53-sorry-birthday-v1','cv53-right-hospital-v1','cv53-better-never-again-v1','cv53-coffee-treat-v1');
+Object.assign(descriptions,{"cv53-sorry-birthday-v1": "A person apologising beside a birthday cake crossed out: you missed the birthday.", "cv53-right-hospital-v1": "A yes mark, a phone you should have used, and a hospital.", "cv53-better-never-again-v1": "A smiling face for better now, and a no mark: it will not happen again.", "cv53-coffee-treat-v1": "A heart, a coffee cup and a calendar marked Saturday."});
+diagramNames.push('cv54-broken-v1','cv54-receipt-refund-v1','cv54-money-back-v1');
+Object.assign(descriptions,{"cv54-broken-v1": "An arrow back in time, headphones with a broken line, and a no mark: they no longer work.", "cv54-receipt-refund-v1": "A yes mark, the receipt, and money coming back.", "cv54-money-back-v1": "Money coming back, the headphones, and an unhappy face: you did not like them."});
 function image(key,g){if(!key?.startsWith('dialogue:'))return null;const name=key.slice(9),ref=refs[name],file=ref?'pics/art-v2/'+(ref[g==='f'?1:0]||ref[0])+'.webp':diagramNames.includes(name)?diagram(name):null;return file?{file,alt:descriptions[name]||'Conversation context'}:null;}
 const files=()=>[...new Set([...diagramNames.map(diagram),...Object.values(refs).flat().map(name=>'pics/art-v2/'+name+'.webp')])];
 const cue=name=>'dialogue:'+name,beat=(name,text)=>[[cue(name)],text];
@@ -114,6 +122,10 @@ function apply(by){
  newsApply(by);
  leaderApply(by);
  backApply(by);
+ holidayApply(by);
+ helpApply(by);
+ apologyApply(by);
+ refundApply(by);
  const train=by?.cv26;if(train)train.replyContextNotes={'cv26:12':'Agnė tells you how long she works. She has not said when she finishes.'};
 }
 diagramNames.push('salt-request-v1','table-two-v1','recommendation-v1','bill-request-v1','food-enjoyed-v1','straight-left-station-v1','here-there-station-v1','map-request-v1','station-distance-v1');
@@ -816,6 +828,72 @@ function backApply(by){
    'cv50:3':homeWeekendBeat('cv50-furniture-v1','Last week you carried furniture · when you were moving'),
    'cv50:5':homeWeekendBeat('cv50-lower-here-v1','No · it only hurts lower down, here'),
    'cv50:7':homeWeekendBeat('cv50-work-computer-v1','Ask if you can work · you work at a computer')
+  };
+ }
+}
+
+/* (3.214) cv51: picture-led replies. Each caption names every part the reply needs; the English sentence stays behind
+   help. The preferences are a practice role. */
+function holidayApply(by){
+ install(by?.cv51,'Your partner Agnė wants a beach holiday; you prefer the mountains. The preferences are a practice role.','cv51-beach-mountains-v1',[
+  ['Say what you prefer','cv51:1'],['Suggest both','cv51:3'],['Give an example','cv51:5'],['Agree and plan','cv51:7']
+ ],{}, {}, {}, {});
+ const c=by?.cv51;if(c?.__dialogueContext){
+  c.live.retainRoleCue=true;c.live.minCueSize=112;
+  c.live.replyBeats={
+   'cv51:1':homeWeekendBeat('cv51-beach-mountains-v1','Greece is beautiful · but beaches bore you · you would like the mountains'),
+   'cv51:3':homeWeekendBeat('cv51-both-v1','Suggest finding a place with both the sea and the mountains'),
+   'cv51:5':homeWeekendBeat('cv51-croatia-day-v1','For example, Croatia · mountains in the morning · the sea after lunch'),
+   'cv51:7':homeWeekendBeat('cv51-deal-hotel-v1','Deal · you will look for a hotel this evening')
+  };
+ }
+}
+
+/* (3.214) cv52: picture-led replies. Each caption names every part the reply needs; the English sentence stays behind
+   help. The workload is a practice detail. */
+function helpApply(by){
+ install(by?.cv52,'You are overloaded at work and ask your colleague Petras for help.','cv52-too-much-v1',[
+  ['Explain the problem','cv52:1'],['Ask for help','cv52:3'],['Agree on timing','cv52:5']
+ ],{}, {}, {}, {});
+ const c=by?.cv52;if(c?.__dialogueContext){
+  c.live.retainRoleCue=true;c.live.minCueSize=112;
+  c.live.replyBeats={
+   'cv52:1':homeWeekendBeat('cv52-too-much-v1','You have too much work · the report must be ready by Friday'),
+   'cv52:3':homeWeekendBeat('cv52-check-tables-v1','That would be great · ask him to check the figures in the tables'),
+   'cv52:5':homeWeekendBeat('cv52-tomorrow-help-v1','Tomorrow is fine · next time you will help him')
+  };
+ }
+}
+
+/* (3.214) cv53: picture-led replies. Each caption names every part the reply needs; the English sentence stays behind
+   help. The reason is a practice story. */
+function apologyApply(by){
+ install(by?.cv53,'You missed your friend Rasa’s birthday party without telling her. You call to apologise. The reason is a practice story.','cv53-sorry-birthday-v1',[
+  ['Apologise','cv53:1'],['Explain','cv53:3'],['Reassure','cv53:5'],['Make it up','cv53:7']
+ ],{}, {}, {}, {});
+ const c=by?.cv53;if(c?.__dialogueContext){
+  c.live.retainRoleCue=true;c.live.minCueSize=112;
+  c.live.replyBeats={
+   'cv53:1':homeWeekendBeat('cv53-sorry-birthday-v1','Greet her · say sorry you did not come to her birthday'),
+   'cv53:3':homeWeekendBeat('cv53-right-hospital-v1','She is right · you should have written · your mum fell ill · you were at the hospital all evening'),
+   'cv53:5':homeWeekendBeat('cv53-better-never-again-v1','Better now, thanks · it will not happen again'),
+   'cv53:7':homeWeekendBeat('cv53-coffee-treat-v1','Thank her · invite her for coffee on Saturday · your treat')
+  };
+ }
+}
+
+/* (3.214) cv54: picture-led replies. Each caption names every part the reply needs; the English sentence stays behind
+   help. The purchase is the scene’s. */
+function refundApply(by){
+ install(by?.cv54,'Your new headphones broke after a week. You return to the shop; Jurgita is at the counter.','cv54-broken-v1',[
+  ['Explain the problem','cv54:1'],['Show the receipt','cv54:3'],['Choose a refund','cv54:5']
+ ],{}, {}, {}, {});
+ const c=by?.cv54;if(c?.__dialogueContext){
+  c.live.retainRoleCue=true;c.live.minCueSize=112;
+  c.live.replyBeats={
+   'cv54:1':homeWeekendBeat('cv54-broken-v1','A week ago you bought these headphones · they do not work any more'),
+   'cv54:3':homeWeekendBeat('cv54-receipt-refund-v1','Yes, here is the receipt · ask for a refund'),
+   'cv54:5':homeWeekendBeat('cv54-money-back-v1','You would like your money back · you did not like these')
   };
  }
 }
