@@ -9,7 +9,7 @@ In-page, with each reply line's real partner line (the call the Check button mak
    accepted; no Taip/Ne swap accepted; no bare Taip./Ne. accepted after an either/or or WH question; no accepted answer
    titled "Nearly" whose note says it is right in another way (aš / esu left out, words moved);
 4. UI: a sample typed into #cin with the real Check button at 320px agrees with the in-page verdict.
-Writes output/reply-yesno-3.214/verification.json.
+Writes output/reply-yesno-3.215/verification.json.
 """
 from pathlib import Path
 import sys, json, hashlib, http.server, threading
@@ -21,7 +21,7 @@ R = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(R / 'tools'))
 from check_moving_shopping_context import Quiet, ready, FOUNDATIONS_SEED, SETUP
 
-O = R / 'output/reply-yesno-3.214'
+O = R / 'output/reply-yesno-3.215'
 O.mkdir(parents=True, exist_ok=True)
 FILES = ['index.html', 'sw.js', 'lang/lt.js', 'lithuanian-dialogue-context.js']
 H = lambda: {f: hashlib.sha256((R / f).read_bytes()).hexdigest() for f in FILES}
