@@ -59,6 +59,14 @@ diagramNames.push('cv45-ticket-kaunas-v1','cv45-today-return-v1','cv45-when-trai
 Object.assign(descriptions,{"cv45-ticket-kaunas-v1": "One ticket and an arrow to a town: one ticket to a city.", "cv45-today-return-v1": "A calendar for today, a there-and-back arrow and a ticket.", "cv45-when-train-v1": "A train on rails beside a clock and a question mark.", "cv45-ok-card-v1": "A yes mark and a bank card with a question mark."});
 diagramNames.push('cv46-too-much-agree-v1','cv46-pay-on-time-v1','cv46-two-years-v1','cv46-agreed-email-v1');
 Object.assign(descriptions,{"cv46-too-much-agree-v1": "Rising coins crossed out, and two people meeting to agree.", "cv46-pay-on-time-v1": "A calendar and check for paying on time, a sparkling cared-for home, and a small rise with a question mark.", "cv46-two-years-v1": "A contract and a big 2 with a question mark.", "cv46-agreed-email-v1": "A yes mark, a contract and an arrow to an envelope."});
+diagramNames.push('cv47-bill-error-v1','cv47-not-abroad-v1','cv47-keep-refund-v1','cv47-thanks-email-v1');
+Object.assign(descriptions,{"cv47-bill-error-v1": "A bill with a red warning mark: there is a mistake.", "cv47-not-abroad-v1": "A phone, a globe for calls abroad, a bill, and a no mark.", "cv47-keep-refund-v1": "A person who keeps the phone with them, and money coming back.", "cv47-thanks-email-v1": "A heart and an email envelope with a check mark."});
+diagramNames.push('cv48-heard-disagree-v1','cv48-more-people-v1','cv48-buses-permits-v1','cv48-sometimes-right-v1');
+Object.assign(descriptions,{"cv48-heard-disagree-v1": "An ear for \"I heard\", a no mark for disagreeing, and a light bulb for a good idea.", "cv48-more-people-v1": "A globe, a crossed-out car, and more people coming.", "cv48-buses-permits-v1": "A yes mark, a bus, and a disability permit sign.", "cv48-sometimes-right-v1": "A heart, the friend, and a check mark: you are right too."});
+diagramNames.push('cv49-patience-listen-v1','cv49-delegate-v1','cv49-lead-team-v1','cv49-dept-learn-v1');
+Object.assign(descriptions,{"cv49-patience-listen-v1": "An hourglass for patience, an ear for listening, and two people calming a conflict.", "cv49-delegate-v1": "A person with too many tasks, and an arrow handing work to a team.", "cv49-lead-team-v1": "A person above a team with an upward arrow: more responsibility, leading a team.", "cv49-dept-learn-v1": "An office building for a department, an open book and an upward arrow: keep learning."});
+diagramNames.push('cv50-back-week-v1','cv50-furniture-v1','cv50-lower-here-v1','cv50-work-computer-v1');
+Object.assign(descriptions,{"cv50-back-week-v1": "A sore back, a calendar marked 7, and a morning sun.", "cv50-furniture-v1": "An arrow back in time and a person carrying a sofa.", "cv50-lower-here-v1": "A no mark and a person with a pain mark low on the back.", "cv50-work-computer-v1": "A laptop with a question mark."});
 function image(key,g){if(!key?.startsWith('dialogue:'))return null;const name=key.slice(9),ref=refs[name],file=ref?'pics/art-v2/'+(ref[g==='f'?1:0]||ref[0])+'.webp':diagramNames.includes(name)?diagram(name):null;return file?{file,alt:descriptions[name]||'Conversation context'}:null;}
 const files=()=>[...new Set([...diagramNames.map(diagram),...Object.values(refs).flat().map(name=>'pics/art-v2/'+name+'.webp')])];
 const cue=name=>'dialogue:'+name,beat=(name,text)=>[[cue(name)],text];
@@ -102,6 +110,10 @@ function apply(by){
  soupApply(by);
  stationApply(by);
  rentApply(by);
+ billApply(by);
+ newsApply(by);
+ leaderApply(by);
+ backApply(by);
  const train=by?.cv26;if(train)train.replyContextNotes={'cv26:12':'Agnė tells you how long she works. She has not said when she finishes.'};
 }
 diagramNames.push('salt-request-v1','table-two-v1','recommendation-v1','bill-request-v1','food-enjoyed-v1','straight-left-station-v1','here-there-station-v1','map-request-v1','station-distance-v1');
@@ -736,6 +748,74 @@ function rentApply(by){
    'cv46:3':homeWeekendBeat('cv46-pay-on-time-v1','You always pay on time · you look after the flat · offer fifty euros more'),
    'cv46:5':homeWeekendBeat('cv46-two-years-v1','Offer to sign the agreement for two years'),
    'cv46:7':homeWeekendBeat('cv46-agreed-email-v1','Agreed · ask him to email the agreement')
+  };
+ }
+}
+
+/* (3.213) cv47: picture-led replies. Each caption names every part the reply needs; the English sentence stays behind
+   help. The bill is a practice detail. */
+function billApply(by){
+ install(by?.cv47,'Your phone bill is far too high. You call customer service; Laura answers.','cv47-bill-error-v1',[
+  ['Explain the problem','cv47:1'],['The wrong charge','cv47:3'],['Ask for a refund','cv47:5'],['Ask for confirmation','cv47:7']
+ ],{}, {}, {}, {});
+ const c=by?.cv47;if(c?.__dialogueContext){
+  c.live.retainRoleCue=true;c.live.minCueSize=112;
+  c.live.replyBeats={
+   'cv47:1':homeWeekendBeat('cv47-bill-error-v1','Greet her · you got a bill · and there is a mistake in it'),
+   'cv47:3':homeWeekendBeat('cv47-not-abroad-v1','You were charged for calls abroad · but you did not call abroad'),
+   'cv47:5':homeWeekendBeat('cv47-keep-refund-v1','No, you always keep the phone with you · ask for a refund'),
+   'cv47:7':homeWeekendBeat('cv47-thanks-email-v1','Thank her · ask for an email confirmation')
+  };
+ }
+}
+
+/* (3.213) cv48: picture-led replies. Each caption names every part the reply needs; the English sentence stays behind
+   help. The opinion is a practice role. */
+function newsApply(by){
+ install(by?.cv48,'Over coffee, your friend Vytautas brings up a news story about banning cars from the old town. Your opinion here is a practice role.','cv48-heard-disagree-v1',[
+  ['Disagree politely','cv48:1'],['Give an example','cv48:3'],['Add a condition','cv48:5'],['End on good terms','cv48:7']
+ ],{}, {}, {}, {});
+ const c=by?.cv48;if(c?.__dialogueContext){
+  c.live.retainRoleCue=true;c.live.minCueSize=112;
+  c.live.replyBeats={
+   'cv48:1':homeWeekendBeat('cv48-heard-disagree-v1','You heard · but you disagree · you think it is a good idea'),
+   'cv48:3':homeWeekendBeat('cv48-more-people-v1','In other countries · when cars were banned · more people came'),
+   'cv48:5':homeWeekendBeat('cv48-buses-permits-v1','True · so more buses are needed · and permits for people with disabilities'),
+   'cv48:7':homeWeekendBeat('cv48-sometimes-right-v1','Thank him · sometimes he is right too')
+  };
+ }
+}
+
+/* (3.213) cv49: picture-led replies. Each caption names every part the reply needs; the English sentence stays behind
+   help. The career story is a practice role. */
+function leaderApply(by){
+ install(by?.cv49,'A job interview for a team leader position. Irena from HR asks you hard questions.','cv49-patience-listen-v1',[
+  ['Your strength','cv49:1'],['Your weakness','cv49:3'],['Why this job','cv49:5'],['In five years','cv49:7']
+ ],{}, {}, {}, {});
+ const c=by?.cv49;if(c?.__dialogueContext){
+  c.live.retainRoleCue=true;c.live.minCueSize=112;
+  c.live.replyBeats={
+   'cv49:1':homeWeekendBeat('cv49-patience-listen-v1','Your strength is patience · you can listen · and resolve conflicts calmly'),
+   'cv49:3':homeWeekendBeat('cv49-delegate-v1','Sometimes you try too hard to do everything yourself · but you are learning to delegate'),
+   'cv49:5':homeWeekendBeat('cv49-lead-team-v1','You want more responsibility · and the chance to lead a team'),
+   'cv49:7':homeWeekendBeat('cv49-dept-learn-v1','You hope to run a department · and keep learning')
+  };
+ }
+}
+
+/* (3.213) cv50: picture-led replies. Each caption names every part the reply needs; the English sentence stays behind
+   help. The pain belongs to the scene, not the learner. */
+function backApply(by){
+ install(by?.cv50,'Your back has hurt for a week. Dr Mindaugas asks for details.','cv50-back-week-v1',[
+  ['Describe the pain','cv50:1'],['What happened','cv50:3'],['Where it hurts','cv50:5'],['Ask about work','cv50:7']
+ ],{}, {}, {}, {});
+ const c=by?.cv50;if(c?.__dialogueContext){
+  c.live.retainRoleCue=true;c.live.minCueSize=112;
+  c.live.replyBeats={
+   'cv50:1':homeWeekendBeat('cv50-back-week-v1','Your back has hurt for a week · especially in the morning when you get up'),
+   'cv50:3':homeWeekendBeat('cv50-furniture-v1','Last week you carried furniture · when you were moving'),
+   'cv50:5':homeWeekendBeat('cv50-lower-here-v1','No · it only hurts lower down, here'),
+   'cv50:7':homeWeekendBeat('cv50-work-computer-v1','Ask if you can work · you work at a computer')
   };
  }
 }

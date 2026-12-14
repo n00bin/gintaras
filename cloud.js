@@ -172,7 +172,7 @@ function signedOut(){user=null;profile=null;booted=false;cloudAt=null;clearTimeo
 function renderAuth(){const box=$('#auth');if(!box)return;renderAcct();renderReports();
   if(!sb){box.hidden=true;return;}
   if(user&&!profile){box.innerHTML='<p class="note">Setting up your account…</p>';return;}
-  if(user){box.innerHTML='<div class="acct-who">'+(window.faceHtml?window.faceHtml(window.S.look||profile.look,user.id,44):'<span class="av">'+esc((profile.nickname||'?')[0].toUpperCase())+'</span>')+'<div><strong>'+esc(profile.nickname)+'</strong><small>'+leagueOf(profile.league).icon+' '+esc(leagueOf(profile.league).name)+' league · '+esc(user.email||'')+'</small></div><button type="button" class="chip" id="btn-nick-p">Change nickname</button></div><p class="note" id="cloud-status">Your progress is saved to your account after every lesson.</p>';
+  if(user){box.innerHTML='<div class="acct-who">'+(window.faceHtml?window.faceHtml(window.S.look||profile.look,user.id,44):'<span class="av">'+esc((profile.nickname||'?')[0].toUpperCase())+'</span>')+'<div><strong>'+esc(profile.nickname)+'</strong><small>'+leagueOf(profile.league).icon+' '+esc(leagueOf(profile.league).name)+' league ('+leagueOf(profile.league).tier+') · '+esc(user.email||'')+'</small></div><button type="button" class="chip" id="btn-nick-p">Change nickname</button></div><p class="note" id="cloud-status">Your progress is saved to your account after every lesson.</p>';
     $('#btn-nick-p').onclick=showNickname;return;}
   authWidget(box,{title:'Save your progress',lead:'Sign in to keep your progress on every device and join the league. Everything you have already done on this device comes with you.'});}
 
@@ -301,7 +301,7 @@ const LEAGUES=[{lt:'Smėlis',es:'Arena',en:'Sand',icon:'🟫'},{lt:'Akmenėlis',
 LEAGUES.forEach(L=>L.own=L[LC]||L.en);
 const DIVS=['II','I'],TOP=19,SUN=18;
 const stepOf=n=>Math.max(0,Math.min(TOP,n||0));
-const leagueOf=n=>{const st=stepOf(n),L=LEAGUES[Math.floor(st/2)];return Object.assign({},L,{div:DIVS[st%2],name:L.own+' '+DIVS[st%2]});};
+const leagueOf=n=>{const st=stepOf(n),L=LEAGUES[Math.floor(st/2)];return Object.assign({},L,{div:DIVS[st%2],name:L.own+' '+DIVS[st%2],tier:st%2?'top division':'lower division'});};
 /* XP in a week needed to move up, per league (both divisions share it). The database's bar watcher adjusts them each
    Monday (supabase/bar-watcher.sql); these are the starting values, used until the current ones load. */
 let BARS=[150,175,200,250,275,300,350,400,450,500],barLog=null;
@@ -322,10 +322,10 @@ async function leagueNotice(){if(!profile)return;const S=window.S;if(!S||S.leagu
   if(!up&&!down&&!place&&!sun)return;S.leagueNotice=monday();
   const L=leagueOf(profile.league),lines=[];let pay=0;
   if(place){lines.push('You finished <b>'+['','1st','2nd','3rd'][profile.last_rank]+'</b> last week: <b>+'+place+' amber</b>.');pay+=place;}
-  if(up){lines.push('You moved up to <b>'+esc(L.name)+'</b> ('+esc(L.en)+'): <b>+20 amber</b>.');pay+=20;}
+  if(up){lines.push('You moved up to <b>'+esc(L.name)+'</b> ('+esc(L.en)+', '+L.tier+'): <b>+20 amber</b>.');pay+=20;}
   if(sun){lines.push('You held the Sun league for another week: <b>+10 amber</b>.');pay+=10;}
   if(crowned(profile))lines.push('👑 You were <b>#1 in the Sun league</b>. The crown is yours this week.');
-  if(down)lines.push('You are in <b>'+esc(L.name)+'</b> ('+esc(L.en)+') this week. A few lessons and you will climb right back.');
+  if(down)lines.push('You are in <b>'+esc(L.name)+'</b> ('+esc(L.en)+', '+L.tier+') this week. A few lessons and you will climb right back.');
   const ov=document.createElement('div');ov.className='league-pop';
   ov.innerHTML='<div class="card"><div class="lg-icon big">'+L.icon+'</div><h2>'+(up?'You moved up!':pay?'Last week paid off':'New week, new start')+'</h2><p class="note">'+lines.join('<br>')+'</p><button type="button" class="btn amber">'+(pay?'Let\'s go':'I\'m on it')+'</button></div>';
   document.body.appendChild(ov);ov.querySelector('button').onclick=()=>ov.remove();
@@ -602,7 +602,7 @@ async function renderBoard(){const box=$('#board');if(!box)return;
   await ensureRollover();await loadBars();
   const mine=stepOf(profile&&profile.league);const L=leagueOf(mine),li=Math.floor(mine/2);
   box.innerHTML='<div class="seg"><button class="chip'+(boardMode==='league'?' in':'')+'" data-bm="league">My league</button><button class="chip'+(boardMode==='all'?' in':'')+'" data-bm="all">All time</button></div>'+
-    (boardMode==='league'?'<div class="lg-head"><span class="lg-icon">'+L.icon+'</span><div><span class="eyebrow">This week · '+weekEndsIn()+'</span><h2>'+esc(L.name)+' league</h2><small>'+esc(L.en)+' · division '+L.div+(L.div==='II'?' (the lower half)':' (the upper half)')+' · step '+(mine+1)+' of 20</small></div></div>'+
+    (boardMode==='league'?'<div class="lg-head"><span class="lg-icon">'+L.icon+'</span><div><span class="eyebrow">This week · '+weekEndsIn()+'</span><h2>'+esc(L.name)+' league</h2><small>'+esc(L.en)+' · '+L.tier+' · step '+(mine+1)+' of 20</small></div></div>'+
       '<div class="ladder" aria-label="All leagues">'+LEAGUES.map((x,i)=>'<span class="'+(i===li?'on':i<li?'past':'')+'" title="'+esc(x.own)+' ('+esc(x.en)+')">'+x.icon+'</span>').join('')+'</div>'+
       '<p class="note">'+(mine<TOP?'The <b>top 3 move up</b> a division on Monday if they earned at least <b>'+barFor(mine)+' XP</b> this week. ':'You are at the very top. ')+'The top 3 also earn bonus amber (15, 10 and 5) when at least 2 people played. Players level on XP share a place. No XP all week means moving down.'+(mine>=SUN?' Holding the Sun league pays 10 amber a week, and #1 wears the 👑.':'')+'</p>':'<h2>All time</h2>')+
     (boardMode==='league'?'<p class="note" id="bar-note" hidden></p>':'')+(user&&boardMode==='league'&&shieldOn()?'<p class="note shield-note">🛡️ Your league is shielded this week: you can\'t move down.</p>':'')+(!user&&boardMode==='league'?'<p class="note">This is where everyone starts. Each week the top 3 move up a division if they reach the week\'s XP bar, and earn bonus amber. XP comes from lessons, reviews and conversations. Sign in to join it and see your own league.</p>':'')+'<p class="note" id="board-note">Loading…</p><ol class="lb" id="lb"></ol>'+(boardMode==='league'?'<div id="cup-box"></div>':'')+'<div id="chal-box"></div><div id="board-cta"></div><button type="button" class="btn ghost" id="board-invite" data-share>Invite friends to race you</button>';
@@ -637,7 +637,7 @@ async function renderBoard(){const box=$('#board');if(!box)return;
     return (mine<TOP&&i===ups?line:'')+(mine<TOP&&i===in3&&ups<in3?top3:'')+row(r,rk[i]-1,r.wxp,up?'up':mine<TOP&&rk[i]<=3&&n>1?'near':down?'down':'',toGo(r,i));}).join('')+(mine<TOP&&ups===n?line:'')+
     (mine>0&&rows.some(r=>r.wxp===0)?'<li class="zone down-line">▼ No XP this week means moving down</li>':'');}
 function row(r,i,pts,zone,hint){const show=user&&profile&&r.id!==user.id,ch=show&&canChal(r.id),mine=user&&r.id===user.id;return '<li class="'+(mine?'me ':'')+zone+(show?' tappable':'')+'"'+(show?' data-pid="'+r.id+'"':'')+'><span class="rk num">'+(i+1)+'</span>'+
-  (window.faceHtml?window.faceHtml(mine&&window.S.look||r.look,r.id,36):'')+'<span class="nm"><strong>'+(crowned(r)?'👑 ':'')+esc(r.nickname)+(r.cup_wins?' <span title="Sun Cup wins">🏆'+(r.cup_wins>1?'×'+r.cup_wins:'')+'</span>':'')+'</strong><small>'+leagueOf(r.league).icon+' '+esc(leagueOf(r.league).name)+(r.streak?' · '+r.streak+' day streak':'')+(hint?' · <span class="togo">'+hint+'</span>':'')+'</small></span><span class="pts num">'+pts+' XP'+(show?'<button type="button" class="chbtn'+(ch||!(r.id in amberOf)&&window.amberBalance()>=CH_MIN?'':' off')+'" data-pid="'+r.id+'" aria-label="Challenge '+esc(r.nickname)+'">'+(ch||!(r.id in amberOf)&&window.amberBalance()>=CH_MIN?'⚔️ Challenge':window.amberBalance()<CH_MIN?'⚔️ You need '+CH_MIN+' amber':'⚔️ Needs '+CH_MIN+' amber')+'</button>':'')+'</span></li>';}
+  (window.faceHtml?window.faceHtml(mine&&window.S.look||r.look,r.id,36):'')+'<span class="nm"><strong>'+(crowned(r)?'👑 ':'')+esc(r.nickname)+(r.cup_wins?' <span title="Sun Cup wins">🏆'+(r.cup_wins>1?'×'+r.cup_wins:'')+'</span>':'')+'</strong><small>'+leagueOf(r.league).icon+' '+esc(leagueOf(r.league).name)+' · '+leagueOf(r.league).tier+(r.streak?' · '+r.streak+' day streak':'')+(hint?' · <span class="togo">'+hint+'</span>':'')+'</small></span><span class="pts num">'+pts+' XP'+(show?'<button type="button" class="chbtn'+(ch||!(r.id in amberOf)&&window.amberBalance()>=CH_MIN?'':' off')+'" data-pid="'+r.id+'" aria-label="Challenge '+esc(r.nickname)+'">'+(ch||!(r.id in amberOf)&&window.amberBalance()>=CH_MIN?'⚔️ Challenge':window.amberBalance()<CH_MIN?'⚔️ You need '+CH_MIN+' amber':'⚔️ Needs '+CH_MIN+' amber')+'</button>':'')+'</span></li>';}
 
 /* ---------- boot ---------- */
 function boot(){if(!sb){const tab=$('#tab-board');if(tab)tab.hidden=true;renderAuth();return;}
