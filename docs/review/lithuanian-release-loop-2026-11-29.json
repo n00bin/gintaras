@@ -9,7 +9,7 @@
     "existing earned progress and due dates"
   ],
   "baseline": "3.139 / 211",
-  "current_review_build": "3.211/283",
+  "current_review_build": "3.212/284",
   "review_rounds": [
     {
       "round": 1,
@@ -2435,6 +2435,28 @@
       ],
       "limits": [
         "Natural-answer acceptance and picture readability are learning-design judgements, not native-speaker or learner validation."
+      ]
+    },
+    {
+      "round": 71,
+      "build": "3.212/284",
+      "status": "PASS_BOUNDED_TIP_LENGTH_AND_RELEVANCE",
+      "reports": [
+        "output/reply-yesno-3.211/tipcards.json",
+        "output/tips-3.212",
+        "output/reply-yesno-3.212/logs"
+      ],
+      "verified": [
+        "User report (2026-12-14): lesson/unit tips lengthy or not related. Audit of 377 Lithuanian tip cards: 55 over 300 characters; unit and lesson tips repeating each other on one card; 27 advanced units whose tip listed the unit's own sentences with translations (answer give-away).",
+        "Fixed: the 27 tips rewritten to one line naming what the unit covers; one tip per card (lesson tip folded when the unit tip shows); long tips fold after the first sentences behind Read more.",
+        "Checked at 320 px: first lesson, a long lesson tip, a C2 unit; card replay, review recall-first, core review, Tricky, phrase review, vocabulary study, cv31, reply checks, course lt/es, progress IDs, data safety, first three units, curriculum audit (structure PASS), package pass."
+      ],
+      "open_findings": [
+        "No independent review of 3.212's tip changes yet.",
+        "Several individual tips are still long once opened; an editorial pass on wording is left for the native reviewer."
+      ],
+      "limits": [
+        "Tip readability is a learning-design judgement, not learner validation."
       ]
     }
   ],

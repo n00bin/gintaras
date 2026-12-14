@@ -23,6 +23,7 @@ Every unit has a preceding-unit reference, six skill goals, a support plan and t
 - A1 speaking replay notes and writing now have local prepared-pattern coaching. Speaking, interaction, mediation and writing still lack calibrated independent assessment.
 - Four workshops and a prepared-source capstone per target band do not establish a complete syllabus; breadth, variety and repeated transfer remain to be demonstrated.
 - Current source enables the course by default. This source audit does not verify complete manual accessibility coverage or the deployed build.
+- Local build numbering must advance beyond the saved remote reference before publishing; reconcile newer live changes first.
 
 ## Unit inventory
 

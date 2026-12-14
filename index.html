@@ -915,6 +915,9 @@ dialog#a1-practice ul > li > button{flex:0 0 auto;min-height:36px;padding:6px 12
 .function-diagram{width:min(100%,220px);margin:8px auto;border-radius:16px;background:#eff7f5;padding:8px;box-sizing:border-box}.function-diagram svg{display:block;width:100%;height:auto}.function-cue{width:100%;min-width:0;text-align:center}.function-cue p{margin:6px 0}.function-frame{font-size:clamp(22px,5.5vw,28px);line-height:1.4;overflow-wrap:anywhere}.function-before{font-size:20px;line-height:1.4}.function-cue details{font-size:14px;margin-top:8px}.intro:has(.function-cue)>.word{margin:0 0 4px}.intro:has(.function-cue)>.en{margin:4px 0}.function-gap{color:var(--accent);font-weight:bold;border-bottom:2px solid currentColor}
 /* (3.202) the partner bubble's pointer (11px) sits below the reply caption, not on it */
 #msgs .lv-panel.lv-essential-beat>.lv-essential+.msg{margin-top:16px}
+/* (3.212) folded tips */
+.tipmore summary{cursor:pointer;font-weight:700;color:var(--pine,#0f6e68);margin-top:8px;list-style:revert}
+details.tipcard.tipmore{padding-top:12px;padding-bottom:12px}details.tipcard.tipmore>summary{margin-top:0}
 </style>
 <div class="splash" id="splash" aria-hidden="true"><span class="ami-mark"></span><h1>Wordami</h1><small id="splash-v"></small></div>
 
@@ -1211,9 +1214,9 @@ dialog#a1-practice ul > li > button{flex:0 0 auto;min-height:36px;padding:6px 12
 /* APP_RELEASE is the version people see (1.0, 1.0.1 for fixes, 1.1 for new features, 2.0 for big changes).
    APP_VERSION is the build number behind it: raise it by one with every release, together with SHELL in sw.js.
    Add each release to CHANGELOG.md. */
-const APP_RELEASE='3.211';
-const APP_VERSION=283;
-const WHATS_NEW='Typos are forgiven again while wrong verb forms are not, and fairer answers for the newest picture conversations.';
+const APP_RELEASE='3.212';
+const APP_VERSION=284;
+const WHATS_NEW='Shorter tips: one tip at a time, long ones fold behind Read more, and advanced units no longer list the answers in their tip.';
 if(typeof document!=='undefined'){const v=document.getElementById('splash-v');if(v)v.textContent='Version '+APP_RELEASE;}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function norm(s){return s.toLowerCase().replace(/[.,!?;:"'¿¡]/g,'').replace(/\s+/g,' ').trim();}
@@ -2796,10 +2799,17 @@ function drawStep(){bossDraw();if(!Q)return;stopHearing();Q.shownAt=Date.now();p
   const savedContext=ex.item&&contextualReceipt(ex);if(savedContext){st.innerHTML=from+'<span class="eyebrow">Saved practice result</span>'+modelContextHtml(it)+(savedContext.ask?'<p class="prompt small">'+esc(savedContext.ask)+'</p>':'')+'<div class="word"><span class="lt" lang="'+LANG.code+'">'+esc(savedContext.text)+'</span></div>'+(savedContext.choice?'<p class="note">Your response: '+esc(savedContext.choice)+'</p>':'');contextualFeedback(ex,savedContext);return;}
   const savedSpeech=wordSpeechReceipt(ex);if(savedSpeech){st.innerHTML=from+'<span class="eyebrow">Saved speaking result</span><div class="word"><span class="lt" lang="'+LANG.code+'">'+esc(savedSpeech.text)+'</span></div>';wordSpeechFeedback(savedSpeech);return;}
   if(!STEPLESS[ex.type])Q.shownN=(Q.shownN||0)+1;
+  /* (3.212) a long tip shows its first sentences; the rest waits behind "Read more" (learners said tips were long) */
+  function foldTip(h,limit=180){const html=String(h||''),plain=x=>x.replace(/<[^>]+>/g,'');if(plain(html).length<=limit+60)return html;
+    const parts=html.split(/(?<=[.!?])\s+(?=[A-ZĄČĘĖĮŠŲŪŽ<"“(])/);let head='',i=0;
+    while(i<parts.length&&(plain(head).length<limit||!head)){head+=(head?' ':'')+parts[i];i++;}
+    const rest=parts.slice(i).join(' ');return rest?head+'<details class="tipmore"><summary>Read more</summary>'+rest+'</details>':html;}
   if(ex.type==='tip'){const u=ex.unit,l=ex.lesson,nm=S.me&&S.me.name?ltName(S.me.name,S.me.g):'',my=h=>nm&&h?h.replace(/\bTomas\b/g,esc(nm)):h;const lt=my(l&&(l.speak?SPEAK_TIPS[u.id]:LESSON_TIPS[l.id]));
     st.innerHTML='<span class="eyebrow">'+(l&&crowns(l.id)>0?'Quick reminder':Q.queue.slice(0,Q.idx).some(x=>!STEPLESS[x.type])?'A quick tip':'Before you start')+'</span>'+
-      (ex.showUnit?'<div class="intro tipcard"><h3>'+esc(u.en)+' <small>'+esc(u.title)+'</small></h3><div>'+u.tip+'</div></div>'+(PATTERNS[u.id]?patternHtml(PATTERNS[u.id]):''):'')+
-      (lt?'<div class="intro tipcard lesson-tip"><h3>💡 '+(l.speak?'Speaking tip':'Tip for this lesson')+'</h3><div>'+lt+'</div></div>':'')+
+      (ex.showUnit?'<div class="intro tipcard"><h3>'+esc(u.en)+' <small>'+esc(u.title)+'</small></h3><div>'+foldTip(u.tip)+'</div></div>'+(PATTERNS[u.id]?patternHtml(PATTERNS[u.id]):''):'')+
+      /* (3.212) one tip at a time: with the unit tip on screen, the lesson tip waits behind a tap */
+      (lt?(ex.showUnit?'<details class="intro tipcard lesson-tip tipmore"><summary>💡 '+(l.speak?'Speaking tip':'Tip for this lesson')+'</summary><div>'+lt+'</div></details>'
+        :'<div class="intro tipcard lesson-tip"><h3>💡 '+(l.speak?'Speaking tip':'Tip for this lesson')+'</h3><div>'+foldTip(lt)+'</div></div>'):'')+
       (ex.showUnit?'<p class="note">You can read the unit tip again any time with the Tip button on the unit.</p>':'')+mascot(l&&l.speak?'speak':'think','tip-mascot');
     btn.disabled=false;btn.textContent='Got it';btn.onclick=()=>{Q.idx++;renderStep();};}
   /* (Round 8) after a gap, plainly: how many are due, how many now, and why the rest wait */
