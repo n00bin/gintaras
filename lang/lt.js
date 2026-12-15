@@ -3692,7 +3692,7 @@ const CONVS=[
 ]},
 {id:'cv17',title:'Kalbų vakaras',cast:[{name:'Laura',voice:'ona'}],scene:'Rūta takes you to a language evening at a café, where people swap languages over tea. A woman called Laura sits down next to you.',lines:[
  ['p','Labas! Aš esu Laura. Tu esi Tomas?','Hi! I\'m Laura. Are you Tomas?'],
- ['m','Taip, aš esu Tomas.','Yes, I am Tomas.','Say yes, you are Tomas',[['Ne, ačiū.','No, thanks.'],['Aš miegu.','I\'m sleeping.']]],
+ ['m','Taip, aš esu Tomas.','Yes, I am Tomas.','Say yes, that is you',[['Ne, ačiū.','No, thanks.'],['Aš miegu.','I\'m sleeping.']]],
  ['p','Malonu! Ar tu kalbi lietuviškai?','Nice to meet you! Do you speak Lithuanian?'],
  ['m','Aš kalbu truputį lietuviškai.','I speak a little Lithuanian.','Say you speak a little Lithuanian',[['Aš nežinau.','I don\'t know.'],['Jie valgo.','They are eating.']]],
  ['p','Labai gerai! O aš mokausi anglų kalbos.','Very good! And I\'m learning English.'],

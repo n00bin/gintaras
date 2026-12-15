@@ -9,7 +9,7 @@ In-page, with each reply line's real partner line (the call the Check button mak
    accepted; no Taip/Ne swap accepted; no bare Taip./Ne. accepted after an either/or or WH question; no accepted answer
    titled "Nearly" whose note says it is right in another way (aš / esu left out, words moved);
 4. UI: a sample typed into #cin with the real Check button at 320px agrees with the in-page verdict.
-Writes output/reply-yesno-3.221/verification.json.
+Writes output/reply-yesno-3.222/verification.json.
 """
 from pathlib import Path
 import sys, json, hashlib, http.server, threading
@@ -21,12 +21,17 @@ R = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(R / 'tools'))
 from check_moving_shopping_context import Quiet, ready, FOUNDATIONS_SEED, SETUP
 
-O = R / 'output/reply-yesno-3.221'
+O = R / 'output/reply-yesno-3.222'
 O.mkdir(parents=True, exist_ok=True)
 FILES = ['index.html', 'sw.js', 'lang/lt.js', 'lithuanian-dialogue-context.js']
 H = lambda: {f: hashlib.sha256((R / f).read_bytes()).hexdigest() for f in FILES}
 
 NATURAL = [
+           # (3.222) 3.220 re-review: commas kept without the who-word, ir / nei pairs, set phrases, jus the object
+           ('cv29:7', ['Einu, nors šalta!']), ('cv13:7', ['Ne, autobusu važiuosiu.']), ('cv11:5o0', ['Ne, į darbą einu.']), ('cv28:3o1', ['Ne, vairuoti nemoku.']),
+           ('cv55:7', ['Ačiū! Iškepsiu pyragą ir pavaišinsiu jus.']), ('cv24:3', ['Juodas ir didelis.']),
+           ('cv70:1', ['Matau, kad jums labai skaudu, ir tai suprantama. Bet nenorėčiau nei į vieną pusę stoti. Jūs abi man labai brangios.']),
+           ('cv64:7', ['Negaliu pažadėti to, ko nežinau, ir nenoriu jūsų klaidinti. Galiu pažadėti, kad patys darbuotojai pirmiausia sužinos apie bet kokius pokyčius.']),
            # (3.220) 3.219 review: fair orders, an extra or dropped who-word, the partner's name left out
            ('cv8:13', ['Puiku, ačiū labai!']), ('cv24:14', ['Ačiū labai! Viso gero!']), ('cv51:1', ['Graikija graži, bet paplūdimyje man nuobodu. Norėčiau į kalnus.']),
            ('cv47:5', ['Ne, aš visada laikau telefoną su savimi. Prašau grąžinti pinigus.']), ('cv11:7', ['Aš grįžtu namo ir aš gaminu vakarienę.']),
@@ -98,14 +103,15 @@ GUARD = [('cv7:3o0', ['Ne, nepatinka.', 'Nepatinka.']), ('cv7:3o1', ['Patinka.',
          ('cv31:8', ['Nemačiau.', 'Ne, nemačiau.']), ('cv31:6', ['Aš esu iš Kanados.']), ('cv51:1', ['Taip, Graikija graži, bet man paplūdimyje nuobodu. Norėčiau į kalnus.']),
          ('cv51:5', ['Taip, pavyzdžiui, Kroatija. Ryte vaikščiotume kalnuose, o po pietų gulėtume prie jūros.']), ('cv35:3', ['Taip, nuo vakar. Taip, turiu temperatūrą.']), ('cv4:2', ['Kur aš yra stotis?', 'Aš kur yra stotis?']), ('cv1:5', ['Mano aš vardas Ava.', 'Aš mano vardas Ava.']), ('cv10:8o0', ['Taip, aš.']), ('cv38:1', ['Laba diena. Aš sergu.']),
          ('cv64:1', ['Taip, suprantu, kodėl taip atrodo, ir tai teisėtas klausimas. Leiskite paaiškinti kontekstą.']), ('cv14:9o0', ['Labai patiko.', 'Patiko, bet buvo brangu.'])]
-LESSON_OK = [('u12b-1:4', 'Ačiū labai'), ('u62a-1:1', 'Ar man galėtum padėti?'), ('u20a-1:4', 'Tu kur gyveni?'), ('u21b-1:4', 'Ar tu gali pakartoti?'), ('u13a-2:1', 'Ar jūs galite man padėti?'), ('u33a-1:4', 'Ar tu gali man padėti?'),
+LESSON_OK = [('u35c-2:0', 'Skaitau, kai lyja'), ('u226a-1:2', 'Kasmet didėja turtingųjų ir vargšų atotrūkis.'), ('u227a-1:1', 'Tėvų ir vaikų vaidmenys su metais pamažu apsikeičia.'),
+             ('u226a-1:0', 'Anksčiau ar vėliau laisvė be atsakomybės virsta savivale.'), ('u227a-2:0', 'Dešimt metų brolis ir sesuo nesikalbėjo, kol juos sutaikė tėvo liga.'), ('u222b-1:0', 'Kur įrodymai? Girdžiu kol kas tik nuomones.'), ('u12b-1:4', 'Ačiū labai'), ('u62a-1:1', 'Ar man galėtum padėti?'), ('u20a-1:4', 'Tu kur gyveni?'), ('u21b-1:4', 'Ar tu gali pakartoti?'), ('u13a-2:1', 'Ar jūs galite man padėti?'), ('u33a-1:4', 'Ar tu gali man padėti?'),
              ('u12b-2:0', 'Ar jūs galite pakartoti?'), ('u16a-1:0', 'Ar jūs turite?'), ('u16a-2:1', 'Ar aš galiu pasimatuoti?'),
              ('u16c-1:0', 'Ar jūs turite obuolių?'), ('u16c-1:1', 'Ar jūs turite sūrio?'), ('u29b-2:3', 'Ar jūs turite kitos spalvos?'),
              ('u17b-2:0', 'Ar jūs galite pakeisti kambarį?'), ('u40b-2:3', 'Ar jūs turite vaistų nuo galvos skausmo?'), ('u61b-1:2', 'Ką tu veikdavai vasarą?'),
              ('u62b-1:3', 'Gal jūs galėtumėte pakartoti?'), ('u69c-1:4', 'Ar jūs turite mėlyną?'), ('u245b:3', 'Ar jūs norėtumėte dar ko nors?'),
              ('u246b:3', 'Kur aš galiu padėti savo krepšį?'), ('u246b:4', 'Ar aš galiu gauti vandens?'), ('u247b:5', 'Jūs galite nusipirkti autobuse.'),
              ('u247c:0', 'Kur jūs norėtumėte nuvažiuoti?'), ('u16b-2:2', 'Aš tik žiūriu.'), ('u34b-2:0', 'Aš vakare būsiu namie.'), ('u21a-2:1', 'Tu ką veiki?'), ('u13a-2:1', 'Jūs galite man padėti?'), ('u12b-2:0', 'Jūs galite pakartoti?')]
-LESSON_NO = [('u34a-1:1', 'Eisi'), ('u38a-1:2', 'Sutinka'), ('u66a-1:2', 'Tu manau, kad teisus.'), ('u220a-1:2', 'Tam tikra prasme aš teisus, nors į tai žiūrėčiau kiek kitaip.'),
+LESSON_NO = [('u227a-2:2', 'Vaikai mokosi ne iš to, ką sakome, o to iš, ką darome.'), ('u34a-1:1', 'Eisi'), ('u38a-1:2', 'Sutinka'), ('u66a-1:2', 'Tu manau, kad teisus.'), ('u220a-1:2', 'Tam tikra prasme aš teisus, nors į tai žiūrėčiau kiek kitaip.'),
              ('u220a-1:2', 'Tam tikra prasme as teisus, nors jus į tai žiūrėčiau kiek kitaip.'),
              ('u21b-1:4', 'Jūs gali pakartoti?'), ('u13a-2:1', 'Tu galite man padėti?'), ('u67b-1:3', 'Tie, kurie nori, tu gali ateiti.'),
              ('u219b-2:0', 'Dokumentų kopijos, tu turi būti patvirtintos notaro.'), ('u100a-1:2', 'Tu turi būti padaryta iki penktadienio.'),
@@ -118,7 +124,10 @@ TYPO_OK = [('cv11:1', ['Aš keliusi septintą valandą.']), ('cv16:3', ['Nieko y
            # (3.216) reflexive typos keep the person: no verb form ends -iosi, and -ui is no verb ending
            ('cv11:1', ['Aš keliosi septintą valandą.']), ('cv16:3', ['Nieko ypatingo. Aš mokaui.']), ('cv32:14', ['Aš jaučiosi geriau. Ačiū!'])]
 # a different person is a mistake, not a typo
-TYPO_NO = [# (3.220) the wrong person with aš left out, or -uosi for -uosiu
+TYPO_NO = [# (3.222) one astray copy of a word the line has twice; a be-word inside "iš Kanados"; another person's name for yours
+           ('cv47:3', ['Man už skambučius į priskaičiavo užsienį, bet aš į užsienį neskambinau.']), ('cv59:7', ['Manau, verta mokytis juo su dirbti, užuot bandžius su juo konkuruoti.']),
+           ('cv2:3', ['Aš iš esu Kanados. O tu?']), ('cv17:1', ['Taip, aš esu Jonas.']),
+           # (3.220) the wrong person with aš left out, or -uosi for -uosiu
            ('cv11:5o0', ['Ne, eina į darbą.']), ('cv10:8o1', ['Atsiprašau, nevalgai mėsos.']), ('cv65:7', ['Tada už kiekvieną pavėluotą dieną išskaičiuosi sutartyje numatytą baudą. Tai sąžininga abiem pusėms.']),
            # a preposition or joining word out of place
            ('cv37:1', ['Laba diena, buto skambinu dėl. Ar jis dar laisvas?']), ('cv15:2o0-1', ['Man patinka senas nes miestas.']),

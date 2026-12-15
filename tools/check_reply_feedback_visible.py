@@ -20,13 +20,14 @@ SEE = """()=>{const foot=document.querySelector('#sheet .foot').getBoundingClien
 
 def main():
     srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), partial(Quiet, directory=str(ROOT)))
-    threading.Thread(target=srv.serve_forever, daemon=True).start(); url = f'http://127.0.0.1:{srv.server_port}/?lang=lt'; fails = []; n = 0; clipped = []
+    threading.Thread(target=srv.serve_forever, daemon=True).start(); url = f'http://127.0.0.1:{srv.server_port}/?lang=lt'; fails = []; n = 0; clipped = []; boxes = 0
     with sync_playwright() as w:
         b = w.chromium.launch(channel='chrome', headless=True)
         for vw, vh in [(320, 568), (390, 844), (1280, 800)]:
             p = b.new_context(service_workers='block', viewport={'width': vw, 'height': vh}).new_page(); errs = []; p.on('pageerror', lambda e: errs.append(str(e)[:150]))
             p.goto(url); ready(p); p.evaluate(FOUNDATIONS_SEED)
             ids = p.evaluate("([only,all])=>CONVS.filter(c=>c.id!=='cv0'&&c.id!=='cv1'&&(all||only.includes(c.id))).flatMap(c=>c.all.filter(l=>l.kind==='m').map(l=>[c.id,l.id]))", [CONVS, '--all' in sys.argv])
+            done = {}
             for owner, lid in ids:
                 p.evaluate(SETUP, dict(owner=owner, id=lid, g='m'))
                 if not p.locator('#cin').count(): continue
@@ -39,6 +40,26 @@ def main():
                     if s['msg'] < .97 and not (vw == 320 and miss == 2): fails.append(f"{vw} {lid} miss {miss}: {s['msg']:.0%} of the reason visible")
                     if s['cin'] < .9: fails.append(f"{vw} {lid} miss {miss}: the typing box is {s['cin']:.0%} visible")
                     if miss == 2 and s['show'] < .97: fails.append(f"{vw} {lid} miss 2: {s['show']:.0%} of the shown line visible")
+                p.evaluate('stopConv()')
+                done[owner] = done.get(owner, 0) + 1
+                if done[owner] > 3 and '--all' not in sys.argv: continue
+                # letter boxes: after a miss the red box stays in view and the next letter doesn't jump the page
+                p.evaluate(SETUP, dict(owner=owner, id=lid, g='m')); p.wait_for_timeout(120)
+                if p.locator('#chelp').is_visible(): p.locator('#chelp').click(); p.wait_for_timeout(250)
+                if p.locator('#cfill .lb').count():
+                    p.evaluate("()=>{document.querySelectorAll('#cfill .lb').forEach(b=>{b.value='x';});document.querySelector('#cfill .lb').dispatchEvent(new Event('input',{bubbles:true}));document.querySelectorAll('#cfill .lb').forEach(b=>b.value='x');document.querySelector('#btn-check').disabled=false;}")
+                    p.locator('#btn-check').click(); p.wait_for_timeout(420)
+                    POS = "()=>{const b=document.querySelector('#cfill .lb.bad')||document.querySelector('#cfill .lb');const r=b.getBoundingClientRect();return [r.top,r.bottom,document.querySelector('#stage').parentElement.getBoundingClientRect().top,document.querySelector('#sheet .foot').getBoundingClientRect().top,document.querySelector('#stage').parentElement.scrollTop]}"
+                    q = p.evaluate(POS); boxes += 1
+                    if q[0] < q[2] - 2 or q[1] > q[3] + 2: fails.append(f'{vw} {lid} letter boxes: red box at {q[0]:.0f}-{q[1]:.0f}, view {q[2]:.0f}-{q[3]:.0f}')
+                    p.evaluate("()=>(document.querySelector('#cfill .lb.bad')||document.querySelector('#cfill .lb')).focus()"); p.wait_for_timeout(150); q2 = p.evaluate(POS)
+                    if abs(q2[4] - q[4]) > 40: fails.append(f'{vw} {lid} letter boxes: typing jumps the page {q2[4] - q[4]:.0f}px')
+                p.evaluate('stopConv()')
+                # a right answer moves nothing
+                p.evaluate(SETUP, dict(owner=owner, id=lid, g='m')); p.wait_for_timeout(200); y = p.evaluate("document.querySelector('#cin').getBoundingClientRect().top")
+                p.locator('#cin').fill(p.evaluate('CV.lines[CV.i].lt')); p.wait_for_timeout(60); y = p.evaluate("document.querySelector('#cin').getBoundingClientRect().top"); p.locator('#btn-check').click(); p.wait_for_timeout(200)
+                y2 = p.evaluate("document.querySelector('#cin')?.getBoundingClientRect().top??null")
+                if y2 is not None and abs(y2 - y) > 8: fails.append(f'{vw} {lid} right answer moves the box {y2 - y:.0f}px')
                 p.evaluate('stopConv()')
             if errs: fails.append(f'{vw} errors {errs[:2]}')
         # a half-finished first lesson isn't done
@@ -60,7 +81,7 @@ def main():
     out = ROOT / 'output/reply-feedback-visible'; out.mkdir(parents=True, exist_ok=True)
     (out / 'verification.json').write_text(json.dumps(dict(passed=not fails, replies=n, partner_clipped=clipped, fails=fails), ensure_ascii=False, indent=1), encoding='utf-8')
     for f in fails[:40]: print('FAIL', f)
-    print('partner line not fully visible:', clipped[:20]); print(json.dumps(dict(passed=not fails, replies=n, clipped=len(clipped), fails=len(fails)))); sys.exit(1 if fails else 0)
+    print('partner line not fully visible:', clipped[:20]); print(json.dumps(dict(passed=not fails, replies=n, letter_boxes=boxes, clipped=len(clipped), fails=len(fails)))); sys.exit(1 if fails else 0)
 
 if __name__ == '__main__':
     main()

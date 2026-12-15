@@ -1245,9 +1245,9 @@ details.tipcard.tipmore{padding-top:12px;padding-bottom:12px}details.tipcard.tip
 /* APP_RELEASE is the version people see (1.0, 1.0.1 for fixes, 1.1 for new features, 2.0 for big changes).
    APP_VERSION is the build number behind it: raise it by one with every release, together with SHELL in sw.js.
    Add each release to CHANGELOG.md. */
-const APP_RELEASE='3.221';
-const APP_VERSION=293;
-const WHATS_NEW='Reply help fits on small phones and says what you are trying to say, and men now hear and see their own word forms.';
+const APP_RELEASE='3.222';
+const APP_VERSION=294;
+const WHATS_NEW='Quick chat now says what to reply, about 50 picture captions are clearer, and more fair word orders count.';
 if(typeof document!=='undefined'){const v=document.getElementById('splash-v');if(v)v.textContent='Version '+APP_RELEASE;}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function norm(s){return s.toLowerCase().replace(/[.,!?;:"'¿¡]/g,'').replace(/\s+/g,' ').trim();}
@@ -3317,7 +3317,7 @@ function whyWrong(given,target){const G=norm(given).split(' ').filter(Boolean),T
   /* (Round 7) an order that isn't accepted isn't "flexible": say which word has its place, or that the phrase is set */
   if(!issues.length&&G.join(' ')!==T.join(' ')){const lt=LANG.code==='lt',slip=lt?orderSlip(G.join(' '),T.join(' '),target):null,who=lt&&!slip&&typeof WHO_WORDS!=='undefined'?G.find(g=>WHO_WORDS.includes(g)&&!whoPlaced(G.join(' '),T.join(' '))):null;
     const fx=lt?null:T.find((t,i)=>(LANG.stay||[]).includes(t)&&i+1<T.length&&!G.some((g,k)=>g===t&&G[k+1]===T[i+1]));
-    issues.push({kind:'order',html:'All the right words, but '+(slip?'<b>'+esc(slip.w)+'</b> '+(slip.open?'opens its part of the sentence':'goes in front of the word it belongs to'):who?'<b>'+esc(who)+'</b> stays next to its own verb':fx?'<b>'+esc(fx)+'</b> goes in front of the word it belongs to':'this phrase always goes this way round')+': <b>'+esc(target)+'</b>'+(/[.!?]$/.test(String(target).trim())?'':'.')});}
+    issues.push({kind:'order',html:'All the right words, but '+(slip?(slip.set?'<b>'+esc(slip.set)+'</b> stays together':'<b>'+esc(slip.w)+'</b> '+(slip.join?'stays between the two parts it joins':slip.open?'opens its part of the sentence':'goes in front of the word it belongs to')):who?'<b>'+esc(who)+'</b> stays next to its own verb':fx?'<b>'+esc(fx)+'</b> goes in front of the word it belongs to':'this phrase always goes this way round')+': <b>'+esc(target)+'</b>'+(/[.!?]$/.test(String(target).trim())?'':'.')});}
   const one=issues.length===1&&issues[0].kind==='spell'?issues[0]:null;
   /* a typo is forgiven only when it can't be a real mistake: not another real word, and not i / y / j mixed up (they are different sounds) */
   /* (Round 7) one letter off inside the word ("tokjo" for tokio) is a typo when it isn't another real word; the last letter
@@ -3394,15 +3394,29 @@ function fixedOk(g,t,raw){if(LANG.code==='lt')return meaningOrderOK(g,t)&&!order
    a part ends where it ends. "Ačiū labai" is as common as "Labai ačiū". Who-words are left out: whoPlaced looks at those. */
 const ORDER_PIN=new Set('is i su prie be po uz nuo iki per apie pas del pries tarp virs ne dar labai irgi'.split(' '));
 const ORDER_OPEN=new Set('ar ir o bet nes kad kai jei jeigu kol nors nei taciau jog uzuot todel kuris kuri kurie kurios kuria kurio kuriame kurioje'.split(' '));
-function orderSlip(g,t,raw){const W=(typeof WHO_WORDS==='undefined'?[]:WHO_WORDS).map(strip),keep=w=>w&&!W.includes(w);
-  const gw=strip(g).split(' ').filter(keep),all=strip(t).split(' '),toks=String(raw||'').split(/\s+/).filter(w=>norm(w)),ends=toks.length===all.length?toks.map(w=>/[.,!?;:…]["”]?$/.test(w)):all.map(()=>false);
-  /* a dropped who-word's comma stays with the word before it */
-  const tw=[],te=[];all.forEach((w,k)=>{if(keep(w)){tw.push(w);te.push(ends[k]);}else if(ends[k]&&te.length)te[te.length-1]=true;});
-  const key=ws=>ws.slice().sort().join(' '),shown=k=>norm(t).split(' ').filter(w=>keep(strip(w)))[k]||tw[k];
-  for(let k=0;k<tw.length;k++){const w=tw[k];
-    if(ORDER_PIN.has(w)&&k+1<tw.length&&!te[k]){if(!gw.some((x,m)=>x===w&&(gw[m+1]===tw[k+1]||w==='labai'&&tw[k+1]==='aciu'&&gw[m-1]==='aciu')))return {w:shown(k),open:false};}
-    else if(ORDER_OPEN.has(w)&&!te[k]){const part=[];for(let q=k+1;q<tw.length;q++){if(ORDER_OPEN.has(tw[q]))break;part.push(tw[q]);if(te[q])break;}
-      if(part.length?!gw.some((x,m)=>x===w&&key(gw.slice(m+1,m+1+part.length))===key(part)):k+1<tw.length&&!gw.some((x,m)=>x===w&&gw[m+1]===tw[k+1]))return {w:shown(k),open:true};}}
+/* (3.222) set phrases whose little word doesn't open anything: kur nors (somewhere), bet koks (any), kol kas (so far), anksčiau ar
+   vėliau (sooner or later), dar ir. They only have to stay together. */
+const ORDER_SET=(ws,k)=>{const w=ws[k],p=ws[k-1]||'',n=ws[k+1]||'';return w==='nors'&&/^(k(as|a|ur|ada|aip|uo|am|ieno|elis|oks|oki|okia|okie|okios|oki[a-z]*))$/.test(p)?-1:w==='bet'&&/^k(ok|as$|a$|ur$|ada$|uris|uri)/.test(n)?1:w==='kol'&&n==='kas'?1:w==='ar'&&p==='anksciau'?1:w==='ir'&&p==='dar'?-1:w==='tiek'&&p==='siek'?-1:0;};
+/* the little who-words aside; "jus" typed for the answer's own jus (you, the object) is not jūs */
+const whoLess=(ws,own)=>{const W=typeof WHO_WORDS==='undefined'?[]:WHO_WORDS,S=W.map(strip);return ws.map(w=>w&&!W.includes(w)&&(!S.includes(strip(w))||own.includes(strip(w))));};
+function orderSlip(g,t,raw){const W=typeof WHO_WORDS==='undefined'?[]:WHO_WORDS,tAll=t.split(' '),own=tAll.filter(w=>!W.includes(w)).map(strip);
+  const gAll=g.split(' '),gk=whoLess(gAll,own),gw=gAll.filter((w,k)=>gk[k]).map(strip);
+  /* the answer's words with where its parts end; the who-words go, from the marked text too, so "Aš skaitau, kai lyja" keeps its comma */
+  const tk=whoLess(tAll,own),tShow=tAll.filter((w,k)=>tk[k]),tw=tShow.map(strip),toks=String(raw||'').split(/\s+/).filter(w=>norm(w)),rk=whoLess(toks.map(norm),own),ends=[];
+  toks.forEach((w,k)=>{const e=/[.,!?;:…]["”]?$/.test(w);if(rk[k])ends.push(e);else if(e&&ends.length)ends[ends.length-1]=true;});
+  const te=ends.length===tw.length?ends:tw.map(()=>false),key=ws=>ws.slice().sort().join(' '),opens=k=>ORDER_OPEN.has(tw[k])&&!ORDER_SET(tw,k);
+  for(let k=0;k<tw.length;k++){const d=ORDER_SET(tw,k);if(d&&!gw.some((x,m)=>x===tw[k]&&gw[m+d]===tw[k+d]))return {w:tShow[k],set:d<0?tShow[k-1]+' '+tShow[k]:tShow[k]+' '+tShow[k+1]};}
+  /* every copy of a small word needs one of its own next words ("už skambučius į priskaičiavo užsienį, bet aš į užsienį ..." has one į astray) */
+  for(const w of new Set(tw.filter((x,k)=>ORDER_PIN.has(x)&&!ORDER_SET(tw,k)))){const next=[];let loose=0;tw.forEach((x,k)=>{if(x===w&&!ORDER_SET(tw,k)){if(k+1<tw.length&&!te[k])next.push(tw[k+1]);else loose++;}});
+    for(let m=0;m<gw.length;m++){if(gw[m]!==w||w==='dar'&&gw[m+1]==='ir')continue;const i=next.indexOf(gw[m+1]);if(i>=0)next.splice(i,1);else if(w==='labai'&&gw[m-1]==='aciu'&&next.includes('aciu'))next.splice(next.indexOf('aciu'),1);else if(loose>0)loose--;else return {w:tShow[tw.indexOf(w)],open:false};}}
+  for(let k=0;k<tw.length;k++){const w=tw[k];if(!opens(k)||te[k])continue;
+    /* ir and nei may also just join two words: then the pair stays together wherever it goes ("Tėvų ir vaikų vaidmenys") */
+    /* (but not two actions: "grįžtu namo ir gaminu vakarienę" keeps gaminu vakarienę after ir) */
+    const act=q=>!!tShow[q]&&(/ti$/.test(tw[q])||!!verbWho(tShow[q])),side=(q,step)=>{for(let i=q;i>=0&&i<tw.length;i+=step){if(step<0&&te[i])return false;if(act(i))return true;if(step>0&&te[i])return false;}return false;},two=w==='ir'&&!(act(k-1)||act(k+1)||side(k-1,-1)&&side(k+1,1));
+    if((two||w==='nei')&&k+1<tw.length&&gw.some((x,m)=>x===w&&(k===0||te[k-1]?w==='nei'&&gw[m+1]===tw[k+1]&&(k+2>=tw.length||gw[m+2]===tw[k+2]):gw[m-1]===tw[k-1]&&gw[m+1]===tw[k+1]||two&&gw[m-1]===tw[k+1]&&gw[m+1]===tw[k-1])))continue;
+    if(two&&k>0&&!te[k-1]&&!opens(k-1))return {w:tShow[k],open:true,join:true};
+    const part=[];for(let q=k+1;q<tw.length;q++){if(opens(q)&&tw[q]!=='ir'&&tw[q]!=='nei')break;part.push(tw[q]);if(te[q])break;}
+    if(part.length?!gw.some((x,m)=>x===w&&key(gw.slice(m+1,m+1+part.length))===key(part)):k+1<tw.length&&!gw.some((x,m)=>x===w&&gw[m+1]===tw[k+1]))return {w:tShow[k],open:true,join:w==='ir'};}
   return null;}
 /* (3.204) who-word helpers: whoCopies = no who-word typed more often than the answer has it ("Ne aš važiuosiu autobusu aš");
    whoMeans = the next word means that person ("galite" can you, "turiu" I have; never "autobusu" by bus) */
@@ -3428,7 +3442,7 @@ const WHO_OPEN=/^(taip|ne|ar|o|bet|ir|gal|kad|kai|jei|jeigu|nes|kur|kada|ką|kai
 function whoPlaced(a,x){if(typeof WHO_WORDS==='undefined')return true;
   /* (3.209) typed without marks ("as", "jus") a who-word is still a who-word; and its verb may come a couple of words later
      ("Aš vakare būsiu namie"); the am/are exception only where that word was left out, nothing else moved */
-  const canon=w=>WHO_WORDS.find(v=>strip(v)===strip(w))||w,gw=norm(a).split(' ').map(canon),xs=norm(x).split(' ').map(canon),used=new Set(),sw=ws=>ws.map(strip);
+  const own=norm(x).split(' ').filter(w=>!WHO_WORDS.includes(w)).map(strip),canon=w=>WHO_WORDS.includes(w)||own.includes(strip(w))?w:WHO_WORDS.find(v=>strip(v)===strip(w))||w,gw=norm(a).split(' ').map(canon),xs=norm(x).split(' ').map(canon),used=new Set(),sw=ws=>ws.map(strip);
   const after=(ws,i)=>{let k=i+1;while(ws[k]&&WHO_ADV.test(ws[k]))k++;return ws[k]||'';};
   /* (3.220) any of the answer's own places for it will do: with two tu, the learner may have left the first one out */
   return gw.every((w,i)=>{if(!WHO_WORDS.includes(w))return true;const js=xs.map((v,jj)=>v===w&&!used.has(jj)?jj:-1).filter(jj=>jj>=0);if(!js.length)return true;
@@ -3521,9 +3535,10 @@ function judgeTyped(given,targets,en){const tn=targets.map(norm),a=norm(given);
     /* (3.207) with ar left out the same who-word rules hold ("Tu galite man padėti?" is refused, as with ar) */
     const k3=targets.findIndex(t=>isQ(t)&&dropOk(t)&&dq(t)!==norm(t)!==(dq(given)!==a)&&(dq(t)===dq(given)||dropWho(dq(t))===dropWho(dq(given))&&whoCopies(a,norm(t))&&whoAdd(norm(t))));
     if(k3>=0&&a.includes(' '))return {ok:true,note:'<b>'+esc(targets[k3])+'</b>'+(en?' · '+esc(en):'')+'<div class="why">'+LANG.qNote+'</div>'};
-    const fq=s=>nbw(dq(s)),k4=targets.findIndex(t=>isQ(t)&&keeps(norm(t))&&fq(t)===fq(given)&&whoCopies(a,norm(t))&&whoAdd(norm(t)));
+    const split=LANG.code==='lt'&&a.split(' ').some((w,i,ws)=>be.includes(w)&&i>0&&strip(ws[i-1])!=='ne'&&!/^(dar|irgi|labai)$/.test(ws[i-1])&&ORDER_PIN.has(strip(ws[i-1])));
+    const fq=s=>nbw(dq(s)),k4=split?-1:targets.findIndex(t=>isQ(t)&&keeps(norm(t))&&fq(t)===fq(given)&&whoCopies(a,norm(t))&&whoAdd(norm(t)));
     if(k4>=0&&a.includes(' ')){const t=targets[k4],noBe=!gbe.length&&nbw(dq(t))!==dq(t);
-      return {ok:true,note:'<b>'+esc(t)+'</b>'+(en?' · '+esc(en):'')+'<div class="why">'+LANG.qNote+(noBe?' '+LANG.dropBe:'')+'</div>'};}}
+      return {ok:true,note:'<b>'+esc(t)+'</b>'+(en?' · '+esc(en):'')+'<div class="why">'+(norm(t).split(' ')[0]===q||a.split(' ')[0]===q?LANG.qNote+(noBe?' '+LANG.dropBe:''):noBe?LANG.dropBe:LANG.dropWho)+'</div>'};}}
   /* (Round 7) "Čia esame", "Esame čia": aš/tu/mes left out AND the words moved round, right too */
   {const so=x=>x.split(' ').sort().join(' '),dg=dropWho(given);if(dg.includes(' ')&&dg===a&&sayable(dg)){const k7=tn.findIndex((x,i)=>dropWho(x)!==x&&dropOk(targets[i])&&so(dropWho(x))===so(dg)&&fixedOk(dg,dropWho(x),targets[i]));
     if(k7>=0)return {ok:true,note:'<b>'+esc(targets[k7])+'</b>'+(en?' · '+esc(en):'')+'<div class="why">'+LANG.dropWho+(dropWho(tn[k7])===dg?'':' The words can go round another way too; this is the usual order.')+'</div>'};}}
@@ -3585,7 +3600,8 @@ function judgeAll0(given,A,en){
       return {ok:true,title:'Nearly',note:'<b>'+esc(A.own[0])+'</b><div class="why">Your name alone answers "What\'s your name?", so it counts. Here, say the whole sentence: <b>'+esc(A.own[0])+'</b>.</div>'};}
   /* (Round 12) a name added to it ("Viso gero, Rūta!"): right too, when the answer itself has no name there */
   {const gw=norm(given).split(' '),nm=gw.filter(isName),inT=w=>A.own.concat(A.other||[]).some(t=>norm(t).split(' ').includes(w));
-    if(nm.length&&gw.length>nm.length&&nm.every(w=>!inT(w))){const rest=gw.filter(w=>!nm.includes(w)).join(' '),r=judgeAll0(rest,A,en);
+    const mine=S.me&&S.me.name&&A.own.some(t=>norm(t).split(' ').includes(norm(ltName(S.me.name,S.me.g)))||norm(t).split(' ').includes(norm(S.me.name)));
+    if(!(LANG.code==='lt'&&mine)&&nm.length&&gw.length>nm.length&&nm.every(w=>!inT(w))){const rest=gw.filter(w=>!nm.includes(w)).join(' '),r=judgeAll0(rest,A,en);
       if(r.ok)return {ok:true,exact:false,title:r.title==='Nearly'?'Nearly':'That works too!',note:(r.note||'<b>'+esc(A.own[0])+'</b>')+'<div class="why">Adding the person\'s name is fine.</div>'};}}
   const j=judgeTyped(given,A.own,en);
   if(j.ok&&j.exact&&typeof ALT_NOTE!=='undefined'&&ALT_NOTE[norm(given)]&&!A.own.slice(0,1).some(o=>norm(o)===norm(given)))return {ok:true,title:'That works too!',note:ALT_NOTE[norm(given)]};
@@ -3845,7 +3861,8 @@ function chatScroll(){const box=$('#stage').parentElement,t=$('#turn');box.scrol
 function cvSeeMessage(){const box=$('#stage')?.parentElement,msg=$('#cmsg');if(!box||!msg||!CV)return;const show=$('#cshow'),els=[msg,show].filter(e=>e&&!e.hidden&&e.textContent.trim()&&e.getClientRects().length);if(!els.length)return;
   const b=box.getBoundingClientRect(),foot=document.querySelector('#sheet .foot'),edge=Math.min(b.bottom,foot&&foot.getClientRects().length?foot.getBoundingClientRect().top:b.bottom)-10;
   const low=Math.max(...els.map(e=>e.getBoundingClientRect().bottom)),first=Math.min(...els.map(e=>e.getBoundingClientRect().top));
-  const inp=$('#cin'),keep=inp&&inp.getClientRects().length?inp.getBoundingClientRect().top-6:first;
+  /* the letter boxes: the first red one stays in view; a plain "Correct!" moves nothing */
+  const inp=$('#cin')||document.querySelector('#cfill .lb.bad')||$('#cfill');if($('#cin')?.disabled&&msg.textContent.trim().length<24)return;const keep=inp&&inp.getClientRects().length?inp.getBoundingClientRect().top-6:first;
   if(low>edge)box.scrollTop+=Math.min(low-edge,Math.max(0,Math.min(first,keep)-b.top-8));}
 new MutationObserver(ms=>{if(ms.some(m=>(m.target.nodeType===1?m.target:m.target.parentElement)?.closest?.('#cmsg,#cshow')))requestAnimationFrame(cvSeeMessage);}).observe(document.documentElement,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['hidden']});
 /* Slow playback is a turtle: understood everywhere, no words needed. */
@@ -4007,10 +4024,13 @@ function ltNegEcho(v,theyLt){if(/^(taip|ne)(\s|$)/.test(norm(v)))return false;
   return ltWords(v).some(w=>/^ne\S{3,}/.test(w)&&qv.some(q=>sameVerb(q,w)));}
 /* (3.206) a social formula (greeting, thanks, how-are-you answer, goodbye): the only kind borrowed from another scene */
 const SOCIAL=/^(labas|sveik\S*|laba|ačiū|dėkui|labai ačiū|prašau|nieko tokio|gerai|puikiai|neblogai|normaliai|iki|viso gero|malonu|sėkmės|labanakt)(\s|$)/;
+function lineNoNames(t,c){(c&&c.cast||[]).forEach(p=>{const f=nameForms(p.name,p.g);[f.voc,f.nom,p.name].filter(Boolean).forEach(nm=>{const q=nm.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+  t=t.replace(new RegExp('^'+q+',\\s*(\\p{L})','u'),(_,x)=>x.toUpperCase()).replace(new RegExp(',\\s*'+q+'(?=[,.!?])','gu'),'');});});return t;}
+/* (3.222) what a miss is explained against: without the partner's name when you left it out, since it is optional */
+const explainLine=(given,ln)=>{if(LANG.code!=='lt'||!CV)return ln.lt;const bare=lineNoNames(ln.lt,CV.c),said=new Set(strip(given).split(' '));return bare!==ln.lt&&norm(bare)&&!strip(ln.lt).split(' ').some(w=>!strip(bare).split(' ').includes(w)&&said.has(w))?bare:ln.lt;};
 function replyOk(ln){const C=CV||{},they=C.quick?C.card&&C.card.they:C.prevP;let L=replyVariants(ln.lt);if(ln.manLine)L=L.concat(replyVariants(ln.manLine));
   /* (3.220) saying the person's name to them is a nice touch, not part of the message ("Labas, Rasa. Labai atsiprašau...") */
-  if(LANG.code==='lt')(C.c&&C.c.cast||[]).forEach(p=>{const f=nameForms(p.name,p.g);[f.voc,f.nom,p.name].filter(Boolean).forEach(nm=>{const q=nm.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
-    L=L.concat(L.map(t=>t.replace(new RegExp('^'+q+',\\s*(\\p{L})','u'),(_,c)=>c.toUpperCase()).replace(new RegExp(',\\s*'+q+'(?=[,.!?])','gu'),'')).filter(t=>!L.includes(t)&&norm(t)));});});
+  if(LANG.code==='lt')L=L.concat(L.map(t=>lineNoNames(t,C.c)).filter(t=>norm(t)&&!L.includes(t)));
   const sib=new Set((ln.others||[]).map(o=>norm(o[0])));
   const knownLine=m=>ltWords(m.lt).every(w=>isName(w)||knownWord(w));
   /* (3.204) in a full conversation only a short social reply (both it and this line three words or fewer) is borrowed from another scene ("Gerai, ačiū"); a longer one keeps
@@ -4099,7 +4119,7 @@ function replyOk(ln){const C=CV||{},they=C.quick?C.card&&C.card.they:C.prevP;let
 /* (Round 9) One judge for a reply, the same in Write it, Say it and Quick chat (Say it used a stricter one): the line's own
    words, then every other way the course accepts. hit = the accepted reply it matched. */
 function replyJudge(given,ln,okList){const j=judgeAll(given,{own:[ln.lt],other:okList.filter(v=>norm(v)!==norm(ln.lt)),reg:[]},'');
-  if(!j.ok){const w=whyWrong(given,ln.lt),ps=w&&w.typo?personSlip(w):null;if(ps)j.why=personWhy(ps)+w.cmp;else if(w&&w.html)j.why=w.html+w.cmp;}
+  if(!j.ok){const w=whyWrong(given,explainLine(given,ln)),ps=w&&w.typo?personSlip(w):null;if(ps)j.why=personWhy(ps)+w.cmp;else if(w&&w.html)j.why=w.html+w.cmp;}
   /* (3.201) the model shown is always the line itself, never a shortened variant it matched ("Taip, prašau Aš noriu") */
   if(j.ok&&j.note)j.note=j.note.replace(/^<b>[^<]*<\/b>/,'<b>'+esc(ln.lt)+'</b>');
   const hit=j.ok?okList.find(v=>judgeTyped(given,[v]).ok)||ln.lt:ln.lt;if(CV)CV.lastHit=hit;return Object.assign(j,{hit});}
@@ -4116,7 +4136,7 @@ function convTurn(ln){$('#stage .chat')?.classList.remove('lv-choice');const C=C
      couldn't be copied). A reply that repeats their message doesn't count as remembering it. */
   const thy=C.quick?C.card&&C.card.they:C.prevP;
   cvStoryRoleCue(ln);
-  let over=false;const done=(spoken,said,res,tag,matched)=>{if(over)return;over=true;const contextReply=cvContextReply(ln,said||ln.lt),contextSuccess=contextReply&&res===true;stopHearing();turn.innerHTML='';
+  let over=false;const done=(spoken,said,res,tag,matched)=>{if(over)return;over=true;const contextReply=cvContextReply(ln,said||ln.lt),contextSuccess=contextReply&&res===true;stopHearing();turn.innerHTML='';turn.style.minHeight='';
     aheadBuf();$('#msgs').querySelectorAll('[data-echo]').forEach(x=>{x.hidden=false;delete x.dataset.echo;});
     $('#msgs').querySelectorAll('[data-ear] .earlt[hidden]').forEach(t=>{t.hidden=false;const n=t.parentElement.querySelector('.earnote');if(n)n.hidden=true;});if(spoken)C.heard++;C.played.push({ln,res,st:C.mode==='text'&&!C.quick?replyStage(ln.lt):null,said:spoken&&!said?null:said||ln.lt,tag:tag||null,contextReply,contextSuccess,inputKind:spoken?(said?'recognised':'model'):'typed',matched:matched||ln.lt});
     if(!spoken&&C.mode==='speak'&&!C.quick)(C.skipped=C.skipped||[]).push({ln,prev:C.prevP});if(C.quick)qcGrade(res);
@@ -4254,7 +4274,7 @@ function convTurn(ln){$('#stage .chat')?.classList.remove('lv-choice');const C=C
   /* (Round 7) the same judge as every other card: your name without its ending is Nearly with the rule, "Man irgi" for
      "Aš irgi" is Nearly with the man/aš note, and a miss is explained against the nearest right reply */
   const check=()=>{const a=norm(inp.value);if(!a)return;const j=replyJudge(inp.value,ln,okList),hit=j.hit,tag=replyTag(j,ln),mine=inp.value.trim();
-    if(j.ok){sfx('good');inp.disabled=true;turn.querySelectorAll('.keys button,.bank .chip').forEach(x=>x.disabled=true);helpBtn.hidden=true;if(undo)undo.hidden=true;
+    if(j.ok){sfx('good');turn.style.minHeight=turn.offsetHeight+'px';inp.disabled=true;turn.querySelectorAll('.keys button,.bank .chip').forEach(x=>x.disabled=true);helpBtn.hidden=true;if(undo)undo.hidden=true;
       const other=norm(hit)!==norm(ln.lt);
       cmsg.innerHTML=replyVerdict(j,ln);
       inp.classList.add('right');btn.disabled=true;convCredit(convCreditText(mine,hit),stage!=='tap'&&!used,slips,ln.lt);const res=stage==='tap'&&!C.quick?null:!used&&!tries;
@@ -4264,7 +4284,7 @@ function convTurn(ln){$('#stage .chat')?.classList.remove('lv-choice');const C=C
     const wrongMatch=ln.no.find(n=>norm(n[0])===a);const other=(ln.others||[]).find(n=>norm(n[0])===a);
     /* (Round 7) words all from the line itself ("Ne, ačiū" for "Laba diena! Ne, ačiū."): explained against that line, so it
        says everything that's missing, not against another way to say it */
-    let why=quietWhy(j.why);const lw=norm(ln.lt).split(' '),part=a.split(' ').every(w=>lw.some(x=>strip(x)===strip(w)))&&meaningOrderOK(a,ln.lt);if(part){const w0=whyWrong(inp.value,ln.lt);if(w0&&w0.html)why=quietWhy(w0.html);}
+    let why=quietWhy(j.why);const lw=norm(ln.lt).split(' '),part=a.split(' ').every(w=>lw.some(x=>strip(x)===strip(w)))&&meaningOrderOK(a,ln.lt);if(part){const w0=whyWrong(inp.value,explainLine(inp.value,ln));if(w0&&w0.html)why=quietWhy(w0.html);}
     if(stage!=='tap'&&!wrongMatch&&!other){const got=a.split(' ');norm(ln.lt).split(' ').forEach((w,k)=>{if(!got.some(x=>strip(x)===strip(w)))slips.add(k);});}
     cmsg.innerHTML=other?'That\'s the other choice ("<b>'+esc(other[1])+'</b>"). You picked "'+esc(ln.en)+'", so write that one.':wrongMatch?'That means "<b>'+esc(wrongMatch[1])+'</b>". Read the situation again.':
       stage==='tap'?'Not quite. Check the order, and leave out the words that don\'t belong.':why?(part?'That\'s part of it. ':'Not quite. ')+why:'Not quite. Check each word and try again.';
@@ -4340,6 +4360,7 @@ function promptHtml(ln,L){if(L==null){const k=cardLvl(ln.id);L=Math.max(replyLev
   /* live scene: the prompt is the situation, so the crutch is one "stuck" link that gives the plain instruction and the English */
   if(CV&&CV.c&&CV.c.live&&ln.hintLv!==undefined)return '<div class="hint big">'+esc(ln.hint)+'</div><button type="button" class="linkbtn" data-prompt="en">Stuck? Show a hint</button><div class="hint" data-pen hidden>'+esc(ln.hintLv)+' ("'+esc(ln.en)+'")</div>';
   /* (3.220) a scene whose picture doesn't name the reply: the instruction stays, on small phones and for well-known words too */
+  if(CV&&LANG.code==='lt'&&CV.quick&&!CV.card?.c?.live?.replyBeats?.[ln.id])return '<div class="hint big say-what">'+esc(ln.hintLv||ln.hint)+'</div>'+en;
   if(CV&&!CV.quick&&CV.c?.live&&!CV.c.live.replyBeats?.[ln.id])return '<div class="hint big say-what">'+esc(ln.hint)+'</div>'+en;
   if(L<=2)return '<div class="hint big">'+esc(ln.hint)+'</div>'+en;
   /* (Round 7) a Quick chat reply you type from memory: the instruction told you what to say, so it is a tap away too */

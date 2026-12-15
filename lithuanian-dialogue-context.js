@@ -357,7 +357,7 @@ function luggageFamilyApply(by){
  'cv24:11':essential('personal-name','Use your saved name.'),
  'cv24:13':essential('luggage-claim-black-v1','Your practice bag is returned.')
  },{'cv24:1':['Kur mano lagaminas?'],'cv24:10':['Tai mano lagaminas!']},{'cv24:1':'Where is my suitcase?','cv24:10':"That’s my suitcase!"},{'cv24:5':{prompt:'Choose a practice luggage condition.',options:[luggageFamilyPictureRole('luggage-new-v1','New','Practice luggage condition: new.'),luggageFamilyPictureRole('luggage-old-v1','Worn','Practice luggage condition: old.')]}});
- const luggage=by?.cv24;if(luggage?.__dialogueContext)luggage.live.replyBeats={'cv24:6':essential('luggage-offer-small-v1','Offered bag: left. Your practice bag: right.')};
+ const luggage=by?.cv24;if(luggage?.__dialogueContext)luggage.live.replyBeats={'cv24:6':essential('luggage-offer-small-v1','Say no, this suitcase is small')};
  const siblings=[luggageFamilyPictureRole('family-practice-brother-cheerful-v1','Brother','Practice sibling: a brother; cheerful.',true),luggageFamilyPictureRole('family-practice-sister-clever-v1','Sister','Practice sibling: a sister; very clever.',true),{label:'None',context:'Practice sibling role: none.',replaceBeatContext:true,html:noSiblingRole()}];
  const children=[luggageFamilyPictureRole('family-practice-two-children-v1','2 children','Practice role: parent of two children.',true),luggageFamilyPictureRole('family-practice-daughter-v1','Daughter','Practice role: parent of a daughter.',true),luggageFamilyPictureRole('family-practice-none-v1','None','Practice role: no children.',true)];
  install(by?.cv25,'Jonas shows photos of his family. The sibling and children choices are fictional practice roles for you, not real family questions or changes to your profile. Photo ownership and practice relatives remain separate.','family-phone-man-who-v1',[['Ask about the photos','cv25:7'],['Choose a practice sibling','cv25:10'],['Choose a practice parent role','cv25:12'],['Respond and close','cv25:16']],{
@@ -418,21 +418,21 @@ function homeWeekendApply(by){
  ],{}, {}, {}, {'cv27:8':{prompt:'Choose a response.',options:[
   homeWeekendChoice('tea-accept-cold-v6','Tea, please','Tea · yes, please · you are cold','120 220 150 145'),homeWeekendChoice('coffee-request-v6','Coffee, please','No tea, thanks · you want coffee','285 230 135 130')
  ]},'cv27:14':{prompt:'Choose how you feel in this practice.',options:[
-  homeWeekendChoice('tired-happy-choice-v6','Tired','Tired','70 205 125 125'),homeWeekendChoice('tired-happy-choice-v6','Happy','Happy','315 205 125 125')
+  homeWeekendChoice('tired-happy-choice-v6','Tired','Say no, you are happy','70 205 125 125'),homeWeekendChoice('tired-happy-choice-v6','Happy','Say no, you are happy','315 205 125 125')
  ]}});
  const home=by?.cv27;if(home?.__dialogueContext){
   home.live.retainRoleCue=true;home.live.minCueSize=112;
   home.live.replyBeats={
-   'cv27:1':homeWeekendBeat('rain-cold-v6','Weather · rain and cold'),
-   'cv27:3':homeWeekendBeat('flat-compliment-v6','Thank Laura · compliment her flat'),
-   'cv27:5':homeWeekendBeat('bathroom-question-v6','Bathroom location unknown'),
+   'cv27:1':homeWeekendBeat('rain-cold-v6','Say it’s raining, and cold'),
+   'cv27:3':homeWeekendBeat('flat-compliment-v6','Thank her, and say her flat is very beautiful'),
+   'cv27:5':homeWeekendBeat('bathroom-question-v6','Ask where the bathroom is'),
    'cv27:8o0':homeWeekendBeat('tea-accept-cold-v6','Tea · yes, please · you are cold'),
    'cv27:8o1':homeWeekendBeat('coffee-request-v6','No tea, thanks · you want coffee'),
-   'cv27:10':homeWeekendBeat('close-window-v6','Agree · request the window closed'),
-   'cv27:12':homeWeekendBeat('light-switch-v6','Dark room · light switch'),
-   'cv27:14o0':homeWeekendBeat('tired-happy-choice-v6','Tired or happy'),
-   'cv27:14o1':homeWeekendBeat('tired-happy-choice-v6','Tired or happy'),
-   'cv27:16':homeWeekendBeat('hospitality-close-v6','Thank Laura for the food and drink'),
+   'cv27:10':homeWeekendBeat('close-window-v6','Agree, and ask her to close the window'),
+   'cv27:12':homeWeekendBeat('light-switch-v6','Tell her to turn on the light'),
+   'cv27:14o0':homeWeekendBeat('tired-happy-choice-v6','Say yes, you are tired'),
+   'cv27:14o1':homeWeekendBeat('tired-happy-choice-v6','Say no, you are happy'),
+   'cv27:16':homeWeekendBeat('hospitality-close-v6','Thank her for the food'),
    'cv27:18':homeWeekendBeat('hospitality-close-v6','Thank Laura · say bye')
   };
  }
@@ -440,21 +440,21 @@ function homeWeekendApply(by){
  install(by?.cv7,'A Friday conversation with Rūta turns to weekend interests and a Saturday concert.','weekend-question-v6',[
   ['Weekend','cv7:1'],['Basketball','cv7:3'],['Free time','cv7:5'],['Music','cv7:9'],['Close','cv7:11']
  ],{}, {}, {}, {'cv7:3':{prompt:'Basketball',options:[
-  homeWeekendChoice('basketball-like-v6','Like basketball','Basketball · yes, like it a lot','80 150 380 240'),homeWeekendChoice('basketball-dislike-v6','Dislike basketball','Basketball · no, don\'t like it','80 150 380 240')
+  homeWeekendChoice('basketball-like-v6','Like basketball','Say yes, you like it a lot','80 150 380 240'),homeWeekendChoice('basketball-dislike-v6','Dislike basketball','Basketball · no, don\'t like it','80 150 380 240')
  ]},'cv7:5':{prompt:'Choose an activity.',options:[
-  homeWeekendChoice('hobby-options-v6','Read','Read','35 210 135 120'),homeWeekendChoice('hobby-options-v6','Travel','Travel','180 205 145 130'),homeWeekendChoice('hobby-options-v6','Cook','Cook','325 220 155 140')
+  homeWeekendChoice('hobby-options-v6','Read','Say you like to cook','35 210 135 120'),homeWeekendChoice('hobby-options-v6','Travel','Say you like to cook','180 205 145 130'),homeWeekendChoice('hobby-options-v6','Cook','Say you like to cook','325 220 155 140')
  ]}});
  const weekend=by?.cv7;if(weekend?.__dialogueContext){
   weekend.live.retainRoleCue=true;weekend.live.minCueSize=112;
   weekend.live.replyBeats={
-   'cv7:1':homeWeekendBeat('cv7-no-plans-ask-back-v1','Free calendar · shrug · ask back'),
-   'cv7:3o0':homeWeekendBeat('basketball-like-v6','Basketball · yes, like it a lot'),
+   'cv7:1':homeWeekendBeat('cv7-no-plans-ask-back-v1','Say nothing special, and ask her back'),
+   'cv7:3o0':homeWeekendBeat('basketball-like-v6','Say yes, you like it a lot'),
    'cv7:3o1':homeWeekendBeat('basketball-dislike-v6','Basketball · no, don\'t like it'),
-   'cv7:5o0':homeWeekendBeat('hobby-options-v6','Weekend activity'),
-   'cv7:5o1':homeWeekendBeat('hobby-options-v6','Weekend activity'),
-   'cv7:5o2':homeWeekendBeat('hobby-options-v6','Weekend activity'),
-   'cv7:7':homeWeekendBeat('cv7-positive-music-listening-v1','Positive · music listening'),
-   'cv7:9':homeWeekendBeat('music-like-v6','Music · reaction'),
+   'cv7:5o0':homeWeekendBeat('hobby-options-v6','Say you like to read'),
+   'cv7:5o1':homeWeekendBeat('hobby-options-v6','Say you like to travel'),
+   'cv7:5o2':homeWeekendBeat('hobby-options-v6','Say you like to cook'),
+   'cv7:7':homeWeekendBeat('cv7-positive-music-listening-v1','Say yes, you listen to music'),
+   'cv7:9':homeWeekendBeat('music-like-v6','Say you like music'),
    'cv7:11':homeWeekendBeat('weekend-question-v6','Thank Rūta · say goodbye')
   };
  }
@@ -462,41 +462,41 @@ function homeWeekendApply(by){
  install(by?.cv6,'Rūta invites you to a Saturday cinema plan. The café is the meeting point.','cinema-invite-v6',[
   ['Weekend','cv6:1'],['Invitation','cv6:3'],['Choose a time','cv6:5'],['Meeting point','cv6:6'],['Saturday','cv6:11']
  ],{}, {'cv6:3':['Noriu!'],'cv6:5o1-1':['Gerai, septintą valandą.','Septintą.'],'cv6:6':['Kavinėje.']}, {}, {'cv6:5':{prompt:'Choose a time to suggest.',options:[
-  homeWeekendChoice('time-offer-v6','Seven','Suggest · 7:00','90 190 165 170'),homeWeekendChoice('time-offer-v6','Eight','Suggest · 8:00','282 190 165 170')
+  homeWeekendChoice('time-offer-v6','Seven','Suggest eight o’clock','90 190 165 170'),homeWeekendChoice('time-offer-v6','Eight','Suggest eight o’clock','282 190 165 170')
  ]}});
  const cinemaPlan=by?.cv6;if(cinemaPlan?.__dialogueContext){
   cinemaPlan.live.retainRoleCue=true;cinemaPlan.live.minCueSize=112;
   cinemaPlan.live.replyBeats={
-   'cv6:1':homeWeekendBeat('cv7-no-plans-ask-back-v1','Free calendar · shrug · ask back'),
-   'cv6:3':homeWeekendBeat('cinema-invite-v6','Cinema invitation · yes, you want to go'),
-   'cv6:5o0':homeWeekendBeat('time-offer-v6','Meeting time proposal'),
-   'cv6:5o1':homeWeekendBeat('time-offer-v6','Meeting time proposal'),
-   'cv6:5o1-1':homeWeekendBeat('cinema-invite-v6','Meeting time · respond'),
-   'cv6:6':homeWeekendBeat('cafe-meeting-v6','Meeting point · cinema destination'),
-   'cv6:8':homeWeekendBeat('cinema-goodbye-v6','Saturday plan · agree · say bye'),
-   'cv6:11':homeWeekendBeat('saturday-late-message-v6','Apologise · running late · 6:55 p.m.')
+   'cv6:1':homeWeekendBeat('cv7-no-plans-ask-back-v1','Say nothing special and ask her'),
+   'cv6:3':homeWeekendBeat('cinema-invite-v6','Say yes, you would like to'),
+   'cv6:5o0':homeWeekendBeat('time-offer-v6','Suggest seven o’clock'),
+   'cv6:5o1':homeWeekendBeat('time-offer-v6','Suggest eight o’clock'),
+   'cv6:5o1-1':homeWeekendBeat('cinema-invite-v6','Agree to the time suggested'),
+   'cv6:6':homeWeekendBeat('cafe-meeting-v6','Suggest meeting by the café'),
+   'cv6:8':homeWeekendBeat('cinema-goodbye-v6','Agree and say bye'),
+   'cv6:11':homeWeekendBeat('saturday-late-message-v6','Say sorry, you are running late')
   };
   cinemaPlan.live.storyReplyBeats={'cv6:5o1-1':homeWeekendBeat(['counter-time-v6','accept-seven-v6'],'Counterproposal · OK, seven')};
  }
  install(by?.cv14,'It is Monday. Rūta asks about your weekend. Make up details or use your own.','cv14-weekend-fun-v1',[
   ['Weekend','cv14:1'],['Town','cv14:3'],['Friend','cv14:5'],['Restaurant','cv14:7'],['Your reaction','cv14:9'],['Sunday','cv14:11'],['At home','cv14:13'],['Next weekend','cv14:15']
  ],{}, {}, {}, {'cv14:9':{prompt:'Choose a meal reaction for this fictional practice.',options:[
-  homeWeekendChoice('cv14-meal-liked-price-v1','Meal, smile, high cost','Liked meal · high price'),
-  homeWeekendChoice('cv14-meal-not-liked-v1','Meal and unhappy face','A different meal reaction')
+  homeWeekendChoice('cv14-meal-liked-price-v1','Meal, smile, high cost','Say you liked it a lot but it was expensive'),
+  homeWeekendChoice('cv14-meal-not-liked-v1','Meal and unhappy face','Say you didn’t like it')
  ]}});
  const past=by?.cv14;if(past?.__dialogueContext){
   past.live.retainRoleCue=true;past.live.minCueSize=112;
   past.live.replyBeats={
-   'cv14:1':homeWeekendBeat('cv14-weekend-fun-v1','Weekend · very good · it was fun'),
-   'cv14:3':homeWeekendBeat('cv14-town-stroll-v1','Town'),
-   'cv14:5':homeWeekendBeat('cv14-meet-friend-v1','Meeting a friend'),
-   'cv14:7':homeWeekendBeat('cv14-restaurant-meal-v1','Meal out'),
-   'cv14:9o0':homeWeekendBeat('cv14-meal-liked-price-v1','Liked meal / high cost'),
-   'cv14:9o1':homeWeekendBeat('cv14-meal-not-liked-v1','Meal · reaction'),
-   'cv14:9o1-1':homeWeekendBeat('cv14-meal-price-v1','Reason / high meal cost'),
-   'cv14:11':homeWeekendBeat('cv14-home-cold-v1','Sunday · home · cold'),
-   'cv14:13':homeWeekendBeat('cv14-film-at-home-v1','Film at home'),
-   'cv14:15':homeWeekendBeat('cv14-next-weekend-v1','Next weekend · together')
+   'cv14:1':homeWeekendBeat('cv14-weekend-fun-v1','Say very good, it was fun'),
+   'cv14:3':homeWeekendBeat('cv14-town-stroll-v1','Say you were in town'),
+   'cv14:5':homeWeekendBeat('cv14-meet-friend-v1','Say you met a friend'),
+   'cv14:7':homeWeekendBeat('cv14-restaurant-meal-v1','Say yes, you ate at a restaurant'),
+   'cv14:9o0':homeWeekendBeat('cv14-meal-liked-price-v1','Say you liked it a lot but it was expensive'),
+   'cv14:9o1':homeWeekendBeat('cv14-meal-not-liked-v1','Say you didn’t like it'),
+   'cv14:9o1-1':homeWeekendBeat('cv14-meal-price-v1','Say because it was expensive'),
+   'cv14:11':homeWeekendBeat('cv14-home-cold-v1','Say you stayed home because it was cold'),
+   'cv14:13':homeWeekendBeat('cv14-film-at-home-v1','Say you watched a film'),
+   'cv14:15':homeWeekendBeat('cv14-next-weekend-v1','Say yes, it will be fun')
   };
  }
 }
@@ -506,19 +506,19 @@ function homeHolidayApply(by){
  install(by?.cv13,'Jonas asks about your summer holiday plans.','holiday-seaside-v1',[
   ['Summer holiday','cv13:1'],['Visit friends','cv13:3'],['Stay length','cv13:5'],['Travel choice','cv13:7'],['Jonas’s invitation','cv13:9'],['Tomorrow','cv13:11'],['Close the conversation','cv13:13']
  ],{}, {}, {}, {'cv13:9':{prompt:'Choose how to respond to Jonas.',options:[
-  homeWeekendChoice('invite-yes-fun-v1','Smiling pair and check mark','Accept Jonas joining the plan','0 0 512 512'),
-  homeWeekendChoice('invite-think-v1','Thought bubble and calendar','Think before deciding','0 0 512 512')
+  homeWeekendChoice('invite-yes-fun-v1','Smiling pair and check mark','Say yes, it will be fun','0 0 512 512'),
+  homeWeekendChoice('invite-think-v1','Thought bubble and calendar','Say you’ll think about it','0 0 512 512')
  ]}});
  const holiday=by?.cv13;if(holiday?.__dialogueContext){
   holiday.live.retainRoleCue=true;holiday.live.minCueSize=112;
   holiday.live.replyBeats={
-   'cv13:1':homeWeekendBeat('holiday-seaside-v1','Summer · seaside holiday'),
-   'cv13:3':homeWeekendBeat('visit-friends-v1','Plan to visit friends'),
-   'cv13:5':homeWeekendBeat('one-week-v1','Stay for one week'),
-   'cv13:7':homeWeekendBeat('no-train-choose-bus-v1','No train · bus instead'),
-   'cv13:9o0':homeWeekendBeat('invite-yes-fun-v1','Accept Jonas joining · positive response'),
-   'cv13:9o1':homeWeekendBeat('invite-think-v1','Keep the invitation open · think first'),
-   'cv13:11':homeWeekendBeat('tomorrow-work-v1','Tomorrow · work'),
+   'cv13:1':homeWeekendBeat('holiday-seaside-v1','Say you’ll go to the seaside in summer'),
+   'cv13:3':homeWeekendBeat('visit-friends-v1','Say you will visit friends'),
+   'cv13:5':homeWeekendBeat('one-week-v1','Say you’ll be there for a week'),
+   'cv13:7':homeWeekendBeat('no-train-choose-bus-v1','Say no, you’ll go by bus'),
+   'cv13:9o0':homeWeekendBeat('invite-yes-fun-v1','Say yes, it will be fun'),
+   'cv13:9o1':homeWeekendBeat('invite-think-v1','Say you’ll think about it'),
+   'cv13:11':homeWeekendBeat('tomorrow-work-v1','Say tomorrow you will work'),
    'cv13:13':homeWeekendBeat('good-luck-bye-v1','Wish Jonas good luck · say goodbye')
   };
  }
@@ -1346,19 +1346,19 @@ function lakeLateApply(by){
   'cv29:8':homeWeekendBeat('sister-joins-agree-v1','Jonas’s sister wants to join · respond'),
   'cv29:10':homeWeekendBeat('station-two-deal-bye-v1','Meeting by the station · respond')
  },{}, {}, {'cv29:5':{prompt:'Choose a drink.',options:[
-  homeWeekendChoice('coffee-cup-v1','Coffee','Coffee, please','70 70 380 380'),
-  homeWeekendChoice('tea-cake-v1','Tea and cake','Tea and cake','0 0 512 512')
+  homeWeekendChoice('coffee-cup-v1','Coffee','Ask for coffee','70 70 380 380'),
+  homeWeekendChoice('tea-cake-v1','Tea and cake','Ask for tea and cake','0 0 512 512')
  ]}});
  const lake=by?.cv29;if(lake?.__dialogueContext){
   lake.live.retainRoleCue=true;lake.live.minCueSize=112;
   lake.live.replyBeats={
-   'cv29:1':homeWeekendBeat('lake-rain-decline-v1','Rainy lake plan · respond to the weather'),
-   'cv29:3':homeWeekendBeat('accept-not-eaten-v1','Accept the change · explain you have not eaten'),
-   'cv29:5o0':homeWeekendBeat('coffee-cup-v1','Coffee choice'),
-   'cv29:5o1':homeWeekendBeat('tea-cake-v1','Tea and cake choice'),
-   'cv29:7':homeWeekendBeat('cold-water-going-v1','Cold water · decide whether to go'),
-   'cv29:9':homeWeekendBeat('sister-joins-agree-v1','Jonas’s sister wants to join · respond'),
-   'cv29:11':homeWeekendBeat('station-two-deal-bye-v1','Meeting by the station · agree · say bye')
+   'cv29:1':homeWeekendBeat('lake-rain-decline-v1','Say you’re not going, because it’s raining'),
+   'cv29:3':homeWeekendBeat('accept-not-eaten-v1','Say OK, but you haven’t eaten yet'),
+   'cv29:5o0':homeWeekendBeat('coffee-cup-v1','Ask for coffee'),
+   'cv29:5o1':homeWeekendBeat('tea-cake-v1','Ask for tea and cake'),
+   'cv29:7':homeWeekendBeat('cold-water-going-v1','Say that though it’s cold, you’re going'),
+   'cv29:9':homeWeekendBeat('sister-joins-agree-v1','Say you think that’s good'),
+   'cv29:11':homeWeekendBeat('station-two-deal-bye-v1','Agree, and say bye')
   };
  }
 
@@ -1375,26 +1375,26 @@ function lakeLateApply(by){
   'cv30:9':homeWeekendBeat('next-time-apology-v1','Agree about next time · apologise again')
  },{}, {}, {
   'cv30:3':{prompt:'Choose what happened.',options:[
-   homeWeekendChoice('reason-forgot-v1','Forgot','Forgot','0 0 512 512'),
-   homeWeekendChoice('reason-restaurant-location-v1','Could not find it','You did not know where the restaurant was','0 0 512 512')
+   homeWeekendChoice('reason-forgot-v1','Forgot','Say you forgot','0 0 512 512'),
+   homeWeekendChoice('reason-restaurant-location-v1','Could not find it','Say you didn’t know where the restaurant was','0 0 512 512')
   ]},
   'cv30:8':{prompt:'Choose a practice answer about food.',options:[
-   homeWeekendChoice('ate-already-v1','Already ate','You have already eaten','80 70 370 370'),
-   homeWeekendChoice('not-eaten-yet-v1','Not eaten yet','You have not eaten yet','0 0 512 512')
+   homeWeekendChoice('ate-already-v1','Already ate','Say yes, you’ve already eaten','80 70 370 370'),
+   homeWeekendChoice('not-eaten-yet-v1','Not eaten yet','Say no, you haven’t eaten yet','0 0 512 512')
   ]}
  });
  const late=by?.cv30;if(late?.__dialogueContext){
   late.live.retainRoleCue=true;late.live.minCueSize=112;
   late.live.replyBeats={
-   'cv30:1':homeWeekendBeat('late-apology-clock-v1','Meeting time · apologise for arriving late'),
-   'cv30:3o0':homeWeekendBeat('reason-forgot-v1','Forgot'),
-   'cv30:3o0-1':homeWeekendBeat('deny-repair-location-v1','Correct the misunderstanding · explain the location problem'),
-   'cv30:3o1':homeWeekendBeat('reason-restaurant-location-v1','Restaurant location · explain the problem'),
-   'cv30:3o1-1':homeWeekendBeat('missed-message-v1','Rūta sent a message · say you did not see it'),
-   'cv30:5':homeWeekendBeat('morning-sleep-v1','Answer about the morning'),
-   'cv30:8o0':homeWeekendBeat('ate-already-v1','Already eaten'),
-   'cv30:8o1':homeWeekendBeat('not-eaten-yet-v1','Not eaten yet'),
-   'cv30:10':homeWeekendBeat('next-time-apology-v1','Agree about next time · apologise again')
+   'cv30:1':homeWeekendBeat('late-apology-clock-v1','Say sorry, you’re late'),
+   'cv30:3o0':homeWeekendBeat('reason-forgot-v1','Say you forgot'),
+   'cv30:3o0-1':homeWeekendBeat('deny-repair-location-v1','Say no, no, you didn’t know where the restaurant was'),
+   'cv30:3o1':homeWeekendBeat('reason-restaurant-location-v1','Say you didn’t know where the restaurant was'),
+   'cv30:3o1-1':homeWeekendBeat('missed-message-v1','Say you didn’t see it'),
+   'cv30:5':homeWeekendBeat('morning-sleep-v1','Admit you were sleeping'),
+   'cv30:8o0':homeWeekendBeat('ate-already-v1','Say yes, you’ve already eaten'),
+   'cv30:8o1':homeWeekendBeat('not-eaten-yet-v1','Say no, you haven’t eaten yet'),
+   'cv30:10':homeWeekendBeat('next-time-apology-v1','Agree about next time, and apologise again')
   };
  }
 }
