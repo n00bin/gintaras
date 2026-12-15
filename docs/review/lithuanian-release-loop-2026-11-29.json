@@ -1,5 +1,5 @@
 {
-  "status": "3.216: fixes for the independent review of 3.212 (judge person endings, question-word pronouns, tip layout) and picture-led cv59-cv62",
+  "status": "3.220: repairs for the independent review of 3.219",
   "objective": "Finish and iteratively review the Lithuanian reference product before expanding other languages.",
   "method": "Implement, independently review, repair findings, then repeat relevant tests. A scoped pass does not mark the whole product complete.",
   "protected": [
@@ -9,7 +9,7 @@
     "existing earned progress and due dates"
   ],
   "baseline": "3.139 / 211",
-  "current_review_build": "3.217/289",
+  "current_review_build": "3.220/292",
   "review_rounds": [
     {
       "round": 1,
@@ -2517,14 +2517,61 @@
       "limits": [
         "Recording quality is Google TTS; native review of pronunciation still open."
       ]
+    },
+    {
+      "round": 75,
+      "build": "3.218/290-3.219/291",
+      "status": "PUBLISHED_PICTURE_PASS_COMPLETE",
+      "reports": [
+        "output/reply-yesno-3.218/logs",
+        "output/reply-yesno-3.219/logs"
+      ],
+      "verified": [
+        "cv63-cv70 (3.218, b132321) and cv8/cv9/cv10/cv15 (3.219, b4cb93c) picture-led; a runtime count shows every Lithuanian conversation now has pictures. Earlier notes wrongly listed cv8/9/10/15 as covered.",
+        "Small phones: caption beside picture, step chips scroll away, partner line readable (PRESENT-08 closed). Ten cast members from cv58 on had random faces; chosen faces plus tools/check_cast_faces.js.",
+        "WHO-CLAUSE-10, TIP-FOLD-MINOR-11, cv58 cue and cv40 'Su gimtadieniu!' (introduced in its caption) closed.",
+        "Script load failure: one automatic reload, then a notice (tools/check_load_failure.py); closes the round-61 'Missing application owner' start-up item for learners.",
+        "Full suite 54 checks incl. cv31-cv70 on 3.218; 23 on 3.219."
+      ],
+      "open_findings": [
+        "Independent review of 3.219 done (round 76): FIX FIRST, repaired in 3.220.",
+        "Spanish (deferred): 28 cast members without a chosen face."
+      ],
+      "limits": [
+        "Pictures and judge fairness are learning-design judgements; native and real-learner review still required."
+      ]
+    },
+    {
+      "round": 76,
+      "build": "3.220/292",
+      "status": "FIXES_FOR_INDEPENDENT_REVIEW_3219",
+      "reports": [
+        "output/judges/review-3.219.json",
+        "output/judges/recheck-3.220",
+        "output/reply-yesno-3.220/logs",
+        "output/reply-feedback-visible/verification.json",
+        "output/unit-next-steps/verification.json"
+      ],
+      "verified": [
+        "FEEDBACK-OFFSCREEN-01, PERSON-NO-PRONOUN-02, ORDER-PREPOSITION-03, CAPTION-PARTS-05, PERSON-NOTE-06, FAIR-REFUSED-07, LESSON-DONE-08, PER-DAUG-09, CV16-CUE-11, GLOSS-NOTES-12 repaired; reviewer's examples added to tools/check_reply_yesno.py; the reviewer's sweeps re-run on the new code (typos refused only by the person rule 962 -> 83; 2,394 orders newly refused, 594 newly accepted of 71,383).",
+        "Found while fixing: 206 turns in 17 older conversations showed only 'What do you say?' and small phones hid it; they show their own instruction now.",
+        "Next-step check over all 30 Skills units: no dead ends. Migration check restored (saved progress kept, both languages).",
+        "Full suite 61 checks: 60 passed, cv32 failed once on the local server (language file not served under load) and passed alone."
+      ],
+      "open_findings": [
+        "GENDER-LINES-04 partly: a man's forms are accepted and explained; the five lines still show and play the woman's form until a man's recording exists (paid TTS, asked the user 2026-12-15).",
+        "PARTNER-CLIPPED-10: at 320x568 opening Reply help can still push the partner's line off screen; cv68:1 shows 93% of the line.",
+        "No independent review of 3.220 yet."
+      ],
+      "limits": [
+        "Word-order and typo fairness judged by rule and sampling; native review still required.",
+        "Headless Chrome, typed answers; no on-screen keyboard or microphone."
+      ]
     }
   ],
   "open_work": [
-    "Independent re-review of 3.211 (published). PATH picture/context cues from cv47 (about 27 conversations still English-hint led); cv40 curriculum-order item; WHO-CLAUSE-03 and PERSON-3RD-07.",
-    "Continue Lithuanian PATH-order image/context review beyond cv14, including the next uncovered conversation in path order; review actual cue and answer routes, not just catalogue presence.",
     "Bilingual contact triage and file-integrity checks are complete for the indexed sample. Continue bounded full-size/runtime review of secondary meanings, contexts, accessibility and remaining profile-sensitive images.",
     "Continue the Lithuanian teaching review across levels for changed-context transfer, answer-copying/pattern shortcuts and breadth of listening, reading, speaking, writing, interaction and mediation. The u35 causal-order repair covers one source-bound target, not the whole course.",
-    "Complete the six older quiet recordings in Lithuanian cv35:5, cv35:7 and cv35:9 after a separate source/audio audit.",
     "Complete CEFR descriptor coverage and assessment calibration for every exact unit version; the current source audit still marks full-course CEFR readiness not ready.",
     "When you are using the course in daily life, collect delayed recall and real-conversation outcomes. Software and judge passes cannot establish nine-month fluency; this is outcome evidence, not a prerequisite for continued product work.",
     "Use reviewed Lithuanian teaching/art structure before expanding other languages, then audit each language independently.",

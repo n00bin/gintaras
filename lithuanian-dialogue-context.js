@@ -902,8 +902,8 @@ function holidayApply(by){
   c.live.retainRoleCue=true;c.live.minCueSize=112;
   c.live.replyBeats={
    'cv51:1':homeWeekendBeat('cv51-beach-mountains-v1','Greece is beautiful · but beaches bore you · you would like the mountains'),
-   'cv51:3':homeWeekendBeat('cv51-both-v1','Suggest finding a place with both the sea and the mountains'),
-   'cv51:5':homeWeekendBeat('cv51-croatia-day-v1','For example, Croatia · mountains in the morning · the sea after lunch'),
+   'cv51:3':homeWeekendBeat('cv51-both-v1','What if you two found a place · with both the sea and the mountains?'),
+   'cv51:5':homeWeekendBeat('cv51-croatia-day-v1','For example, Croatia · in the morning you two would walk in the mountains · after lunch you would lie by the sea'),
    'cv51:7':homeWeekendBeat('cv51-deal-hotel-v1','Deal · you will look for a hotel this evening')
   };
  }
@@ -934,7 +934,7 @@ function apologyApply(by){
  const c=by?.cv53;if(c?.__dialogueContext){
   c.live.retainRoleCue=true;c.live.minCueSize=112;
   c.live.replyBeats={
-   'cv53:1':homeWeekendBeat('cv53-sorry-birthday-v1','Greet her · say sorry you did not come to her birthday'),
+   'cv53:1':homeWeekendBeat('cv53-sorry-birthday-v1','Say hi · you are very sorry you did not come to her birthday'),
    'cv53:3':homeWeekendBeat('cv53-right-hospital-v1','She is right · you should have written · your mum fell ill · you were at the hospital all evening'),
    'cv53:5':homeWeekendBeat('cv53-better-never-again-v1','Better now, thanks · it will not happen again'),
    'cv53:7':homeWeekendBeat('cv53-coffee-treat-v1','Thank her · invite her for coffee on Saturday · your treat')
@@ -969,7 +969,7 @@ function treeApply(by){
   c.live.replyBeats={
    'cv55:1':homeWeekendBeat('cv55-talk-tree-v1','Good evening · you wanted to talk about his apple tree'),
    'cv55:3':homeWeekendBeat('cv55-branches-light-v1','The branches grow into your yard · block the light · your vegetables do not grow'),
-   'cv55:5':homeWeekendBeat('cv55-cut-few-v1','You understand · no need to cut it down · maybe just cut off a few branches'),
+   'cv55:5':homeWeekendBeat('cv55-cut-few-v1','You understand · no need to cut it down · maybe you two could just cut off a few branches'),
    'cv55:7':homeWeekendBeat('cv55-thanks-cake-v1','Thank him · you will bake a cake and share it')
   };
  }
@@ -1002,8 +1002,8 @@ function salaryApply(by){
   c.live.retainRoleCue=true;c.live.minCueSize=112;
   c.live.replyBeats={
    'cv57:1':homeWeekendBeat('cv57-discuss-pay-v1','Yes · you would like to discuss your salary · taking this year’s results into account'),
-   'cv57:3':homeWeekendBeat('cv57-grown-v1','You understand the constraints · but your responsibilities have grown a lot'),
-   'cv57:5':homeWeekendBeat('cv57-market-v1','Based on market data · similar positions are valued about fifteen per cent more'),
+   'cv57:3':homeWeekendBeat('cv57-grown-v1','You understand the constraints · but your responsibilities have grown a lot over the year'),
+   'cv57:5':homeWeekendBeat('cv57-market-v1','Based on market data · similar positions are valued at about fifteen per cent more'),
    'cv57:7':homeWeekendBeat('cv57-compromise-v1','An acceptable compromise · if the agreement is put in writing'),
    'cv57:9':homeWeekendBeat('cv57-appreciate-v1','Thank him for hearing you out · you appreciate his openness')
   };
@@ -1019,11 +1019,11 @@ function hotelApply(by){
  const c=by?.cv58;if(c?.__dialogueContext){
   c.live.retainRoleCue=true;c.live.minCueSize=112;
   c.live.replyBeats={
-   'cv58:1':homeWeekendBeat('cv58-sorry-check-v1','Apologise for the inconvenience · offer to check her booking'),
+   'cv58:1':homeWeekendBeat('cv58-sorry-check-v1','You are very sorry for the inconvenience · ask to let you check her booking'),
    'cv58:3':homeWeekendBeat('cv58-right-sea-v1','She is completely right · the booking clearly says sea view · it is your mistake'),
    'cv58:5':homeWeekendBeat('cv58-suite-v1','Offer to move her straight away to a suite with a balcony · at no extra charge'),
-   'cv58:7':homeWeekendBeat('cv58-night-dinner-v2','Also · one night off the bill · and an invitation to dinner'),
-   'cv58:9':homeWeekendBeat('cv58-glad-v1','You are glad you found a solution · she can ask any time')
+   'cv58:7':homeWeekendBeat('cv58-night-dinner-v2','Also · you will take the price of one night off the bill · and invite her to dinner'),
+   'cv58:9':homeWeekendBeat('cv58-glad-v1','You are glad you both found a solution · if she needs anything, she can ask any time')
   };
  }
 }
@@ -1037,7 +1037,7 @@ function aiApply(by){
  const c=by?.cv59;if(c?.__dialogueContext){
   c.live.retainRoleCue=true;c.live.minCueSize=112;
   c.live.replyBeats={
-   'cv59:1':homeWeekendBeat('cv59-not-clear-cut-v1','You understand his worry · but you do not think it is so clear-cut'),
+   'cv59:1':homeWeekendBeat('cv59-not-clear-cut-v1','You understand his worry · but you do not think it is all so clear-cut'),
    'cv59:3':homeWeekendBeat('cv59-faster-check-v1','Faster, yes · but not always more accurate · someone has to check the facts and take responsibility'),
    'cv59:5':homeWeekendBeat('cv59-new-tasks-v1','Likely some tasks will change · but new ones will appear · ones we cannot even imagine today'),
    'cv59:7':homeWeekendBeat('cv59-work-with-v1','You think it is worth learning to work with it · instead of trying to compete with it')
@@ -1055,7 +1055,7 @@ function condolenceApply(by){
   c.live.retainRoleCue=true;c.live.minCueSize=112;
   c.live.replyBeats={
    'cv60:1':homeWeekendBeat('cv60-sympathy-v1','Your deepest sympathy · you cannot even imagine how hard it is for her now'),
-   'cv60:3':homeWeekendBeat('cv60-warm-welcome-v1','You remember how warmly he always welcomed you · he was an extraordinary person'),
+   'cv60:3':homeWeekendBeat('cv60-warm-welcome-v1','You remember how warmly he always welcomed all of you · he was an extraordinary person'),
    'cv60:5':homeWeekendBeat('cv60-cry-ok-v1','No need to apologise · she can cry as much as she needs · you are in no hurry'),
    'cv60:7':homeWeekendBeat('cv60-help-v1','Let me help · you can take care of the flowers · or come early and stay with her mum')
   };
@@ -1072,8 +1072,8 @@ function hardInterviewApply(by){
   c.live.retainRoleCue=true;c.live.minCueSize=112;
   c.live.replyBeats={
    'cv61:1':homeWeekendBeat('cv61-caring-v1','At that time you were caring for your sick father · hard, but it taught you patience and organisation'),
-   'cv61:3':homeWeekendBeat('cv61-delegate-v1','Sometimes you take on too much yourself · instead of delegating · lately you are consciously learning to'),
-   'cv61:5':homeWeekendBeat('cv61-grow-v1','You achieved everything you could there · you want a place to keep developing and take on more responsibility'),
+   'cv61:3':homeWeekendBeat('cv61-delegate-v1','Sometimes you take on too much yourself · instead of delegating to others · lately you are consciously learning to'),
+   'cv61:5':homeWeekendBeat('cv61-grow-v1','You achieved everything you could there · you are looking for a place where you can keep developing and take on more responsibility'),
    'cv61:7':homeWeekendBeat('cv61-lead-team-v1','You hope to lead a team · and help the company expand into new markets')
   };
  }
@@ -1089,9 +1089,9 @@ function parkApply(by){
   c.live.retainRoleCue=true;c.live.minCueSize=112;
   c.live.replyBeats={
    'cv62:1':homeWeekendBeat('cv62-no-funds-v1','You understand his view · but the council has given this park no money for three years'),
-   'cv62:3':homeWeekendBeat('cv62-initiative-v1','Of course nobody blames him · if we do not take the initiative ourselves · nothing will change'),
-   'cv62:5':homeWeekendBeat('cv62-advise-v1','He would not need to lift anything · he knows best how the park used to look · he could advise you'),
-   'cv62:7':homeWeekendBeat('cv62-replant-v1','That is exactly the story you need · maybe replant those lindens together')
+   'cv62:3':homeWeekendBeat('cv62-initiative-v1','Of course nobody blames him · if you all do not take the initiative yourselves · nothing will change'),
+   'cv62:5':homeWeekendBeat('cv62-advise-v1','He would not need to lift anything · he knows better than anyone how the park used to look · he could advise you'),
+   'cv62:7':homeWeekendBeat('cv62-replant-v1','That is exactly the kind of story you need · maybe the two of you could replant those lindens together')
   };
  }
 }
@@ -1125,7 +1125,7 @@ function spokespersonApply(by){
    'cv64:1':homeWeekendBeat('cv64-context-v1','You understand why it looks that way · it is a legitimate question · ask to explain the context'),
    'cv64:3':homeWeekendBeat('cv64-retraining-v1','You completely agree · that is why every employee is offered retraining · and severance pay above what the law requires'),
    'cv64:5':homeWeekendBeat('cv64-orders-fell-v1','The profit was a one-off · orders fell by almost a third this year · you do not want to wait until twice as many must go'),
-   'cv64:7':homeWeekendBeat('cv64-first-to-know-v1','You cannot promise what you do not know and do not want to mislead · the employees themselves will be the first to learn of changes')
+   'cv64:7':homeWeekendBeat('cv64-first-to-know-v1','You cannot promise what you do not know · and do not want to mislead · you can promise the employees themselves will be the first to learn of changes')
   };
  }
 }
@@ -1156,7 +1156,7 @@ function midnightApply(by){
  const c=by?.cv66;if(c?.__dialogueContext){
   c.live.retainRoleCue=true;c.live.minCueSize=112;
   c.live.replyBeats={
-   'cv66:1':homeWeekendBeat('cv66-music-off-v1','He is completely right · you are very sorry · you did not notice how the time went · you will switch the music off right away'),
+   'cv66:1':homeWeekendBeat('cv66-music-off-v1','He is completely right, and you are very sorry · you really did not notice how the time went · you will switch the music off right away'),
    'cv66:3':homeWeekendBeat('cv66-text-me-v1','You understand his anger, it is inexcusable · could you give him your phone number · so next time he could just text you'),
    'cv66:5':homeWeekendBeat('cv66-ten-cake-v1','You promise quiet after ten in the evening from now on · tomorrow evening he should drop in · you would like to apologise properly, with a cake')
   };
@@ -1173,7 +1173,7 @@ function badNewsApply(by){
   c.live.retainRoleCue=true;c.live.minCueSize=112;
   c.live.replyBeats={
    'cv67:1':homeWeekendBeat('cv67-post-gone-v1','Yes, Jonas · you do not want to beat about the bush · after the reorganisation his post will be abolished'),
-   'cv67:3':homeWeekendBeat('cv67-department-moves-v1','No, and he should hear it clearly · it is not an assessment of his work · the whole department is being moved to another city'),
+   'cv67:3':homeWeekendBeat('cv67-department-moves-v1','No, and you want him to hear it clearly: it is not an assessment of his work · the decision is because the whole department is moving to another city'),
    'cv67:5':homeWeekendBeat('cv67-options-v1','He has several options · move with the department · take severance pay · or you will personally recommend him to other companies'),
    'cv67:7':homeWeekendBeat('cv67-door-open-v1','Of course, he can take his time · if he wants to talk again, your door is always open · you are truly very sorry, Jonas')
   };
@@ -1189,7 +1189,7 @@ function ethicsApply(by){
  const c=by?.cv68;if(c?.__dialogueContext){
   c.live.retainRoleCue=true;c.live.minCueSize=112;
   c.live.replyBeats={
-   'cv68:1':homeWeekendBeat('cv68-no-fake-v1','You understand how much this funding means to you all · but you cannot put down figures that do not match reality'),
+   'cv68:1':homeWeekendBeat('cv68-no-fake-v1','You understand how much this funding means to you all · but you cannot write down figures that do not match reality'),
    'cv68:3':homeWeekendBeat('cv68-reputation-v1','Perhaps they will not check · but if they did · you would risk not only the funding but the whole organisation’s reputation'),
    'cv68:5':homeWeekendBeat('cv68-honest-three-hundred-v1','No · you suggest honestly showing the results for the three hundred participants · and explaining how you will reach more next year'),
    'cv68:7':homeWeekendBeat('cv68-eye-plan-v1','Then at least you will be able to look them in the eye · and you would gladly help prepare a strong plan so it does not happen')
@@ -1223,7 +1223,7 @@ function neutralApply(by){
   c.live.retainRoleCue=true;c.live.minCueSize=112;
   c.live.replyBeats={
    'cv70:1':homeWeekendBeat('cv70-both-dear-v1','You can see she is very hurt, and that is understandable · but you would not want to take either side · both are very dear to you'),
-   'cv70:3':homeWeekendBeat('cv70-talk-open-v1','You can talk to her and ask what stops her from coming · but the most important thing is that the two of them talk openly themselves'),
+   'cv70:3':homeWeekendBeat('cv70-talk-open-v1','You can talk to her and ask what stops her from coming · but you think the most important thing is that the two of them talk openly themselves'),
    'cv70:5':homeWeekendBeat('cv70-neutral-cafe-v1','What if they tried meeting somewhere neutral, say a café, where both would feel calmer · you could help organise it')
   };
  }
@@ -1239,8 +1239,8 @@ function checkinApply(by){
   homeWeekendChoice('cv8-one-night-v1','No mark and one moon','No · for one night')
  ]},
  'cv8:16':{prompt:'Choose the problem in your room.',options:[
-  homeWeekendChoice('cv8-shower-broken-v1','A crossed-out shower','The shower · it does not work'),
-  homeWeekendChoice('cv8-noisy-v1','Night, a bed and loud sound','The room · it is noisy')
+  homeWeekendChoice('cv8-shower-broken-v1','A crossed-out shower','The shower · say it does not work'),
+  homeWeekendChoice('cv8-noisy-v1','Night, a bed and loud sound','Say it is noisy')
  ]}});
  const c=by?.cv8;if(c?.__dialogueContext){
   c.live.retainRoleCue=true;c.live.minCueSize=112;
@@ -1253,8 +1253,8 @@ function checkinApply(by){
    'cv8:9':homeWeekendBeat('cv8-breakfast-v1','Breakfast · ask if it is included'),
    'cv8:11':homeWeekendBeat('cv8-wifi-v1','Wi-Fi · ask what the password is'),
    'cv8:13':homeWeekendBeat('cv33-thanks-much-v1','Great · thank him very much'),
-   'cv8:16o0':homeWeekendBeat('cv8-shower-broken-v1','The shower · it does not work'),
-   'cv8:16o1':homeWeekendBeat('cv8-noisy-v1','The room · it is noisy'),
+   'cv8:16o0':homeWeekendBeat('cv8-shower-broken-v1','The shower · say it does not work'),
+   'cv8:16o1':homeWeekendBeat('cv8-noisy-v1','Say it is noisy'),
    'cv8:17':homeWeekendBeat('cv33-thanks-much-v1','Thank him')
   };
  }
@@ -1297,7 +1297,7 @@ function friendsDinnerApply(by){
   c.live.retainRoleCue=true;c.live.minCueSize=112;
   c.live.replyBeats={
    'cv10:1':homeWeekendBeat('cv10-gift-v1','Good evening · here is a gift for her'),
-   'cv10:4':homeWeekendBeat('cv10-great-ask-back-v1','You are great, thanks · ask him back'),
+   'cv10:4':homeWeekendBeat('cv10-great-ask-back-v1','Say you feel great, thanks · ask how he is'),
    'cv10:6':homeWeekendBeat('cv10-me-too-v1','Tired · you are too'),
    'cv10:8o0':homeWeekendBeat('cv10-hungry-v1','Hungry? · yes, you are'),
    'cv10:8o1':homeWeekendBeat('cv10-no-meat-v1','Say sorry · you do not eat meat'),
@@ -1454,6 +1454,7 @@ globalThis.WordamiExtraReplies=Object.freeze({
  /* (3.208) from the 3.207 review */
  'cv3:3o0':['Aš norėčiau be dujų.','Be dujų, prašau.'],
  'cv8:5o0':['Taip.'],
+ 'cv8:16o1':['Kambarys triukšmingas.'],
  'cv21:18':['Taip.'],
  'cv35:1':['Laba diena! Man skauda gerklę ir galvą.','Laba diena. Man skauda gerklę ir galvą.'],
  'cv35:9':['Supratau. Labai ačiū!','Supratau. Ačiū, daktare.'],

@@ -2671,7 +2671,7 @@ COURSE.push(
  {id:"u225a",title:"Nature and the seasons, part 1",items:[["Pavasaris šiemet atėjo vėlai, bet staiga ir negailestingai.","Spring came late this year, but suddenly and mercilessly."],["Ant beržų jau sprogo pirmieji pumpurai.","The first buds were already bursting on the birches."],["Laukuose dar gulėjo paskutinės sniego salelės.","The last little islands of snow were still lying in the fields."],["Vasaros vakarai čia būna tokie šviesūs, kad sunku užmigti.","Summer evenings here are so light that it is hard to fall asleep."],["Įkaitęs smėlis degino basas pėdas.","The hot sand burned bare feet."],["Rugpjūčio naktimis dangumi krinta žvaigždės.","On August nights stars fall across the sky."],["Ruduo nudažė mišką visomis aukso ir vario spalvomis.","Autumn painted the forest in every shade of gold and copper."],["Paukščiai jau buriavosi į pulkus, ruošdamiesi ilgai kelionei.","The birds were already gathering into flocks, getting ready for the long journey."],["Lapkričio rūkas apgaubė kaimą kaip šlapia antklodė.","The November fog wrapped the village like a wet blanket."],["Pirmasis sniegas iškrito naktį, ir rytą viskas atrodė kaip nauja.","The first snow fell in the night, and in the morning everything looked new."]]},
  {id:"u225b",title:"Nature and the seasons, part 2",items:[["Žiemą ežeras užšąla taip tvirtai, kad per jį galima eiti pėsčiomis.","In winter the lake freezes so solidly that you can walk across it."],["Sausio šaltis kando į skruostus ir gniaužė kvapą.","The January cold bit at your cheeks and took your breath away."],["Po lietaus visas sodas kvepėjo žeme ir alyvomis.","After the rain the whole garden smelled of earth and lilac."],["Upė pamažu išsiveržė iš ledo gniaužtų.","The river slowly broke free from the grip of the ice."],["Tyloje buvo girdėti, kaip auga žolė.","In the silence you could hear the grass growing."]]}
 ]},
-{id:"u226",title:"Visuomenė ir etika",en:"Society and ethics",tip:"This unit: society, work and right and wrong. Notice that after tampa and virsta (becomes, turns into) the new state takes the instrumental case, ending -e or -a.",lessons:[
+{id:"u226",title:"Visuomenė ir etika",en:"Society and ethics",tip:"This unit: society, work and right and wrong. Notice that after tampa and virsta (becomes, turns into) the new state takes the instrumental case, usually ending -u, -e or -a.",lessons:[
  {id:"u226a",title:"Society and ethics, part 1",items:[["Laisvė be atsakomybės anksčiau ar vėliau virsta savivale.","Freedom without responsibility sooner or later turns into arbitrariness."],["Teisingumas, kuris vėluoja, dažnai tampa neteisybe.","Justice that is delayed often becomes injustice."],["Turtingųjų ir vargšų atotrūkis kasmet didėja.","The gap between the rich and the poor grows every year."],["Valdžia, kuri nebijo kritikos, yra stipresnė.","A government that is not afraid of criticism is stronger."],["Kiekvienas darbas vertas pagarbos, jei atliekamas sąžiningai.","Every job deserves respect if it is done honestly."],["Gerovės valstybė turi rūpintis silpniausiais savo nariais.","A welfare state must take care of its weakest members."],["Pilietinė drąsa yra drąsa pasakyti tiesą, kai visi tyli.","Civic courage is the courage to tell the truth when everyone else is silent."],["Korupcija ardo pasitikėjimą ne tik valdžia, bet ir vieni kitais.","Corruption erodes trust not only in government but in one another."],["Darbdavys privalo užtikrinti saugias darbo sąlygas.","An employer must ensure safe working conditions."],["Lygios galimybės nereiškia vienodų rezultatų.","Equal opportunities do not mean identical results."]]},
  {id:"u226b",title:"Society and ethics, part 2",items:[["Technologijos keičia ne tik darbą, bet ir tai, ką laikome darbu.","Technology is changing not only work but also what we consider work to be."],["Tolerancija nereiškia abejingumo.","Tolerance does not mean indifference."],["Demokratija gyva tol, kol piliečiai ja domisi.","Democracy is alive as long as citizens take an interest in it."],["Mokesčiai yra kaina, kurią mokame už civilizaciją.","Taxes are the price we pay for civilisation."],["Kai visi kalti, niekas nejaučia atsakomybės.","When everyone is to blame, nobody feels responsible."],["Geri įstatymai be gerų žmonių lieka tik popieriuje.","Good laws without good people remain only on paper."]]}
 ]},
@@ -4890,6 +4890,8 @@ CONVS.forEach(c=>{CONV_BY[c.id]=c;{let k=0;c.lines=c.lines.map(l=>Array.isArray(
    Recordings can't hold every name, so a line with your name in it plays a recording without the name. */
 const PERS_ME=[['studentas','studentė'],['mokytojas','mokytoja'],['pensininkas','pensininkė'],['alkanas','alkana'],['alergiškas','alergiška'],
   ['bedarbis','bedarbė'],['sotus','soti'],['pavargęs','pavargusi'],['laimingas','laiminga'],['amerikietis','amerikietė']];
+/* (3.220) lines recorded in a woman's words, for a man: pats, delegavęs, pagalvojęs */
+const PERS_ME_M=[['padaryti pati','padaryti pats'],['prisiimu pati','prisiimu pats'],['delegavusi','delegavęs'],['nebūčiau pagalvojusi','nebūčiau pagalvojęs']];
 const PERS_THEM=[['Sveikas','Sveika'],['esi alkanas','esi alkana'],['atrodai pavargęs','atrodai pavargusi'],['geras draugas','gera draugė']];
 const wordRe=w=>new RegExp('(?<!\\p{L})'+w+'(?!\\p{L})','gu');
 /* Lithuanian changes a name's ending when you talk to someone (Tomas → Tomai) and after "su" (su Tomu). Other names stay as they are. */
@@ -4914,15 +4916,16 @@ function persText(t,role,o){
   if(o.name&&o.au)t=t.replace(/,\s*Tomai(?=[.!?])/g,'').replace(/^Tomai,\s*(.)/,(_,c)=>c.toUpperCase()).replace(/\s+su Tomu(?=[.!?])/g,'').replace(/\s+Tomas(?=[.!?]|$)/g,'');
   else if(o.name){const n=nameForms(o.name,o.g);t=t.replace(/\bTomas\b/g,n.lt||n.nom).replace(/\bTomai\b/g,n.voc).replace(/\bTomu\b/g,n.ins);}
   if(o.g==='f'&&(role!=='me'||/(?<!\p{L})(aš|esu)(?!\p{L})/iu.test(t)))(role==='me'?PERS_ME:PERS_THEM).forEach(([a,b])=>{t=t.replace(wordRe(a),b);});
+  if(o.g==='m'&&role==='me')PERS_ME_M.forEach(([a,b])=>{t=t.replace(wordRe(a),b);});
   if(o.from&&role==='me'){const c=ME_COUNTRIES.find(x=>x[0]===o.from);if(c)t=t.replace(/iš Amerikos/g,'iš '+c[2]);}
   return t;}
 function persEn(t,role,o){if(o.name)t=t.replace(/\bTomas\b/g,o.name);
   if(o.from&&role==='me'){const c=ME_COUNTRIES.find(x=>x[0]===o.from);if(c)t=t.replace(/from America\b/g,'from '+c[1]);}return t;}
 /* Every course line that can change, with whose words they are: 'me' (yours) or 'them' (someone talking to you). */
 function persLines(){const out=[];const test={name:'X',g:'f',from:'gb'};
-  ITEMS.forEach(i=>{const lt=i.lt0||i.lt;if(persText(lt,'me',test)!==lt)out.push([i,'me']);});
+  const man={g:'m'};ITEMS.forEach(i=>{const lt=i.lt0||i.lt;if(persText(lt,'me',test)!==lt||persText(lt,'me',man)!==lt)out.push([i,'me']);});
   CONVS.forEach(c=>c.all.forEach(l=>{if(!l.lt||l.kind==='t')return;const role=l.kind==='p'?'them':'me';const lt=l.lt0||l.lt;
-    if(persText(lt,role,test)!==lt||(role==='me'&&lt==='Aš esu studentas.'))out.push([l,role]);}));
+    if(persText(lt,role,test)!==lt||persText(lt,role,man)!==lt||(role==='me'&&lt==='Aš esu studentas.'))out.push([l,role]);}));
   return out;}
 /* The About me recordings, by their words, so "Aš esu iš Anglijos." can borrow the one already made. */
 let ME_TEXT=null;const meText=t=>{if(!ME_TEXT){ME_TEXT={};ME_BANK.forEach(i=>ME_TEXT[norm(i.lt)]=i.id);}return ME_TEXT[norm(t)];};
@@ -4930,7 +4933,7 @@ let ME_TEXT=null;const meText=t=>{if(!ME_TEXT){ME_TEXT={};ME_BANK.forEach(i=>ME_
 function persAudio(x,role,o){const lt=x.lt0||x.lt;const text=persText(lt,role,Object.assign({},o,{au:true}));
   if(text===lt)return {id:x.id,text};if(meText(text))return {id:meText(text),text};
   const fem=o.g==='f'&&persText(lt,role,{g:'f'})!==lt,from=role==='me'&&o.from&&/iš Amerikos/.test(lt)&&o.from!=='us';
-  return {id:'me2:'+x.id+'~'+(o.name&&HAS_NAME.test(lt)?'n':'')+(fem?'f':'')+(from?o.from:''),text};}
+  return {id:'me2:'+x.id+'~'+(o.name&&HAS_NAME.test(lt)?'n':'')+(fem?'f':'')+(o.g==='m'&&role==='me'&&persText(lt,role,{g:'m'})!==lt?'m':'')+(from?o.from:''),text};}
 /* Everything the recording tool needs to make for group me2. */
 function persClips(){const out={};const froms=ME_COUNTRIES.map(c=>c[0]);
   persLines().forEach(([x,role])=>['m','f'].forEach(g=>(g==='f'?['X']:['','X']).forEach(name=>(role==='me'&&/iš Amerikos/.test(x.lt0||x.lt)?froms:['']).forEach(from=>{
