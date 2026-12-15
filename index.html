@@ -290,6 +290,10 @@ div.done:not(.unit){position:relative;z-index:2}
  /* (3.220) long partner lines (C1-C2) in smaller type, so the whole line fits above the picture */
  .chat.lv-role-context .msg.them .bub{font-size:15px;line-height:1.25;padding:8px 12px}.chat.lv-role-context .msg.them .bub .lt{font-size:15px;line-height:1.3}
  #stage #cshow{padding:8px 10px;gap:2px}#stage #cshow .lt{font-size:19px;line-height:1.25}#stage #cshow.long .lt{font-size:15px}#stage #cshow.long .pron{display:none}#cmsg{font-size:14px;line-height:1.3}}
+/* (3.223) conversations without pictures, on ordinary and small phones */
+@media(max-height:899px){#stage .chat:not(.lv-stair-chat) .turn .hint.big{font-size:19px;line-height:1.25;margin:0 0 8px}#stage .chat:not(.lv-stair-chat) .cv-help-actions>.linkbtn{width:auto;min-width:0;flex:0 0 auto;font-size:15px;min-height:44px;padding:6px 0}#stage .chat:not(.lv-stair-chat) .msg.them.long .bub .lt{font-size:15px;line-height:1.3}}
+@media(max-height:660px){#stage .chat:not(.lv-stair-chat) .turn>.eyebrow{display:none}#stage .chat:not(.lv-stair-chat) .turn{padding:10px 12px 6px;gap:4px}#stage .chat:not(.lv-stair-chat) .turn .hint.big{font-size:16px;line-height:1.25;margin:0 0 7px}
+ #stage .chat:not(.lv-stair-chat) .cv-help-actions>.linkbtn,#stage .chat:not(.lv-stair-chat) .cv-letter-keys summary{font-size:14px}#stage .chat:not(.lv-stair-chat) .msg .bub{font-size:15px;line-height:1.3;padding:8px 12px}#stage .chat:not(.lv-stair-chat) .msg.them.long .bub .lt{font-size:14px;line-height:1.25}}
 /* (3.220) a long line, theirs or the one shown to you, in type that fits its length */
 #cshow.long .lt{font-size:18px;line-height:1.3}#cshow.long .pron{font-size:13px}
 .msg.them.long{max-width:100%}@media(max-height:860px){.msg.them.long .bub .lt{font-size:15px;line-height:1.3}}@media(max-height:620px){.chat.lv-role-context .msg.them.long .bub .lt{font-size:14px;line-height:1.25}.msg.them.long .bub{padding:7px 10px}}
@@ -1245,9 +1249,9 @@ details.tipcard.tipmore{padding-top:12px;padding-bottom:12px}details.tipcard.tip
 /* APP_RELEASE is the version people see (1.0, 1.0.1 for fixes, 1.1 for new features, 2.0 for big changes).
    APP_VERSION is the build number behind it: raise it by one with every release, together with SHELL in sw.js.
    Add each release to CHANGELOG.md. */
-const APP_RELEASE='3.222';
-const APP_VERSION=294;
-const WHATS_NEW='Quick chat now says what to reply, about 50 picture captions are clearer, and more fair word orders count.';
+const APP_RELEASE='3.223';
+const APP_VERSION=295;
+const WHATS_NEW='Spanish conversations fit small phones, everyone has a fitting face, and 128 more words have a meaning when you tap them.';
 if(typeof document!=='undefined'){const v=document.getElementById('splash-v');if(v)v.textContent='Version '+APP_RELEASE;}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function norm(s){return s.toLowerCase().replace(/[.,!?;:"'¿¡]/g,'').replace(/\s+/g,' ').trim();}
@@ -2416,7 +2420,7 @@ function buildSession(items,mode,lesson,part,deferDraw=false){personalise();cons
   if(lesson&&lesson.speak){head.push({type:'tip',unit:lesson.unit,lesson,showUnit:false});if(speakOff())head.push({type:'spkask'});items.forEach(it=>head.push({type:'speak',item:it}));}
   else if(mode==='lesson'){
     /* (Round 8) the unit tip comes with the lesson whose cards cover its words (u.tipAt); no tip card when there's nothing to say */
-    const u=lesson.unit,showUnit=!!(u&&u.tip&&tipLesson(u)===lesson&&crowns(lesson.id)<1),lessonTip=LESSON_TIPS[lesson.id];if(showUnit||lessonTip&&crowns(lesson.id)<1)head.push({type:'tip',unit:u,lesson,showUnit});
+    const u=lesson.unit,showUnit=!!(u&&u.tip&&tipLesson(u)===lesson&&crowns(lesson.id)<1),lessonTip=lessonTipOf(lesson);if(showUnit||lessonTip&&crowns(lesson.id)<1)head.push({type:'tip',unit:u,lesson,showUnit});
     const mine=S.me?meItems().filter(m=>taught(m)).map(m=>norm(m.lt)):[];
     /* a new word's first check waits a card or two after you meet it, so it is remembered, not just copied */
     let wait=null;
@@ -2836,7 +2840,7 @@ function drawStep(){bossDraw();if(!Q)return;stopHearing();Q.shownAt=Date.now();p
     while(i<parts.length&&(plain(head).length<limit||!head)){head+=(head?' ':'')+parts[i];i++;}
     /* (3.218) a scrap isn't worth a tap: "Read more" hides only a real remainder */
     const rest=parts.slice(i).join(' ');return plain(rest).trim().length>=60?head+'<details class="tipmore"><summary>Read more</summary>'+rest+'</details>':html;}
-  if(ex.type==='tip'){const u=ex.unit,l=ex.lesson,nm=S.me&&S.me.name?ltName(S.me.name,S.me.g):'',my=h=>nm&&h?h.replace(/\bTomas\b/g,esc(nm)):h;const lt=my(l&&(l.speak?SPEAK_TIPS[u.id]:LESSON_TIPS[l.id]));
+  if(ex.type==='tip'){const u=ex.unit,l=ex.lesson,nm=S.me&&S.me.name?ltName(S.me.name,S.me.g):'',my=h=>nm&&h?h.replace(/\bTomas\b/g,esc(nm)):h;const lt=my(l&&(l.speak?SPEAK_TIPS[u.id]:lessonTipOf(l)));
     /* (3.216) a lesson tip that mostly repeats the unit tip is said once, in the unit tip */
     const toks=h=>new Set(String(h||'').replace(/<[^>]+>/g,' ').toLowerCase().match(/[\p{L}]{4,}/gu)||[]),ut=toks(u.tip),lw=[...toks(lt)],
       repeats=ex.showUnit&&lw.length>0&&lw.filter(w=>ut.has(w)).length>=lw.length*0.6,ltShow=repeats?'':lt;
@@ -3318,13 +3322,19 @@ function whyWrong(given,target){const G=norm(given).split(' ').filter(Boolean),T
   if(!issues.length&&G.join(' ')!==T.join(' ')){const lt=LANG.code==='lt',slip=lt?orderSlip(G.join(' '),T.join(' '),target):null,who=lt&&!slip&&typeof WHO_WORDS!=='undefined'?G.find(g=>WHO_WORDS.includes(g)&&!whoPlaced(G.join(' '),T.join(' '))):null;
     const fx=lt?null:T.find((t,i)=>(LANG.stay||[]).includes(t)&&i+1<T.length&&!G.some((g,k)=>g===t&&G[k+1]===T[i+1]));
     issues.push({kind:'order',html:'All the right words, but '+(slip?(slip.set?'<b>'+esc(slip.set)+'</b> stays together':'<b>'+esc(slip.w)+'</b> '+(slip.join?'stays between the two parts it joins':slip.open?'opens its part of the sentence':'goes in front of the word it belongs to')):who?'<b>'+esc(who)+'</b> stays next to its own verb':fx?'<b>'+esc(fx)+'</b> goes in front of the word it belongs to':'this phrase always goes this way round')+': <b>'+esc(target)+'</b>'+(/[.!?]$/.test(String(target).trim())?'':'.')});}
+  if(issues.length===1&&issues[0].kind==='order'&&G.length<T.length){const gone=T.filter(t=>WHO_WORDS.includes(t)&&G.filter(g=>g===t).length<T.filter(x=>x===t).length);if(gone.length)issues[0]={kind:'missing',w:1,html:'You left out <b>'+esc(gone[0])+'</b>: here it can’t be dropped.'};}
   const one=issues.length===1&&issues[0].kind==='spell'?issues[0]:null;
   /* a typo is forgiven only when it can't be a real mistake: not another real word, and not i / y / j mixed up (they are different sounds) */
   /* (Round 7) one letter off inside the word ("tokjo" for tokio) is a typo when it isn't another real word; the last letter
      (where the endings are) still has to be right */
   /* (Round 8) at the end too, when what you wrote isn't a real form (gerau for gerai): a typo, never an "ending" lesson */
   const grown=!!one&&strip(one.g).startsWith(strip(one.t))&&(LANG.endings||[]).includes(strip(one.g).slice(strip(one.t).length-1));
-  const typo=!!one&&strip(one.t).length>=4&&lev(strip(one.g),strip(one.t))===1&&(strip(one.g).slice(-1)===strip(one.t).slice(-1)||!realWord(one.g))&&!knownWord(one.g)&&!realWord(one.g)&&!grown;
+  /* (3.223) two neighbouring letters typed the wrong way round ("graicas") is the commonest slip of all */
+  const turned=(g,t)=>{if(g.length!==t.length)return false;let i=0;while(i<g.length&&g[i]===t[i])i++;return i<g.length-1&&g[i]===t[i+1]&&g[i+1]===t[i]&&g.slice(i+2)===t.slice(i+2);};
+  /* in Spanish the last letters say who, how many and which gender: propones for propone is a different word, not a slip */
+  const ending=!!one&&LANG.code==='es'&&esEnding(one.g,one.t);
+  if(ending)issues[0].html='Check the ending: here it is <b>'+spellDiff(one.g,one.t)+'</b>'+(fullGloss(one.t)?' ('+esc(String(fullGloss(one.t)))+')':'')+', not <b>'+esc(one.g)+'</b>.';
+  const typo=!!one&&!ending&&strip(one.t).length>=4&&(lev(strip(one.g),strip(one.t))===1||turned(strip(one.g),strip(one.t)))&&(strip(one.g).slice(-1)===strip(one.t).slice(-1)||!realWord(one.g))&&!knownWord(one.g)&&!realWord(one.g)&&!grown;
   /* (Round 10) most important first: a wrong word, a word left out, an ending, a word added, spelling, marks, order */
   if(issues.some(x=>x.kind==='whole'))for(let i=issues.length-1;i>=0;i--)if(/^(extra|missing|word)$/.test(issues[i].kind))issues.splice(i,1);
   const rank={whole:0,word:1,missing:2,ending:3,form:3,extra:4,spell:5,marks:6,order:7};issues.sort((x,y)=>rank[x.kind]-rank[y.kind]);
@@ -3340,6 +3350,20 @@ function whyWrong(given,target){const G=norm(given).split(' ').filter(Boolean),T
     return 'So far so good. '+(next&&!prev?'Something comes before <b>'+esc(next)+'</b>.':'There is more to say after <b>'+esc(prev)+'</b>.');})():'';
   const html=gap?'<div class="why">'+gap+'</div>':weight>3?'<div class="why">A few words differ.'+(top?' '+top.html:'')+'</div>':uniq.slice(0,2).map(x=>'<div class="why">'+x.html+'</div>').join('');
   return {html,typo,cmp,one:one?{g:one.g,t:one.t}:null};}
+const ES_ENDS=new Set('o a e os as es an en is s n r ar er ir on'.split(' ')),ES_CLIT=new Set('le la lo les las los te me se nos'.split(' '));
+function esEnding(g,t){const a=strip(g),b=strip(t);let i=0;while(i<a.length&&i<b.length&&a[i]===b[i])i++;if(i<3)return false;
+  /* no Spanish word ends in a consonant plus -s, -n or -r: "vems", "hacr" are slips of vemos, hacer */
+  const real=(w,k)=>!/^[snr]$/.test(w.slice(k))||/[aeiou]/.test(w[k-1]);
+  for(let k=i;k>=Math.max(3,i-2);k--){const x=a.slice(k),y=b.slice(k);if(x===y||!real(a,k))continue;
+    if(ES_ENDS.has(x)&&ES_ENDS.has(y)||ES_CLIT.has(x)&&ES_CLIT.has(y)&&/[aeiourn]/.test(a[k-1])||!x&&/^(s|n|r|es)$/.test(y)&&/[aeioulnrdzj]$/.test(a)||!y&&/^(s|n|r|es)$/.test(x))return true;}return false;}
+/* (3.223) a tip that only lists what the lesson is about to teach ("In this part: el carro rojo (the red car) ...") teaches
+   nothing and shows the answers first, so it isn't shown; the unit tip leads instead */
+const lessonTipOf=l=>{const t=l&&LESSON_TIPS[l.id];return t&&!/^In this part: /.test(t)?t:'';};
+/* Spanish: the who-word may be said as well ("Yo vivo en México", "¿Tú tienes hermanos?"), right before its own verb and never
+   with another person's ("Yo vives"). */
+const ES_WHO={'yo':[/^i\b/,w=>!/(mos|n|s)$/.test(w)],'tú':[/^you\b/,w=>/(s|ste)$/.test(w)&&!/mos$/.test(w)],'nosotros':[/^we\b/,w=>/mos$/.test(w)],'nosotras':[/^we\b/,w=>/mos$/.test(w)]};
+function esAddedWho(a,tn){const gw=a.split(' ');for(let i=0;i<gw.length;i++){const rule=ES_WHO[gw[i]];if(!rule)continue;let k=i+1;while(/^(no|me|te|se|nos|lo|la|los|las|le|les|ya|también|siempre|nunca|casi|solo)$/.test(gw[k]||''))k++;
+    const v=gw[k];if(!v||!rule[0].test(String(fullGloss(v)||'').toLowerCase())||!rule[1](strip(v)))continue;const rest=gw.filter((_,q)=>q!==i).join(' '),hit=tn.findIndex(x=>strip(x)===strip(rest));if(hit>=0)return hit;}return -1;}
 /* The right spelling with the letters that differ from yours underlined (what's the same at the start and the end isn't). */
 function spellDiff(g,t){const a=[...norm(g)],b=[...t];let i=0;while(i<a.length&&i<b.length&&a[i]===b[i].toLowerCase())i++;
   let j=0;while(j<a.length-i&&j<b.length-i&&a[a.length-1-j]===b[b.length-1-j].toLowerCase())j++;
@@ -3540,7 +3564,7 @@ function judgeTyped(given,targets,en){const tn=targets.map(norm),a=norm(given);
     if(k4>=0&&a.includes(' ')){const t=targets[k4],noBe=!gbe.length&&nbw(dq(t))!==dq(t);
       return {ok:true,note:'<b>'+esc(t)+'</b>'+(en?' · '+esc(en):'')+'<div class="why">'+(norm(t).split(' ')[0]===q||a.split(' ')[0]===q?LANG.qNote+(noBe?' '+LANG.dropBe:''):noBe?LANG.dropBe:LANG.dropWho)+'</div>'};}}
   /* (Round 7) "Čia esame", "Esame čia": aš/tu/mes left out AND the words moved round, right too */
-  {const so=x=>x.split(' ').sort().join(' '),dg=dropWho(given);if(dg.includes(' ')&&dg===a&&sayable(dg)){const k7=tn.findIndex((x,i)=>dropWho(x)!==x&&dropOk(targets[i])&&so(dropWho(x))===so(dg)&&fixedOk(dg,dropWho(x),targets[i]));
+  {const so=x=>x.split(' ').sort().join(' '),dg=dropWho(given);if(dg.includes(' ')&&dg===a&&sayable(dg)){const k7=tn.findIndex((x,i)=>dropWho(x)!==x&&dropOk(targets[i])&&(LANG.freeOrder===false?dropWho(x)===dg:so(dropWho(x))===so(dg))&&fixedOk(dg,dropWho(x),targets[i]));
     if(k7>=0)return {ok:true,note:'<b>'+esc(targets[k7])+'</b>'+(en?' · '+esc(en):'')+'<div class="why">'+LANG.dropWho+(dropWho(tn[k7])===dg?'':' The words can go round another way too; this is the usual order.')+'</div>'};}}
   /* (Round 6) "Čia mes esame", "Aš kalbu truputį lietuviškai": the same words in another order are right (Round 7: a word
      that belongs in front of the next one stays there: "Man gerai irgi" isn't "Man irgi gerai") */
@@ -3548,6 +3572,7 @@ function judgeTyped(given,targets,en){const tn=targets.map(norm),a=norm(given);
     const ord='<div class="why">Right too: '+LANG.en+' word order is free, so the words can go round another way. This is the usual order.</div>';
     if(k5>=0)return {ok:true,note:'<b>'+esc(targets[k5])+'</b>'+(en?' · '+esc(en):'')+ord};
     if(k6>=0)return {ok:true,title:'Nearly',note:'Correct, but note the marks: <b>'+esc(targets[k6])+'</b>'+ord};}}
+  if(LANG.code==='es'){const k9=esAddedWho(a,tn);if(k9>=0)return {ok:true,note:'<b>'+esc(targets[k9])+'</b>'+(en?' · '+esc(en):'')+'<div class="why">'+LANG.dropWho+'</div>'};}
   /* (3.220) a who-word added and the words moved too ("Ne, aš visada laikau telefoną su savimi") */
   if(LANG.code==='lt'){const so=x=>x.split(' ').sort().join(' '),dg=dropWho(given);if(dg!==a&&dg.split(' ').length>=3){const k8=tn.findIndex((x,i)=>{const dx=dropWho(x);return dx!==dg&&so(dx)===so(dg)&&dropOk(targets[i])&&fixedOk(dg,dx,targets[i])&&whoCopies(a,x)&&whoAdd(x)&&whoPlaced(a,x);});
     if(k8>=0)return {ok:true,note:'<b>'+esc(targets[k8])+'</b>'+(en?' · '+esc(en):'')+'<div class="why">'+LANG.dropWho+' Right too: '+LANG.en+' word order is free, so the words can go round another way. This is the usual order.</div>'};}
@@ -4254,8 +4279,11 @@ function convTurn(ln){$('#stage .chat')?.classList.remove('lv-choice');const C=C
     '<div class="bank" id="cbank" hidden></div>'+(stage==='tap'?'<button type="button" class="linkbtn" id="cundo" hidden>Undo last word</button>':'')+'<div class="say-lt" id="cshow" hidden></div>'+
     '<button type="button" class="linkbtn" id="chelp">'+(stage==='tap'?'Show me the answer':'Help me')+'</button><p class="note" id="cmsg" role="status">'+
     (stage==='tap'?(C.quick?'Put the words in order. One or two of them don\'t belong.':'You met some of these words only recently, so you build the reply. As your reviews bring them back, you\'ll fill in letters, then type it all.'):'')+'</p></div>';
-  if(pictureConversation(C.c)&&(!C.quick||C.pictureCue)&&stage!=='tap'){const label=turn.querySelector('.keys-label'),keys=turn.querySelector('.keys');if(label&&keys){const details=document.createElement('details'),summary=document.createElement('summary');details.className='cv-letter-keys';summary.textContent=LANG.en+' letters';label.before(details);details.append(summary,label,keys);}}
-  if(pictureConversation(C.c)&&(!C.quick||C.pictureCue)){const request=turn.querySelector('[data-prompt]'),answer=turn.querySelector('#chelp'),letters=turn.querySelector('.cv-letter-keys');if(request&&answer){const row=document.createElement('div');row.className='cv-help-actions';request.textContent='English hint';answer.textContent=stage==='tap'?'Show answer':'Reply help';answer.before(row);if(letters){letters.querySelector('summary').textContent='Letters';row.append(letters);}row.append(request,answer);}}
+  /* (3.223) every conversation, not only those with pictures: the keys fold away and the help sits on one row, so the message
+     you are answering stays on the screen (on a small phone it was pushed off in all 301 Spanish replies) */
+  const roomy=window.innerHeight>=900&&!pictureConversation(C.c);
+  if(!roomy&&stage!=='tap'){const label=turn.querySelector('.keys-label'),keys=turn.querySelector('.keys');if(label&&keys){const details=document.createElement('details'),summary=document.createElement('summary');details.className='cv-letter-keys';summary.textContent=LANG.en+' letters';label.before(details);details.append(summary,label,keys);}}
+  if(!roomy){const request=turn.querySelector('[data-prompt]'),answer=turn.querySelector('#chelp'),letters=turn.querySelector('.cv-letter-keys');if(request&&answer){const row=document.createElement('div');row.className='cv-help-actions';request.textContent='English hint';answer.textContent=stage==='tap'?'Show answer':'Reply help';answer.before(row);if(letters){letters.querySelector('summary').textContent='Letters';row.append(letters);}row.append(request,answer);}}
   const inp=$('#cin'),bank=$('#cbank'),cmsg=$('#cmsg'),helpBtn=$('#chelp'),undo=$('#cundo');if(inp)dblType(inp);if(typeof pending?.draft==='string'&&stage!=='tap')inp.value=pending.draft;
   const picked=[];wirePrompt(turn,()=>{used=true;cvMarkSupport(ln,'english');});
   const tiles=()=>{bank.hidden=false;bank.innerHTML=shuffle(words.concat(spare)).map(w=>'<button type="button" class="chip">'+esc(w)+'</button>').join('');
