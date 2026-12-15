@@ -1196,6 +1196,7 @@ details.tipcard.tipmore{padding-top:12px;padding-bottom:12px}details.tipcard.tip
     <p>The first thing people ask is your name and where you're from. Tell me now and the lessons use your answers, so you practise what you'll really say. Skip anything you like.</p>
     <div class="card me-quick">
       <label>Your first name<input id="wm-name" type="text" maxlength="20" autocomplete="given-name"></label>
+      <div class="me-field say-name" data-say-name hidden><span>Let the voices say your name? <small class="note">Yes sends your first name, and nothing else about you, to Google's voice service. The recording is kept and shared by everyone with that name.</small></span><div class="row2"><button type="button" class="chip" data-say="yes">Yes, say it</button><button type="button" class="chip" data-say="no">No, leave it out</button></div></div>
       <div class="me-field"><span>Some words change for men and women. Which fits you?</span><div class="row2"><button type="button" class="chip" data-wg="m">Man</button><button type="button" class="chip" data-wg="f">Woman</button></div></div>
       <label>Where are you from?<select id="wm-from"></select></label>
     </div>
@@ -1251,9 +1252,9 @@ details.tipcard.tipmore{padding-top:12px;padding-bottom:12px}details.tipcard.tip
 /* APP_RELEASE is the version people see (1.0, 1.0.1 for fixes, 1.1 for new features, 2.0 for big changes).
    APP_VERSION is the build number behind it: raise it by one with every release, together with SHELL in sw.js.
    Add each release to CHANGELOG.md. */
-const APP_RELEASE='3.226';
-const APP_VERSION=298;
-const WHATS_NEW='Spanish: more of your own wording counts, explanations are clearer, and in chats you can go on when you said it another way.';
+const APP_RELEASE='3.228';
+const APP_VERSION=300;
+const WHATS_NEW='The voices can say your name. Say yes in About me, on your Profile.';
 if(typeof document!=='undefined'){const v=document.getElementById('splash-v');if(v)v.textContent='Version '+APP_RELEASE;}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function norm(s){return s.toLowerCase().replace(/[.,!?;:"'¿¡]/g,'').replace(/\s+/g,' ').trim();}
@@ -1283,6 +1284,7 @@ document.write('<script src="lang/'+LANG_CODE+'.js"><\/script>');
 <script src="lithuanian-language-evening-story.js"></script>
 <script src="lithuanian-dialogue-context.js"></script>
 <script src="spanish-dialogue-context.js"></script>
+<script src="name-voice.js"></script>
 <script src="lithuanian-dialogue-audio.js"></script>
 <script src="lithuanian-partner-preparation.js"></script>
 <script src="written-picture-cues.js"></script>
@@ -1680,7 +1682,15 @@ function getPlayer(voice,unit){const k=voice+'_'+unit;if(!players[k]){const a=ne
     a.addEventListener('timeupdate',()=>{if(a.__end!=null&&a.currentTime>=a.__end)a.__on=false;if(!a.__on)a.pause();});
     players[k]=a;}return players[k];}
 function stopAllAudio(){window.WordamiPracticeUI?.cancelPlayback?.();playToken++;clearTimeout(stopTimer);Object.values(players).forEach(a=>{a.__on=false;try{a.pause();}catch(e){}});try{speechSynthesis.cancel();}catch(e){}}
+function sayMine(url,slow,item,voice){const my=++playToken;clearTimeout(stopTimer);if(active){active.__on=false;active.pause();}
+  let a=players.mine;if(!a){a=players.mine=new Audio();a.addEventListener('play',()=>{if(!a.__on)a.pause();});}
+  active=a;a.onerror=null;if(a.src!==url)a.src=url;a.preservesPitch=true;a.__on=true;a.playbackRate=a.defaultPlaybackRate=slow?0.65:1;try{a.currentTime=0;}catch(e){}a.onended=()=>{a.__on=false;};
+  const p=a.play();if(p&&p.catch)p.catch(e=>{if(my===playToken&&!(e&&e.name==='AbortError'))speak(item.lt,slow);});}
+/* the recording for this line says everything but your name */
+const leavesNameOut=it=>!!it.ht&&norm(it.ht)!==norm(it.lt)&&!window.WordamiNameVoice?.has(it.id,S.voice||'ona');
 function say(item,slow,voiceOverride){if(!S.sound||!item)return;{const k=(item.au||item.id)+'|'+!!slow,n=performance.now();if(say.lastK===k&&n-say.lastT<150)return;say.lastK=k;say.lastT=n;}const voice=voiceOverride||S.voice||'ona';
+  /* (3.228) a line with your name, recorded with your name, if it is on this device (name-voice.js) */
+  {const mine=window.WordamiNameVoice?.clip(item.id,voice);if(mine)return sayMine(mine,slow,item,voice);window.WordamiNameVoice?.get(item.id,voice);}
   if(!hearable(item,voice)){if(navigator.userActivation&&navigator.userActivation.isActive&&!(say.told>Date.now()-60000)){say.told=Date.now();toast('Audio for this word downloads next time you’re online. For now, read the “sounds like”.',3500);}if(ltVoice)speak(item.lt,slow);return;}const cid=item.au||item.id;const unit=unitOf(cid);const seg=SMAP[voice]&&SMAP[voice][unit]&&SMAP[voice][unit][cid];
   if(!seg&&VOICE_BASE[voice])return say(item,slow,VOICE_BASE[voice]);
   if(!seg){speak(item.lt,slow);return;}
@@ -2995,7 +3005,7 @@ function drawStep(){bossDraw();if(!Q)return;stopHearing();Q.shownAt=Date.now();p
     st.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{st.querySelectorAll('.opt').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');Q.answer=opts[Number(b.dataset.i)];btn.disabled=false;});
     if(ex.type==='listen'||toEn)scheduleCardSpeech(ex,it,200);}
   else if(ex.type==='dictate'){
-    st.innerHTML=from+mascot('listen','prompt-mascot')+'<div class="prompt small">Write down what you hear</div><div class="speakrow">'+spk(it,'big')+spk(it,'big slow',true)+'</div>'+typeBox('Type what you hear')+'<button type="button" class="linkbtn" id="toeasy">Too hard? Hear it and pick from choices instead</button>'+NOLISTEN;
+    st.innerHTML=from+mascot('listen','prompt-mascot')+'<div class="prompt small">Write down what you hear'+(leavesNameOut(it)?'<div class="note">The recording leaves your name out. With or without it is right.</div>':'')+'</div><div class="speakrow">'+spk(it,'big')+spk(it,'big slow',true)+'</div>'+typeBox('Type what you hear')+'<button type="button" class="linkbtn" id="toeasy">Too hard? Hear it and pick from choices instead</button>'+NOLISTEN;
     wireTyping(st,btn);wireNoListen(st);scheduleCardSpeech(ex,it,250);st.querySelector('#ans').after(st.querySelector('#toeasy'));
     st.querySelector('#toeasy').onclick=()=>{Q.queue[Q.idx]=Object.assign({},ex,{type:'listen',easy:true});renderStep();};}
   else if(ex.type==='cloze'){const ws=it.lt.split(' ');
@@ -3801,6 +3811,8 @@ function check(){if(!Q||Q.answer==null)return;const ex=Q.queue[Q.idx];const it=e
     if(ex.type==='tiles'&&norm(Q.answer).replace(/ /g,'')===norm(it.lt).replace(/ /g,''))Q.answer=it.lt;
     const A=answersFor(it),free=ex.type==='type'||ex.type==='speak'||ex.type==='build',o=free&&A.other.find(v=>norm(v)===norm(Q.answer));
     if(o){ok=true;title='That works too!';almost=alsoNote(o,it);}
+    /* (3.227) the recording can't say your own name ("Mano vardas"): writing down exactly what it says is right */
+    else if(ex.type==='dictate'&&leavesNameOut(it)&&judgeTyped(Q.answer,[it.ht],'').ok){ok=true;title='Right!';almost='<b>'+esc(it.lt)+'</b> · '+esc(it.en)+'<div class="why">You wrote what you heard. The recording leaves your name out; the whole line is above.</div>';}
     else{const j=free?judgeAll(Q.answer,A,it.en):judgeTyped(Q.answer,A.own,it.en);ok=j.ok;why=j.why||'';
       if((ex.type==='tiles'||ex.type==='gaps')&&ok&&!j.exact&&(ex.type==='tiles'||strip(Q.answer)!==strip(A.own[0]))){ok=false;const w=whyWrong(Q.answer,A.own[0]);why=w?w.html+w.cmp:'';}
       if(ok&&ex.helped&&!ex.pictureWrite){title='Nearly';const soon=Q.mode!=='check'&&Q.mode!=='place'&&comeBack({type:'type',item:it,retry:true})!==false;
@@ -3950,7 +3962,10 @@ function finish(){dropPlace();settleToday();flushTime(Q.startedAt);if(Q.mode==='
     if(p.length)lines.push('<div class="win"><b>Speaking</b> · '+p.join(' · ')+(Q.laterN?'. They wait in Practice, under Say it later.':'')+'</div>');}
   if(selfSpk)lines.push('<div class="win"><b>Not finished yet</b> · '+spkLeft+' line'+(spkLeft===1?' is':'s are')+' still to say. Say '+(spkLeft===1?'it':'them')+' from Say it later, or do this lesson again when you can speak. Nothing is locked meanwhile.</div>');
   /* "Want a nudge?" is asked here, under your results, from the second lesson on: as a pop-up it caught the next tap */
-  if(Q.mode==='lesson'&&(S.lessonsDone||0)>=2&&window.cloud&&cloud.pushWanted&&cloud.pushWanted())
+  /* (3.228) people who gave their name before are asked once whether the voices may say it */
+  if(Q.mode==='lesson'&&!S.nameAsked&&S.me?.name&&S.me.sayName===undefined&&window.WordamiNameVoice?.available()&&WordamiNameVoice.okName(S.me.name)){S.nameAsked=1;save();
+    lines.push('<div class="win nudge-ask" id="name-ask"><b>Want to hear your name?</b><p class="note">The voices can say <b>'+esc(S.me.name)+'</b> in your lines. Yes sends your first name, and nothing else about you, to Google\'s voice service. The recording is kept and shared by everyone with that name.</p><div class="row2"><button type="button" class="btn ghost" data-name-ask="no">No thanks</button><button type="button" class="btn amber" data-name-ask="yes">Yes, say it</button></div></div>');}
+  else if(Q.mode==='lesson'&&(S.lessonsDone||0)>=2&&window.cloud&&cloud.pushWanted&&cloud.pushWanted())
     lines.push('<div class="win nudge-ask" id="nudge-ask"><b>🔔 Want a nudge?</b><p class="note">Wordami can remind you at your study time, and tell you when someone passes you in the league. After you tap <b>Turn on</b>, your '+(matchMedia('(pointer:coarse)').matches?'phone':'browser')+' asks for permission: tap <b>Allow</b>.</p><div class="row2"><button type="button" class="btn ghost" data-nudge="no">Not now</button><button type="button" class="btn amber" data-nudge="yes">Turn on</button></div></div>');
   cans.forEach(c=>rw.push('<div class="win badge"><b>'+c[1]+' Vocabulary milestone</b> · Goal: I can '+esc(c[2])+'</div>'));
   got.forEach(b=>rw.push('<div class="win badge"><b>Badge: '+esc(b[1])+'</b> · '+esc(b[2])+'</div>'));
@@ -3973,6 +3988,7 @@ function finish(){dropPlace();settleToday();flushTime(Q.startedAt);if(Q.mode==='
       (Q.missed.length?'<div class="win"><b>To work on</b> · '+Q.missed.map(i=>esc(i.lt)).join(', ')+'<br><button type="button" class="btn ghost" id="boss-rev">Review these '+Q.missed.length+'</button></div>':''));}
   $('#stage').innerHTML='<canvas id="confetti" aria-hidden="true"></canvas><div class="done">'+mascot(Q.mode==='check'&&!won?'encourage':'cheer','done-mascot')+'<div class="big num">+'+total+' XP</div><h2>'+(Q.mode==='check'?(won?'Boss defeated!':'The boss survives… for now'):Q.mode==='lesson'?esc(Q.lesson.title)+(Q.part&&Q.part.k<Q.part.of-1?' · part '+(Q.part.k+1)+' of '+Q.part.of:selfSpk?' · not finished':' complete'):Q.mode==='me'?'You talked about yourself':Q.mode==='later'?'Speaking practice done':Q.tricky?'Tricky words workout done':'Review complete')+'</h2><div class="tiles"><div class="tile"><strong class="num">'+(acc==null?(contextHelp.length+(Q.selfRated||0)):acc+'%')+'</strong><small>'+(acc==null?(contextHelp.length?(Q.selfRated?'With help or self-checked':'Assisted practice'):'Self-checked'):(contextHelp.length?'Unaided accuracy':'Accuracy')+(Q.nearly?' · '+Q.nearly+' nearly (half each)':''))+'</small></div><div class="tile"><strong class="num">'+Math.floor(secs/60)+':'+String(secs%60).padStart(2,'0')+'</strong><small>Time</small></div><div class="tile"><strong class="num">'+(Q.mode==='lesson'&&Q.lesson&&!Q.lesson.speak?Q.items.length:learned().length)+'</strong><small>'+(Q.mode==='lesson'&&Q.lesson&&!Q.lesson.speak?'In this lesson':'Words met so far')+'</small></div></div>'+lines.join('')+'</div>';
   {const rv=$('#boss-rev');if(rv){const miss=Q.missed.slice();rv.onclick=()=>buildSession(miss,'review',null);}}
+  document.querySelectorAll('[data-name-ask]').forEach(b=>b.onclick=()=>{const was=S.me;S.me=Object.assign({},S.me,{sayName:b.dataset.nameAsk==='yes'});save();sayNameChanged(was);const n=$('#name-ask');if(n)n.remove();if(b.dataset.nameAsk==='yes')toast('The voices are learning your name');});
   document.querySelectorAll('[data-nudge]').forEach(b=>b.onclick=()=>{S.pushAsked=1;save();const n=$('#nudge-ask');if(n)n.remove();if(b.dataset.nudge==='yes')cloud.pushOn();});
   confetti(perfect||after.i>before.i||got.length>0||chest?160:70);sfx('win');countUp();
   if(chest)setTimeout(()=>celebrate({mood:'cheer',icon:'🎁',title:'Treasure chest!',sub:'+'+chest+' amber · a chest comes with every 5th lesson'}),700);
@@ -3991,7 +4007,7 @@ function confetti(n){if(matchMedia('(prefers-reduced-motion: reduce)').matches)r
 let CV=null;
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition||null;
 const MIC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
-function clipLen(id,voice){const it=BYID[id];if(it&&it.au)id=it.au;const g=unitOf(id);const s=SMAP[voice]&&SMAP[voice][g]&&SMAP[voice][g][id];return s?s[1]:VOICE_BASE[voice]?clipLen(id,VOICE_BASE[voice]):1.2;}
+function clipLen(id,voice){{const d=window.WordamiNameVoice?.length(id,voice);if(d)return d;}const it=BYID[id];if(it&&it.au)id=it.au;const g=unitOf(id);const s=SMAP[voice]&&SMAP[voice][g]&&SMAP[voice][g][id];return s?s[1]:VOICE_BASE[voice]?clipLen(id,VOICE_BASE[voice]):1.2;}
 function later(fn,ms){const C=CV;if(!C)return;const t=setTimeout(()=>{if(CV===C)fn();},ms);C.timers.push(t);}
 function stopConv(){lvHints(CV&&CV.c,false);if(!CV)return;CV.timers.forEach(clearTimeout);if(CV.rec){try{CV.rec.abort();}catch(e){}}if(active)active.pause();}
 /* Follows the chat to the newest message, but a tall reply card is shown from its top, so you see what to do first. */
@@ -5262,12 +5278,18 @@ function startMe(){const items=meItems();if(!items.length)return openMeForm();co
   if(!speakOff()){queue.push({type:'mesay'});shuffle(items.slice()).forEach(it=>queue.push({type:'speak',item:it,blind:true}));}
   Q={queue,idx:0,correct:0,total:queue.filter(e=>!STEPLESS[e.type]).length,items,mode:'me',lesson:null,answer:null,startedAt:Date.now(),wrongOnce:{},barPct:0,knownBefore:learned().length,crownsBefore:crownSnap()};
   preloadUnit('me1');prePics(items);openSheet();renderStep();}
+/* (3.228) Yes / No: may the voices say your name? Shown when there is a name they can read. Nothing is picked for you. */
+const SAY_NAME_ASK='<div class="me-field say-name" data-say-name hidden><span>Let the voices say your name? <small class="note">Yes sends your first name, and nothing else about you, to Google\'s voice service. The recording is kept and shared by everyone with that name.</small></span><div class="row2"><button type="button" class="chip" data-say="yes">Yes, say it</button><button type="button" class="chip" data-say="no">No, leave it out</button></div></div>';
+function wireSayName(root,input){const box=root.querySelector('[data-say-name]');let pick=S.me?.sayName;if(!box)return ()=>pick;const bs=[...box.querySelectorAll('[data-say]')],draw=()=>{box.hidden=!(window.WordamiNameVoice?.available()&&WordamiNameVoice.okName(cleanName(input.value)));bs.forEach(b=>{const on=pick===(b.dataset.say==='yes');b.classList.toggle('in',on);b.setAttribute('aria-pressed',on);});};
+  bs.forEach(b=>b.onclick=()=>{pick=b.dataset.say==='yes';draw();});input.addEventListener('input',draw);draw();return ()=>pick;}
+/* after the answer or the name changed: fetch the new recordings, or forget the old ones */
+function sayNameChanged(was){const now=S.me||{};if((was?.name||'')===(now.name||'')&&was?.sayName===now.sayName&&was?.g===now.g)return;const N=window.WordamiNameVoice;if(!N)return;(now.sayName===true?N.prepare():N.clear());}
 function openMeForm(){const m=S.me||{};const g=m.g||'';
   const opt=(list,val,label)=>'<option value="">Skip this one</option>'+list.map(o=>'<option value="'+o[0]+'"'+(o[0]===val?' selected':'')+'>'+esc(label(o))+'</option>').join('');
   const cap=t=>t[0].toUpperCase()+t.slice(1);
   const ov=document.createElement('div');ov.className='league-pop me-pop';
   ov.innerHTML='<div class="card" role="dialog" aria-label="About me"><h2>Tell me about you</h2><p class="note">Pick what fits. Skip anything you like; you can change it any time.</p>'+
-    '<label>Your first name<input id="me-name" type="text" maxlength="20" autocomplete="given-name" value="'+esc(m.name||'')+'"></label>'+
+    '<label>Your first name<input id="me-name" type="text" maxlength="20" autocomplete="given-name" value="'+esc(m.name||'')+'"></label>'+SAY_NAME_ASK+
     '<div class="me-field"><span>Some words change for men and women (a teacher is <b>mokytojas</b> or <b>mokytoja</b>). Which fits you?</span><div class="row2"><button type="button" class="chip'+(g==='m'?' in':'')+'" data-g="m">Man</button><button type="button" class="chip'+(g==='f'?' in':'')+'" data-g="f">Woman</button></div></div>'+
     '<label>Where are you from?<select id="me-from">'+opt(ME_COUNTRIES,m.from,o=>o[1])+'</select></label>'+
     '<label>Where do you live?<select id="me-live">'+opt(ME_COUNTRIES.concat(ME_CITIES),m.live,o=>o[1])+'</select></label>'+
@@ -5280,7 +5302,7 @@ function openMeForm(){const m=S.me||{};const g=m.g||'';
     '<div class="me-field"><span>Things you like (pick up to 3)</span><div class="me-likes">'+ME_LIKES.map(l=>'<button type="button" class="chip'+((m.likes||[]).includes(l[0])?' in':'')+'" data-like="'+l[0]+'">'+esc(cap(l[1].replace(/^to /,'')))+'</button>').join('')+'</div></div>'+
     '<label>Why are you learning '+LANG.en+'?<select id="me-why">'+opt(ME_WHY,m.why,o=>o[1])+'</select></label>'+
     '<div class="row2"><button type="button" class="btn ghost" data-x>Cancel</button><button type="button" class="btn amber" data-save>Save</button></div></div>';
-  document.body.appendChild(ov);let gender=g,likes=(m.likes||[]).slice();
+  document.body.appendChild(ov);const sayPick=wireSayName(ov,ov.querySelector('#me-name'));let gender=g,likes=(m.likes||[]).slice();
   ov.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{gender=b.dataset.g;ov.querySelectorAll('[data-g]').forEach(x=>x.classList.toggle('in',x===b));});
   ov.querySelectorAll('[data-like]').forEach(b=>b.onclick=()=>{const k=b.dataset.like;
     if(likes.includes(k))likes=likes.filter(x=>x!==k);else{if(likes.length>=3){toast('Up to 3. Tap one to remove it first.');return;}likes.push(k);}
@@ -5290,8 +5312,8 @@ function openMeForm(){const m=S.me||{};const g=m.g||'';
     const name=cleanName(v('me-name'));
     const needsG=[ME_BY['me1:job-'+v('me-job')+'-m'],ME_BY['me1:partner-'+v('me-partner')+'-m']].some(Boolean);
     if(needsG&&!gender){toast('Pick Man or Woman so the words fit you');return;}
-    S.me={name,g:gender,from:v('me-from'),live:v('me-live'),job:v('me-job'),work:v('me-work'),partner:v('me-partner'),kids:v('me-kids'),sib:v('me-sib'),pet:v('me-pet'),likes,why:v('me-why'),at:Date.now()};
-    save();ov.remove();renderMe();toast(meItems().length?'Your introduction is ready':'Saved');};}
+    const was=S.me;S.me={name,sayName:sayPick(),g:gender,from:v('me-from'),live:v('me-live'),job:v('me-job'),work:v('me-work'),partner:v('me-partner'),kids:v('me-kids'),sib:v('me-sib'),pet:v('me-pet'),likes,why:v('me-why'),at:Date.now()};
+    save();ov.remove();renderMe();sayNameChanged(was);toast(meItems().length?'Your introduction is ready':'Saved');};}
 
 /* ===================== PRONUNCIATION GUIDE ===================== */
 /* Opens over whatever you are doing (even mid-lesson) and closing it puts you back exactly where you were. */
@@ -5306,7 +5328,7 @@ document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;const ps=docu
   const b=p.querySelector('[data-later],[data-x],[data-no],.btn.ghost');if(b)b.click();else p.remove();});
 new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(n=>{if(!n.classList||!n.classList.contains('league-pop'))return;
   const c=n.querySelector('.card');if(c){if(!c.getAttribute('role'))c.setAttribute('role','dialog');c.setAttribute('aria-modal','true');}
-  const b=n.querySelector('button:not([disabled])');if(b)setTimeout(()=>b.focus(),50);}))).observe(document.body,{childList:true});
+  const b=n.querySelector('button:not([disabled]):not([data-say])');if(b)setTimeout(()=>b.focus(),50);}))).observe(document.body,{childList:true});
 
 /* ===================== SHARING ===================== */
 /* The phone's own share menu where there is one; otherwise copy the link. The QR code library loads only when asked for. */
@@ -5500,8 +5522,9 @@ function openSignin(mode){if(!window.cloud||!cloud.enabled()||cloud.signedIn()||
   top.hidden=mode!=='first';top.textContent='Not now, keep learning';top.onclick=closeWelcome;}
 window.openSignin=openSignin;
 let wmG='';
+let wmSay=()=>S.me?.sayName;
 function welcomeMe(){document.querySelector('#welcome .hello').hidden=true;$('#welcome-me').hidden=false;$('#welcome .stage').scrollTop=0;
-  const m=S.me||{};wmG=m.g||'';$('#wm-name').value=m.name||'';
+  const m=S.me||{};wmG=m.g||'';$('#wm-name').value=m.name||'';wmSay=wireSayName($('#welcome-me'),$('#wm-name'));
   /* someone who already knows some can check where to start instead of beginning at hello */
   const pl=$('#wm-place');pl.hidden=meOnly||!isFresh();pl.textContent='Already know some '+LANG.en+'? Take a quick check to see where to start';
   pl.onclick=()=>{welcomeMeSave();S.welcomed=true;save();$('#welcome').hidden=true;document.body.style.overflow='';signinMode=null;renderAll();startPlace();};
@@ -5509,7 +5532,7 @@ function welcomeMe(){document.querySelector('#welcome .hello').hidden=true;$('#w
   const chips=document.querySelectorAll('[data-wg]');chips.forEach(b=>{b.classList.toggle('in',b.dataset.wg===wmG);b.setAttribute('aria-pressed',b.dataset.wg===wmG);
     b.onclick=()=>{wmG=wmG===b.dataset.wg?'':b.dataset.wg;chips.forEach(x=>{x.classList.toggle('in',x.dataset.wg===wmG);x.setAttribute('aria-pressed',x.dataset.wg===wmG);});};});}
 function welcomeMeSave(){const name=cleanName($('#wm-name').value),from=$('#wm-from').value;
-  if(name||wmG||from){S.me=Object.assign({},S.me,{name,g:wmG,from,at:Date.now()});save();}}
+  if(name||wmG||from){const was=S.me;S.me=Object.assign({},S.me,{name,sayName:wmSay(),g:wmG,from,at:Date.now()});save();personalise();sayNameChanged(was);}}
 /* People who joined before this step existed get it once, on its own, when nothing else is on screen. */
 let meOnly=false;
 function maybeAskMe(){if(!S.welcomed||S.me||S.meAsked||!$('#sheet').hidden||!$('#welcome').hidden||!$('#pop').hidden||document.querySelector('.league-pop,#tour'))return;

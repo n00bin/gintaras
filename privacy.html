@@ -26,7 +26,7 @@ a{color:var(--pine)}
 <main>
 <a class="back" href="./">← Back to Wordami</a>
 <h1>Privacy</h1>
-<p class="muted">Wordami is a free app for learning languages, including Lithuanian and Mexican Spanish, run by one person. Last updated 13 November 2026.</p>
+<p class="muted">Wordami is a free app for learning languages, including Lithuanian and Mexican Spanish, run by one person. Last updated 15 December 2026.</p>
 
 <div style="border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:12px 16px;margin:16px 0">
 <p><b>In short</b></p>
@@ -56,7 +56,7 @@ a{color:var(--pine)}
 <li><b>Your league card:</b> nickname, face, XP, streak, level, daily goal, league results, when it last changed, and a random code for your account. These are public: anyone can see them, even without signing in. Your nickname starts as your first name if we know it (from About me or Google), otherwise "Learner" and a number, and you can change it any time on Profile. Nicknames with rude or hurtful words aren't accepted. Other players can report a nickname; if it breaks the rules, it's changed to "Learner" and a number. A report about you holds your nickname and your account's random code, never the reporter's name.</li>
 <li><b>Your learning progress:</b> lessons and words, when each word is due, amber, badges and settings, and a random code for each device. Only you can see this in the app.</li>
 <li><b>Every answer you give:</b> which word, when, how you did, and its level at the time. This is how reviews are planned for you. It's kept until you delete your account.</li>
-<li><b>About me,</b> if you fill it in: your name, country, city, job, family, likes, reason for learning and gender. It's only used to make the course about you.</li>
+<li><b>About me,</b> if you fill it in: your name, country, city, job, family, likes, reason for learning and gender. It's only used to make the course about you. Your first name is also sent to a voice service, but only if you say yes to that (see <a href="#name">Your name in the voices</a>).</li>
 <li><b>Reminders and messages:</b> your study time, time zone, notification choices, and messages like "someone passed you". Messages are deleted after 30 days.</li>
 <li><b>Nicknames you've used,</b> kept privately so that messages naming you can be found and removed if you delete your account.</li>
 <li><b>Phone notifications,</b> if you turn them on: an address from your browser's notification service (such as Google's or Apple's), which also carries the messages to your phone.</li>
@@ -79,6 +79,10 @@ a{color:var(--pine)}
 <p>In speaking lessons and conversations you can tap the microphone to check your pronunciation. Your browser does the listening: Google's speech service on Android and in Chrome, Apple's on iPhone. Wordami only receives the words that were heard, uses them for that one check, and does not keep them. If you record yourself to compare with the voice, the recording is never sent or saved: it's only held in memory while the app is open.</p>
 <p>The practice windows (writing, speaking, reading and listening checks, and the review deck) keep their records on this device only: your drafts and notes, your scores and progress, and when you practised. They are not sent anywhere and are not part of account sync. Some of them can be exported.</p>
 <p>If you record yourself in a practice window, the recording stays in your browser and is cleared when you leave that activity. It is never uploaded or sent to a speech service. You can download it to your own device if you want to keep it.</p>
+
+<h2 id="name">Your name in the voices</h2>
+<p>The recordings can say your first name ("Mano vardas Gregas", "Me llamo Greg"). This is off until you say <b>Yes, say it</b>, and you don't need an account. If you do, the app sends your first name and which course sentence it belongs in to our server at Supabase, and the server sends that sentence with your name in it to Google Cloud Text-to-Speech, which reads it. Nothing else about you is sent to Google, and Google sees our server's address, not yours.</p>
+<p>Each recording is kept in our store at Supabase, so it is only made once: everyone with the same first name hears the same one. It is stored under a code, with nothing that says who asked for it, so it isn't removed with an account. To stop anyone flooding the service, your internet address is scrambled and the scrambled form is kept until the next day, only to count requests. The recordings are also kept on your device. Say <b>No, leave it out</b> in About me, or change your name, and they are deleted from that device.</p>
 
 <h2>Translator</h2>
 <p>When you use the face-to-face translator, the words you say or type are sent to a translation service to be translated: Google Cloud Translation, or the free MyMemory service if Google is not switched on. MyMemory may keep what it translates, under its own terms. Your phone's speech recognition turns speech into text first (Google's on Android and in Chrome, Apple's on iPhone). Wordami does not keep your translator conversations; they disappear when you close the translator.</p>

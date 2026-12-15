@@ -19,14 +19,14 @@ def main():
     with sync_playwright() as w:
         b = w.chromium.launch(channel='chrome', headless=True)
         for vw, vh in [(320, 568), (390, 844)]:
-            p = b.new_context(service_workers='block', viewport={'width': vw, 'height': vh}).new_page(); errs = []; p.on('pageerror', lambda e: errs.append(str(e)[:160])); p.goto(url); ready(p); p.evaluate(FOUNDATIONS_SEED)
+            p = b.new_context(service_workers='block', viewport={'width': vw, 'height': vh}).new_page(); errs = []; p.on('pageerror', lambda e: errs.append(str(e)[:160] + ' @ ' + ' '.join(re.findall(r'([\w.-]+(?:\.js|\.html|/\?lang=es):\d+)', e.stack or '')[:3]))); p.goto(url); ready(p); p.evaluate(FOUNDATIONS_SEED)
             ids = p.evaluate("CONVS.filter(c=>c.__dialogueContext).map(c=>c.id)"); ask = [a for a in sys.argv[1:] if a.startswith('cv')]; ids = [i for i in ids if not ask or i in ask]
             if vw == 320:
                 bad = p.evaluate("async()=>{const o=[];for(const f of WordamiSpanishCues.files()){try{const i=new Image();i.src=f;await i.decode();if(i.naturalWidth!==512)o.push(f)}catch(e){o.push(f)}}return o}")
                 if bad: fails.append(f'pictures {bad[:5]}')
             for cid in ids:
                 for g in (['m', 'f'] if vw == 320 else ['f']):
-                    q = p; p = b.new_context(service_workers='block', viewport={'width': vw, 'height': vh}).new_page(); p.on('pageerror', lambda e: errs.append(str(e)[:160])); p.goto(url); ready(p); p.evaluate(FOUNDATIONS_SEED); p.evaluate(SEED, [cid, g]); flows += 1; seen = []
+                    q = p; p = b.new_context(service_workers='block', viewport={'width': vw, 'height': vh}).new_page(); p.on('pageerror', lambda e: errs.append(str(e)[:160] + ' @ ' + ' '.join(re.findall(r'([\w.-]+(?:\.js|\.html|/\?lang=es):\d+)', e.stack or '')[:3]))); p.goto(url); ready(p); p.evaluate(FOUNDATIONS_SEED); p.evaluate(SEED, [cid, g]); flows += 1; seen = []
                     while True:
                         try: p.wait_for_function("document.querySelector('#stage .done')||document.querySelector('[data-ch]')||document.querySelector('#cin:not(:disabled)')", timeout=20000)
                         except Exception: fails.append(f"{vw} {g} {cid}: stuck, asked {seen}: " + str(p.evaluate("()=>[!!CV,CV?.i,CV?.lines?.[CV?.i]?.id,document.querySelector('#sheet').hidden,document.body.innerText.slice(0,200)]"))); break
