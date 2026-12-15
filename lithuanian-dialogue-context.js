@@ -107,6 +107,14 @@ diagramNames.push('cv69-clients-v1','cv69-four-am-v1','cv69-bees-v1');
 Object.assign(descriptions,{"cv69-clients-v1": "Not court: happy bakery customers who ask for more.", "cv69-four-am-v1": "More money before; now four in the morning, but you know why you get up.", "cv69-bees-v1": "Grandad’s bees became honey that is still in Uncle’s cupboard."});
 diagramNames.push('cv70-both-dear-v1','cv70-talk-open-v1','cv70-neutral-cafe-v1');
 Object.assign(descriptions,{"cv70-both-dear-v1": "Two people balanced on the scales, both dear to you: you take no side.", "cv70-talk-open-v1": "You talk to her, but the two of them should talk openly themselves.", "cv70-neutral-cafe-v1": "The two meeting at a café, with your help organising it."});
+diagramNames.push('cv8-reservation-v1','cv8-two-nights-v1','cv8-one-night-v1','cv8-passport-v1','cv8-breakfast-v1','cv8-wifi-v1','cv8-shower-broken-v1','cv8-noisy-v1');
+Object.assign(descriptions,{"cv8-reservation-v1": "A hotel bed and a calendar with a check mark: a booking.", "cv8-two-nights-v1": "A yes mark and two moons: two nights.", "cv8-one-night-v1": "A no mark and one moon: one night.", "cv8-passport-v1": "A passport being handed over.", "cv8-breakfast-v1": "Bread and coffee with a question mark: breakfast?", "cv8-wifi-v1": "A Wi-Fi sign, a key and a question mark: the password?", "cv8-shower-broken-v1": "A shower crossed out: it does not work.", "cv8-noisy-v1": "Night, a hotel bed and a loud sound: it is noisy."});
+diagramNames.push('cv9-sick-v1','cv9-headache-v1','cv9-fever-unknown-v1','cv9-fever-yes-v1','cv9-repeat-v1','cv9-got-it-price-v1');
+Object.assign(descriptions,{"cv9-sick-v1": "A sick face beside a thermometer.", "cv9-headache-v1": "A pained face with red pain marks at the head.", "cv9-fever-unknown-v1": "A person shrugging beside a thermometer with a question mark.", "cv9-fever-yes-v1": "A yes mark and a thermometer up high: a fever.", "cv9-repeat-v1": "An ear and a repeat arrow with a question mark: say it again?", "cv9-got-it-price-v1": "A check for understood, the medicine, and a euro sign with a question mark."});
+diagramNames.push('cv10-gift-v1','cv10-great-ask-back-v1','cv10-me-too-v1','cv10-hungry-v1','cv10-no-meat-v1','cv10-tasty-v1','cv10-vilnius-beautiful-v1','cv10-kaunas-tomorrow-v1','cv10-cheers-v1');
+Object.assign(descriptions,{"cv10-gift-v1": "An evening visit and a gift being given.", "cv10-great-ask-back-v1": "A big smile with a star, then a question back to the other person.", "cv10-me-too-v1": "Two tired faces, the same: me too.", "cv10-hungry-v1": "A yes mark, a face, and a fork and knife: hungry.", "cv10-no-meat-v1": "An apology, and meat crossed out.", "cv10-tasty-v1": "A heart, a plate of food and a happy face: thanks, it is tasty.", "cv10-vilnius-beautiful-v1": "A yes mark, the old town marked Vilnius, and a star: beautiful.", "cv10-kaunas-tomorrow-v1": "A calendar pointing to tomorrow and an arrow to a town marked Kaunas.", "cv10-cheers-v1": "Two glasses clinking: cheers."});
+diagramNames.push('cv15-disagree-vilnius-v1','cv15-like-old-town-v1','cv15-agree-v1','cv15-prefer-coffee-v1','cv15-same-to-me-v1','cv15-work-then-home-v1','cv15-how-nice-v1','cv15-me-too-bye-v1');
+Object.assign(descriptions,{"cv15-disagree-vilnius-v1": "A no mark for disagreeing, and the old town marked Vilnius with a star.", "cv15-like-old-town-v1": "A heart above the old town: you like it.", "cv15-agree-v1": "Two people with a check mark between them: you agree with him.", "cv15-prefer-coffee-v1": "Coffee with a heart, more than tea.", "cv15-same-to-me-v1": "Coffee equals tea, and a person shrugging: either is fine.", "cv15-work-then-home-v1": "Tomorrow: the office first, then home in the evening.", "cv15-how-nice-v1": "A happy face, a heart and a dinner: how nice, thank you.", "cv15-me-too-bye-v1": "Two hearts for me too, and a person waving goodbye."});
 function image(key,g){if(!key?.startsWith('dialogue:'))return null;const name=key.slice(9),ref=refs[name],file=ref?'pics/art-v2/'+(ref[g==='f'?1:0]||ref[0])+'.webp':diagramNames.includes(name)?diagram(name):null;return file?{file,alt:descriptions[name]||'Conversation context'}:null;}
 const files=()=>[...new Set([...diagramNames.map(diagram),...Object.values(refs).flat().map(name=>'pics/art-v2/'+name+'.webp')])];
 const cue=name=>'dialogue:'+name,beat=(name,text)=>[[cue(name)],text];
@@ -174,6 +182,10 @@ function apply(by){
  ethicsApply(by);
  bakerApply(by);
  neutralApply(by);
+ checkinApply(by);
+ pharmacyApply(by);
+ friendsDinnerApply(by);
+ debateApply(by);
  const train=by?.cv26;if(train)train.replyContextNotes={'cv26:12':'Agnė tells you how long she works. She has not said when she finishes.'};
 }
 diagramNames.push('salt-request-v1','table-two-v1','recommendation-v1','bill-request-v1','food-enjoyed-v1','straight-left-station-v1','here-there-station-v1','map-request-v1','station-distance-v1');
@@ -1213,6 +1225,111 @@ function neutralApply(by){
    'cv70:1':homeWeekendBeat('cv70-both-dear-v1','You can see she is very hurt, and that is understandable · but you would not want to take either side · both are very dear to you'),
    'cv70:3':homeWeekendBeat('cv70-talk-open-v1','You can talk to her and ask what stops her from coming · but the most important thing is that the two of them talk openly themselves'),
    'cv70:5':homeWeekendBeat('cv70-neutral-cafe-v1','What if they tried meeting somewhere neutral, say a café, where both would feel calmer · you could help organise it')
+  };
+ }
+}
+
+/* (3.219) cv8: picture-led replies and picture choices. Each caption names every part the reply needs; the English sentence
+   stays behind help. */
+function checkinApply(by){
+ install(by?.cv8,'You arrive at your hotel in Klaipėda. Darius is at reception. The booking is a practice detail.','cv8-reservation-v1',[
+  ['Check in','cv8:1'],['Say how long','cv8:5'],['Ask about breakfast','cv8:9'],['Ask for the Wi-Fi','cv8:11'],['Report a problem','cv8:16']
+ ],{}, {}, {}, {'cv8:5':{prompt:'Choose how many nights.',options:[
+  homeWeekendChoice('cv8-two-nights-v1','Yes mark and two moons','Yes · for two nights'),
+  homeWeekendChoice('cv8-one-night-v1','No mark and one moon','No · for one night')
+ ]},
+ 'cv8:16':{prompt:'Choose the problem in your room.',options:[
+  homeWeekendChoice('cv8-shower-broken-v1','A crossed-out shower','The shower · it does not work'),
+  homeWeekendChoice('cv8-noisy-v1','Night, a bed and loud sound','The room · it is noisy')
+ ]}});
+ const c=by?.cv8;if(c?.__dialogueContext){
+  c.live.retainRoleCue=true;c.live.minCueSize=112;
+  c.live.replyBeats={
+   'cv8:1':homeWeekendBeat('cv8-reservation-v1','Greet him · say you have a reservation'),
+   'cv8:3':homeWeekendBeat('personal-name','Tell him your name'),
+   'cv8:5o0':homeWeekendBeat('cv8-two-nights-v1','Yes · for two nights'),
+   'cv8:5o1':homeWeekendBeat('cv8-one-night-v1','No · for one night'),
+   'cv8:7':homeWeekendBeat('cv8-passport-v1','Hand over your passport · say here you go'),
+   'cv8:9':homeWeekendBeat('cv8-breakfast-v1','Breakfast · ask if it is included'),
+   'cv8:11':homeWeekendBeat('cv8-wifi-v1','Wi-Fi · ask what the password is'),
+   'cv8:13':homeWeekendBeat('cv33-thanks-much-v1','Great · thank him very much'),
+   'cv8:16o0':homeWeekendBeat('cv8-shower-broken-v1','The shower · it does not work'),
+   'cv8:16o1':homeWeekendBeat('cv8-noisy-v1','The room · it is noisy'),
+   'cv8:17':homeWeekendBeat('cv33-thanks-much-v1','Thank him')
+  };
+ }
+}
+
+/* (3.219) cv9: picture-led replies and picture choices. Each caption names every part the reply needs; the English sentence
+   stays behind help. */
+function pharmacyApply(by){
+ install(by?.cv9,'You wake up with a headache and walk into a pharmacy. Jurgita is at the counter. The illness is a practice story.','cv9-sick-v1',[
+  ['Say what is wrong','cv9:1'],['Say where it hurts','cv9:3'],['Answer about a fever','cv9:5'],['Check the dose','cv9:7'],['Pay','cv9:11']
+ ],{}, {}, {}, {'cv9:5':{prompt:'Choose how to answer Jurgita.',options:[
+  homeWeekendChoice('cv9-fever-unknown-v1','A shrug beside a thermometer','A fever? · you do not know'),
+  homeWeekendChoice('cv9-fever-yes-v1','Yes mark and a high thermometer','A fever? · yes, you have one')
+ ]}});
+ const c=by?.cv9;if(c?.__dialogueContext){
+  c.live.retainRoleCue=true;c.live.minCueSize=112;
+  c.live.replyBeats={
+   'cv9:1':homeWeekendBeat('cv9-sick-v1','Greet her · say you are sick'),
+   'cv9:3':homeWeekendBeat('cv9-headache-v1','What hurts · your head'),
+   'cv9:5o0':homeWeekendBeat('cv9-fever-unknown-v1','A fever? · you do not know'),
+   'cv9:5o1':homeWeekendBeat('cv9-fever-yes-v1','A fever? · yes, you have one'),
+   'cv9:7':homeWeekendBeat('cv9-repeat-v1','Ask if she can repeat that'),
+   'cv9:9':homeWeekendBeat('cv9-got-it-price-v1','You got it · ask how much it costs'),
+   'cv9:11':homeWeekendBeat('card-question-v1','Ask if you can pay by card'),
+   'cv9:13':homeWeekendBeat('cv31-thanks-bye-v1','Thank her very much · say goodbye')
+  };
+ }
+}
+
+/* (3.219) cv10: picture-led replies and picture choices. Each caption names every part the reply needs; the English sentence
+   stays behind help. */
+function friendsDinnerApply(by){
+ install(by?.cv10,'Rūta invites you to dinner at her flat. Jonas is there too. Use everything you know.','cv10-gift-v1',[
+  ['Arrive with a gift','cv10:1'],['Chat with Jonas','cv10:4'],['Answer about food','cv10:8'],['Talk about the city','cv10:11'],['Share your plan','cv10:13'],['Say goodbye','cv10:18']
+ ],{}, {}, {}, {'cv10:8':{prompt:'Choose what to tell Rūta.',options:[
+  homeWeekendChoice('cv10-hungry-v1','Yes mark, a face and cutlery','Hungry? · yes, you are'),
+  homeWeekendChoice('cv10-no-meat-v1','An apology and crossed-out meat','Say sorry · you do not eat meat')
+ ]}});
+ const c=by?.cv10;if(c?.__dialogueContext){
+  c.live.retainRoleCue=true;c.live.minCueSize=112;
+  c.live.replyBeats={
+   'cv10:1':homeWeekendBeat('cv10-gift-v1','Good evening · here is a gift for her'),
+   'cv10:4':homeWeekendBeat('cv10-great-ask-back-v1','You are great, thanks · ask him back'),
+   'cv10:6':homeWeekendBeat('cv10-me-too-v1','Tired · you are too'),
+   'cv10:8o0':homeWeekendBeat('cv10-hungry-v1','Hungry? · yes, you are'),
+   'cv10:8o1':homeWeekendBeat('cv10-no-meat-v1','Say sorry · you do not eat meat'),
+   'cv10:9':homeWeekendBeat('cv10-tasty-v1','Thank her · it is very tasty'),
+   'cv10:11':homeWeekendBeat('cv10-vilnius-beautiful-v1','Yes, a lot · Vilnius is very beautiful'),
+   'cv10:13':homeWeekendBeat('cv10-kaunas-tomorrow-v1','Tomorrow · you are going to Kaunas'),
+   'cv10:16':homeWeekendBeat('cv10-cheers-v1','Raise your glass · say cheers'),
+   'cv10:18':homeWeekendBeat('cv31-thanks-bye-v1','Thank them very much · say see you later')
+  };
+ }
+}
+
+/* (3.219) cv15: picture-led replies and picture choices. Each caption names every part the reply needs; the English sentence
+   stays behind help. */
+function debateApply(by){
+ install(by?.cv15,'Dinner with Rūta and Jonas again. This time they want your opinions. The opinions are a practice role.','cv15-disagree-vilnius-v1',[
+  ['Give your opinion','cv15:2'],['Say what you prefer','cv15:4'],['Say you do not mind','cv15:6'],['Share your plan','cv15:8'],['Accept and leave','cv15:10']
+ ],{}, {}, {}, {'cv15:2':{prompt:'Choose your side in the debate.',options:[
+  homeWeekendChoice('cv15-disagree-vilnius-v1','No mark and Vilnius with a star','You disagree · Vilnius is very beautiful'),
+  homeWeekendChoice('cv15-agree-v1','Two people and a check mark','You agree with him')
+ ]}});
+ const c=by?.cv15;if(c?.__dialogueContext){
+  c.live.retainRoleCue=true;c.live.minCueSize=112;
+  c.live.replyBeats={
+   'cv15:2o0':homeWeekendBeat('cv15-disagree-vilnius-v1','You disagree · Vilnius is very beautiful'),
+   'cv15:2o0-1':homeWeekendBeat('cv15-like-old-town-v1','Say why · because you like the old town'),
+   'cv15:2o1':homeWeekendBeat('cv15-agree-v1','You agree with him'),
+   'cv15:4':homeWeekendBeat('cv15-prefer-coffee-v1','Coffee or tea · you prefer coffee'),
+   'cv15:6':homeWeekendBeat('cv15-same-to-me-v1','Either is fine · say you do not mind'),
+   'cv15:8':homeWeekendBeat('cv15-work-then-home-v1','Tomorrow you will work · but in the evening you will be at home'),
+   'cv15:10':homeWeekendBeat('cv15-how-nice-v1','How nice · thank her'),
+   'cv15:12':homeWeekendBeat('cv15-me-too-bye-v1','You too · say see you')
   };
  }
 }

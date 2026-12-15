@@ -21,6 +21,21 @@
 <title>Wordami · Learn Languages</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap">
+<script data-load-net>
+/* (3.219) One of the app's own scripts can fail to load on a weak signal, which left a half-working page with no word why.
+   Reload once by itself; if it happens again straight after, say so and offer the button. The sign-in library (a CDN script)
+   doesn't count: the app works without it. Nothing saved is touched. */
+(function(){var bad=false,K='wordami-reloaded';
+ window.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='SCRIPT'&&t.src&&t.src.indexOf(location.origin)===0)bad=true;},true);
+ window.addEventListener('load',function(){var last=0;try{last=+sessionStorage.getItem(K)||0;}catch(e){}
+  if(!bad){try{sessionStorage.removeItem(K);}catch(e){}return;}
+  if(!last){try{sessionStorage.setItem(K,String(Date.now()));if(sessionStorage.getItem(K)){location.reload();return;}}catch(e){}}
+  var d=document.createElement('div');d.id='load-failed';d.setAttribute('role','alert');
+  d.style.cssText='position:fixed;left:12px;right:12px;top:12px;z-index:99999;background:#FFF9EF;color:#1B2540;border:2px solid #FFB900;border-radius:14px;padding:14px;font:600 16px/1.4 system-ui,sans-serif';
+  d.textContent='Part of Wordami did not load. Check your connection, then reload. Your progress is safe. ';
+  var b=document.createElement('button');b.type='button';b.textContent='Reload';b.style.cssText='display:block;margin-top:10px;min-height:44px;padding:0 20px;border:0;border-radius:12px;background:#00766C;color:#fff;font:700 16px system-ui,sans-serif';
+  b.onclick=function(){location.reload();};d.appendChild(b);document.body.appendChild(d);});})();
+</script>
 <script src="audio-host.js"></script>
 </head>
 <body>
@@ -1221,9 +1236,9 @@ details.tipcard.tipmore{padding-top:12px;padding-bottom:12px}details.tipcard.tip
 /* APP_RELEASE is the version people see (1.0, 1.0.1 for fixes, 1.1 for new features, 2.0 for big changes).
    APP_VERSION is the build number behind it: raise it by one with every release, together with SHELL in sw.js.
    Add each release to CHANGELOG.md. */
-const APP_RELEASE='3.218';
-const APP_VERSION=290;
-const WHATS_NEW='Picture cues for the last eight conversations, from making amends to staying neutral in a family quarrel.';
+const APP_RELEASE='3.219';
+const APP_VERSION=291;
+const WHATS_NEW='Every conversation now has pictures: hotel check-in, the pharmacy, dinner with friends and the dinner debate were the last four.';
 if(typeof document!=='undefined'){const v=document.getElementById('splash-v');if(v)v.textContent='Version '+APP_RELEASE;}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function norm(s){return s.toLowerCase().replace(/[.,!?;:"'¿¡]/g,'').replace(/\s+/g,' ').trim();}
