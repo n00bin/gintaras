@@ -9,7 +9,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from check_moving_shopping_context import Quiet, ready, ROOT, FOUNDATIONS_SEED, SETUP
 sys.stdout.reconfigure(encoding='utf-8')
 SEED = """([id,g])=>{const now=Date.now(),base=()=>({lvl:3,ok:7,bad:1,ivl:7,due:now-86400000,up:'2000-01-01',fs:{s:7,d:4,t:now-7*86400000,day:'2000-01-01'}});
- S.sound=false;S.autoNext=false;S.repliesSeeded=1;S.me={g,name:g==='f'?'Ava':'Alex',from:'ca'};personalise();S.convs=Object.fromEntries(CONVS.filter(c=>c.id!==id).map(c=>[c.id,{done:true}]));S.replies={};for(const l of CONV_BY[id].all)if(l.kind==='m')S.replies[l.id]=base();
+ S.coursePathAccess=[id];S.sound=false;S.autoNext=false;S.repliesSeeded=1;S.me={g,name:g==='f'?'Ava':'Alex',from:'ca'};personalise();S.convs=Object.fromEntries(CONVS.filter(c=>c.id!==id).map(c=>[c.id,{done:true}]));S.replies={};for(const l of CONV_BY[id].all)if(l.kind==='m')S.replies[l.id]=base();
  for(const i of ITEMS)S.items[i.id]={...base(),seen:true,intro:true,st:3};save();startConv(id,'text');}"""
 VIEW = """()=>{const F=document.querySelector('#sheet .foot').getBoundingClientRect().top,T=document.querySelector('#stage').parentElement.getBoundingClientRect().top,v=e=>{if(!e)return 0;const r=e.getBoundingClientRect();return r.height<4?0:Math.max(0,Math.min(r.bottom,F)-Math.max(r.top,T))/r.height};
  const cue=[...document.querySelectorAll('#msgs .qc-cue')].pop(),img=cue?.querySelector('img'),cap=cue?.querySelector('.lv-essential');return {img:img?.getAttribute('src')||'',iv:v(img),cap:cap?.innerText||'',cv:v(cap),them:v([...document.querySelectorAll('#msgs .msg.them .bub,#msgs .qc-cue .bub')].pop()),box:v(document.querySelector('#cin')),wide:document.documentElement.scrollWidth>innerWidth+1}}"""
@@ -37,7 +37,9 @@ def main():
                         if not s['img'] or s['iv'] < .9: fails.append(f'{tag}: picture {s["img"]!r} {s["iv"]:.0%} in view')
                         if not s['cap'].strip() or s['cv'] < .95: fails.append(f'{tag}: caption {s["cv"]:.0%} in view')
                         if s['box'] < .95: fails.append(f'{tag}: box {s["box"]:.0%} in view')
-                        if s['them'] < .95: (fails.append(f'{tag}: their message {s["them"]:.0%} in view') if s['them'] < .6 else low.append([tag, round(s['them'], 2)]))
+                        # a new scene the learner opens has no message before it, only the scene's name
+                        opens = p.evaluate("()=>{const m=[...document.querySelectorAll('#msgs>*')],d=m.map(e=>e.classList.contains('divider')).lastIndexOf(true);return d>=0&&!m.slice(d).some(e=>e.matches('.msg.them')||e.querySelector('.msg.them,.bub'))}")
+                        if s['them'] < .95 and not opens: (fails.append(f'{tag}: their message {s["them"]:.0%} in view') if s['them'] < .6 else low.append([tag, round(s['them'], 2)]))
                         if s['wide']: fails.append(f'{tag}: wider than the screen')
                         if l['lt'] in p.locator('#turn').inner_text() or l['lt'] in s['cap']: fails.append(f'{tag}: the Spanish is shown before the attempt')
                         old = p.evaluate('CV.i'); p.locator('#cin').fill(l['lt']); p.locator('#btn-check').click()

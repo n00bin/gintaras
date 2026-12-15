@@ -88,7 +88,7 @@ html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.45;-webkit-font-smoothing:antialiased}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
-button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
 h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance;line-height:1.15}
 .num{font-variant-numeric:tabular-nums}
 .eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:800;color:var(--muted)}
@@ -266,7 +266,7 @@ div.done:not(.unit){position:relative;z-index:2}
  .chat.lv-context-chat .lv-beat .msg .bub{font-size:18px;line-height:1.25;padding:8px 12px}
  .chat.lv-context-chat .turn .hint.big{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
  .chat.lv-context-chat .turn{gap:4px}
- .chat.lv-context-chat .turn .typing input{padding:10px 12px;min-height:48px;font-size:20px}
+ .chat.lv-context-chat .turn .typing :is(input,textarea){padding:10px 12px;min-height:48px;font-size:20px}
  .chat.lv-context-chat .cv-help-actions>.linkbtn{width:auto;min-width:0;flex:0 0 auto;font-size:14px;min-height:44px;padding:6px 0}
  .chat.lv-context-chat .cv-letter-keys summary{font-size:14px}
  .chat.lv-context-chat .lv-goals{padding:3px 0}
@@ -416,7 +416,8 @@ body.calm #place-card,body.calm #view-learn>.goal,body.calm #btn-jump,body.calm 
 .opt.good{border-color:var(--ok);background:var(--ok-soft)}
 .opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
 .opt[disabled]{cursor:default}
-.typing input{width:100%;font:inherit;font-size:20px;padding:14px 16px;border-radius:14px;border:2px solid var(--line);background:var(--surface);color:var(--fg)}
+.typing textarea{resize:none;overflow:hidden;line-height:1.3;display:block}
+.typing :is(input,textarea){width:100%;font:inherit;font-size:20px;padding:14px 16px;border-radius:14px;border:2px solid var(--line);background:var(--surface);color:var(--fg)}
 .keys{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:8px}
 u.mark{text-decoration:none;color:var(--amber-deep);border-bottom:2px solid var(--amber)}
 .keys-label{font-size:13px;color:var(--muted);margin-top:10px}
@@ -1249,9 +1250,9 @@ details.tipcard.tipmore{padding-top:12px;padding-bottom:12px}details.tipcard.tip
 /* APP_RELEASE is the version people see (1.0, 1.0.1 for fixes, 1.1 for new features, 2.0 for big changes).
    APP_VERSION is the build number behind it: raise it by one with every release, together with SHELL in sw.js.
    Add each release to CHANGELOG.md. */
-const APP_RELEASE='3.224';
-const APP_VERSION=296;
-const WHATS_NEW='Spanish accepts many more right answers, shows the right word meanings, and 17 conversations have pictures.';
+const APP_RELEASE='3.225';
+const APP_VERSION=297;
+const WHATS_NEW='Every Spanish conversation now has pictures, and Spanish has new recordings for women and men.';
 if(typeof document!=='undefined'){const v=document.getElementById('splash-v');if(v)v.textContent='Version '+APP_RELEASE;}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function norm(s){return s.toLowerCase().replace(/[.,!?;:"'¿¡]/g,'').replace(/\s+/g,' ').trim();}
@@ -1742,7 +1743,7 @@ function spreadCards(q,from){const key=e=>e.item?norm(e.item.lt):e.line?'l:'+e.l
 /* (Round 12) Write it: what you type while the other person is still writing goes into a box nobody sees (marked letters too:
    they arrive as typed text, not as key presses), from the moment your reply box locks; it fills your next reply box */
 function aheadBuf(){const C=CV;if(!C||C.mode!=='text'||!matchMedia('(pointer:fine)').matches||$('#sheet').hidden)return null;
-  if(document.querySelector('#turn input:not([disabled]):not(#aheadbuf),#turn [data-ch]'))return null;let ab=$('#aheadbuf');
+  if(document.querySelector('#turn :is(input,textarea):not([disabled]):not(#aheadbuf),#turn [data-ch]'))return null;let ab=$('#aheadbuf');
   if(!ab){ab=document.createElement('input');ab.id='aheadbuf';ab.className='sr-only';ab.setAttribute('aria-hidden','true');ab.tabIndex=-1;ab.autocomplete='off';ab.spellcheck=false;
     ab.value=C.ahead||'';ab.oninput=()=>{if(CV===C)C.ahead=ab.value;};$('#turn').appendChild(ab);}
   if(document.activeElement!==ab)ab.focus({preventScroll:true});return ab;}
@@ -3259,8 +3260,12 @@ function bitGloss(ws){const bare=x=>norm(x).replace(/\s+/g,' '),ph=ws.join(' ');
 const fullAns=t=>'<span class="full">: <b>'+esc(t)+'</b></span>';
 const quietWhy=h=>String(h||'').replace(/<span class="full">[\s\S]*?<\/span>/g,'').replace(/<div class="cmp">[\s\S]*?<\/div>/g,'');
 /* (Round 10) one line for a word (or words) written where the answer has another: what yours means and what goes there */
-function wroteLine(gs,ts,target){const gw=gs.join(' '),tw=ts.join(' '),gl=bitGloss(gs),tl=bitGloss(ts),base=x=>x.replace(/,.*$/,'').trim();
-  if(gs.length===1&&!realWord(gw)&&!properNoun(gw)&&!NAMEISH(gw))return '<b>'+esc(gw)+'</b> isn\'t a word in the course'+(lev(strip(gw),strip(tw))<=Math.max(2,Math.floor(tw.length/2))?': did you mean <b>'+esc(tw)+'</b>?':'. Here it\'s <b>'+esc(tw)+'</b>'+(tl?' ('+esc(tl)+')':'')+'.');
+/* (3.225) the meaning a word has in this sentence, not its first one (tarde: late; en la tarde: afternoon) */
+let WHY_AT=null;
+const inPlace=(ws,all)=>{if(!LANG.sense||!all||!ws.length)return '';const k=all.findIndex((_,i)=>ws.every((w,j)=>all[i+j]===w));if(k<0)return '';if(ws.length===1)return LANG.sense(all,k)||(LANG.code==='es'&&WORDS[ws[0]])||'';return ws.join(' ')==='quiere decir'?'means':'';};
+const esTaught=w=>LANG.code==='es'&&(()=>{const k=strip(w);return [WORD_ITEMS||{},WORDS,GLUE].some(o=>Object.keys(o).some(x=>strip(x)===k));})();
+function wroteLine(gs,ts,target){const gw=gs.join(' '),tw=ts.join(' '),gl=inPlace(gs,WHY_AT?.G)||bitGloss(gs),tl=inPlace(ts,WHY_AT?.T)||bitGloss(ts),base=x=>x.replace(/,.*$/,'').trim();
+  if(gs.length===1&&!realWord(gw)&&!esTaught(gw)&&!properNoun(gw)&&!NAMEISH(gw))return '<b>'+esc(gw)+'</b> isn\'t a word in the course'+(lev(strip(gw),strip(tw))<=Math.max(2,Math.floor(tw.length/2))?': did you mean <b>'+esc(tw)+'</b>?':'. Here it\'s <b>'+esc(tw)+'</b>'+(tl?' ('+esc(tl)+')':'')+'.');
   if(gl&&tl&&base(gl)===base(tl))return 'You wrote <b>'+esc(gw)+'</b>, but here it\'s <b>'+esc(tw)+'</b>'+fullAns(target)+(/[.!?]$/.test(String(target).trim())?'':'.');
   return 'You wrote <b>'+esc(gw)+'</b>'+(gl?' ('+esc(gl)+')':'')+', but here it\'s <b>'+esc(tw)+'</b>'+(tl?' ('+esc(tl)+')':'')+'.';}
 /* Returns {html, typo, cmp}: html is one or two short reasons, most important first (never empty for a miss); typo is true
@@ -3269,8 +3274,11 @@ function wroteLine(gs,ts,target){const gw=gs.join(' '),tw=ts.join(' '),gl=bitGlo
 /* (Round 10) Words left over on both sides are paired up by their place in the sentence: a word you wrote where the answer
    has another one is ONE reason ("You wrote taip (yes), but here it's ne (no)"), not "taip isn't needed" plus "you left out
    ne". A word left out says what it means and where it goes; a word added says what it means. */
-function whyWrong(given,target){const G=norm(given).split(' ').filter(Boolean),T=norm(target).split(' ').filter(Boolean);
-  if(!G.length||!T.length)return null;
+function whyWrong(given,target){
+  /* (3.225) en la mañana and por la mañana are both right: never the reason an answer was wrong */
+  if(LANG.code==='es'){const m=/\b(en|por) la (?=mañana|manana|tarde|noche)/i,t=String(target).match(m),g=String(given).match(m);if(t&&g&&t[1].toLowerCase()!==g[1].toLowerCase())given=String(given).replace(m,t[0]);}
+  const G=norm(given).split(' ').filter(Boolean),T=norm(target).split(' ').filter(Boolean);
+  if(!G.length||!T.length)return null;WHY_AT={G,T};
   if(!meaningOrderOK(given,target))return {html:meaningOrderHint(given,target)||'Keep each colour with its suitcase: the offered bag is blue; your practice bag is black.',typo:false,cmp:''};
   const used=new Set(),match=T.map(()=>null);
   T.forEach((t,i)=>{const j=G.findIndex((g,k)=>!used.has(k)&&strip(g)===strip(t));if(j>=0){used.add(j);match[i]={g:G[j],k:j,kind:G[j]===t?'ok':'marks'};}});
@@ -3289,7 +3297,7 @@ function whyWrong(given,target){const G=norm(given).split(' ').filter(Boolean),T
       else if(neg||endSlip(sg,st,same)&&knownWord(g)&&!fixedWord(st)||!fixedWord(st)&&(knownWord(t)||properNoun(t))&&nounSlip(sg,st)&&!(lev(sg,st)===1&&!realWord(g)))best={k,kind:'ending'};
       else if(other)best={k,kind:'word'};
       else if(sg.length>=3&&st.length-sg.length>=3&&st.startsWith(sg))best={k,kind:'cut'};
-      else if((st.length>=4||G.length===1&&T.length===1&&st.length>=2)&&lev(sg,st)<=(st.length>=4?2:1))best={k,kind:'spell'};});
+      else if((st.length>=4||G.length===1&&T.length===1&&st.length>=2)&&lev(sg,st)<=(st.length>=4?2:1)&&!(LANG.code==='es'&&lev(sg,st)>1&&(realWord(g)||st.length<8)))best={k,kind:'spell'};});
     if(best){used.add(best.k);match[i]={g:G[best.k],k:best.k,kind:best.kind};}});
   /* Check identified source tokens in the learner's order before forgiving a spelling slip. */
   const bound=G.map((w,k)=>{const i=match.findIndex(m=>m&&m.k===k&&['ok','marks','spell'].includes(m.kind));return i>=0?T[i]:w;}).join(' ');
@@ -3352,7 +3360,8 @@ function whyWrong(given,target){const G=norm(given).split(' ').filter(Boolean),T
   const html=gap?'<div class="why">'+gap+'</div>':weight>3?'<div class="why">A few words differ.'+(top?' '+top.html:'')+'</div>':uniq.slice(0,2).map(x=>'<div class="why">'+x.html+'</div>').join('');
   return {html,typo,cmp,one:one?{g:one.g,t:one.t}:null};}
 const ES_ENDS=new Set('o a e os as es an en is s n r ar er ir on'.split(' ')),ES_PAST=new Set('i io iste ieron'.split(' ')),ES_CLIT=new Set('le la lo les las los te me se nos'.split(' '));
-function esEnding(g,t){const a=strip(g),b=strip(t);let i=0;while(i<a.length&&i<b.length&&a[i]===b[i])i++;if(i<3)return false;
+const ES_REAL=new Set('venta renta cena pena vena caro carro cerro coro moro moto foto foco vaso beso peso queso hora ahora luna lana lona misa mesa masa mapa tapa capa copa sopa ropa rosa cosa casa caza taza raza rata rato roto pata pato gata boca bota cola hola bola sola sala mala pala palo malo mano mono toro loro lodo todo codo dedo duda nuda nube nuble pero perro para pera cara cada nada vino pino fino fila pila silla sillas calle valle callo gallo cuento cuenta puerta puerto fuerte suerte muerte ciento siento viento tiento lleno sueno suelo cielo hielo sal sol col mil miel piel hiel fiel tren bien cien quien leer ver ser creer tomar tocar sacar secar pasar pesar pisar posar casar cazar llevar llegar llenar llorar jugar juzgar cerrar correr comer coser'.split(' '));
+function esEnding(g,t){const a=strip(g),b=strip(t);if(ES_REAL.has(a)&&ES_REAL.has(b))return true;const im=/i(a|as|an|amos)$/,pa=/i(o|eron|ste|mos)?$/;if(a!==b&&(im.test(a)&&pa.test(b)&&a.replace(im,'')===b.replace(pa,'')||im.test(b)&&pa.test(a)&&b.replace(im,'')===a.replace(pa,'')))return true;let i=0;while(i<a.length&&i<b.length&&a[i]===b[i])i++;if(i<3)return false;
   /* no Spanish word ends in a consonant plus -s, -n or -r: "vems", "hacr" are slips of vemos, hacer */
   const real=(w,k)=>!/^[snr]$/.test(w.slice(k))||/[aeiou]/.test(w[k-1]);
   for(let k=i;k>=Math.max(3,i-2);k--){const x=a.slice(k),y=b.slice(k);if(x===y||!real(a,k))continue;
@@ -3365,15 +3374,18 @@ const lessonTipOf=l=>{const t=l&&LESSON_TIPS[l.id];return t&&!/^In this part: /.
    first or last, él / ella / usted said or left out, sí or no before the sentence, words the course itself uses for the same
    thing. Both sides are brought to one plain form and compared; nothing else may differ, so a wrong person, gender, tense or a
    missing part is still refused. conv = a reply in a conversation (there sí / no may come first). */
-const ES_SAME=[[/\b(disculpe|disculpa|perdone|perdona|perdon)\b/g,'perdon'],[/\b(por|en|de) la (manana|tarde|noche)\b/g,'en la $2'],[/\b(mama|madre)\b/g,'madre'],[/\b(papa|padre)\b/g,'padre'],
-  [/\b(coche|auto|carro)\b/g,'carro'],[/\b(coches|autos|carros)\b/g,'carros'],[/\b(autobus|camion)\b/g,'camion'],[/\b(autobuses|camiones)\b/g,'camiones'],[/\b(habitacion|recamara)\b/g,'cuarto'],[/\b(esta lloviendo|llueve)\b/g,'llueve'],[/\b(esta nevando|nieva)\b/g,'nieva'],
-  [/\b(reserva|reservacion)\b/g,'reservacion'],[/\b(celular|movil)\b/g,'celular'],[/\b(pequeno|chico)\b/g,'chico'],[/\b(pequena|chica)\b/g,'chica'],[/\b(departamento|apartamento)\b/g,'departamento'],[/\b(medico|doctor)\b/g,'doctor'],[/\b(lentes|gafas)\b/g,'lentes'],[/\b(quisiera|me gustaria)\b/g,'quisiera'],[/\bmuchas gracias\b/g,'gracias'],[/\b(hasta luego|nos vemos|adios|hasta pronto|nos vemos pronto|chao|bye)\b/g,'ADIOS']];
+const ES_SAME=[[/\b(disculpe|disculpa|perdone|perdona|perdon)\b/g,'perdon'],[/\b(por|en) la (manana|tarde|noche)\b/g,'en la $2'],[/\b(mama|madre)\b/g,'madre',/mother|mum|mom/i],[/\b(papa|padre)\b/g,'padre',/father|dad/i],[/\b(quiza|quizas|tal vez)\b/g,'quiza'],[/\bojala que\b/g,'ojala'],[/\ben donde\b/g,'donde'],[/\bun (\w+ por ciento)\b/g,'$1'],[/\b(de nuevo|otra vez)\b/g,'otra vez',/again/i],
+  [/\b(coche|auto|carro)\b/g,'carro'],[/\b(coches|autos|carros)\b/g,'carros'],[/\b(autobus|camion)\b/g,'camion',/\bbus\b/i],[/\b(autobuses|camiones)\b/g,'camiones',/\bbuses\b/i],[/\b(habitacion|recamara)\b/g,'cuarto',/room/i],[/\b(esta lloviendo|llueve)\b/g,'llueve',/raining/i],[/\b(esta nevando|nieva)\b/g,'nieva',/snowing/i],
+  [/\b(reserva|reservacion)\b/g,'reservacion',/reservation|booking/i],[/\b(celular|movil)\b/g,'celular'],[/\b(pequeno|chico)\b/g,'chico',/\b(small|little)/i],[/\b(pequena|chica)\b/g,'chica',/\b(small|little)/i],[/\b(departamento|apartamento)\b/g,'departamento'],[/\b(medico|doctor)\b/g,'doctor',/\bdoctors?\b/i],[/\b(lentes|gafas)\b/g,'lentes'],[/\b(quisiera|me gustaria)\b/g,'quisiera'],[/\bmuchas gracias\b/g,'gracias'],[/^(hasta luego|nos vemos|adios|chao|bye)$/g,'ADIOS'],[/^(hasta pronto|nos vemos pronto)$/g,'PRONTO']];
 const ES_WHEN='ayer|hoy|anoche|manana|ahora|ahorita|anteayer|(?:el|los) (?:lunes|martes|miercoles|jueves|viernes|sabados?|domingos?)|en la (?:manana|tarde|noche)|esta (?:manana|tarde|noche|semana)|la proxima semana|la semana pasada|el ano pasado|el proximo \\w+|todos los dias|cada (?:dia|noche|semana)|en (?:verano|invierno|primavera|otono)';
 const ES_SUBJ=[['él',/\bhe\b/i],['ella',/\bshe\b/i],['usted',/\byou\b/i],['ellos',/\bthey\b/i],['ellas',/\bthey\b/i],['ustedes',/\byou\b/i]];
+/* (3.225) usted / él / ella go with a third-person verb, ellos / ustedes with a plural one: "usted hablas" is a mistake, so its
+   usted is not taken away */
+const esSubjFits=(w,v)=>{v=strip(v||'');return !!v&&(/^(usted|él|el|ella)$/.test(w)?v==='es'||!/(s|n)$/.test(v):/n$/.test(v));};
 function esPlain(text,en,other,typed){return String(text||'').split(/[.!?;…]+/).map(seg=>{let ws=norm(seg).split(' ').filter(Boolean);if(!ws.length)return '';
     /* a subject pronoun the meaning names; typed without its accent "el habla" is él when the other side has no el there */
-    ws=ws.filter((w,i)=>{const p=ES_SUBJ.find(([x])=>x===w)||(typed&&w==='el'&&!/(^| )el /.test(' '+other+' ')?ES_SUBJ[0]:null);return !(p&&p[1].test(en||'')&&!/^(a|de|con|para|por|en|sin|entre|y|o|que|como)$/.test(ws[i-1]||'')&&ws[i+1]);});
-    let t=strip(ws.join(' ')).replace(/\b(por favor|porfavor|porfa)\b/g,'').replace(/\s+/g,' ').trim();for(const [re,to] of ES_SAME)t=t.replace(re,to);
+    ws=ws.filter((w,i)=>{const p=ES_SUBJ.find(([x])=>x===w)||(typed&&w==='el'&&!/(^| )el /.test(' '+other+' ')?ES_SUBJ[0]:null);return !(p&&p[1].test(en||'')&&!/^(a|de|con|para|por|en|sin|entre|y|o|que|como)$/.test(ws[i-1]||'')&&ws[i+1]&&(()=>{let k=i+1;while(/^(no|me|te|se|nos|lo|la|los|las|le|les|ya|también|siempre|nunca|casi|solo)$/.test(ws[k]||''))k++;return esSubjFits(w,ws[k])||i>0&&i<3&&/^(you|he|she|they|is|are|has|have|do|does|can|could)\b|\b(he|she|you|they)\b/i.test(String(fullGloss(ws[i-1])||''))&&esSubjFits(w,ws[i-1]);})());});
+    let t=strip(ws.join(' ')).replace(/\b(por favor|porfavor|porfa)\b/g,'').replace(/\s+/g,' ').trim();for(const [re,to,when] of ES_SAME)if(!when||when.test(en||''))t=t.replace(re,to);
     /* "puede ayudarme" = "me puede ayudar"; 8 = ocho */
     t=t.replace(/\b(me|te|lo|la|los|las|le|les|nos|se) ((?:pued(?:o|es|e|en)|podemos|podrias?|quier(?:o|es|e|en)|(?:voy|vas|va|vamos|van) a|teng(?:o) que|tienes? que)) (\w+[aei]r)\b/g,'$2 $3$1').replace(/\b([1-9]|1[0-2])\b/g,x=>'una dos tres cuatro cinco seis siete ocho nueve diez once doce'.split(' ')[x-1]);
     const when=t.match(new RegExp('^('+ES_WHEN+') (?=\\S+)|(?<=\\S) ('+ES_WHEN+')$'));if(when){const x=(when[1]||when[2]).trim();t=(t.slice(0,when.index)+' '+t.slice(when.index+when[0].length)).replace(/\s+/g,' ').trim()+' @'+x;}
@@ -3390,13 +3402,15 @@ function esFlex(given,target,en,conv){const a=norm(given),b=norm(target);if(!a||
   if(conv&&!/[?]/.test(target)){/* sí, not si (if) */const yes=x=>/^\W*sí\b(?=[,.\s!]|$)/iu.test(x)||/^\W*si[,.!]/i.test(x),lead=x=>{const w=(flat(x).match(/^(si|no)\b/)||[''])[0];return w==='si'&&x===t&&!yes(target)?'':w;},body=x=>flat(x).replace(/^(si|no) /,''),neg=/^(no|nunca|nada)\b/,gl=lead(g),tl=lead(t);
     if(gl==='si'&&!tl&&body(g)===flat(t)&&!neg.test(flat(t)))return true;           /* "Sí, me levanto temprano" */
     if(tl==='si'&&!gl&&body(t)===flat(g)&&flat(g).includes(' '))return true;        /* "Quiero ir al aeropuerto" for "Sí. Quiero ..." */
-    if(gl==='no'&&flat(g)==='no '+flat(t)&&tl==='no')return true;                   /* "No, no tengo hijos" */
+    if(gl==='no'&&flat(g)==='no '+flat(t)&&tl==='no'&&!/^no[.,]/i.test(target.trim()))return true;                   /* "No, no tengo hijos" */
     if(tl==='no'&&!gl&&body(t)===flat(g)&&flat(g).includes(' ')&&/^no[.,]/i.test(target.trim()))return true;}  /* "Voy en camión" for "No. Voy ..." */
   return false;}
 const esFlexNote=(target,en)=>'<b>'+esc(target)+'</b>'+(en?' · '+esc(en):'')+'<div class="why">Right too: Spanish lets you say it either way.</div>';
 /* how are you? any ordinary answer does, with the question back when the card asks it */
 function esHowAreYou(given,target,they){if(!/c[oó]mo (est[aá]s?|te va|le va|te fue|le fue|te sientes)|qu[eé] tal/i.test(they||''))return false;const g=strip(norm(given)),t=strip(norm(target)),re=/^(estoy |me fue )?(muy |todo |bastante )?(bien|mal|regular|excelente|genial|mas o menos)( muchas)?( gracias)?( (y (tu|usted)|como (estas?|te va|le va)))?$/;
-  if(!re.test(g)||!re.test(t))return false;const back=x=>(x.match(/( y tu| como (estas|te va))$/)?'tu':x.match(/( y usted| como (esta|le va))$/)?'usted':'');return !back(t)||back(g)===back(t);}
+  if(!re.test(g)||!re.test(t))return false;
+  /* (3.225) well is not badly: the answer has to say the same thing the instruction asks for */
+  const mood=x=>/\bmal\b/.test(x)?'bad':/regular|mas o menos/.test(x)?'so':'good';if(mood(g)!==mood(t))return false;const back=x=>(x.match(/( y tu| como (estas|te va))$/)?'tu':x.match(/( y usted| como (esta|le va))$/)?'usted':'');return !back(t)||back(g)===back(t);}
 /* Spanish: the who-word may be said as well ("Yo vivo en México", "¿Tú tienes hermanos?"), right before its own verb and never
    with another person's ("Yo vives"). */
 const ES_WHO={'yo':[/^i\b/,w=>!/(mos|n|s)$/.test(w)],'tú':[/^you\b/,w=>/(s|ste)$/.test(w)&&!/mos$/.test(w)],'nosotros':[/^we\b/,w=>/mos$/.test(w)],'nosotras':[/^we\b/,w=>/mos$/.test(w)]};
@@ -3637,7 +3651,13 @@ function judgeTyped(given,targets,en){const tn=targets.map(norm),a=norm(given);
 function restoreMarks(given,targets){const out=[];targets.forEach(t=>{const V={},known=new Set();norm(t).split(' ').forEach(w=>{known.add(w);const k=strip(w);if(!(k in V))V[k]=w;});
     let ch=false;const o=norm(given).split(' ').map(w=>{const r=V[strip(w)];if(r&&r!==w&&!known.has(w)){ch=true;return r;}return w;}).join(' ');if(ch&&!out.includes(o))out.push(o);});
   return out;}
-function judgeAll(given,A,en){let j=judgeAll0(given,A,en);if(j.ok)return j;
+/* (3.225) About me says who is learning: a woman who types the man's form ("Estoy enfermo") is shown hers, and a man his */
+function esOwnForm(given,x){const me=S.me||{};if(LANG.code!=='es'||!x||!/^[mf]$/.test(me.g||''))return null;const lt0=x.lt0||x.lt,mine=persText(lt0,'me',{g:me.g}),oth=persText(lt0,'me',{g:me.g==='f'?'m':'f'});if(mine===oth)return null;
+  const a=norm(mine).split(' '),b=norm(oth).split(' '),g=norm(given).split(' ').map(strip);if(a.length!==b.length)return null;
+  for(let i=0;i<a.length;i++)if(strip(a[i])!==strip(b[i])&&g.includes(strip(b[i]))&&!g.includes(strip(a[i])))return {ok:false,own:true,why:'<b>'+esc(b[i])+'</b> is what a '+(me.g==='f'?'man':'woman')+' says about '+(me.g==='f'?'himself':'herself')+'. You say <b>'+esc(a[i])+'</b>'+fullAns(mine)+(/[.!?]$/.test(mine)?'':'.')};
+  return null;}
+function judgeAll(given,A,en){if(LANG.code==='es'&&/\((?:polite|formal)/.test(en||'')&&A.other)A={...A,other:A.other.filter(t=>!ITEMS.some(i=>norm(i.lt)===norm(t)&&!/\((?:polite|formal)/.test(i.en)))};
+  let j=judgeAll0(given,A,en);if(j.ok&&A.id){const own=esOwnForm(given,BYID[A.id]);if(own)return own;}if(j.ok)return j;
   if(LANG.code==='es'&&!A.reply){const hit=A.own.concat(A.other||[]).find(t=>esFlex(given,t,en,false));if(hit)return {ok:true,exact:false,title:'That works too!',note:esFlexNote(A.own[0],en)};}
   /* (Round 12) letters typed twice for a marked one (acciuu), where they weren't turned as you typed */
   if(LANG.dbl){const dd=dblFix(given);if(dd!==given){const r=judgeAll0(dd,A,en);if(r.ok)return r;}}
@@ -4096,8 +4116,11 @@ function lineNoNames(t,c){
 const explainLine=(given,ln)=>{if(!CV)return ln.lt;const bare=lineNoNames(ln.lt,CV.c),said=new Set(strip(given).split(' '));return bare!==ln.lt&&norm(bare)&&!strip(ln.lt).split(' ').some(w=>!strip(bare).split(' ').includes(w)&&said.has(w))?bare:ln.lt;};
 function replyOk(ln){const C=CV||{},they=C.quick?C.card&&C.card.they:C.prevP;let L=replyVariants(ln.lt);if(ln.manLine)L=L.concat(replyVariants(ln.manLine));
   /* (3.220) saying the person's name to them is a nice touch, not part of the message ("Labas, Rasa. Labai atsiprašau...") */
-  L=L.concat(L.map(t=>lineNoNames(t,C.c)).filter(t=>norm(t)&&!L.includes(t)));if(LANG.code==='es'&&/^Me llamo /.test(ln.lt))L=L.concat(ln.lt.replace(/^Me llamo /,'Soy '),ln.lt.replace(/^Me llamo /,'Mi nombre es '));
+  L=L.concat(L.map(t=>lineNoNames(t,C.c)).filter(t=>norm(t)&&!L.includes(t)));if(LANG.code==='es'&&/^Me llamo /.test(ln.lt))L=L.concat(ln.lt.replace(/^Me llamo /,'Soy '),ln.lt.replace(/^Me llamo /,'Mi nombre es '));if(LANG.code==='es'&&/^Soy de \p{Lu}/u.test(ln.lt))L=L.concat(ln.lt.replace(/^Soy de /,'Vengo de '));
   if(LANG.code==='es')L=L.concat((window.WordamiSpanishReplies?.[ln.id]||[]).filter(t=>!L.includes(t)));
+  /* (3.225) a long reply may start without the little opener ("Así es.", "Perfecto.") when the instruction doesn't ask for it */
+  if(LANG.code==='es'&&ltWords(ln.lt).length>=8&&!/\b(agree|accept|yes|no,|thank|concede|gladly|right|perfect)/i.test(ln.hint||'')){const op=/^[¡¿]*(?:sí|claro|perfecto|así es|así lo haré|qué va|en efecto|muy bien|bueno|por supuesto|de acuerdo|ya me di cuenta|por consiguiente|por eso)[,.!]+\s*([¡¿]*)(\p{L})/iu;
+    L.slice().forEach(t=>{for(let k=0;k<2&&op.test(t);k++){t=t.replace(op,(_,a,b)=>a+b.toUpperCase());if(ltWords(t).length>=5&&!L.includes(t))L.push(t);}});}
   const sib=new Set((ln.others||[]).map(o=>norm(o[0])));
   const knownLine=m=>ltWords(m.lt).every(w=>isName(w)||knownWord(w));
   /* (3.204) in a full conversation only a short social reply (both it and this line three words or fewer) is borrowed from another scene ("Gerai, ačiū"); a longer one keeps
@@ -4185,7 +4208,7 @@ function replyOk(ln){const C=CV||{},they=C.quick?C.card&&C.card.they:C.prevP;let
   return [...new Set(L)];}
 /* (Round 9) One judge for a reply, the same in Write it, Say it and Quick chat (Say it used a stricter one): the line's own
    words, then every other way the course accepts. hit = the accepted reply it matched. */
-function replyJudge(given,ln,okList){let j=judgeAll(given,{own:[ln.lt],other:okList.filter(v=>norm(v)!==norm(ln.lt)),reg:[],reply:true},'');
+function replyJudge(given,ln,okList){const own=ln.kind==='m'&&esOwnForm(given,ln);if(own)return own;let j=judgeAll(given,{own:[ln.lt],other:okList.filter(v=>norm(v)!==norm(ln.lt)),reg:[],reply:true},'');
   if(!j.ok&&LANG.code==='es'){const they=CV&&(CV.quick?CV.card?.they:CV.prevP),hit=okList.find(t=>esFlex(given,t,ln.en,true))||(esHowAreYou(given,ln.lt,they?.lt)?ln.lt:'');
     if(hit){if(CV)CV.lastHit=hit;return {ok:true,exact:false,title:'That works too!',note:esFlexNote(ln.lt,ln.en),hit};}}
   if(!j.ok){const w=whyWrong(given,explainLine(given,ln)),ps=w&&w.typo?personSlip(w):null;if(ps)j.why=personWhy(ps)+w.cmp;else if(w&&w.html)j.why=w.html+w.cmp;}
@@ -4318,7 +4341,7 @@ function convTurn(ln){$('#stage .chat')?.classList.remove('lv-choice');const C=C
   const words=ln.lt.replace(/[.,!?]/g,'').split(/\s+/);
   const spare=[...new Set(ln.no.concat(ln.others||[]).flatMap(n=>n[0].replace(/[.,!?]/g,'').split(/\s+/)).filter(w=>!words.includes(w)))].slice(0,stage==='tap'?2:3);
   turn.innerHTML='<div class="turn"><span class="eyebrow">'+(stage==='tap'?'Tap the words of your reply':'Write your reply')+'</span>'+promptHtml(ln,C.quick?C.promptL:null)+
-    '<div class="typing"><input id="cin" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" lang="'+LANG.code+'" placeholder="'+(stage==='tap'?'Tap the words below':'Type it in '+LANG.en)+'"'+(stage==='tap'?' readonly':'')+'>'+
+    '<div class="typing">'+(stage!=='tap'&&ln.lt.length>30?'<textarea rows="1" ':'<input type="text" ')+'id="cin" autocomplete="off" autocapitalize="off" spellcheck="false" lang="'+LANG.code+'" placeholder="'+(stage==='tap'?'Tap the words below':'Type it in '+LANG.en)+'"'+(stage==='tap'?' readonly':'')+'>'+(stage!=='tap'&&ln.lt.length>30?'</textarea>':'')+
     (stage==='tap'?'':'<div class="keys-label">'+LANG.en+' letters your keyboard may not have. Tap one to add it'+(LANG.dblTip?', '+LANG.dblTip:'')+'.</div><div class="keys">'+LANG.letters.split('').map(c=>'<button type="button" data-k="'+c+'">'+c+'</button>').join('')+'</div>')+'</div>'+
     '<div class="bank" id="cbank" hidden></div>'+(stage==='tap'?'<button type="button" class="linkbtn" id="cundo" hidden>Undo last word</button>':'')+'<div class="say-lt" id="cshow" hidden></div>'+
     '<button type="button" class="linkbtn" id="chelp">'+(stage==='tap'?'Show me the answer':'Help me')+'</button><p class="note" id="cmsg" role="status">'+
@@ -4329,6 +4352,8 @@ function convTurn(ln){$('#stage .chat')?.classList.remove('lv-choice');const C=C
   if(!roomy&&stage!=='tap'){const label=turn.querySelector('.keys-label'),keys=turn.querySelector('.keys');if(label&&keys){const details=document.createElement('details'),summary=document.createElement('summary');details.className='cv-letter-keys';summary.textContent=LANG.en+' letters';label.before(details);details.append(summary,label,keys);}}
   if(!roomy){const request=turn.querySelector('[data-prompt]'),answer=turn.querySelector('#chelp'),letters=turn.querySelector('.cv-letter-keys');if(request&&answer){const row=document.createElement('div');row.className='cv-help-actions';request.textContent='English hint';answer.textContent=stage==='tap'?'Show answer':'Reply help';answer.before(row);if(letters){letters.querySelector('summary').textContent='Letters';row.append(letters);}row.append(request,answer);}}
   const inp=$('#cin'),bank=$('#cbank'),cmsg=$('#cmsg'),helpBtn=$('#chelp'),undo=$('#cundo');if(inp)dblType(inp);if(typeof pending?.draft==='string'&&stage!=='tap')inp.value=pending.draft;
+  /* (3.225) a long reply gets a box that grows with what you type (up to four lines), so you can read it back */
+  if(inp?.tagName==='TEXTAREA'){const grow=()=>{inp.style.height='auto';inp.style.height=Math.min(inp.scrollHeight+inp.offsetHeight-inp.clientHeight,132)+'px';inp.style.overflow=inp.scrollHeight>132?'auto':'hidden';};inp.addEventListener('input',grow);grow();}
   const picked=[];wirePrompt(turn,()=>{used=true;cvMarkSupport(ln,'english');});
   const tiles=()=>{bank.hidden=false;bank.innerHTML=shuffle(words.concat(spare)).map(w=>'<button type="button" class="chip">'+esc(w)+'</button>').join('');
     bank.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{inp.value=(inp.value.trim()+' '+c.textContent).trim();
@@ -5029,7 +5054,7 @@ function openFlag(){const ctx=cardContext();const ex=Q&&Q.queue[Q.idx];
     '<div class="row2"><button type="button" class="btn ghost" data-x>Cancel</button><button type="button" class="btn amber" data-send disabled>Send</button></div></div>';
   document.body.appendChild(ov);let reason=null;
   ov.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{ov.querySelectorAll('[data-r]').forEach(x=>x.classList.remove('in'));b.classList.add('in');reason=b.dataset.r;ov.querySelector('[data-send]').disabled=false;});
-  const close=()=>{ov.remove();const a=document.querySelector('#stage input:not(:disabled),#turn input:not(:disabled)');if(a)a.focus({preventScroll:true});};
+  const close=()=>{ov.remove();const a=document.querySelector('#stage input:not(:disabled),#turn :is(input,textarea):not(:disabled)');if(a)a.focus({preventScroll:true});};
   ov.querySelector('[data-x]').onclick=close;ov.onclick=e=>{if(e.target===ov)close();};
   ov.querySelector('[data-send]').onclick=()=>{const note=ov.querySelector('#flag-note').value.trim().slice(0,500);
     S.reportQueue=(S.reportQueue||[]).concat([{reason,note:note||null,context:Object.assign({lang:LANG_CODE},ctx)}]).slice(-30);save();close();
@@ -5235,7 +5260,7 @@ $('#btn-quit').onclick=()=>{const live=Q&&Q.idx>0&&Q.idx<Q.queue.length&&Q.mode!
   ov.innerHTML='<div class="card" role="dialog" aria-modal="true" aria-label="Leave?">'+mascot('think')+'<h2>Leave '+(CV&&CV.quick?'Quick chat':CV?'this conversation':Q.mode==='check'?'the unit check':Q.mode==='me'?'About me':Q.tricky?'Tricky words':Q.mode==='review'?'this review':'this lesson')+'?</h2><p class="note">'+
     (keep?'Your answers so far are kept, and you can carry on from this card later on the Learn tab.':Q&&Q.tricky?'Your answers so far are kept. Start another workout from the Practice tab whenever you like.':CV&&CV.quick?'The replies you got right are kept.':Q&&Q.mode==='me'?'Your answers so far are kept. Practise it again any time from the About me card.':'Your answers so far are kept, but '+(CV?'the conversation':'the check')+' starts from the beginning next time.')+'</p><button type="button" class="btn amber" data-l="stay">Keep going</button><button type="button" class="btn ghost" data-l="go">Leave</button></div>';
   document.body.appendChild(ov);ov.querySelector('[data-l="stay"]').focus();ov.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{ov.remove();if(b.dataset.l==='go')quit();
-    else{const a=document.querySelector('#stage input:not(:disabled),#turn input:not(:disabled),#tilekb');if(a)a.focus({preventScroll:true});}});}; /* (Round 9) staying puts the cursor back */
+    else{const a=document.querySelector('#stage input:not(:disabled),#turn :is(input,textarea):not(:disabled),#tilekb');if(a)a.focus({preventScroll:true});}});}; /* (Round 9) staying puts the cursor back */
 $('#btn-review').onclick=()=>dueNow().length?startReview(false):practised().length?nothingToReview():toast('Finish a lesson first');
 $('#btn-weak').onclick=()=>startReview(true);
 /* Choosing the language to learn. Each language keeps its own progress; the page reloads into the one picked.
@@ -5339,20 +5364,20 @@ document.addEventListener('click',e=>{if(!Q||$('#sheet').hidden||!e.isTrusted||!
 /* With a mouse, a click on empty space or on a greyed-out button doesn't take the cursor out of the answer box
    (a late click after the card moved on by itself used to, and the next thing you typed went nowhere). */
 const noFocus=x=>!x||x===document.body||x===$('#sheet'); /* the sheet itself takes the focus on a click on empty space */
-document.addEventListener('focusout',e=>{const t=e.target;if(!noFocus(e.relatedTarget)||!t.matches||!t.matches('#stage input[type=text],#turn input')||!matchMedia('(pointer:fine)').matches)return;
+document.addEventListener('focusout',e=>{const t=e.target;if(!noFocus(e.relatedTarget)||!t.matches||!t.matches('#stage input[type=text],#turn input,#turn textarea')||!matchMedia('(pointer:fine)').matches)return;
   setTimeout(()=>{if(t.isConnected&&!t.disabled&&noFocus(document.activeElement)&&!$('#sheet').hidden)t.focus({preventScroll:true});},0);});
 /* (Round 8) an Enter a box already acted on (the letter tiles' own box checks or moves on, then is gone) isn't pressed
    again here: that second press landed on the next card's Got it, so a New word card after letter tiles went by unseen */
 document.addEventListener('keydown',e=>{if(!$('#guide').hidden||e.key==='Enter'&&e.defaultPrevented)return;
-  if(/^[1-3]$/.test(e.key)&&!$('#sheet').hidden&&document.activeElement.tagName!=='INPUT'){const o=document.querySelector('#stage .spk-ask [data-i="'+(Number(e.key)-1)+'"]');if(o){e.preventDefault();o.click();return;}}if(CV&&!$('#sheet').hidden){const ae=document.activeElement,abf=!!ae&&ae.id==='aheadbuf';if(ae&&ae.tagName==='INPUT'&&!ae.disabled&&!abf)return;if(ae?.matches('[data-context-meaning]')&&(e.key==='Enter'||e.key===' '))return;
+  if(/^[1-3]$/.test(e.key)&&!$('#sheet').hidden&&!/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)){const o=document.querySelector('#stage .spk-ask [data-i="'+(Number(e.key)-1)+'"]');if(o){e.preventDefault();o.click();return;}}if(CV&&!$('#sheet').hidden){const ae=document.activeElement,abf=!!ae&&ae.id==='aheadbuf';if(ae&&ae.tagName==='INPUT'&&!ae.disabled&&!abf)return;if(ae?.matches('[data-context-meaning]')&&(e.key==='Enter'||e.key===' '))return;
     /* (Round 7) no reply box yet (their message is still coming): letters you type are kept for it */
     /* (Round 10) a box that is there but hasn't got the cursor yet takes the letter ("Malonu" lost its first letters) */
-    {const bx=document.querySelector('#turn input:not([disabled]):not(#aheadbuf)');if(bx&&!$('#tilekb')&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&e.key.length===1&&/[\p{L} ,.!?'-]/u.test(e.key)){e.preventDefault();bx.focus({preventScroll:true});bx.value+=e.key;bx.dispatchEvent(new Event('input',{bubbles:true}));return;}}
-    if(!document.querySelector('#turn input:not([disabled])')&&!$('#tilekb')&&!e.ctrlKey&&!e.metaKey&&!e.altKey){
+    {const bx=document.querySelector('#turn :is(input,textarea):not([disabled]):not(#aheadbuf)');if(bx&&!$('#tilekb')&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&e.key.length===1&&/[\p{L} ,.!?'-]/u.test(e.key)){e.preventDefault();bx.focus({preventScroll:true});bx.value+=e.key;bx.dispatchEvent(new Event('input',{bubbles:true}));return;}}
+    if(!document.querySelector('#turn :is(input,textarea):not([disabled])')&&!$('#tilekb')&&!e.ctrlKey&&!e.metaKey&&!e.altKey){
       if(e.key.length===1&&/[\p{L} ,.!?'-]/u.test(e.key)){const ab=aheadBuf();if(ab)return; /* the box takes it */CV.ahead=(CV.ahead||'')+e.key;e.preventDefault();return;}
       if(e.key==='Backspace'&&CV.ahead){CV.ahead=CV.ahead.slice(0,-1);e.preventDefault();return;}}
     /* the Enter that checked a reply in a box (now locked) is that box's own: it doesn't also press the big button */
-    if(ae&&ae.tagName==='INPUT'&&!abf)return;
+    if(ae&&/^(INPUT|TEXTAREA)$/.test(ae.tagName)&&!abf)return;
     if(abf&&e.key.length===1&&!/^[1-9]$/.test(e.key))return; /* typing ahead: the hidden box takes it */
     if($('#tilekb')&&!e.ctrlKey&&!e.metaKey){if(e.key.length===1&&/\p{L}/u.test(e.key)){e.preventDefault();buildChar(e.key);return;}if(e.key==='Backspace'){e.preventDefault();tileBack('build');return;}}if(/^[1-3]$/.test(e.key)){const b=document.querySelector('.copt[data-i="'+(Number(e.key)-1)+'"]')||document.querySelector('#turn [data-ch="'+(Number(e.key)-1)+'"]');if(b&&!b.disabled)b.click();
       else{const r=document.querySelectorAll('#crate [data-crate]')[Number(e.key)-1];if(r)r.click();}}
@@ -5360,23 +5385,23 @@ document.addEventListener('keydown',e=>{if(!$('#guide').hidden||e.key==='Enter'&
   if(!Q||$('#sheet').hidden)return;const ex=Q.queue[Q.idx];
   /* the finish screen: Enter is Continue */
   if(!ex){const b=$('#btn-check'),a=document.activeElement;if(e.key==='Enter'&&a!==b&&!(a&&a.closest&&a.closest('#stage button'))&&!b.disabled){e.preventDefault();b.click();}return;}
-  if(/^[1-4]$/.test(e.key)&&document.activeElement.tagName!=='INPUT'){const b=document.querySelector('.opt[data-i="'+(Number(e.key)-1)+'"]');if(b&&!b.disabled)b.click();
+  if(/^[1-4]$/.test(e.key)&&!/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)){const b=document.querySelector('.opt[data-i="'+(Number(e.key)-1)+'"]');if(b&&!b.disabled)b.click();
     /* rating yourself: 1 No, 2 Almost, 3 Yes */
     else{const r=document.querySelectorAll('#rate:not([hidden]) [data-rate]')[Number(e.key)-1];if(r)r.click();}}
   /* letter tiles take the keyboard too: type a letter to place it, Backspace to take the last one back */
-  if(ex.type==='tiles'&&document.activeElement.tagName!=='INPUT'&&!e.ctrlKey&&!e.metaKey){
+  if(ex.type==='tiles'&&!/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)&&!e.ctrlKey&&!e.metaKey){
     if(e.key==='Backspace'){const c=[...document.querySelectorAll('#bans .chip')].pop();if(c){e.preventDefault();c.click();}return;}
     if(e.key.length===1){if(tileChar(e.key))e.preventDefault();return;}}
   /* typing on word tiles: a tile goes in once what you've typed fits only that one, and the rest of the word you go on typing
      is part of it (l-a-b-a-s is one tile, not "labas" and then "aš" for the a). A letter that doesn't fit takes the tile back
      out and starts again from what you typed. Space or Enter puts in a word you typed in full. */
-  if(ex.type==='build'&&document.activeElement.tagName!=='INPUT'&&!e.ctrlKey&&!e.metaKey){
+  if(ex.type==='build'&&!/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)&&!e.ctrlKey&&!e.metaKey){
     if(e.key==='Backspace'){e.preventDefault();tileBack('build');return;}
     if(e.key===' '){e.preventDefault();buildEnd();return;}
     if(e.key==='Enter')buildEnd();
     else if(e.key.length===1&&/\p{L}/u.test(e.key)){e.preventDefault();buildChar(e.key);return;}}
   /* Enter goes to the big button (unless it already has the focus, which presses it by itself) */
-  if(e.key==='Enter'&&document.activeElement.tagName!=='INPUT'){const b=$('#btn-check'),a=document.activeElement;if(a===b)return;
+  if(e.key==='Enter'&&!/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)){const b=$('#btn-check'),a=document.activeElement;if(a===b)return;
     if(a&&a.closest&&a.closest('#stage summary'))return; /* (3.216) a folded tip's summary opens itself */
     if(a&&a.closest&&a.closest('#stage button')&&!(a.matches('.spk,.chip')||a.closest('.spk')))return; /* a focused link or choice does its own thing (a word or letter tile doesn't: Enter checks) */
     e.preventDefault();const sa=document.querySelector('#stage #showans');if(b.disabled&&sa&&!sa.hidden&&!sa.disabled){sa.click();return;}if(!b.disabled)b.click();}});
