@@ -9,7 +9,7 @@ In-page, with each reply line's real partner line (the call the Check button mak
    accepted; no Taip/Ne swap accepted; no bare Taip./Ne. accepted after an either/or or WH question; no accepted answer
    titled "Nearly" whose note says it is right in another way (aš / esu left out, words moved);
 4. UI: a sample typed into #cin with the real Check button at 320px agrees with the in-page verdict.
-Writes output/reply-yesno-3.216/verification.json.
+Writes output/reply-yesno-3.218/verification.json.
 """
 from pathlib import Path
 import sys, json, hashlib, http.server, threading
@@ -21,7 +21,7 @@ R = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(R / 'tools'))
 from check_moving_shopping_context import Quiet, ready, FOUNDATIONS_SEED, SETUP
 
-O = R / 'output/reply-yesno-3.216'
+O = R / 'output/reply-yesno-3.218'
 O.mkdir(parents=True, exist_ok=True)
 FILES = ['index.html', 'sw.js', 'lang/lt.js', 'lithuanian-dialogue-context.js']
 H = lambda: {f: hashlib.sha256((R / f).read_bytes()).hexdigest() for f in FILES}
@@ -115,7 +115,7 @@ TYPO_NO = [('cv41:1', ['Vasarą važiuodavote pas močiutę į kaimą.']), ('cv3
            # (3.216) the he/she form is a person slip too (3.212 review PERSON-3RD-01)
            ('cv11:1', ['Aš keliasi septintą valandą.']), ('cv46:3', ['Visada moka laiku ir rūpinuosi butu. Gal penkiasdešimt eurų daugiau?']),
            ('cv46:1', ['Suprantu, bet tai man per mes daug. Ar galėtume susitarti?']), ('cv23:18', ['Kiek kainuoji?']),
-           ('cv45:5', ['Kada išvyksti traukinys?']), ('cv61:5', ['Ten pasiekiau viską, aš ką galėjau. Ieškau aplinkos, kurioje galėčiau toliau tobulėti ir prisiimti daugiau atsakomybės.']),
+           ('cv45:5', ['Kada išvyksti traukinys?']), ('cv47:3', ['Man priskaičiavo už skambučius aš į užsienį, bet į užsienį neskambinau.']), ('cv61:5', ['Ten pasiekiau viską, aš ką galėjau. Ieškau aplinkos, kurioje galėčiau toliau tobulėti ir prisiimti daugiau atsakomybės.']),
            ('cv69:3', ['Uždirbdavau daugiau, bet miegodavau mažiau. Dabar keliuosi ketvirtą ryto, bet bent jau žinau, aš kodėl keliuosi.']), ('cv7:5o0', ['Aš mėgsta skaityti.']), ('cv11:5o0', ['Ne, aš eina į darbą.'])]
 UI_SAMPLE = [('cv14', 'cv14:9o1', 'Nepatiko.', True), ('cv21', 'cv21:3', 'Taip, dirbu.', True), ('cv17', 'cv17:11o0', 'Dirbu.', True),
              ('cv19', 'cv19:12o0', 'Kalbos.', False), ('cv36', 'cv36:9', 'Tinka.', False), ('cv28', 'cv28:1o1', 'Taip, aš negaliu. Aš turiu dirbti.', False),

@@ -81,8 +81,8 @@ diagramNames.push('cv56-other-job-v1','cv56-first-search-v1','cv56-talk-boss-v1'
 Object.assign(descriptions,{"cv56-other-job-v1": "A heart for understanding, your friend, an office, and a question mark: another job already?", "cv56-first-search-v1": "Step 1 look for a new job, step 2 leave.", "cv56-talk-boss-v1": "Your friend telling the boss what he does not like.", "cv56-any-time-v1": "A heart, a phone and a question: let me know how it went."});
 diagramNames.push('cv57-discuss-pay-v1','cv57-grown-v1','cv57-market-v1','cv57-compromise-v1','cv57-appreciate-v1');
 Object.assign(descriptions,{"cv57-discuss-pay-v1": "A check mark, a chart of the year’s results and money: discuss your salary.", "cv57-grown-v1": "A person with a growing pile of responsibilities and an upward arrow.", "cv57-market-v1": "A market chart and fifteen per cent.", "cv57-compromise-v1": "A handshake and a written agreement.", "cv57-appreciate-v1": "A heart, an ear for listening, and the manager."});
-diagramNames.push('cv58-sorry-check-v1','cv58-right-sea-v1','cv58-suite-v1','cv58-night-dinner-v1','cv58-glad-v1');
-Object.assign(descriptions,{"cv58-sorry-check-v1": "A receptionist apologising and checking the booking on a computer.", "cv58-right-sea-v1": "A check mark, the booking and a sea-view window: the booking says sea view.", "cv58-suite-v1": "An arrow to a suite with a balcony, and no extra money.", "cv58-night-dinner-v1": "One night off the bill, and dinner.", "cv58-glad-v1": "A smile and the reception desk bell: ask any time."});
+diagramNames.push('cv58-sorry-check-v1','cv58-right-sea-v1','cv58-suite-v1','cv58-night-dinner-v2','cv58-glad-v1');
+Object.assign(descriptions,{"cv58-sorry-check-v1": "A receptionist apologising and checking the booking on a computer.", "cv58-right-sea-v1": "A check mark, the booking and a sea-view window: the booking says sea view.", "cv58-suite-v1": "An arrow to a suite with a balcony, and no extra money.", "cv58-night-dinner-v2": "One night off the bill, and dinner.", "cv58-glad-v1": "A smile and the reception desk bell: ask any time."});
 diagramNames.push('cv59-not-clear-cut-v1','cv59-faster-check-v1','cv59-new-tasks-v1','cv59-work-with-v1');
 Object.assign(descriptions,{"cv59-not-clear-cut-v1": "A heart for understanding, the AI robot, and balanced scales: it is not so clear-cut.", "cv59-faster-check-v1": "A fast robot, a target hit off-centre, and a person checking the facts.", "cv59-new-tasks-v1": "A task changing, and a new task with a star that nobody imagines yet.", "cv59-work-with-v1": "A person and the AI robot working together, and VS crossed out."});
 diagramNames.push('cv60-sympathy-v1','cv60-warm-welcome-v1','cv60-cry-ok-v1','cv60-help-v1');
@@ -91,6 +91,22 @@ diagramNames.push('cv61-caring-v1','cv61-delegate-v1','cv61-grow-v1','cv61-lead-
 Object.assign(descriptions,{"cv61-caring-v1": "Caring for a sick parent at a bedside, which taught patience and organisation.", "cv61-delegate-v1": "A person under a pile of tasks, passing work to others, and a book: learning to delegate.", "cv61-grow-v1": "A trophy on a mountain top, then a growing plant and an upward arrow: room to grow and more responsibility.", "cv61-lead-team-v1": "A leader with a star in front of a team, and a globe: new markets."});
 diagramNames.push('cv62-no-funds-v1','cv62-initiative-v1','cv62-advise-v1','cv62-replant-v1');
 Object.assign(descriptions,{"cv62-no-funds-v1": "The council, money crossed out, the park tree, and three years.", "cv62-initiative-v1": "Blame crossed out, then hands joined for the park: nobody blames you, we must act ourselves.", "cv62-advise-v1": "Heavy lifting crossed out, an old photo of the park, and the neighbour giving advice.", "cv62-replant-v1": "A story book and two neighbours replanting a young tree together."});
+diagramNames.push('cv63-no-excuse-v1','cv63-right-angry-v1','cv63-too-much-work-v1','cv63-saturday-dinner-v1');
+Object.assign(descriptions,{"cv63-no-excuse-v1": "An apology, the birthday dinner crossed out, and an ashamed face.", "cv63-right-angry-v1": "You understand, she has a right to be angry, and you care about her.", "cv63-too-much-work-v1": "A tall pile of work, and a date forgotten: an explanation, not an excuse.", "cv63-saturday-dinner-v1": "A calendar marked Saturday, then dinner and a heart."});
+diagramNames.push('cv64-context-v1','cv64-retraining-v1','cv64-orders-fell-v1','cv64-first-to-know-v1');
+Object.assign(descriptions,{"cv64-context-v1": "A microphone with a fair question, and an explanation to give.", "cv64-retraining-v1": "Yes, and every employee gets retraining (a book) and severance pay (money).", "cv64-orders-fell-v1": "Falling orders, down by a third, and twice as many people you do not want to lay off.", "cv64-first-to-know-v1": "You cannot promise what you do not know, but the employees will be the first to learn."});
+diagramNames.push('cv65-contract-deadline-v1','cv65-your-risk-v1','cv65-half-invoices-v1','cv65-penalty-v1');
+Object.assign(descriptions,{"cv65-contract-deadline-v1": "The contract with its final sum, and a deadline two months ago.", "cv65-your-risk-v1": "His contract, his risk, and two extra months of rent for you.", "cv65-half-invoices-v1": "A compromise: half of the costs with invoices, finished in three weeks.", "cv65-penalty-v1": "For each late day, money comes off the price: fair to both sides."});
+diagramNames.push('cv66-music-off-v1','cv66-text-me-v1','cv66-ten-cake-v1');
+Object.assign(descriptions,{"cv66-music-off-v1": "Midnight, an apology, and the music switched off.", "cv66-text-me-v1": "You understand his anger, and offer your number so he can text next time.", "cv66-ten-cake-v1": "Quiet after ten in the evening, and cake tomorrow to apologise."});
+diagramNames.push('cv67-post-gone-v1','cv67-department-moves-v1','cv67-options-v1','cv67-door-open-v1');
+Object.assign(descriptions,{"cv67-post-gone-v1": "A desk crossed out beside Jonas: his post will be abolished.", "cv67-department-moves-v1": "His work is fine; the department is moving to another building.", "cv67-options-v1": "Three options: move, severance pay, or a personal recommendation.", "cv67-door-open-v1": "Take your time, the door is open, and you are sorry."});
+diagramNames.push('cv68-no-fake-v1','cv68-reputation-v1','cv68-honest-three-hundred-v1','cv68-eye-plan-v1');
+Object.assign(descriptions,{"cv68-no-fake-v1": "The funding matters, but changed figures are crossed out.", "cv68-reputation-v1": "If they check, both the money and the organisation are lost.", "cv68-honest-three-hundred-v1": "Honest results for three hundred, and a plan to reach more next year.", "cv68-eye-plan-v1": "Looking them in the eye, and helping to prepare a strong plan."});
+diagramNames.push('cv69-clients-v1','cv69-four-am-v1','cv69-bees-v1');
+Object.assign(descriptions,{"cv69-clients-v1": "Not court: happy bakery customers who ask for more.", "cv69-four-am-v1": "More money before; now four in the morning, but you know why you get up.", "cv69-bees-v1": "Grandad’s bees became honey that is still in Uncle’s cupboard."});
+diagramNames.push('cv70-both-dear-v1','cv70-talk-open-v1','cv70-neutral-cafe-v1');
+Object.assign(descriptions,{"cv70-both-dear-v1": "Two people balanced on the scales, both dear to you: you take no side.", "cv70-talk-open-v1": "You talk to her, but the two of them should talk openly themselves.", "cv70-neutral-cafe-v1": "The two meeting at a café, with your help organising it."});
 function image(key,g){if(!key?.startsWith('dialogue:'))return null;const name=key.slice(9),ref=refs[name],file=ref?'pics/art-v2/'+(ref[g==='f'?1:0]||ref[0])+'.webp':diagramNames.includes(name)?diagram(name):null;return file?{file,alt:descriptions[name]||'Conversation context'}:null;}
 const files=()=>[...new Set([...diagramNames.map(diagram),...Object.values(refs).flat().map(name=>'pics/art-v2/'+name+'.webp')])];
 const cue=name=>'dialogue:'+name,beat=(name,text)=>[[cue(name)],text];
@@ -150,6 +166,14 @@ function apply(by){
  condolenceApply(by);
  hardInterviewApply(by);
  parkApply(by);
+ amendsApply(by);
+ spokespersonApply(by);
+ contractorApply(by);
+ midnightApply(by);
+ badNewsApply(by);
+ ethicsApply(by);
+ bakerApply(by);
+ neutralApply(by);
  const train=by?.cv26;if(train)train.replyContextNotes={'cv26:12':'Agnė tells you how long she works. She has not said when she finishes.'};
 }
 diagramNames.push('salt-request-v1','table-two-v1','recommendation-v1','bill-request-v1','food-enjoyed-v1','straight-left-station-v1','here-there-station-v1','map-request-v1','station-distance-v1');
@@ -679,7 +703,7 @@ function neighbourApply(by){
   c.live.retainRoleCue=true;c.live.minCueSize=112;
   c.live.replyBeats={
    'cv40:1':homeWeekendBeat('cv40-late-loud-v1','Greet him · apologise, but it is late · and the music is very loud'),
-   'cv40:3':homeWeekendBeat('cv40-birthday-early-v1','Happy birthday · but you get up early for work tomorrow'),
+   'cv40:3':homeWeekendBeat('cv40-birthday-early-v1','New phrase: Su gimtadieniu! (Happy birthday!) · but you get up early for work tomorrow'),
    'cv40:5':homeWeekendBeat('cv40-thanks-quiet-ten-v1','Thank him · suggest you agree on quiet from ten on working days'),
    'cv40:7':homeWeekendBeat('cv40-love-come-night-v1','You would love to come · good night')
   };
@@ -986,7 +1010,7 @@ function hotelApply(by){
    'cv58:1':homeWeekendBeat('cv58-sorry-check-v1','Apologise for the inconvenience · offer to check her booking'),
    'cv58:3':homeWeekendBeat('cv58-right-sea-v1','She is completely right · the booking clearly says sea view · it is your mistake'),
    'cv58:5':homeWeekendBeat('cv58-suite-v1','Offer to move her straight away to a suite with a balcony · at no extra charge'),
-   'cv58:7':homeWeekendBeat('cv58-night-dinner-v1','Also · one night off the bill · and an invitation to dinner'),
+   'cv58:7':homeWeekendBeat('cv58-night-dinner-v2','Also · one night off the bill · and an invitation to dinner'),
    'cv58:9':homeWeekendBeat('cv58-glad-v1','You are glad you found a solution · she can ask any time')
   };
  }
@@ -1056,6 +1080,139 @@ function parkApply(by){
    'cv62:3':homeWeekendBeat('cv62-initiative-v1','Of course nobody blames him · if we do not take the initiative ourselves · nothing will change'),
    'cv62:5':homeWeekendBeat('cv62-advise-v1','He would not need to lift anything · he knows best how the park used to look · he could advise you'),
    'cv62:7':homeWeekendBeat('cv62-replant-v1','That is exactly the story you need · maybe replant those lindens together')
+  };
+ }
+}
+
+/* (3.218) cv63: picture-led replies. Each caption names every part the reply needs; the English sentence stays behind
+   help. The quarrel is a practice story. */
+function amendsApply(by){
+ install(by?.cv63,'Your friend Simona is hurt that you forgot her birthday dinner. You make amends.','cv63-no-excuse-v1',[
+  ['Admit it','cv63:1'],['Accept her anger','cv63:3'],['Explain','cv63:5'],['Make it up','cv63:7']
+ ],{}, {}, {}, {});
+ const c=by?.cv63;if(c?.__dialogueContext){
+  c.live.retainRoleCue=true;c.live.minCueSize=112;
+  c.live.replyBeats={
+   'cv63:1':homeWeekendBeat('cv63-no-excuse-v1','You have no excuse · you completely forgot · you are very ashamed of it'),
+   'cv63:3':homeWeekendBeat('cv63-right-angry-v1','You understand why she felt that way · she has every right to be angry · but you care about her a lot'),
+   'cv63:5':homeWeekendBeat('cv63-too-much-work-v1','Lately so much work that you forgot even the most important things · not an excuse, just an explanation'),
+   'cv63:7':homeWeekendBeat('cv63-saturday-dinner-v1','Let you make it up to her · on Saturday you invite her to dinner · at the restaurant she has long wanted to try')
+  };
+ }
+}
+
+/* (3.218) cv64: picture-led replies. Each caption names every part the reply needs; the English sentence stays behind
+   help. The company is a practice role. */
+function spokespersonApply(by){
+ install(by?.cv64,'You are a company spokesperson. A journalist asks a hostile question about job cuts.','cv64-context-v1',[
+  ['Accept the question','cv64:1'],['Say what you offer','cv64:3'],['Explain the numbers','cv64:5'],['Be honest','cv64:7']
+ ],{}, {}, {}, {});
+ const c=by?.cv64;if(c?.__dialogueContext){
+  c.live.retainRoleCue=true;c.live.minCueSize=112;
+  c.live.replyBeats={
+   'cv64:1':homeWeekendBeat('cv64-context-v1','You understand why it looks that way · it is a legitimate question · ask to explain the context'),
+   'cv64:3':homeWeekendBeat('cv64-retraining-v1','You completely agree · that is why every employee is offered retraining · and severance pay above what the law requires'),
+   'cv64:5':homeWeekendBeat('cv64-orders-fell-v1','The profit was a one-off · orders fell by almost a third this year · you do not want to wait until twice as many must go'),
+   'cv64:7':homeWeekendBeat('cv64-first-to-know-v1','You cannot promise what you do not know and do not want to mislead · the employees themselves will be the first to learn of changes')
+  };
+ }
+}
+
+/* (3.218) cv65: picture-led replies. Each caption names every part the reply needs; the English sentence stays behind
+   help. The contract is a practice detail. */
+function contractorApply(by){
+ install(by?.cv65,'Your builder is two months late with your house renovation and now asks for more money.','cv65-contract-deadline-v1',[
+  ['Point to the contract','cv65:1'],['Answer his reason','cv65:3'],['Offer a compromise','cv65:5'],['Set the terms','cv65:7']
+ ],{}, {}, {}, {});
+ const c=by?.cv65;if(c?.__dialogueContext){
+  c.live.retainRoleCue=true;c.live.minCueSize=112;
+  c.live.replyBeats={
+   'cv65:1':homeWeekendBeat('cv65-contract-deadline-v1','You understand prices are rising · but the contract clearly states the final sum · and a deadline that passed two months ago'),
+   'cv65:3':homeWeekendBeat('cv65-your-risk-v1','Perhaps · but the price risk was his when he signed · besides, the delay cost you two extra months of rent'),
+   'cv65:5':homeWeekendBeat('cv65-half-invoices-v1','You propose a compromise · you cover half of the proven rise in material costs if he gives invoices · and he finishes within three weeks'),
+   'cv65:7':homeWeekendBeat('cv65-penalty-v1','Then for each day of delay you will deduct the penalty in the contract · that is fair to both sides')
+  };
+ }
+}
+
+/* (3.218) cv66: picture-led replies. Each caption names every part the reply needs; the English sentence stays behind
+   help. The party is a practice scene. */
+function midnightApply(by){
+ install(by?.cv66,'It is midnight. Your angry neighbour knocks: your party is too loud. Calm things down.','cv66-music-off-v1',[
+  ['Admit and act','cv66:1'],['Offer a way','cv66:3'],['Promise and invite','cv66:5']
+ ],{}, {}, {}, {});
+ const c=by?.cv66;if(c?.__dialogueContext){
+  c.live.retainRoleCue=true;c.live.minCueSize=112;
+  c.live.replyBeats={
+   'cv66:1':homeWeekendBeat('cv66-music-off-v1','He is completely right · you are very sorry · you did not notice how the time went · you will switch the music off right away'),
+   'cv66:3':homeWeekendBeat('cv66-text-me-v1','You understand his anger, it is inexcusable · could you give him your phone number · so next time he could just text you'),
+   'cv66:5':homeWeekendBeat('cv66-ten-cake-v1','You promise quiet after ten in the evening from now on · tomorrow evening he should drop in · you would like to apologise properly, with a cake')
+  };
+ }
+}
+
+/* (3.218) cv67: picture-led replies. Each caption names every part the reply needs; the English sentence stays behind
+   help. The company is a practice role. */
+function badNewsApply(by){
+ install(by?.cv67,'You are a manager. You must tell your long-serving colleague Jonas that his post is being abolished.','cv67-post-gone-v1',[
+  ['Say it plainly','cv67:1'],['Say why','cv67:3'],['Give the options','cv67:5'],['Leave the door open','cv67:7']
+ ],{}, {}, {}, {});
+ const c=by?.cv67;if(c?.__dialogueContext){
+  c.live.retainRoleCue=true;c.live.minCueSize=112;
+  c.live.replyBeats={
+   'cv67:1':homeWeekendBeat('cv67-post-gone-v1','Yes, Jonas · you do not want to beat about the bush · after the reorganisation his post will be abolished'),
+   'cv67:3':homeWeekendBeat('cv67-department-moves-v1','No, and he should hear it clearly · it is not an assessment of his work · the whole department is being moved to another city'),
+   'cv67:5':homeWeekendBeat('cv67-options-v1','He has several options · move with the department · take severance pay · or you will personally recommend him to other companies'),
+   'cv67:7':homeWeekendBeat('cv67-door-open-v1','Of course, he can take his time · if he wants to talk again, your door is always open · you are truly very sorry, Jonas')
+  };
+ }
+}
+
+/* (3.218) cv68: picture-led replies. Each caption names every part the reply needs; the English sentence stays behind
+   help. The report is a practice scene. */
+function ethicsApply(by){
+ install(by?.cv68,'Your boss asks you to change figures in a report to a funder. Refuse firmly but tactfully.','cv68-no-fake-v1',[
+  ['Refuse politely','cv68:1'],['Name the risk','cv68:3'],['Offer another way','cv68:5'],['Offer help','cv68:7']
+ ],{}, {}, {}, {});
+ const c=by?.cv68;if(c?.__dialogueContext){
+  c.live.retainRoleCue=true;c.live.minCueSize=112;
+  c.live.replyBeats={
+   'cv68:1':homeWeekendBeat('cv68-no-fake-v1','You understand how much this funding means to you all · but you cannot put down figures that do not match reality'),
+   'cv68:3':homeWeekendBeat('cv68-reputation-v1','Perhaps they will not check · but if they did · you would risk not only the funding but the whole organisation’s reputation'),
+   'cv68:5':homeWeekendBeat('cv68-honest-three-hundred-v1','No · you suggest honestly showing the results for the three hundred participants · and explaining how you will reach more next year'),
+   'cv68:7':homeWeekendBeat('cv68-eye-plan-v1','Then at least you will be able to look them in the eye · and you would gladly help prepare a strong plan so it does not happen')
+  };
+ }
+}
+
+/* (3.218) cv69: picture-led replies. Each caption names every part the reply needs; the English sentence stays behind
+   help. The family story is a practice role. */
+function bakerApply(by){
+ install(by?.cv69,'At a family dinner your uncle mocks your decision to leave law and become a baker. Answer with wit, not anger.','cv69-clients-v1',[
+  ['Joke back','cv69:1'],['Turn it round','cv69:3'],['Remember Grandad','cv69:5']
+ ],{}, {}, {}, {});
+ const c=by?.cv69;if(c?.__dialogueContext){
+  c.live.retainRoleCue=true;c.live.minCueSize=112;
+  c.live.replyBeats={
+   'cv69:1':homeWeekendBeat('cv69-clients-v1','Not yet, Uncle · unlike in court, your clients always leave satisfied · and even ask for an extra helping'),
+   'cv69:3':homeWeekendBeat('cv69-four-am-v1','You used to earn more, but sleep less · now you get up at four in the morning · but at least you know why you get up'),
+   'cv69:5':homeWeekendBeat('cv69-bees-v1','People asked the same about Grandad when he left the factory and started keeping bees · his honey, as Uncle will remember, still stands in his cupboard')
+  };
+ }
+}
+
+/* (3.218) cv70: picture-led replies. Each caption names every part the reply needs; the English sentence stays behind
+   help. The family quarrel is a practice story. */
+function neutralApply(by){
+ install(by?.cv70,'Your partner’s mother wants you to take her side in a quarrel with her daughter, your partner. Stay kind but neutral.','cv70-both-dear-v1',[
+  ['Stay neutral','cv70:1'],['Offer to listen','cv70:3'],['Suggest a place','cv70:5']
+ ],{}, {}, {}, {});
+ const c=by?.cv70;if(c?.__dialogueContext){
+  c.live.retainRoleCue=true;c.live.minCueSize=112;
+  c.live.replyBeats={
+   'cv70:1':homeWeekendBeat('cv70-both-dear-v1','You can see she is very hurt, and that is understandable · but you would not want to take either side · both are very dear to you'),
+   'cv70:3':homeWeekendBeat('cv70-talk-open-v1','You can talk to her and ask what stops her from coming · but the most important thing is that the two of them talk openly themselves'),
+   'cv70:5':homeWeekendBeat('cv70-neutral-cafe-v1','What if they tried meeting somewhere neutral, say a café, where both would feel calmer · you could help organise it')
   };
  }
 }

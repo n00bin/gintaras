@@ -9,7 +9,7 @@
     "existing earned progress and due dates"
   ],
   "baseline": "3.139 / 211",
-  "current_review_build": "3.216/288",
+  "current_review_build": "3.217/289",
   "review_rounds": [
     {
       "round": 1,
@@ -2501,6 +2501,22 @@
       "limits": [
         "Judge fairness is a learning-design judgement; native review still required."
       ]
+    },
+    {
+      "round": 74,
+      "build": "3.217/289",
+      "status": "PUBLISHED_CV35_AUDIO_RERECORDED",
+      "reports": [
+        "CHANGELOG.md 3.217"
+      ],
+      "verified": [
+        "User approved paid TTS (2026-12-14). Root cause: orus_cv35/despina_cv35 were an older, shorter take than the audio map described (18.8 s / 16.1 s files against a map to 29.4 s / 24.0 s), so all five learner lines pointed at the wrong words and three ran past the end. Splicing was tried and undone; both files recorded fresh with tools/make_voices.py (334 letters).",
+        "Map-vs-file length audit: 0 of 868 files out of step; tools/check_audio.py: 19,299 clips, none quiet; audio published first (3,568/3,568 served); live map and live orus_cv35.mp3 match local."
+      ],
+      "open_findings": [],
+      "limits": [
+        "Recording quality is Google TTS; native review of pronunciation still open."
+      ]
     }
   ],
   "open_work": [
@@ -2513,7 +2529,7 @@
     "When you are using the course in daily life, collect delayed recall and real-conversation outcomes. Software and judge passes cannot establish nine-month fluency; this is outcome evidence, not a prerequisite for continued product work.",
     "Use reviewed Lithuanian teaching/art structure before expanding other languages, then audit each language independently.",
     "Spanish card replay (check_cards --lang=es) lists 138 conversation words in cv17-cv56 with no tap meaning; identical before 3.199. Deferred until Lithuanian is complete.",
-    "Human-only gates for a complete Lithuanian release: native-speaker language approval and CEFR descriptor approval for all 30 Lithuanian units, calibrated assessment with real learners, and re-recording six quiet cv35 clips (paid TTS; needs your go-ahead)."
+    "Human-only gates for a complete Lithuanian release: native-speaker language approval and CEFR descriptor approval for all 30 Lithuanian units, calibrated assessment with real learners."
   ],
   "limits": [
     "Software checks and AI judges cannot prove human fluency, overnight retention, native accuracy or that no future tweaks will ever be needed.",

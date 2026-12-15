@@ -3602,7 +3602,10 @@ const ME_GV={m:'orus',f:'despina'};
 const VOICE_BASE={kore:'ona',aoede:'ona',gacrux:'ona',sulafat:'ona',leda:'ona',despina:'ona',charon:'leonas',puck:'leonas',algenib:'leonas',orus:'leonas',laomedeia:'ona',schedar:'leonas',vindemiatrix:'ona',alnilam:'leonas',erinome:'ona',fenrir:'leonas',autonoe:'ona',callirrhoe:'ona',pulcherrima:'ona',zephyr:'ona',sadachbia:'leonas',achird:'leonas'};
 const CAST_LOOK={'Rūta':'41.0.0.15.1.2.10.5.2','Jonas':'1.3.0.4.3.3.6.8.3','Eglė':'45.0.0.12.5.1.14.2.4','Petras':'42.8.0.16.7.4.2.11.5',
   'Aldona':'61.0.11.24.4.5.20.6.6','Darius':'33.1.0.6.9.2.8.9.7','Jurgita':'23.0.3.20.6.1.18.4.8','Inga':'37.0.0.22.2.3.12.7.1',
-  'Vytautas':'50.5.3.10.4.3.6.12.6','Irena':'23.0.2.18.5.2.16.3.4','Mindaugas':'1.6.0.7.8.4.9.14.3','Rasa':'45.0.4.19.3.2.12.6.7','Agnė':'41.0.0.21.2.5.18.2.3','Danutė':'61.0.6.23.4.4.20.5.2','Daiva':'45.0.3.24.2.2.10.3.4','Andrius':'1.0.0.25.7.3.4.9.6','Paulius':'33.2.0.8.5.1.6.11.8'};
+  'Vytautas':'50.5.3.10.4.3.6.12.6','Irena':'23.0.2.18.5.2.16.3.4','Mindaugas':'1.6.0.7.8.4.9.14.3','Rasa':'45.0.4.19.3.2.12.6.7','Agnė':'41.0.0.21.2.5.18.2.3','Danutė':'61.0.6.23.4.4.20.5.2','Daiva':'45.0.3.24.2.2.10.3.4','Andrius':'1.0.0.25.7.3.4.9.6','Paulius':'33.2.0.8.5.1.6.11.8',
+  /* (3.218) picture-style faces for the cv58+ cast: without a look the face was picked at random from the name (an uncle with
+     a woman's face) */
+  'Gražina':'99.17.4.0.0.0.0.0.0','Karolis':'99.10.5.0.0.0.0.0.0','Laima':'99.13.4.0.0.0.0.0.0','Kazimieras':'99.14.5.0.0.0.0.0.0','Simona':'99.22.3.0.0.0.0.0.0','Žurnalistas':'99.6.4.0.0.0.0.0.0','Rangovas':'99.23.2.0.0.0.0.0.0','Kaimynas':'99.8.4.0.0.0.0.0.0','Vadovė':'99.9.4.0.0.0.0.0.0','Dėdė Romas':'99.12.2.0.0.0.0.0.0'};
 const CONVS=[
 /* (Round 11) A first short chat, right after Basics lesson 3, with only the words of lessons 1 to 3. It sits inside Basics
    (after: the lesson it follows) and opens the next lesson as usual: it is not a step on the path, so it locks nothing. */

@@ -18,7 +18,7 @@ from check_moving_shopping_context import Quiet, ready, FOUNDATIONS_SEED, SETUP
 
 OUT = ROOT / 'output/cv58-context-3.211'
 FILES = ['index.html', 'sw.js', 'lithuanian-dialogue-context.js', 'tools/dialogue_cue_alt_text.json', 'lang/lt.js', 'lang/es.js']
-EXPECTED = {'cv58:1': 'cv58-sorry-check-v1', 'cv58:3': 'cv58-right-sea-v1', 'cv58:5': 'cv58-suite-v1', 'cv58:7': 'cv58-night-dinner-v1', 'cv58:9': 'cv58-glad-v1'}
+EXPECTED = {'cv58:1': 'cv58-sorry-check-v1', 'cv58:3': 'cv58-right-sea-v1', 'cv58:5': 'cv58-suite-v1', 'cv58:7': 'cv58-night-dinner-v2', 'cv58:9': 'cv58-glad-v1'}
 ACCEPT = []
 REJECT = [('cv58:1', 'Labai atsiprašau.'), ('cv58:3', 'Jūs visiškai teisi.'), ('cv58:9', 'Džiaugiuosi.')]
 

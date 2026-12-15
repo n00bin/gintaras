@@ -265,6 +265,13 @@ div.done:not(.unit){position:relative;z-index:2}
 @media(max-height:660px){#stage .chat.lv-role-context.lv-choice .turn .hint.big{position:static;width:auto;height:auto;overflow:visible;clip-path:none;white-space:normal;font-size:16px;line-height:1.2}#stage .chat.lv-role-context.lv-choice .lv-pics img.lv-stairs{height:80px}}
 @media(max-height:660px){#stage .chat.lv-context-chat.lv-reviewed-cues .lv-pics img.lv-stairs{height:112px}#stage .chat.lv-context-chat.lv-reviewed-cues .qc-role-visual{height:112px}#stage .chat.lv-context-chat.lv-reviewed-cues .qc-role-visual svg,#stage .chat.lv-context-chat.lv-reviewed-cues .qc-role-visual img{height:112px}}
 @media(max-height:660px){#stage .chat.lv-stair-chat.lv-context-chat.lv-reviewed-cues{gap:4px}#stage .chat.lv-context-chat.lv-reviewed-cues .lv-panel{padding:4px;margin:2px 0}#stage .chat.lv-context-chat.lv-reviewed-cues .lv-panel>p.lv-essential{margin:2px 0}}
+/* (3.218) small phones: the caption sits beside the picture and the step chips scroll away, so the line you are answering
+   stays in view (they used to cover it) */
+@media(max-height:620px){.chat.lv-role-context .lv-goals{position:static;box-shadow:none;clip-path:none}
+ #stage .chat.lv-role-context.lv-reviewed-cues .lv-essential-beat:has(>.lv-pics+.lv-essential){display:grid;grid-template-columns:112px minmax(0,1fr);align-items:center;column-gap:10px;padding:4px 8px}
+ #stage .chat.lv-role-context.lv-reviewed-cues .lv-essential-beat:has(>.lv-pics+.lv-essential)>.lv-essential{text-align:left;margin:0}
+ #stage .chat.lv-role-context.lv-reviewed-cues .lv-essential-beat:has(>.lv-pics+.lv-essential)>:not(.lv-pics):not(.lv-essential){grid-column:1/-1}
+ .chat.lv-role-context .turn{padding-bottom:8px}}
 .choice-visual .role-choice-label{display:block;font-size:12px;line-height:1.15;margin-top:2px;white-space:normal}.qc-role-visual .role-choice-label{display:none}
 .lv-panel p{margin:6px 0 0;font-weight:700;font-size:17px;line-height:1.35}
 .lv-acts{display:flex;gap:10px;margin:10px 0 4px}.lv-act{flex:1;min-width:0;border:2px solid var(--line);background:var(--surface);border-radius:16px;padding:10px 6px;font:inherit;font-weight:700;color:var(--ink);cursor:pointer}
@@ -1214,9 +1221,9 @@ details.tipcard.tipmore{padding-top:12px;padding-bottom:12px}details.tipcard.tip
 /* APP_RELEASE is the version people see (1.0, 1.0.1 for fixes, 1.1 for new features, 2.0 for big changes).
    APP_VERSION is the build number behind it: raise it by one with every release, together with SHELL in sw.js.
    Add each release to CHANGELOG.md. */
-const APP_RELEASE='3.217';
-const APP_VERSION=289;
-const WHATS_NEW='Your lines in the doctor’s-visit conversation (cv35) are recorded again, so each one now plays the right words.';
+const APP_RELEASE='3.218';
+const APP_VERSION=290;
+const WHATS_NEW='Picture cues for the last eight conversations, from making amends to staying neutral in a family quarrel.';
 if(typeof document!=='undefined'){const v=document.getElementById('splash-v');if(v)v.textContent='Version '+APP_RELEASE;}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function norm(s){return s.toLowerCase().replace(/[.,!?;:"'¿¡]/g,'').replace(/\s+/g,' ').trim();}
@@ -2803,7 +2810,8 @@ function drawStep(){bossDraw();if(!Q)return;stopHearing();Q.shownAt=Date.now();p
   function foldTip(h,limit=180){const html=String(h||''),plain=x=>x.replace(/<[^>]+>/g,'');if(plain(html).length<=limit+60)return html;
     const parts=html.split(/(?<=[.!?])\s+(?=[A-ZĄČĘĖĮŠŲŪŽ<"“(])/);let head='',i=0;
     while(i<parts.length&&(plain(head).length<limit||!head)){head+=(head?' ':'')+parts[i];i++;}
-    const rest=parts.slice(i).join(' ');return rest?head+'<details class="tipmore"><summary>Read more</summary>'+rest+'</details>':html;}
+    /* (3.218) a scrap isn't worth a tap: "Read more" hides only a real remainder */
+    const rest=parts.slice(i).join(' ');return plain(rest).trim().length>=60?head+'<details class="tipmore"><summary>Read more</summary>'+rest+'</details>':html;}
   if(ex.type==='tip'){const u=ex.unit,l=ex.lesson,nm=S.me&&S.me.name?ltName(S.me.name,S.me.g):'',my=h=>nm&&h?h.replace(/\bTomas\b/g,esc(nm)):h;const lt=my(l&&(l.speak?SPEAK_TIPS[u.id]:LESSON_TIPS[l.id]));
     /* (3.216) a lesson tip that mostly repeats the unit tip is said once, in the unit tip */
     const toks=h=>new Set(String(h||'').replace(/<[^>]+>/g,' ').toLowerCase().match(/[\p{L}]{4,}/gu)||[]),ut=toks(u.tip),lw=[...toks(lt)],
@@ -3379,11 +3387,14 @@ function whoPlaced(a,x){if(typeof WHO_WORDS==='undefined')return true;
   const after=(ws,i)=>{let k=i+1;while(ws[k]&&WHO_ADV.test(ws[k]))k++;return ws[k]||'';};
   return gw.every((w,i)=>{if(!WHO_WORDS.includes(w))return true;const j=xs.findIndex((v,jj)=>v===w&&!used.has(jj));if(j<0)return true;used.add(j);
     const ng=after(gw,i),nt=after(xs,j),near=sw(gw.slice(i+1,i+4));
-    if(strip(ng)===strip(nt)||!!ng&&whoMeans(w,ng)||!ng&&!nt||WHO_BE[w]===ng)return true;
+    /* (3.218) when the word after it comes twice ("už skambučius į užsienį, bet aš į užsienį neskambinau"), the same next word
+       proves nothing: up to three words on must match, or aš has crossed into the other clause */
+    const twice=!!nt&&xs.filter(v=>v===nt).length>1,same=twice?strip(gw.slice(i+1,i+4).join(' '))===strip(xs.slice(j+1,j+4).join(' ')):strip(ng)===strip(nt);
+    if(same||!!ng&&whoMeans(w,ng)||!ng&&!nt||WHO_BE[w]===ng)return true;
     /* (3.210) only over adverbs and time words ("Aš vakare būsiu"), never over ne, joining words or greetings ("Aš ne gerai"
        for "Ne, aš gerai" flips the meaning; "Nors aš šalta, einu!" moves aš into another clause) */
     /* (3.216) or one question word straight after it ("Tu kur gyveni?" for "Kur tu gyveni?") */
-    if(nt&&nt!==WHO_BE[w]){const k=gw.slice(i+1,i+4).map(strip).indexOf(strip(nt));if(k>=0&&gw.slice(i+1,i+1+k).every((v,m)=>WHO_ADV.test(v)||WHO_TIME.test(v)||m===0&&/^(ką|kur|kada|kaip|kodėl|kiek|ko)$/.test(v)&&xs.indexOf(v)===j-1&&(i===0||/^(taip|ne|o|gerai|labas|sveiki)$/.test(gw[i-1]))))return true;}
+    if(nt&&nt!==WHO_BE[w]){const k=gw.slice(i+1,i+4).map(strip).indexOf(strip(nt));if(k>=0&&!(twice&&k===0)&&gw.slice(i+1,i+1+k).every((v,m)=>WHO_ADV.test(v)||WHO_TIME.test(v)||m===0&&/^(ką|kur|kada|kaip|kodėl|kiek|ko)$/.test(v)&&xs.indexOf(v)===j-1&&(i===0||/^(taip|ne|o|gerai|labas|sveiki)$/.test(gw[i-1]))))return true;}
     if(WHO_BE[w]===nt){const k=xs.indexOf(nt,j);return strip(ng)===strip(after(xs,k));}
     return false;});}
 /* (3.211) a verb's person, read from its ending: a typo keeps the person (galu for galiu, buvu for buvau), a slip changes it
