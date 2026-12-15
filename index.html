@@ -1214,9 +1214,9 @@ details.tipcard.tipmore{padding-top:12px;padding-bottom:12px}details.tipcard.tip
 /* APP_RELEASE is the version people see (1.0, 1.0.1 for fixes, 1.1 for new features, 2.0 for big changes).
    APP_VERSION is the build number behind it: raise it by one with every release, together with SHELL in sw.js.
    Add each release to CHANGELOG.md. */
-const APP_RELEASE='3.215';
-const APP_VERSION=287;
-const WHATS_NEW='Picture cues for four more conversations: a neighbour’s tree, advice about a job, a pay rise and a hotel complaint.';
+const APP_RELEASE='3.216';
+const APP_VERSION=288;
+const WHATS_NEW='Fairer answer checking (he/she verb endings, question words), the lesson tip now comes first, and picture cues for four more conversations.';
 if(typeof document!=='undefined'){const v=document.getElementById('splash-v');if(v)v.textContent='Version '+APP_RELEASE;}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function norm(s){return s.toLowerCase().replace(/[.,!?;:"'¿¡]/g,'').replace(/\s+/g,' ').trim();}
@@ -2805,11 +2805,18 @@ function drawStep(){bossDraw();if(!Q)return;stopHearing();Q.shownAt=Date.now();p
     while(i<parts.length&&(plain(head).length<limit||!head)){head+=(head?' ':'')+parts[i];i++;}
     const rest=parts.slice(i).join(' ');return rest?head+'<details class="tipmore"><summary>Read more</summary>'+rest+'</details>':html;}
   if(ex.type==='tip'){const u=ex.unit,l=ex.lesson,nm=S.me&&S.me.name?ltName(S.me.name,S.me.g):'',my=h=>nm&&h?h.replace(/\bTomas\b/g,esc(nm)):h;const lt=my(l&&(l.speak?SPEAK_TIPS[u.id]:LESSON_TIPS[l.id]));
+    /* (3.216) a lesson tip that mostly repeats the unit tip is said once, in the unit tip */
+    const toks=h=>new Set(String(h||'').replace(/<[^>]+>/g,' ').toLowerCase().match(/[\p{L}]{4,}/gu)||[]),ut=toks(u.tip),lw=[...toks(lt)],
+      repeats=ex.showUnit&&lw.length>0&&lw.filter(w=>ut.has(w)).length>=lw.length*0.6,ltShow=repeats?'':lt;
+    /* (3.216) with both on the card, the lesson's own rule is the one shown (it can't be reopened later); the unit tip, which
+       the unit's Tip button shows again, and its pattern table wait behind a tap. A pattern table alone also folds, so the
+       card fits a small phone */
+    const pat=PATTERNS[u.id]?'<details class="tipmore"><summary>Pattern table</summary>'+patternHtml(PATTERNS[u.id])+'</details>':'',
+      unitHead='<h3>'+esc(u.en)+' <small>'+esc(u.title)+'</small></h3>';
     st.innerHTML='<span class="eyebrow">'+(l&&crowns(l.id)>0?'Quick reminder':Q.queue.slice(0,Q.idx).some(x=>!STEPLESS[x.type])?'A quick tip':'Before you start')+'</span>'+
-      (ex.showUnit?'<div class="intro tipcard"><h3>'+esc(u.en)+' <small>'+esc(u.title)+'</small></h3><div>'+foldTip(u.tip)+'</div></div>'+(PATTERNS[u.id]?patternHtml(PATTERNS[u.id]):''):'')+
-      /* (3.212) one tip at a time: with the unit tip on screen, the lesson tip waits behind a tap */
-      (lt?(ex.showUnit?'<details class="intro tipcard lesson-tip tipmore"><summary>💡 '+(l.speak?'Speaking tip':'Tip for this lesson')+'</summary><div>'+lt+'</div></details>'
-        :'<div class="intro tipcard lesson-tip"><h3>💡 '+(l.speak?'Speaking tip':'Tip for this lesson')+'</h3><div>'+foldTip(lt)+'</div></div>'):'')+
+      (ltShow?'<div class="intro tipcard lesson-tip"><h3>💡 '+(l.speak?'Speaking tip':'Tip for this lesson')+'</h3><div>'+foldTip(ltShow)+'</div></div>':'')+
+      (ex.showUnit?(ltShow?'<details class="intro tipcard tipmore"><summary>About this unit: '+esc(u.en)+'</summary>'+unitHead+'<div>'+u.tip+'</div>'+pat+'</details>'
+        :'<div class="intro tipcard">'+unitHead+'<div>'+foldTip(u.tip)+'</div>'+pat+'</div>'):'')+
       (ex.showUnit?'<p class="note">You can read the unit tip again any time with the Tip button on the unit.</p>':'')+mascot(l&&l.speak?'speak':'think','tip-mascot');
     btn.disabled=false;btn.textContent='Got it';btn.onclick=()=>{Q.idx++;renderStep();};}
   /* (Round 8) after a gap, plainly: how many are due, how many now, and why the rest wait */
@@ -3341,7 +3348,9 @@ function meaningOrderOK(g,t){
   return fit(gw,parts);
 }
 function fixedOk(g,t){const gw=g.split(' '),tw=t.split(' '),F=LANG.stay||[];
-  return meaningOrderOK(g,t)&&tw.every((w,k)=>!F.includes(w)||k+1>=tw.length||gw.some((x,m)=>x===w&&gw[m+1]===tw[k+1]));}
+  /* (3.216) a who-word in between doesn't count ("Tu kur gyveni?" keeps kur before gyveni) */
+  const W=typeof WHO_WORDS==='undefined'?[]:WHO_WORDS,nx=(arr,m)=>{let q=m+1;while(arr[q]&&W.includes(arr[q]))q++;return arr[q];};
+  return meaningOrderOK(g,t)&&tw.every((w,k)=>!F.includes(w)||k+1>=tw.length||gw.some((x,m)=>x===w&&(gw[m+1]===tw[k+1]||W.includes(tw[k+1])&&nx(gw,m)===nx(tw,k))));}
 /* (3.204) who-word helpers: whoCopies = no who-word typed more often than the answer has it ("Ne aš važiuosiu autobusu aš");
    whoMeans = the next word means that person ("galite" can you, "turiu" I have; never "autobusu" by bus) */
 const whoCopies=(a,x)=>{const g=norm(a).split(' '),t=norm(x).split(' '),n=(arr,w)=>arr.filter(v=>v===w).length;return (typeof WHO_WORDS==='undefined'?[]:WHO_WORDS).every(w=>n(g,w)<=Math.max(1,n(t,w)));};
@@ -3373,17 +3382,29 @@ function whoPlaced(a,x){if(typeof WHO_WORDS==='undefined')return true;
     if(strip(ng)===strip(nt)||!!ng&&whoMeans(w,ng)||!ng&&!nt||WHO_BE[w]===ng)return true;
     /* (3.210) only over adverbs and time words ("Aš vakare būsiu"), never over ne, joining words or greetings ("Aš ne gerai"
        for "Ne, aš gerai" flips the meaning; "Nors aš šalta, einu!" moves aš into another clause) */
-    if(nt&&nt!==WHO_BE[w]){const k=gw.slice(i+1,i+4).map(strip).indexOf(strip(nt));if(k>=0&&gw.slice(i+1,i+1+k).every(v=>WHO_ADV.test(v)||WHO_TIME.test(v)))return true;}
+    /* (3.216) or one question word straight after it ("Tu kur gyveni?" for "Kur tu gyveni?") */
+    if(nt&&nt!==WHO_BE[w]){const k=gw.slice(i+1,i+4).map(strip).indexOf(strip(nt));if(k>=0&&gw.slice(i+1,i+1+k).every((v,m)=>WHO_ADV.test(v)||WHO_TIME.test(v)||m===0&&/^(ką|kur|kada|kaip|kodėl|kiek|ko)$/.test(v)&&xs.indexOf(v)===j-1&&(i===0||/^(taip|ne|o|gerai|labas|sveiki)$/.test(gw[i-1]))))return true;}
     if(WHO_BE[w]===nt){const k=xs.indexOf(nt,j);return strip(ng)===strip(after(xs,k));}
     return false;});}
 /* (3.211) a verb's person, read from its ending: a typo keeps the person (galu for galiu, buvu for buvau), a slip changes it
    (važiuodavote for važiuodavome, skambini for skambinu) */
-const personOf=w=>/(me|mės)$/.test(w)?'1p':/(te|tės)$/.test(w)?'2p':/(u|uosi|ausi)$/.test(w)?'1s':/(i|tum|tumei)$/.test(w)?'2s':null;
+/* (3.216) the persons an ending can mean. -i is "you" or, for gali / turi verbs, "he, she": the answer's own form decides
+   (kainuoja is he/she, so kainuoji is you). Reflexive -asi / -osi / -ėsi is he/she or a future "you" (važiuosi). No person is
+   read from a form no verb has (keliosi, jaučiosi, mokaui are typos of keliuosi, jaučiuosi, mokausi) */
+const personsOf=w=>/(me|mės)$/.test(w)?['1p']:/(te|tės)$/.test(w)?['2p']:/iosi$/.test(w)?null:/(uosi|ausi)$/.test(w)?['1s']:/(iesi|aisi|eisi|esi)$/.test(w)?['2s']
+  :/(asi|osi|ėsi|isi)$/.test(w)?['3','2s']:/si$/.test(w)?['2s']:/(u|au)$/.test(w)?['1s']:/(tum|tumei|ai|ei)$/.test(w)?['2s']:/[^u]i$/.test(w)?['2s','3']
+  :/(a|o|ė|s|tų)$/.test(w)?['3']:null;
+const PERSON_EN={'1s':'I','2s':'you','3':'he, she, it or they','1p':'we','2p':'you (several people, or polite)'};
 function personSlip(given,target){if(typeof LANG==='undefined'||LANG.code!=='lt')return false;const g=norm(given).split(' '),t=norm(target).split(' ');if(g.length!==t.length)return false;
-  return g.some((a,i)=>{const b=t[i];if(!b||a===b)return false;let k=0;while(k<a.length&&a[k]===b[k])k++;if(k<3)return false;
+  let out=false;g.some((a,i)=>{const b=t[i];if(!b||a===b)return false;let k=0;while(k<a.length&&a[k]===b[k])k++;if(k<3)return false;
     /* only for a doing word (its meaning starts with a person: "we used to go", "I call") */
-    if(!new RegExp('^'+WHO_AUX+"(i|i'm|you|we|he|she|it|they)\\b").test(String(fullGloss(b)||'').toLowerCase().trim()))return false;
-    const pa=personOf(a),pb=personOf(b);return !!pa&&!!pb&&pa!==pb;});}
+    /* (3.216) or a he/she present form glossed with a bare -s verb ("kainuoja" costs, "išvyksta" leaves); plural nouns end
+       -os / -ai / -ės, never -a, so "knygos" (books) stays out */
+    const gl=String(fullGloss(b)||'').toLowerCase().trim();
+    if(!new RegExp('^'+WHO_AUX+"(i|i'm|you|we|he|she|it|they)\\b").test(gl)&&!(/a$/.test(b)&&/^(is|[a-z]+[^s]s)\b/.test(gl)))return false;
+    let pa=personsOf(a);const pb=personsOf(b);if(!pa||!pb)return false;
+    if(pa.length>1&&pb.length===1&&pb[0]==='3'&&!/i$/.test(b))pa=['2s'];
+    if(pa.some(x=>pb.includes(x)))return false;out={given:a,target:b,gp:pa,tp:pb};return true;});return out;}
 function judgeTyped(given,targets,en){const tn=targets.map(norm),a=norm(given);
   if(tn.includes(a))return {ok:true,exact:true,note:''};
   const k=tn.map(strip).indexOf(strip(given));
@@ -3412,7 +3433,13 @@ function judgeTyped(given,targets,en){const tn=targets.map(norm),a=norm(given);
       if(w==='tu'&&i>0&&!WHO_OPEN.test(gw[i-1])&&!WHO_ADV.test(gw[i-1])&&!/[.!?]$/.test(String(given).split(/\s+/)[i-1]||''))return false;
       if(i>0&&gw[i-1]==='tik'&&gw[i-2]!=='ką')return false;
       /* (3.211) a question word may come between the who-word and its verb ("Tu ką veiki?", "Tu kur gyveni?") */
-      let k=i+1;while(gw[k]&&(WHO_ADV.test(gw[k])||/^(ar|ką|kur|kada|kaip|kodėl|kiek|ko|iš)$/.test(gw[k]))&&k<i+3)k++;const nx=gw[k];
+      /* (3.216) only straight after the who-word, and never past a comma or full stop ("tai man per mes daug. Ar galėtume" is
+         refused: mes is not the subject of galėtume) */
+      const raw=String(given).trim().split(/\s+/);if(/[.!?,;:]$/.test(raw[i]||''))return false;
+      /* the question word only when the who-word opens its sentence: a direct question ("Taip, tinka. Aš kada galiu
+         pradėti?"), never a relative or reported one ("viską, aš ką galėjau", "žinau, aš kodėl keliuosi") */
+      const opensQ=i===0||/[.!?]$/.test(raw[i-1]||'');
+      let k=i+1,cut=false;while(gw[k]&&k<i+3&&(WHO_ADV.test(gw[k])||opensQ&&k===i+1&&/^(ką|kur|kada|kaip|kodėl|kiek|ko|iš)$/.test(gw[k]))){if(/[.!?,;:]$/.test(raw[k]||'')){cut=true;break;}k++;}const nx=cut?'':gw[k];
       /* (3.207) "turi / gali būti padaryta": an impersonal must-be or can-be, never "you" */
       if(w==='tu'&&gw[k+1]==='būti'&&/(ta|tas|tos|ti|tos|ama|amas|amos|oma|omas|ima|imas|ima)$/.test(gw[k+2]||''))return false;if(nx&&!WHO_WORDS.includes(nx)&&whoMeans(w,nx))return true;
       /* or it stands in for the answer's own am / are word, at the front ("Aš iš Amerikos" for "Esu iš Amerikos") */
@@ -3444,7 +3471,9 @@ function judgeTyped(given,targets,en){const tn=targets.map(norm),a=norm(given);
     if(k6>=0)return {ok:true,title:'Nearly',note:'Correct, but note the marks: <b>'+esc(targets[k6])+'</b>'+ord};}}
   const w=whyWrong(given,targets[0]);
   /* (3.210) a verb in another person's form is a mistake, not a typo ("važiuodavote" for "važiuodavome", "skambini" for "skambinu") */
-  if(w&&w.typo&&personSlip(given,targets[0]))return {ok:false,why:w.html+w.cmp};
+  /* (3.216) and the note says what the ending means, not only which letter differs */
+  const ps=w&&w.typo?personSlip(given,targets[0]):false;
+  if(ps)return {ok:false,why:'<div class="why">Check the ending: <b>'+esc(ps.given)+'</b> is the form for “'+ps.gp.map(x=>PERSON_EN[x]).join('” or “')+'”. Here it is <b>'+esc(ps.target)+'</b>, the form for “'+ps.tp.map(x=>PERSON_EN[x]).join('” or “')+'”.</div>'+w.cmp};
   if(w&&w.typo)return {ok:true,title:'Nearly',note:'A typo, so it counts. Check this letter: <b>'+esc(targets[0])+'</b>'+w.html};
   return {ok:false,why:w?w.html+w.cmp:''};}
 
@@ -5104,7 +5133,9 @@ document.addEventListener('keydown',e=>{const g=[...document.querySelectorAll('.
   if(e.key==='Escape'){const stay=box.querySelector('[data-l="stay"]');if(stay){e.preventDefault();stay.click();}return;}
   if(!inside){e.preventDefault();const b=box.querySelector('[data-l="stay"]')||box.querySelector('button:not([disabled])');if(b)b.focus();}},true);
 /* Enter can't skip a card that has only just appeared: a quick double Enter used to jump past a New word or Tip card unseen */
-document.addEventListener('keydown',e=>{if(e.key!=='Enter'||!Q||$('#sheet').hidden)return;const ex=Q.queue[Q.idx],wait=ex&&STEPLESS[ex.type]?700:400,t=Math.max(Q.shownAt||0,Q.footAt||0),left=wait-(Date.now()-t);
+document.addEventListener('keydown',e=>{if(e.key!=='Enter'||!Q||$('#sheet').hidden)return;
+  /* (3.216) Enter on a "Read more" or folded tip opens it; it doesn't skip the card */
+  if(document.activeElement?.closest?.('#stage summary'))return;const ex=Q.queue[Q.idx],wait=ex&&STEPLESS[ex.type]?700:400,t=Math.max(Q.shownAt||0,Q.footAt||0),left=wait-(Date.now()-t);
   if(e.repeat||left>0){e.preventDefault();e.stopImmediatePropagation();
     /* Enter on a result you've just seen: done a moment later (it was simply lost). A New word or Tip card still can't be skipped. */
     if(!e.repeat&&ex&&!STEPLESS[ex.type]&&(Q.footAt&&Q.footAt>=(Q.shownAt||0)||/\b(good|bad|idk)\b/.test($('#foot').className))){ /* (Round 8) any result showing, the gold one too */const at=Q.idx,q=Q;setTimeout(()=>{if(Q===q&&Q.idx===at&&!$('#sheet').hidden){const b=$('#btn-check');if(b&&!b.disabled)b.click();}},left+20);}}},true);
@@ -5154,6 +5185,7 @@ document.addEventListener('keydown',e=>{if(!$('#guide').hidden||e.key==='Enter'&
     else if(e.key.length===1&&/\p{L}/u.test(e.key)){e.preventDefault();buildChar(e.key);return;}}
   /* Enter goes to the big button (unless it already has the focus, which presses it by itself) */
   if(e.key==='Enter'&&document.activeElement.tagName!=='INPUT'){const b=$('#btn-check'),a=document.activeElement;if(a===b)return;
+    if(a&&a.closest&&a.closest('#stage summary'))return; /* (3.216) a folded tip's summary opens itself */
     if(a&&a.closest&&a.closest('#stage button')&&!(a.matches('.spk,.chip')||a.closest('.spk')))return; /* a focused link or choice does its own thing (a word or letter tile doesn't: Enter checks) */
     e.preventDefault();const sa=document.querySelector('#stage #showans');if(b.disabled&&sa&&!sa.hidden&&!sa.disabled){sa.click();return;}if(!b.disabled)b.click();}});
 

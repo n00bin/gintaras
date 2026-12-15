@@ -83,6 +83,14 @@ diagramNames.push('cv57-discuss-pay-v1','cv57-grown-v1','cv57-market-v1','cv57-c
 Object.assign(descriptions,{"cv57-discuss-pay-v1": "A check mark, a chart of the year’s results and money: discuss your salary.", "cv57-grown-v1": "A person with a growing pile of responsibilities and an upward arrow.", "cv57-market-v1": "A market chart and fifteen per cent.", "cv57-compromise-v1": "A handshake and a written agreement.", "cv57-appreciate-v1": "A heart, an ear for listening, and the manager."});
 diagramNames.push('cv58-sorry-check-v1','cv58-right-sea-v1','cv58-suite-v1','cv58-night-dinner-v1','cv58-glad-v1');
 Object.assign(descriptions,{"cv58-sorry-check-v1": "A receptionist apologising and checking the booking on a computer.", "cv58-right-sea-v1": "A check mark, the booking and a sea-view window: the booking says sea view.", "cv58-suite-v1": "An arrow to a suite with a balcony, and no extra money.", "cv58-night-dinner-v1": "One night off the bill, and dinner.", "cv58-glad-v1": "A smile and the reception desk bell: ask any time."});
+diagramNames.push('cv59-not-clear-cut-v1','cv59-faster-check-v1','cv59-new-tasks-v1','cv59-work-with-v1');
+Object.assign(descriptions,{"cv59-not-clear-cut-v1": "A heart for understanding, the AI robot, and balanced scales: it is not so clear-cut.", "cv59-faster-check-v1": "A fast robot, a target hit off-centre, and a person checking the facts.", "cv59-new-tasks-v1": "A task changing, and a new task with a star that nobody imagines yet.", "cv59-work-with-v1": "A person and the AI robot working together, and VS crossed out."});
+diagramNames.push('cv60-sympathy-v1','cv60-warm-welcome-v1','cv60-cry-ok-v1','cv60-help-v1');
+Object.assign(descriptions,{"cv60-sympathy-v1": "A heart, a phone call and a candle: your deepest sympathy.", "cv60-warm-welcome-v1": "A home, a heart, and a remembered person with a star: he always welcomed you warmly.", "cv60-cry-ok-v1": "A tear, a heart, and a clock crossed out: cry as much as you need, no hurry.", "cv60-help-v1": "Flowers, or coming early to stay with her mum."});
+diagramNames.push('cv61-caring-v1','cv61-delegate-v1','cv61-grow-v1','cv61-lead-team-v1');
+Object.assign(descriptions,{"cv61-caring-v1": "Caring for a sick parent at a bedside, which taught patience and organisation.", "cv61-delegate-v1": "A person under a pile of tasks, passing work to others, and a book: learning to delegate.", "cv61-grow-v1": "A trophy on a mountain top, then a growing plant and an upward arrow: room to grow and more responsibility.", "cv61-lead-team-v1": "A leader with a star in front of a team, and a globe: new markets."});
+diagramNames.push('cv62-no-funds-v1','cv62-initiative-v1','cv62-advise-v1','cv62-replant-v1');
+Object.assign(descriptions,{"cv62-no-funds-v1": "The council, money crossed out, the park tree, and three years.", "cv62-initiative-v1": "Blame crossed out, then hands joined for the park: nobody blames you, we must act ourselves.", "cv62-advise-v1": "Heavy lifting crossed out, an old photo of the park, and the neighbour giving advice.", "cv62-replant-v1": "A story book and two neighbours replanting a young tree together."});
 function image(key,g){if(!key?.startsWith('dialogue:'))return null;const name=key.slice(9),ref=refs[name],file=ref?'pics/art-v2/'+(ref[g==='f'?1:0]||ref[0])+'.webp':diagramNames.includes(name)?diagram(name):null;return file?{file,alt:descriptions[name]||'Conversation context'}:null;}
 const files=()=>[...new Set([...diagramNames.map(diagram),...Object.values(refs).flat().map(name=>'pics/art-v2/'+name+'.webp')])];
 const cue=name=>'dialogue:'+name,beat=(name,text)=>[[cue(name)],text];
@@ -138,6 +146,10 @@ function apply(by){
  adviceApply(by);
  salaryApply(by);
  hotelApply(by);
+ aiApply(by);
+ condolenceApply(by);
+ hardInterviewApply(by);
+ parkApply(by);
  const train=by?.cv26;if(train)train.replyContextNotes={'cv26:12':'Agnė tells you how long she works. She has not said when she finishes.'};
 }
 diagramNames.push('salt-request-v1','table-two-v1','recommendation-v1','bill-request-v1','food-enjoyed-v1','straight-left-station-v1','here-there-station-v1','map-request-v1','station-distance-v1');
@@ -976,6 +988,74 @@ function hotelApply(by){
    'cv58:5':homeWeekendBeat('cv58-suite-v1','Offer to move her straight away to a suite with a balcony · at no extra charge'),
    'cv58:7':homeWeekendBeat('cv58-night-dinner-v1','Also · one night off the bill · and an invitation to dinner'),
    'cv58:9':homeWeekendBeat('cv58-glad-v1','You are glad you found a solution · she can ask any time')
+  };
+ }
+}
+
+/* (3.216) cv59: picture-led replies. Each caption names every part the reply needs; the English sentence stays behind
+   help. The opinions are a practice role. */
+function aiApply(by){
+ install(by?.cv59,'Your colleague Karolis thinks artificial intelligence will soon replace your whole team. You disagree, politely.','cv59-not-clear-cut-v1',[
+  ['Acknowledge','cv59:1'],['Add a limit','cv59:3'],['Look ahead','cv59:5'],['Suggest a way','cv59:7']
+ ],{}, {}, {}, {});
+ const c=by?.cv59;if(c?.__dialogueContext){
+  c.live.retainRoleCue=true;c.live.minCueSize=112;
+  c.live.replyBeats={
+   'cv59:1':homeWeekendBeat('cv59-not-clear-cut-v1','You understand his worry · but you do not think it is so clear-cut'),
+   'cv59:3':homeWeekendBeat('cv59-faster-check-v1','Faster, yes · but not always more accurate · someone has to check the facts and take responsibility'),
+   'cv59:5':homeWeekendBeat('cv59-new-tasks-v1','Likely some tasks will change · but new ones will appear · ones we cannot even imagine today'),
+   'cv59:7':homeWeekendBeat('cv59-work-with-v1','You think it is worth learning to work with it · instead of trying to compete with it')
+  };
+ }
+}
+
+/* (3.216) cv60: picture-led replies. Each caption names every part the reply needs; the English sentence stays behind
+   help. Gentle cues only: no hospital or funeral images. */
+function condolenceApply(by){
+ install(by?.cv60,'Your friend Inga’s father has just died. You call her. The loss is a practice story.','cv60-sympathy-v1',[
+  ['Offer sympathy','cv60:1'],['Remember him','cv60:3'],['Comfort her','cv60:5'],['Offer help','cv60:7']
+ ],{}, {}, {}, {});
+ const c=by?.cv60;if(c?.__dialogueContext){
+  c.live.retainRoleCue=true;c.live.minCueSize=112;
+  c.live.replyBeats={
+   'cv60:1':homeWeekendBeat('cv60-sympathy-v1','Your deepest sympathy · you cannot even imagine how hard it is for her now'),
+   'cv60:3':homeWeekendBeat('cv60-warm-welcome-v1','You remember how warmly he always welcomed you · he was an extraordinary person'),
+   'cv60:5':homeWeekendBeat('cv60-cry-ok-v1','No need to apologise · she can cry as much as she needs · you are in no hurry'),
+   'cv60:7':homeWeekendBeat('cv60-help-v1','Let me help · you can take care of the flowers · or come early and stay with her mum')
+  };
+ }
+}
+
+/* (3.216) cv61: picture-led replies. Each caption names every part the reply needs; the English sentence stays behind
+   help. The career story is a practice role. */
+function hardInterviewApply(by){
+ install(by?.cv61,'Laima, a director, interviews you for a senior job and asks difficult questions. The answers are a practice role.','cv61-caring-v1',[
+  ['Explain a gap','cv61:1'],['Name a weakness','cv61:3'],['Say why you move','cv61:5'],['Say your goal','cv61:7']
+ ],{}, {}, {}, {});
+ const c=by?.cv61;if(c?.__dialogueContext){
+  c.live.retainRoleCue=true;c.live.minCueSize=112;
+  c.live.replyBeats={
+   'cv61:1':homeWeekendBeat('cv61-caring-v1','At that time you were caring for your sick father · hard, but it taught you patience and organisation'),
+   'cv61:3':homeWeekendBeat('cv61-delegate-v1','Sometimes you take on too much yourself · instead of delegating · lately you are consciously learning to'),
+   'cv61:5':homeWeekendBeat('cv61-grow-v1','You achieved everything you could there · you want a place to keep developing and take on more responsibility'),
+   'cv61:7':homeWeekendBeat('cv61-lead-team-v1','You hope to lead a team · and help the company expand into new markets')
+  };
+ }
+}
+
+/* (3.216) cv62: picture-led replies. Each caption names every part the reply needs; the English sentence stays behind
+   help. The park is a practice scene. */
+function parkApply(by){
+ install(by?.cv62,'You want your sceptical neighbour Kazimieras to help clean up the park by the river.','cv62-no-funds-v1',[
+  ['Give the reason','cv62:1'],['Reassure him','cv62:3'],['Offer him a role','cv62:5'],['Build on his story','cv62:7']
+ ],{}, {}, {}, {});
+ const c=by?.cv62;if(c?.__dialogueContext){
+  c.live.retainRoleCue=true;c.live.minCueSize=112;
+  c.live.replyBeats={
+   'cv62:1':homeWeekendBeat('cv62-no-funds-v1','You understand his view · but the council has given this park no money for three years'),
+   'cv62:3':homeWeekendBeat('cv62-initiative-v1','Of course nobody blames him · if we do not take the initiative ourselves · nothing will change'),
+   'cv62:5':homeWeekendBeat('cv62-advise-v1','He would not need to lift anything · he knows best how the park used to look · he could advise you'),
+   'cv62:7':homeWeekendBeat('cv62-replant-v1','That is exactly the story you need · maybe replant those lindens together')
   };
  }
 }

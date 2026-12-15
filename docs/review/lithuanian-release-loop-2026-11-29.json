@@ -1,5 +1,5 @@
 {
-  "status": "3.211 typo/person repair after the 3.210 re-review; published to live as the first release since 3.134; cv31-cv46 picture-led; PATH picture/context review continues from cv47; native language and CEFR descriptor approvals (human) remain open",
+  "status": "3.216: fixes for the independent review of 3.212 (judge person endings, question-word pronouns, tip layout) and picture-led cv59-cv62",
   "objective": "Finish and iteratively review the Lithuanian reference product before expanding other languages.",
   "method": "Implement, independently review, repair findings, then repeat relevant tests. A scoped pass does not mark the whole product complete.",
   "protected": [
@@ -9,7 +9,7 @@
     "existing earned progress and due dates"
   ],
   "baseline": "3.139 / 211",
-  "current_review_build": "3.212/284",
+  "current_review_build": "3.216/288",
   "review_rounds": [
     {
       "round": 1,
@@ -2457,6 +2457,49 @@
       ],
       "limits": [
         "Tip readability is a learning-design judgement, not learner validation."
+      ]
+    },
+    {
+      "round": 72,
+      "build": "3.213/285-3.215/287",
+      "status": "PUBLISHED_PICTURE_LED_CV47_CV58",
+      "reports": [
+        "output/reply-yesno-3.213/logs2",
+        "output/reply-yesno-3.214/logs",
+        "output/reply-yesno-3.215/logs"
+      ],
+      "verified": [
+        "cv47-cv58 picture-led (46 new actor-neutral cues; contact sheets at full, 112 and 56 px looked at before export); 8 flows each (320/390 x m/f x branches) plus typed rejects; league tiers (another session's cloud.js change) shipped in 3.213.",
+        "All release checks passed before each push; deploys 3.213 (4ec78ba), 3.214 (7648471), 3.215 (0511288) green and live-checked."
+      ],
+      "open_findings": [
+        "cv58 night-dinner cue: the intended 'one night off' strike was drawn with zero width; the caption names it, a v2 cue would fix the picture."
+      ],
+      "limits": [
+        "Pictures are a learning-design judgement; no learner validation."
+      ]
+    },
+    {
+      "round": 73,
+      "build": "3.216/288",
+      "status": "FIXES_FOR_INDEPENDENT_REVIEW_3212",
+      "reports": [
+        "output/judges/review-recall-3.212.json",
+        "output/reply-yesno-3.216/logs",
+        "output/tips-3.216"
+      ],
+      "verified": [
+        "Independent review of 3.212 (REVISIONS_REQUIRED) acted on: PERSON-3RD-01 (he/she endings are person slips), TYPO-REFLEXIVE-02 (keliosi/jaučiosi/mokaui typos), QWORD-MOVE-03 (Tu kur gyveni?/dirbi?), FEEDBACK-WORDING-09 (ending's person named), QWORD-OVERACCEPT-12 (no reading past punctuation; question word only at sentence start; the reviewer's 38 sweep candidates re-run: the remaining accepted ones are sentence-initial 'Tu kada ...?' type or listed alternative answers), TIP-FOLD-HIDDEN-04 + TIP-LENGTH-05 (lesson tip first; unit tip and pattern table fold), TIP-REPEAT-07 (mostly repeating lesson tips dropped), TIP-ENTER-06 (Enter on a summary opens it), ADV-TIPS-EMPTY-08 (27 specific tips), u192 capital.",
+        "Reviewer's cases added to tools/check_reply_yesno.py (TYPO_OK, TYPO_NO, NATURAL, LESSON_OK)."
+      ],
+      "open_findings": [
+        "WHO-CLAUSE-10 (cv47:3 pronoun across 'bet' without punctuation) still open.",
+        "TIP-FOLD-MINOR-11 (tiny Read more scraps) not addressed.",
+        "New advanced tips need native review.",
+        "Spanish tip items deferred (Lithuanian first)."
+      ],
+      "limits": [
+        "Judge fairness is a learning-design judgement; native review still required."
       ]
     }
   ],
