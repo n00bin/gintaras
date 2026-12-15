@@ -51,6 +51,7 @@ def main():
           out[g]=[['cv49:3','Kartais per daug stengiuosi viską padaryti pats. Bet mokausi deleguoti.'],['cv61:3','Kartais per daug prisiimu pats, užuot delegavęs kitiems. Pastaruoju metu to sąmoningai mokausi.']].map(([id,t])=>{const c=CONVS.find(c=>c.all.some(l=>l.id===id)),l=c.all.find(l=>l.id===id);CV={c,lines:[],i:0};const r=[l.lt,audioAt(l.au||l.id)?1:0,replyJudge(t,l,replyOk(l)).ok,replyJudge(l.lt,l,replyOk(l)).ok];CV=null;return r});
           const i=BYID['u105b-1:3'];out[g].push([i.lt,audioAt(i.au||i.id)?1:0,judgeAll('Kartais per daug stengiuosi viską padaryti pats. Bet mokausi deleguoti.',answersFor(i),i.en).ok,judgeAll(i.lt,answersFor(i),i.en).ok]);}return out}""")
         for lt, audio, his, own in g['m']:
+            if 'pats' not in lt: fails.append(f'man still shown the woman\'s words: {lt!r}')
             if not (audio and his and own): fails.append(f'man: {lt!r} recording {audio}, his form accepted {his}, shown form accepted {own}')
         for lt, audio, his, own in g['f']:
             if not (audio and own and not his) or 'pats' in lt: fails.append(f'woman: {lt!r} recording {audio}, man form accepted {his}, own {own}')
