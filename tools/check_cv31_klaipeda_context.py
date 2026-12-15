@@ -97,7 +97,7 @@ def main():
                 okim = p.evaluate("async f=>{const i=new Image();i.src=f;await i.decode();return i.naturalWidth===512&&i.naturalHeight===512}", f)
                 if not okim: fails.append(f'{f} not 512x512')
             p.goto(url + '?lang=es'); ready(p)
-            if p.evaluate("CONVS.some(c=>c.__dialogueContext)"): fails.append('Spanish conversations gained dialogue context')
+            if p.evaluate("CONVS.some(c=>c.__dialogueContext&&c.live.open!==c.scene)"): fails.append('Spanish conversations gained dialogue context')
             if errs: fails.append(f'errors {errs[:2]}')
             b.close()
     finally:

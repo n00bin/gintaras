@@ -1249,9 +1249,9 @@ details.tipcard.tipmore{padding-top:12px;padding-bottom:12px}details.tipcard.tip
 /* APP_RELEASE is the version people see (1.0, 1.0.1 for fixes, 1.1 for new features, 2.0 for big changes).
    APP_VERSION is the build number behind it: raise it by one with every release, together with SHELL in sw.js.
    Add each release to CHANGELOG.md. */
-const APP_RELEASE='3.223';
-const APP_VERSION=295;
-const WHATS_NEW='Spanish conversations fit small phones, everyone has a fitting face, and 128 more words have a meaning when you tap them.';
+const APP_RELEASE='3.224';
+const APP_VERSION=296;
+const WHATS_NEW='Spanish accepts many more right answers, shows the right word meanings, and 17 conversations have pictures.';
 if(typeof document!=='undefined'){const v=document.getElementById('splash-v');if(v)v.textContent='Version '+APP_RELEASE;}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function norm(s){return s.toLowerCase().replace(/[.,!?;:"'¿¡]/g,'').replace(/\s+/g,' ').trim();}
@@ -1280,6 +1280,7 @@ document.write('<script src="lang/'+LANG_CODE+'.js"><\/script>');
 <script src="lithuanian-river-story.js"></script>
 <script src="lithuanian-language-evening-story.js"></script>
 <script src="lithuanian-dialogue-context.js"></script>
+<script src="spanish-dialogue-context.js"></script>
 <script src="lithuanian-dialogue-audio.js"></script>
 <script src="lithuanian-partner-preparation.js"></script>
 <script src="written-picture-cues.js"></script>
@@ -2258,7 +2259,7 @@ const CONFUSE={'Jis':['Ji'],'Ji':['Jis'],'Jie':['Jos'],'Jos':['Jie'],'Tu':['Jūs
    fits without them (Jie, Labas) is the best wrong option, not one to leave out */
 const MARKED=/\((formal|informal|polite|women|men|mixed|male|female|plural|to a friend|to a stranger)[^)]*\)/i;
 /* Look-alike letters for spelling tiles. */
-const LOOKALIKE={s:['š'],'š':['s'],z:['ž'],'ž':['z'],c:['č'],'č':['c'],e:['ė','ę'],'ė':['e'],'ę':['e'],a:['ą'],'ą':['a'],i:['į','y'],'į':['i'],y:['i'],u:['ū','ų'],'ū':['u'],'ų':['u']};
+const LOOKALIKE=LANG_CODE==='es'?{a:['á','e'],'á':['a'],e:['é','i'],'é':['e'],i:['í','e'],'í':['i'],o:['ó','u'],'ó':['o'],u:['ú','o'],'ú':['u'],n:['ñ','m'],'ñ':['n'],b:['v'],v:['b'],c:['s','z'],z:['s','c'],s:['z','c'],g:['j'],j:['g'],y:['i'],'ü':['u']}:{s:['š'],'š':['s'],z:['ž'],'ž':['z'],c:['č'],'č':['c'],e:['ė','ę'],'ė':['e'],'ę':['e'],a:['ą'],'ą':['a'],i:['į','y'],'į':['i'],y:['i'],u:['ū','ų'],'ū':['u'],'ų':['u']};
 function distractors(item,n,field,ear){const part=new Set(norm(item.lt).split(' '));
   /* never a "wrong" option that is right too: another accepted answer ("O tu?" for "O tau?"), or a meaning the card's own
      note gives ("Labai malonu · also a warm nice to meet you") */
@@ -2420,7 +2421,7 @@ function buildSession(items,mode,lesson,part,deferDraw=false){personalise();cons
   if(lesson&&lesson.speak){head.push({type:'tip',unit:lesson.unit,lesson,showUnit:false});if(speakOff())head.push({type:'spkask'});items.forEach(it=>head.push({type:'speak',item:it}));}
   else if(mode==='lesson'){
     /* (Round 8) the unit tip comes with the lesson whose cards cover its words (u.tipAt); no tip card when there's nothing to say */
-    const u=lesson.unit,showUnit=!!(u&&u.tip&&tipLesson(u)===lesson&&crowns(lesson.id)<1),lessonTip=lessonTipOf(lesson);if(showUnit||lessonTip&&crowns(lesson.id)<1)head.push({type:'tip',unit:u,lesson,showUnit});
+    const u=lesson.unit,showUnit=!!(u&&u.tip&&tipLesson(u)===lesson&&crowns(lesson.id)<1&&!(LANG.code==='es'&&listTip(u.tip))),lessonTip=lessonTipOf(lesson);if(showUnit||lessonTip&&crowns(lesson.id)<1)head.push({type:'tip',unit:u,lesson,showUnit});
     const mine=S.me?meItems().filter(m=>taught(m)).map(m=>norm(m.lt)):[];
     /* a new word's first check waits a card or two after you meet it, so it is remembered, not just copied */
     let wait=null;
@@ -3321,7 +3322,7 @@ function whyWrong(given,target){const G=norm(given).split(' ').filter(Boolean),T
   /* (Round 7) an order that isn't accepted isn't "flexible": say which word has its place, or that the phrase is set */
   if(!issues.length&&G.join(' ')!==T.join(' ')){const lt=LANG.code==='lt',slip=lt?orderSlip(G.join(' '),T.join(' '),target):null,who=lt&&!slip&&typeof WHO_WORDS!=='undefined'?G.find(g=>WHO_WORDS.includes(g)&&!whoPlaced(G.join(' '),T.join(' '))):null;
     const fx=lt?null:T.find((t,i)=>(LANG.stay||[]).includes(t)&&i+1<T.length&&!G.some((g,k)=>g===t&&G[k+1]===T[i+1]));
-    issues.push({kind:'order',html:'All the right words, but '+(slip?(slip.set?'<b>'+esc(slip.set)+'</b> stays together':'<b>'+esc(slip.w)+'</b> '+(slip.join?'stays between the two parts it joins':slip.open?'opens its part of the sentence':'goes in front of the word it belongs to')):who?'<b>'+esc(who)+'</b> stays next to its own verb':fx?'<b>'+esc(fx)+'</b> goes in front of the word it belongs to':'this phrase always goes this way round')+': <b>'+esc(target)+'</b>'+(/[.!?]$/.test(String(target).trim())?'':'.')});}
+    issues.push({kind:'order',html:'All the right words, but '+(slip?(slip.set?'<b>'+esc(slip.set)+'</b> stays together':'<b>'+esc(slip.w)+'</b> '+(slip.join?'stays between the two parts it joins':slip.open?'opens its part of the sentence':'goes in front of the word it belongs to')):who?'<b>'+esc(who)+'</b> stays next to its own verb':fx?'<b>'+esc(fx)+'</b> goes in front of the word it belongs to':LANG.code==='es'?'in Spanish they go in this order here':'this phrase always goes this way round')+': <b>'+esc(target)+'</b>'+(/[.!?]$/.test(String(target).trim())?'':'.')});}
   if(issues.length===1&&issues[0].kind==='order'&&G.length<T.length){const gone=T.filter(t=>WHO_WORDS.includes(t)&&G.filter(g=>g===t).length<T.filter(x=>x===t).length);if(gone.length)issues[0]={kind:'missing',w:1,html:'You left out <b>'+esc(gone[0])+'</b>: here it can’t be dropped.'};}
   const one=issues.length===1&&issues[0].kind==='spell'?issues[0]:null;
   /* a typo is forgiven only when it can't be a real mistake: not another real word, and not i / y / j mixed up (they are different sounds) */
@@ -3350,20 +3351,57 @@ function whyWrong(given,target){const G=norm(given).split(' ').filter(Boolean),T
     return 'So far so good. '+(next&&!prev?'Something comes before <b>'+esc(next)+'</b>.':'There is more to say after <b>'+esc(prev)+'</b>.');})():'';
   const html=gap?'<div class="why">'+gap+'</div>':weight>3?'<div class="why">A few words differ.'+(top?' '+top.html:'')+'</div>':uniq.slice(0,2).map(x=>'<div class="why">'+x.html+'</div>').join('');
   return {html,typo,cmp,one:one?{g:one.g,t:one.t}:null};}
-const ES_ENDS=new Set('o a e os as es an en is s n r ar er ir on'.split(' ')),ES_CLIT=new Set('le la lo les las los te me se nos'.split(' '));
+const ES_ENDS=new Set('o a e os as es an en is s n r ar er ir on'.split(' ')),ES_PAST=new Set('i io iste ieron'.split(' ')),ES_CLIT=new Set('le la lo les las los te me se nos'.split(' '));
 function esEnding(g,t){const a=strip(g),b=strip(t);let i=0;while(i<a.length&&i<b.length&&a[i]===b[i])i++;if(i<3)return false;
   /* no Spanish word ends in a consonant plus -s, -n or -r: "vems", "hacr" are slips of vemos, hacer */
   const real=(w,k)=>!/^[snr]$/.test(w.slice(k))||/[aeiou]/.test(w[k-1]);
   for(let k=i;k>=Math.max(3,i-2);k--){const x=a.slice(k),y=b.slice(k);if(x===y||!real(a,k))continue;
-    if(ES_ENDS.has(x)&&ES_ENDS.has(y)||ES_CLIT.has(x)&&ES_CLIT.has(y)&&/[aeiourn]/.test(a[k-1])||!x&&/^(s|n|r|es)$/.test(y)&&/[aeioulnrdzj]$/.test(a)||!y&&/^(s|n|r|es)$/.test(x))return true;}return false;}
+    if(ES_ENDS.has(x)&&ES_ENDS.has(y)||ES_PAST.has(x)&&ES_PAST.has(y)||ES_CLIT.has(x)&&ES_CLIT.has(y)&&/[aeiourn]/.test(a[k-1])||!x&&/^(s|n|r|es)$/.test(y)&&/[aeioulnrdzj]$/.test(a)||!y&&/^(s|n|r|es)$/.test(x))return true;}return false;}
 /* (3.223) a tip that only lists what the lesson is about to teach ("In this part: el carro rojo (the red car) ...") teaches
    nothing and shows the answers first, so it isn't shown; the unit tip leads instead */
+const listTip=t=>/^The replies you need for the conversations that follow/.test(t)||/:\s*<b>[^<]+<\/b> \([^)]*\)(?:(?:,| and|, and) <b>[^<]+<\/b> \([^)]*\))*\.?\s*$/.test(t);
 const lessonTipOf=l=>{const t=l&&LESSON_TIPS[l.id];return t&&!/^In this part: /.test(t)?t:'';};
+/* (3.224) Spanish that is right although it isn't word for word the card's: por favor said or not, a thank-you added, a time word
+   first or last, él / ella / usted said or left out, sí or no before the sentence, words the course itself uses for the same
+   thing. Both sides are brought to one plain form and compared; nothing else may differ, so a wrong person, gender, tense or a
+   missing part is still refused. conv = a reply in a conversation (there sí / no may come first). */
+const ES_SAME=[[/\b(disculpe|disculpa|perdone|perdona|perdon)\b/g,'perdon'],[/\b(por|en|de) la (manana|tarde|noche)\b/g,'en la $2'],[/\b(mama|madre)\b/g,'madre'],[/\b(papa|padre)\b/g,'padre'],
+  [/\b(coche|auto|carro)\b/g,'carro'],[/\b(coches|autos|carros)\b/g,'carros'],[/\b(autobus|camion)\b/g,'camion'],[/\b(autobuses|camiones)\b/g,'camiones'],[/\b(habitacion|recamara)\b/g,'cuarto'],[/\b(esta lloviendo|llueve)\b/g,'llueve'],[/\b(esta nevando|nieva)\b/g,'nieva'],
+  [/\b(reserva|reservacion)\b/g,'reservacion'],[/\b(celular|movil)\b/g,'celular'],[/\b(pequeno|chico)\b/g,'chico'],[/\b(pequena|chica)\b/g,'chica'],[/\b(departamento|apartamento)\b/g,'departamento'],[/\b(medico|doctor)\b/g,'doctor'],[/\b(lentes|gafas)\b/g,'lentes'],[/\b(quisiera|me gustaria)\b/g,'quisiera'],[/\bmuchas gracias\b/g,'gracias'],[/\b(hasta luego|nos vemos|adios|hasta pronto|nos vemos pronto|chao|bye)\b/g,'ADIOS']];
+const ES_WHEN='ayer|hoy|anoche|manana|ahora|ahorita|anteayer|(?:el|los) (?:lunes|martes|miercoles|jueves|viernes|sabados?|domingos?)|en la (?:manana|tarde|noche)|esta (?:manana|tarde|noche|semana)|la proxima semana|la semana pasada|el ano pasado|el proximo \\w+|todos los dias|cada (?:dia|noche|semana)|en (?:verano|invierno|primavera|otono)';
+const ES_SUBJ=[['él',/\bhe\b/i],['ella',/\bshe\b/i],['usted',/\byou\b/i],['ellos',/\bthey\b/i],['ellas',/\bthey\b/i],['ustedes',/\byou\b/i]];
+function esPlain(text,en,other,typed){return String(text||'').split(/[.!?;…]+/).map(seg=>{let ws=norm(seg).split(' ').filter(Boolean);if(!ws.length)return '';
+    /* a subject pronoun the meaning names; typed without its accent "el habla" is él when the other side has no el there */
+    ws=ws.filter((w,i)=>{const p=ES_SUBJ.find(([x])=>x===w)||(typed&&w==='el'&&!/(^| )el /.test(' '+other+' ')?ES_SUBJ[0]:null);return !(p&&p[1].test(en||'')&&!/^(a|de|con|para|por|en|sin|entre|y|o|que|como)$/.test(ws[i-1]||'')&&ws[i+1]);});
+    let t=strip(ws.join(' ')).replace(/\b(por favor|porfavor|porfa)\b/g,'').replace(/\s+/g,' ').trim();for(const [re,to] of ES_SAME)t=t.replace(re,to);
+    /* "puede ayudarme" = "me puede ayudar"; 8 = ocho */
+    t=t.replace(/\b(me|te|lo|la|los|las|le|les|nos|se) ((?:pued(?:o|es|e|en)|podemos|podrias?|quier(?:o|es|e|en)|(?:voy|vas|va|vamos|van) a|teng(?:o) que|tienes? que)) (\w+[aei]r)\b/g,'$2 $3$1').replace(/\b([1-9]|1[0-2])\b/g,x=>'una dos tres cuatro cinco seis siete ocho nueve diez once doce'.split(' ')[x-1]);
+    const when=t.match(new RegExp('^('+ES_WHEN+') (?=\\S+)|(?<=\\S) ('+ES_WHEN+')$'));if(when){const x=(when[1]||when[2]).trim();t=(t.slice(0,when.index)+' '+t.slice(when.index+when[0].length)).replace(/\s+/g,' ').trim()+' @'+x;}
+    return t;}).filter(Boolean);}
+function esFlex(given,target,en,conv){const a=norm(given),b=norm(target);if(!a||!b)return false;
+  /* two who-words that differ are a mistake, not a choice ("usted son" for "ustedes son") */
+  {const who=x=>x.split(' ').filter(w=>ES_SUBJ.some(([p])=>p===w)).join(' '),wa=who(a),wb=who(b);if(wa&&wb&&wa!==wb)return false;}
+  let g=esPlain(given,en,b,true),t=esPlain(target,en,a);if(!g.length)return false;
+  const flat=x=>x.join(' ').replace(/\s+/g,' ').trim(),same=(x,y)=>flat(x)===flat(y);if(same(g,t))return true;
+  /* time words: the typed answer often has no full stops, so also compare as one run */
+  const g1=esPlain(String(given).replace(/[.!?;,]+/g,' '),en,b,true),t1=esPlain(String(target).replace(/[.!?;,]+/g,' '),en,a);if(same(g1,t1))return true;
+  const drop=(x,w)=>x.map(q=>q.replace(new RegExp('(^| )'+w+'(?= |$)'),'').trim()).filter(Boolean),thanks=/(^| )gracias( |$)/;
+  if(g.some(q=>thanks.test(q))&&!t.some(q=>thanks.test(q))&&same(drop(g,'gracias'),t))return true;
+  if(conv&&!/[?]/.test(target)){/* sí, not si (if) */const yes=x=>/^\W*sí\b(?=[,.\s!]|$)/iu.test(x)||/^\W*si[,.!]/i.test(x),lead=x=>{const w=(flat(x).match(/^(si|no)\b/)||[''])[0];return w==='si'&&x===t&&!yes(target)?'':w;},body=x=>flat(x).replace(/^(si|no) /,''),neg=/^(no|nunca|nada)\b/,gl=lead(g),tl=lead(t);
+    if(gl==='si'&&!tl&&body(g)===flat(t)&&!neg.test(flat(t)))return true;           /* "Sí, me levanto temprano" */
+    if(tl==='si'&&!gl&&body(t)===flat(g)&&flat(g).includes(' '))return true;        /* "Quiero ir al aeropuerto" for "Sí. Quiero ..." */
+    if(gl==='no'&&flat(g)==='no '+flat(t)&&tl==='no')return true;                   /* "No, no tengo hijos" */
+    if(tl==='no'&&!gl&&body(t)===flat(g)&&flat(g).includes(' ')&&/^no[.,]/i.test(target.trim()))return true;}  /* "Voy en camión" for "No. Voy ..." */
+  return false;}
+const esFlexNote=(target,en)=>'<b>'+esc(target)+'</b>'+(en?' · '+esc(en):'')+'<div class="why">Right too: Spanish lets you say it either way.</div>';
+/* how are you? any ordinary answer does, with the question back when the card asks it */
+function esHowAreYou(given,target,they){if(!/c[oó]mo (est[aá]s?|te va|le va|te fue|le fue|te sientes)|qu[eé] tal/i.test(they||''))return false;const g=strip(norm(given)),t=strip(norm(target)),re=/^(estoy |me fue )?(muy |todo |bastante )?(bien|mal|regular|excelente|genial|mas o menos)( muchas)?( gracias)?( (y (tu|usted)|como (estas?|te va|le va)))?$/;
+  if(!re.test(g)||!re.test(t))return false;const back=x=>(x.match(/( y tu| como (estas|te va))$/)?'tu':x.match(/( y usted| como (esta|le va))$/)?'usted':'');return !back(t)||back(g)===back(t);}
 /* Spanish: the who-word may be said as well ("Yo vivo en México", "¿Tú tienes hermanos?"), right before its own verb and never
    with another person's ("Yo vives"). */
 const ES_WHO={'yo':[/^i\b/,w=>!/(mos|n|s)$/.test(w)],'tú':[/^you\b/,w=>/(s|ste)$/.test(w)&&!/mos$/.test(w)],'nosotros':[/^we\b/,w=>/mos$/.test(w)],'nosotras':[/^we\b/,w=>/mos$/.test(w)]};
 function esAddedWho(a,tn){const gw=a.split(' ');for(let i=0;i<gw.length;i++){const rule=ES_WHO[gw[i]];if(!rule)continue;let k=i+1;while(/^(no|me|te|se|nos|lo|la|los|las|le|les|ya|también|siempre|nunca|casi|solo)$/.test(gw[k]||''))k++;
-    const v=gw[k];if(!v||!rule[0].test(String(fullGloss(v)||'').toLowerCase())||!rule[1](strip(v)))continue;const rest=gw.filter((_,q)=>q!==i).join(' '),hit=tn.findIndex(x=>strip(x)===strip(rest));if(hit>=0)return hit;}return -1;}
+    if(gw[i]==='nosotras'&&gw.some(w=>/os$/.test(w)&&!/mos$/.test(w)))continue;const v=gw[k];if(!v||!rule[0].test(String(fullGloss(v)||'').toLowerCase())||!rule[1](strip(v)))continue;const rest=gw.filter((_,q)=>q!==i).join(' '),hit=tn.findIndex(x=>strip(x)===strip(rest));if(hit>=0)return hit;}return -1;}
 /* The right spelling with the letters that differ from yours underlined (what's the same at the start and the end isn't). */
 function spellDiff(g,t){const a=[...norm(g)],b=[...t];let i=0;while(i<a.length&&i<b.length&&a[i]===b[i].toLowerCase())i++;
   let j=0;while(j<a.length-i&&j<b.length-i&&a[a.length-1-j]===b[b.length-1-j].toLowerCase())j++;
@@ -3600,6 +3638,7 @@ function restoreMarks(given,targets){const out=[];targets.forEach(t=>{const V={}
     let ch=false;const o=norm(given).split(' ').map(w=>{const r=V[strip(w)];if(r&&r!==w&&!known.has(w)){ch=true;return r;}return w;}).join(' ');if(ch&&!out.includes(o))out.push(o);});
   return out;}
 function judgeAll(given,A,en){let j=judgeAll0(given,A,en);if(j.ok)return j;
+  if(LANG.code==='es'&&!A.reply){const hit=A.own.concat(A.other||[]).find(t=>esFlex(given,t,en,false));if(hit)return {ok:true,exact:false,title:'That works too!',note:esFlexNote(A.own[0],en)};}
   /* (Round 12) letters typed twice for a marked one (acciuu), where they weren't turned as you typed */
   if(LANG.dbl){const dd=dblFix(given);if(dd!==given){const r=judgeAll0(dd,A,en);if(r.ok)return r;}}
   /* (Round 12) the marks of one right answer only, and the result must be right without counting a typo as well */
@@ -3953,7 +3992,7 @@ const lvPic=n=>{const context=window.WordamiDialogueCues?.image(n,S.me?.g);retur
 function lvPanel(pics,text){return '<div class="lv-panel"><div class="lv-pics">'+(pics||[]).map(lvPic).join('')+'</div><p>'+esc(text)+'</p></div>';}
 function lvBeat(beat,message){return '<div class="lv-panel lv-beat'+(beat[2]?' lv-essential-beat':'')+'"><div class="lv-pics">'+beat[0].map(lvPic).join('')+'</div><p'+(beat[2]?' class="lv-essential"':'')+'>'+esc(beat[1])+'</p>'+message+'</div>';}
 
-function lvGoals(){const C=CV,b=$('#lv-goals');if(!C||!b||!C.c.live)return;const got=id=>{const ix=C.lines.findIndex(l=>l.id===id);if(ix>=0)return ix<C.i;const choice=C.c.all.find(l=>l.kind==='c'&&l.id===id);return !!choice?.opts.some(o=>{const k=C.lines.findIndex(l=>l.id===o.line.id);return k>=0&&k<C.i;});},gs=C.c.live.goals,nx=gs.findIndex(g=>!got(g[1]));
+function lvGoals(){const C=CV,b=$('#lv-goals');if(!C||!b||!C.c.live)return;if(!C.c.live.goals?.length){b.hidden=true;return;}const got=id=>{const ix=C.lines.findIndex(l=>l.id===id);if(ix>=0)return ix<C.i;const choice=C.c.all.find(l=>l.kind==='c'&&l.id===id);return !!choice?.opts.some(o=>{const k=C.lines.findIndex(l=>l.id===o.line.id);return k>=0&&k<C.i;});},gs=C.c.live.goals,nx=gs.findIndex(g=>!got(g[1]));
   b.innerHTML=gs.map((g,k)=>'<span class="'+(got(g[1])?'got':k===nx?'next':'')+'" title="'+esc(g[0])+'">'+(got(g[1])?'✓':k===nx?'➜ '+esc(g[0]):'○')+'</span>').join('')+(nx<0?'<span class="got">All done</span>':'');}
 function lvHints(c,on){if(!c||!c.live)return;c.all.forEach(l=>{if(l.hintLv!==undefined){l.hint=l.hintLv;delete l.hintLv;}/* (3.220) a blanket "What do you say?" only where a picture caption already names the reply; elsewhere the line's own
      instruction stays ("Ask her to say it one more time"), or the learner could only guess */
@@ -4049,13 +4088,16 @@ function ltNegEcho(v,theyLt){if(/^(taip|ne)(\s|$)/.test(norm(v)))return false;
   return ltWords(v).some(w=>/^ne\S{3,}/.test(w)&&qv.some(q=>sameVerb(q,w)));}
 /* (3.206) a social formula (greeting, thanks, how-are-you answer, goodbye): the only kind borrowed from another scene */
 const SOCIAL=/^(labas|sveik\S*|laba|ačiū|dėkui|labai ačiū|prašau|nieko tokio|gerai|puikiai|neblogai|normaliai|iki|viso gero|malonu|sėkmės|labanakt)(\s|$)/;
-function lineNoNames(t,c){(c&&c.cast||[]).forEach(p=>{const f=nameForms(p.name,p.g);[f.voc,f.nom,p.name].filter(Boolean).forEach(nm=>{const q=nm.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+function lineNoNames(t,c){
+  if(LANG.code==='es'){const V='(?:doctora?|t[ií][oa]|mam[aá]|pap[aá]|señora?|licenciad[oa]|joven|amig[oa])';t=t.replace(new RegExp('^'+V+',\\s*(\\p{L})','iu'),(_,x)=>x.toUpperCase()).replace(new RegExp(',\\s*'+V+'(?=[,.!?])','giu'),'');}
+  (c&&c.cast||[]).forEach(p=>{const f=nameForms(p.name,p.g);[f.voc,f.nom,p.name].filter(Boolean).forEach(nm=>{const q=nm.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
   t=t.replace(new RegExp('^'+q+',\\s*(\\p{L})','u'),(_,x)=>x.toUpperCase()).replace(new RegExp(',\\s*'+q+'(?=[,.!?])','gu'),'');});});return t;}
 /* (3.222) what a miss is explained against: without the partner's name when you left it out, since it is optional */
-const explainLine=(given,ln)=>{if(LANG.code!=='lt'||!CV)return ln.lt;const bare=lineNoNames(ln.lt,CV.c),said=new Set(strip(given).split(' '));return bare!==ln.lt&&norm(bare)&&!strip(ln.lt).split(' ').some(w=>!strip(bare).split(' ').includes(w)&&said.has(w))?bare:ln.lt;};
+const explainLine=(given,ln)=>{if(!CV)return ln.lt;const bare=lineNoNames(ln.lt,CV.c),said=new Set(strip(given).split(' '));return bare!==ln.lt&&norm(bare)&&!strip(ln.lt).split(' ').some(w=>!strip(bare).split(' ').includes(w)&&said.has(w))?bare:ln.lt;};
 function replyOk(ln){const C=CV||{},they=C.quick?C.card&&C.card.they:C.prevP;let L=replyVariants(ln.lt);if(ln.manLine)L=L.concat(replyVariants(ln.manLine));
   /* (3.220) saying the person's name to them is a nice touch, not part of the message ("Labas, Rasa. Labai atsiprašau...") */
-  if(LANG.code==='lt')L=L.concat(L.map(t=>lineNoNames(t,C.c)).filter(t=>norm(t)&&!L.includes(t)));
+  L=L.concat(L.map(t=>lineNoNames(t,C.c)).filter(t=>norm(t)&&!L.includes(t)));if(LANG.code==='es'&&/^Me llamo /.test(ln.lt))L=L.concat(ln.lt.replace(/^Me llamo /,'Soy '),ln.lt.replace(/^Me llamo /,'Mi nombre es '));
+  if(LANG.code==='es')L=L.concat((window.WordamiSpanishReplies?.[ln.id]||[]).filter(t=>!L.includes(t)));
   const sib=new Set((ln.others||[]).map(o=>norm(o[0])));
   const knownLine=m=>ltWords(m.lt).every(w=>isName(w)||knownWord(w));
   /* (3.204) in a full conversation only a short social reply (both it and this line three words or fewer) is borrowed from another scene ("Gerai, ačiū"); a longer one keeps
@@ -4143,7 +4185,9 @@ function replyOk(ln){const C=CV||{},they=C.quick?C.card&&C.card.they:C.prevP;let
   return [...new Set(L)];}
 /* (Round 9) One judge for a reply, the same in Write it, Say it and Quick chat (Say it used a stricter one): the line's own
    words, then every other way the course accepts. hit = the accepted reply it matched. */
-function replyJudge(given,ln,okList){const j=judgeAll(given,{own:[ln.lt],other:okList.filter(v=>norm(v)!==norm(ln.lt)),reg:[]},'');
+function replyJudge(given,ln,okList){let j=judgeAll(given,{own:[ln.lt],other:okList.filter(v=>norm(v)!==norm(ln.lt)),reg:[],reply:true},'');
+  if(!j.ok&&LANG.code==='es'){const they=CV&&(CV.quick?CV.card?.they:CV.prevP),hit=okList.find(t=>esFlex(given,t,ln.en,true))||(esHowAreYou(given,ln.lt,they?.lt)?ln.lt:'');
+    if(hit){if(CV)CV.lastHit=hit;return {ok:true,exact:false,title:'That works too!',note:esFlexNote(ln.lt,ln.en),hit};}}
   if(!j.ok){const w=whyWrong(given,explainLine(given,ln)),ps=w&&w.typo?personSlip(w):null;if(ps)j.why=personWhy(ps)+w.cmp;else if(w&&w.html)j.why=w.html+w.cmp;}
   /* (3.201) the model shown is always the line itself, never a shortened variant it matched ("Taip, prašau Aš noriu") */
   if(j.ok&&j.note)j.note=j.note.replace(/^<b>[^<]*<\/b>/,'<b>'+esc(ln.lt)+'</b>');
@@ -4347,7 +4391,10 @@ function conversationGlossKnown(w,c,lineId){const entry=partnerPreparation(w,c,l
 function newInLine(lt,c,lineId){lineId=lineId||(c?.all||[]).find(l=>l.kind==='p'&&l.lt===lt)?.id;const names=lineNames(),vocs=nameVocs(c);return lt.split(/\s+/).map(t=>t.replace(/^[¿¡"(]+|[.,!?…:;")]+$/g,'')).filter(t=>{const w=norm(t),entry=partnerPreparation(w,c,lineId);
   if(entry?.kind==='greeting')return !conversationGlossKnown(w,c,lineId);
   return w&&/\p{L}/u.test(w)&&(vocs.has(w)&&!S.vocTip||!names.has(w)&&!knownWord(w)&&!conversationGlossKnown(w,c,lineId));});}
-function newGloss(t,c,lineId){const entry=partnerPreparation(norm(t),c,lineId);if(entry?.kind==='greeting')return entry.meaning;const v=nameVocs(c).get(norm(t));return v||entry?.meaning||glossOf(t);}
+function newGloss(t,c,lineId){const entry=partnerPreparation(norm(t),c,lineId);if(entry?.kind==='greeting')return entry.meaning;const v=nameVocs(c).get(norm(t));
+  /* (3.224) a word with several meanings shows the one it has in this line (LANG.sense: el baño, ¡qué padre!) */
+  if(!v&&!entry&&LANG.sense){const ln=(c?.all||[]).find(l=>l.id===lineId),ws=ln?norm(ln.lt).split(' '):[],k=ws.indexOf(norm(t)),g=k>=0?LANG.sense(ws,k):'';if(g)return g;}
+  return v||entry?.meaning||glossOf(t);}
 function theirLine(ln){const nw=newInLine(ln.lt,CV.c,ln.id).map(norm);
   const lt=ln.lt.split(/(\s+)/).map(tok=>{const m=tok.match(/^(.*?)([.,!?…]*)$/);if(!nw.includes(norm(m[1])))return esc(tok);const gl=newGloss(m[1],CV.c,ln.id);
     return '<span class="nw"'+(gl?' data-gl="'+esc(gl)+'" role="button" tabindex="0"':'')+'>'+esc(m[1])+'</span>'+esc(m[2]);}).join('');
@@ -4560,7 +4607,7 @@ const QCKEY='gintaras.qc.'+LANG_CODE;const qcSaved=()=>{try{return JSON.parse(lo
 function qcKeep(){const C=CV;if(!C?.quick)return;try{const q=qcSaved()||{any:!!C.any};q.at=Date.now();q.done=(C.off||0)+Math.max(C.i,C.completedThrough||0);q.support=C.support||{};q.transcripts=C.transcripts||{};q.round={version:2,pendingAttempts:C.pendingAttempts||{},practiceOnly:!!C.practiceOnly,gradedIds:[...C.roundGraded],again:[...C.again],up:[...C.up],right:C.right,graded:C.graded,mistakes:C.mistakes,nearly:C.nearly||0,turns:Math.max(C.turns,C.committedTurns||0),reviewed:[...C.reviewed],stronger:[...C.stronger],slipped:[...C.slipped]};localStorage.setItem(QCKEY,JSON.stringify(q));}catch(e){}}
 // A shuffled reply needs its situation and selected practice role, not the old script order.
 function cvStoryRoleCue(ln){const C=CV;if(!C||C.quick||!C.c.live?.retainRoleCue)return;const cue=qcPictureCue({id:ln.id,c:C.c,they:C.prevP});if(!cue?.role){if(!C.c.live?.replyBeats?.[ln.id])return;const msgs=$('#msgs');msgs.querySelectorAll('[data-story-outgoing]').forEach(el=>{if(el.dataset.storyOutgoing===ln.id)el.remove();});msgs.insertAdjacentHTML('beforeend',qcPictureMessage(cue,'').replace('<div ','<div data-story-outgoing="'+esc(ln.id)+'" '));C.beat=1;chatScroll();return;}const last=[...($('#msgs')?.children||[])].reverse().find(el=>el.matches('.msg.them')||el.querySelector('.msg.them')),message=last?.matches('.msg.them')?last:last?.querySelector('.msg.them');if(!message)return;last.outerHTML=qcPictureMessage(cue,message.outerHTML);C.beat=1;}
-function qcPictureCue(k){if(LANG.code!=='lt')return null;const choice=(k.c.all||[]).find(l=>l.kind==='c'&&l.opts.some(o=>o.line.id===k.id)),index=choice?.opts.findIndex(o=>o.line.id===k.id),role=choice&&k.c.live?.choiceVisuals?.[choice.id]?.options[index],beat=(!CV?.quick&&!document.querySelector('#msgs [data-ear] .earlt[hidden]')&&k.c.live?.storyReplyBeats?.[k.id])||k.c.live?.replyBeats?.[k.id]||(k.they&&k.c.live?.beats?.[k.they.id]),essential=[!role?.replaceBeatContext&&beat?.[2]?beat[1]:null,role?.context].filter(Boolean).join(' ');return role?{role,essential}:beat?{beat,essential}:null;}
+function qcPictureCue(k){if(LANG.code!=='lt'&&!k.c?.__dialogueContext)return null;const choice=(k.c.all||[]).find(l=>l.kind==='c'&&l.opts.some(o=>o.line.id===k.id)),index=choice?.opts.findIndex(o=>o.line.id===k.id),role=choice&&k.c.live?.choiceVisuals?.[choice.id]?.options[index],beat=(!CV?.quick&&!document.querySelector('#msgs [data-ear] .earlt[hidden]')&&k.c.live?.storyReplyBeats?.[k.id])||k.c.live?.replyBeats?.[k.id]||(k.they&&k.c.live?.beats?.[k.they.id]),essential=[!role?.replaceBeatContext&&beat?.[2]?beat[1]:null,role?.context].filter(Boolean).join(' ');return role?{role,essential}:beat?{beat,essential}:null;}
 function qcPictureMessage(cue,message){if(!cue)return message;const pictures=cue.role?'<div class="qc-role-visual" role="img" aria-label="'+esc(cue.role.label)+'">'+cue.role.html+'</div>':cue.beat[0].map(lvPic).join('');return '<div class="lv-panel lv-beat qc-cue'+(cue.essential?' lv-essential-beat':'')+'">'+(cue.role?'<p class="qc-role-label">Practice role</p>':'')+'<div class="lv-pics"'+(cue.role?'':' role="img" aria-label="'+esc(cue.beat[1])+'"')+'>'+pictures+'</div>'+(cue.essential?'<p class="lv-essential">'+esc(cue.essential)+'</p>':'')+message+'</div>';}
 function qcNext(){const C=CV;if(!C)return;qcKeep();if(!C.base)C.base=C.queue.length;
   /* (Round 12) the same counter as lessons: this reply's number of all of them, the ones answered before a refresh included */
@@ -4833,6 +4880,7 @@ function readyPlan(){const steps=[],lastDone=[];let ahead=0;
   WordamiLearnerArt.files(LANG.code).forEach(file=>extra.add(absUrl(file)));
   if(LANG.code==='lt')WordamiLithuanianArt.files().forEach(file=>extra.add(absUrl(file)));
   if(LANG.code==='lt')[...WordamiStairwellStory.files(),...WordamiRiverStory.files(),...WordamiLanguageEveningStory.files(),...WordamiDialogueCues.files(),...WordamiDialogueAudio.files(),...WordamiMarketWriting.files()].forEach(file=>extra.add(absUrl(file)));
+  if(LANG.code==='es')WordamiSpanishCues.files().forEach(file=>extra.add(absUrl(file)));
   {const mine=artLook(S.look);if(mine)extra.add(absUrl(artFile(mine.face,mine.top)));}
   filesOf(due).concat(picsOf(due)).forEach(f=>extra.add(f));
   Object.keys(S.replies||{}).forEach(k=>{const r=S.replies[k],c=CONV_BY[unitOf(k)];if(c&&r&&r.due<=soon)convFiles(c).forEach(f=>extra.add(f));});
@@ -4880,6 +4928,7 @@ function offlineFiles(){const me=S.voice||'ona';const set=new Set();Object.keys(
   WordamiLearnerArt.files(LANG.code).forEach(file=>set.add(absUrl(file)));
   if(LANG.code==='lt')WordamiLithuanianArt.files().forEach(file=>set.add(absUrl(file)));
   if(LANG.code==='lt')[...WordamiStairwellStory.files(),...WordamiRiverStory.files(),...WordamiLanguageEveningStory.files(),...WordamiDialogueCues.files(),...WordamiDialogueAudio.files(),...WordamiMarketWriting.files()].forEach(file=>set.add(absUrl(file)));
+  if(LANG.code==='es')WordamiSpanishCues.files().forEach(file=>set.add(absUrl(file)));
   CONVS.forEach(c=>convFiles(c).concat(castPictureFiles(c)).forEach(f=>set.add(f)));(typeof picFor==='function'?ITEMS.map(i=>picFor(i.lt)):Object.values(EMOJI)).forEach(v=>{if(v&&v[0]!=='#')set.add(absUrl(picFile(v)));});return [...set].filter(f=>!GONE.has(f));}
 /* a recording's size from its length (about 6 KB for each second of speech), an emoji picture's about 4 KB, a drawn one's about 7 KB */
 function fileBytes(f){const m=/\/([a-z]+)_([a-z]+\d+)\.mp3/.exec(f);if(!m)return f.includes('/art-v2/')?30000:f.endsWith('.webp')?7800:4000;const t=(SMAP[m[1]]||{})[m[2]];if(!t)return 300000;let end=0;for(const k in t)end=Math.max(end,t[k][0]+t[k][1]);return Math.round(end*6100+4000);}
@@ -5083,7 +5132,7 @@ function personalise(){const m=S.me||{};const g=m.g==='f'?'f':'m';
     const a=persAudio(x,role,o);x.au=a.id===x.id?null:a.id;x.ht=x.au?a.text:null;
     /* (3.220) a line recorded in a woman's words ("pati") turns into a man's ("pats") only once his recording exists, so what he
        reads is what he hears; until then his form counts too, and a note says which is his */
-    if(o.g==='m'&&/~m/.test(a.id)&&!audioAt(a.id)){const his=x.lt;x.lt=persText(x.lt0,role,Object.assign({},o,{g:'mx'}));x.au=null;x.ht=null;x.alt=[his].concat(x.alt||[]);x.note='A man says "'+his+'".';x.manLine=his;}else x.manLine=null;
+    if((o.g==='m'&&/~m/.test(a.id)||LANG.code==='es'&&role==='me'&&/~n?f/.test(a.id))&&!audioAt(a.id)){const his=x.lt;x.lt=persText(x.lt0,role,Object.assign({},o,{g:'mx'}));x.au=null;x.ht=null;x.alt=[his].concat(x.alt||[]);x.note=(o.g==='f'?'A woman says "':'A man says "')+his+'".';x.manLine=his;}else x.manLine=null;
     if(job&&x.kind==='m'&&x.lt0===PERS.studentLine&&!x.preserveStudentRole){x.lt=PERS.jobLine(job,o.g);x.en="I'm "+job[1]+'.';x.hint='Say what you do for work';
       x.au=meText(x.lt)||null;x.ht=null;}
     /* a woman's version becomes the answer; the man's still counts, with a note */

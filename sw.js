@@ -8,7 +8,7 @@
    - Fonts and the sign-in library from CDNs: saved copy first.
    - Supabase (accounts, leaderboard) is never touched.
    - Notifications: a push shows on the phone, unless the app is open on screen, which then shows it itself. */
-const SHELL = 'gintaras-shell-v295';
+const SHELL = 'gintaras-shell-v296';
 const AUDIO = 'gintaras-audio-v2';
 const CDN = 'gintaras-cdn-v1';
 const PICS = 'gintaras-pics-v1';
@@ -74,6 +74,7 @@ CORE.push("pics/art-v2/ruta-greets.webp","pics/art-v2/ruta-points-seat.webp","pi
 for(const file of ['morning','day','evening','hello','semantic-how-are-you','semantic-bye','es-door-v3','cafe','station','a1x-parkas','es-park','portrait-mariana','portrait-diego'].map(n=>'pics/art-v2/'+n+'.webp'))if(!CORE.includes(file))CORE.push(file);
 for(const file of WordamiLearnerArt.files('lt'))if(!CORE.includes(file))CORE.push(file);
 for(const file of WordamiLithuanianArt.files())if(!CORE.includes(file))CORE.push(file);
+CORE.push('spanish-dialogue-context.js');  // its pictures are saved by the app when Spanish is the language
 for(const file of ['lithuanian-dialogue-context.js',...WordamiDialogueCues.files()])if(!CORE.includes(file))CORE.push(file);
 self.addEventListener('install', e => {
   e.waitUntil(Promise.all([
