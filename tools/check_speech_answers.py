@@ -35,7 +35,7 @@ def main():
       with sync_playwright() as w:
         b=w.chromium.launch(channel='chrome',headless=True);c=b.new_context(service_workers='block');c.add_init_script(FAKE_SR);p=c.new_page();p.goto(f'http://127.0.0.1:{server.server_port}/?lang=lt');ready(p)
         for name,target,english,said,passed in CASES:
-            result=p.evaluate("""({target,english,said})=>{const mic=document.createElement('button'),out=document.createElement('p');let result;hear(target,mic,out,(score,text,error,hit)=>result={score,text,error,hit},english);testRecognizer.onresult({results:[[{transcript:said}]]});return {...result,status:out.textContent};}""",dict(target=target,english=english,said=said))
+            result=p.evaluate("""async ({target,english,said})=>{const mic=document.createElement('button'),out=document.createElement('p');let result;hear(target,mic,out,(score,text,error,hit)=>result={score,text,error,hit},english);testRecognizer.onresult({results:[[{transcript:said}]]});/* a short word waits for its second saying */for(let k=0;k<40&&!result;k++)await new Promise(r=>setTimeout(r,100));return {...result,status:out.textContent};}""",dict(target=target,english=english,said=said))
             assert (result['score']>=.75)==passed,(name,result)
             rows.append(dict(name=name,expected_pass=passed,result=result));print(name,passed,flush=True)
         # Spanish keeps the same language boundary and may not drop a negation.

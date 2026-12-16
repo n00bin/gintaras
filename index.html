@@ -604,6 +604,8 @@ div.done:not(.unit){text-align:center;display:grid;gap:14px;padding-top:24px}
 .turn .lb.right{border-color:var(--ok);background:var(--ok-soft)}
 .gfill{font-family:var(--display);font-size:28px;font-weight:600;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 16px;margin:16px 0 10px}
 .gfill .fw{display:inline-flex;align-items:flex-end;gap:2px}
+.caught{font-size:20px;font-weight:700;line-height:1.7}.caught .miss{color:var(--muted);letter-spacing:1px;font-weight:400}.spk.mic.wait{opacity:.55}
+@media (max-height:760px){#stage:has(#mic) .prompt-mascot{display:none}}
 .hintline{font-size:20px;gap:6px 14px;margin:8px 0 4px;color:var(--muted)}.hintline .hl{width:.62em;border-bottom:2px solid currentColor;margin:0 1px 4px}
 .gfill .lb{width:1.05em;height:1.45em;padding:0;text-align:center;font:inherit;color:var(--fg);background:var(--surface-2);border:none;border-bottom:3px solid var(--amber);border-radius:6px 6px 0 0}
 .gfill .lb:focus{outline:2px solid var(--amber);outline-offset:-2px}
@@ -1253,9 +1255,9 @@ details.tipcard.tipmore{padding-top:12px;padding-bottom:12px}details.tipcard.tip
 /* APP_RELEASE is the version people see (1.0, 1.0.1 for fixes, 1.1 for new features, 2.0 for big changes).
    APP_VERSION is the build number behind it: raise it by one with every release, together with SHELL in sw.js.
    Add each release to CHANGELOG.md. */
-const APP_RELEASE='3.231';
-const APP_VERSION=303;
-const WHATS_NEW='New words now go from easy to hard, and a word is no longer asked for right after you were shown it.';
+const APP_RELEASE='3.232';
+const APP_VERSION=304;
+const WHATS_NEW='The microphone hears you better. It tells you when to speak, keeps the words it caught, and takes what you said right.';
 if(typeof document!=='undefined'){const v=document.getElementById('splash-v');if(v)v.textContent='Version '+APP_RELEASE;}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function norm(s){return s.toLowerCase().replace(/[.,!?;:"'¿¡]/g,'').replace(/\s+/g,' ').trim();}
@@ -1294,7 +1296,9 @@ document.write('<script src="lang/'+LANG_CODE+'.js"><\/script>');
 <script src="market-writing-cues.js"></script>
 <script>
 /* If the language file didn't load (no signal and not saved yet), say so instead of showing a blank screen. */
-if(typeof LANG==='undefined'||typeof COURSE==='undefined'){document.body.insertAdjacentHTML('beforeend','<div style="position:fixed;inset:0;z-index:99999;background:#f4efe6;color:#222;display:grid;place-items:center;padding:24px;text-align:center;font:17px system-ui"><div><p>The course didn\'t load. Check your connection and try again.</p><p><button onclick="location.reload()" style="font:inherit;padding:10px 18px">Try again</button></p></div></div>');throw new Error('language file did not load');}
+if(typeof LANG!=='undefined'&&typeof COURSE!=='undefined')try{sessionStorage.removeItem('gintaras.retry');}catch(e){}
+else{/* (3.232) a weak signal: one more go by itself */try{if(navigator.onLine&&!sessionStorage.getItem('gintaras.retry')){sessionStorage.setItem('gintaras.retry','1');setTimeout(()=>location.reload(),1200);}}catch(e){}
+document.body.insertAdjacentHTML('beforeend','<div style="position:fixed;inset:0;z-index:99999;background:#f4efe6;color:#222;display:grid;place-items:center;padding:24px;text-align:center;font:17px system-ui"><div><p>The course didn\'t load. Check your connection and try again.</p><p><button onclick="location.reload()" style="font:inherit;padding:10px 18px">Try again</button></p></div></div>');throw new Error('language file did not load');}
 /* ===================== STATE ===================== */
 const KEY=LANG_CODE==='lt'?'gintaras.v2':'gintaras.v2.'+LANG_CODE;
 /* Settings that belong to you rather than to one language: About me, your face, sound and display choices, study
@@ -4839,22 +4843,61 @@ function soundKey(w){return strip(w).replace(/[^a-z]/g,'')
   .replace(/ck/g,'k').replace(/qu/g,'kv').replace(/w/g,'v').replace(/x/g,'ks').replace(/[yj]/g,'i').replace(/ee/g,'i').replace(/oo/g,'u')
   .replace(/(.)\1+/g,'$1');}
 function editDistance(a,b){const m=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){let p=m[0];m[0]=i;for(let j=1;j<=b.length;j++){const t=m[j];m[j]=Math.min(m[j]+1,m[j-1]+1,p+(a[i-1]===b[j-1]?0:1));p=t;}}return m[b.length];}
-/* Compares what the browser heard with the line, word by word, by sound. Short words must match; longer ones may be one sound off
-   (two for long words) because speech services spell unfamiliar words loosely, but the last sound must always match. */
-function matchScore(said,target){const tw=norm(target).split(' ').filter(Boolean);const sw=norm(said).split(' ').filter(Boolean);
-  const near=(a,b)=>{if(a===b)return true;if(strip(a)===strip(b))return judgeTyped(a,[b]).ok;if(/\d/.test(a+b))return false;
-    /* Negation changes the answer, even when the rest sounds almost identical. */
-    if(LANG_CODE==='lt'&&(strip(a)==='ne'+strip(b)||strip(b)==='ne'+strip(a)))return false;
-    if(realWord(a)&&realWord(b))return false;
-    const ka=soundKey(a),kb=soundKey(b);if(!ka||!kb)return false;if(ka===kb)return true;const n=Math.max(ka.length,kb.length);if(n<4)return false;
-    if(ka.slice(-1)!==kb.slice(-1))return false; /* the ending carries the meaning (kalbu = I speak, kalbi = you speak) */
-    return editDistance(ka,kb)<=(n>=8?2:1);};
-  /* Match tokens one to one: repeated words and extra negation cannot reuse one sound. */
-  const owners=new Map(),take=(k,seen)=>{const choices=sw.map((w,i)=>({w,i})).filter(x=>near(tw[k],x.w)).sort((a,b)=>(b.w===tw[k])-(a.w===tw[k]));
-    for(const {i} of choices){if(seen.has(i))continue;seen.add(i);if(!owners.has(i)||take(owners.get(i),seen)){owners.set(i,k);return true;}}return false;};
-  tw.forEach((w,k)=>take(k,new Set()));const coverage=owners.size/Math.max(tw.length,sw.length,1),mapped=sw.map((w,i)=>tw[owners.get(i)]||w);
-  const orderOK=LANG.freeOrder===false?mapped.join(' ')===tw.join(' '):fixedOk(mapped.join(' '),tw.join(' '));
-  return coverage===1&&orderOK?1:Math.min(.74,coverage);}
+/* ---- (3.232) Hearing you. Said right has to count as right: what a phone writes down is not what you said, so words are
+   compared by how they sound in that language, "8" is ocho, a name is whatever the phone made of it, and an "um" or a word said
+   twice is nothing. What changes the meaning still counts against it: another word of the course, a negation, another number. */
+const SAY_NUM={lt:[[/^nul/,0],[/^vien(as|a|i|os|o|am|ai|us)?$/,1],[/^(du|dvi|dviem|dvieju)$/,2],[/^(trys|tris|trims|triju)$/,3],[/^ketur(i|ios|is|ias)$/,4],[/^penk(i|ios|is|ias)$/,5],[/^ses(i|ios|is|ias)$/,6],[/^septyn(i|ios|is|ias)$/,7],[/^astuon(i|ios|is|ias)$/,8],[/^devyn(i|ios|is|ias)$/,9],[/^desimt(is|ies)?$/,10],[/^vienuolik/,11],[/^dvylik/,12],[/^trylik/,13],[/^keturiolik/,14],[/^penkiolik/,15],[/^sesiolik/,16],[/^septyniolik/,17],[/^astuoniolik/,18],[/^devyniolik/,19],[/^dvidesimt/,20],[/^trisdesimt/,30],[/^keturiasdesimt/,40],[/^penkiasdesimt/,50],[/^sesiasdesimt/,60],[/^septyniasdesimt/,70],[/^astuoniasdesimt/,80],[/^devyniasdesimt/,90],[/^simt/,100],
+    [/^pirm(a|as|os|oji|aji|ą)$/,1],[/^antr(a|as|os|oji)$/,2],[/^treci(a|as|os|oji)$/,3],[/^ketvirt(a|as|os|oji)$/,4],[/^penkt(a|as|os|oji)$/,5],[/^sest(a|as|os|oji)$/,6],[/^septint/,7],[/^astunt/,8],[/^devint/,9],[/^desimt(a|as|os|oji)$/,10]],
+  es:[[/^cero$/,0],[/^un[oa]?$/,1],[/^dos$/,2],[/^tres$/,3],[/^cuatro$/,4],[/^cinco$/,5],[/^seis$/,6],[/^siete$/,7],[/^ocho$/,8],[/^nueve$/,9],[/^diez$/,10],[/^once$/,11],[/^doce$/,12],[/^trece$/,13],[/^catorce$/,14],[/^quince$/,15],[/^dieciseis$/,16],[/^diecisiete$/,17],[/^dieciocho$/,18],[/^diecinueve$/,19],[/^veinte$/,20],[/^veintiun[oa]?$/,21],[/^veintidos$/,22],[/^veintitres$/,23],[/^veinticuatro$/,24],[/^veinticinco$/,25],[/^veintiseis$/,26],[/^veintisiete$/,27],[/^veintiocho$/,28],[/^veintinueve$/,29],[/^treinta$/,30],[/^cuarenta$/,40],[/^cincuenta$/,50],[/^sesenta$/,60],[/^setenta$/,70],[/^ochenta$/,80],[/^noventa$/,90],[/^cien(to)?$/,100]],
+  fr:[[/^zero$/,0],[/^une?$/,1],[/^deux$/,2],[/^trois$/,3],[/^quatre$/,4],[/^cinq$/,5],[/^six$/,6],[/^sept$/,7],[/^huit$/,8],[/^neuf$/,9],[/^dix$/,10],[/^onze$/,11],[/^douze$/,12],[/^treize$/,13],[/^quatorze$/,14],[/^quinze$/,15],[/^seize$/,16],[/^vingts?$/,20],[/^trente$/,30],[/^quarante$/,40],[/^cinquante$/,50],[/^soixante$/,60],[/^cents?$/,100]]};
+const sayNum=w=>{const k=strip(w),x=(SAY_NUM[LANG.code]||[]).find(([r])=>r.test(k));return x?x[1]:null;};
+const SAY_NO={lt:/^(ne|nė)$/,es:/^(no|nunca|jamás)$/,fr:/^(ne|pas|jamais|non)$/};
+const SAY_UM=/^(u+m+|u+h+|e+h+|e+m+|h+m+|m+h*m*|a+h+|euh|ahm|ehm|este|nu)$/;
+/* a word by its sound: what is written differently but said the same has one key */
+function sayKey(w){
+  if(LANG.code==='es')return strip(w).replace(/ch/g,'X').replace(/h/g,'').replace(/ll/g,'y').replace(/v/g,'b').replace(/qu(?=[ei])/g,'k').replace(/g(?=[ei])/g,'j').replace(/gu(?=[ei])/g,'g').replace(/c(?=[ei])/g,'s').replace(/z/g,'s').replace(/[cq]/g,'k').replace(/w/g,'u').replace(/(.)\1+/g,'$1').replace(/[^a-zX]/g,'');
+  if(LANG.code==='fr'){let k=norm(w).normalize('NFC').replace(/œ/g,'e').replace(/[àâ]/g,'a').replace(/[îï]/g,'i').replace(/ô/g,'o').replace(/[ûùü]/g,'u').replace(/ç/g,'s').replace(/[èêë]/g,'E').replace(/é/g,'E');
+    if(/^(les|des|mes|tes|ses|ces|est|et|ai|es)$/.test(k))return k==='est'||k==='es'||k==='et'||k==='ai'?'E':k[0].replace('c','s')+'E';
+    k=k.replace(/(er|ez|ait|ais|aient|ai|et|ée|Ee|Ees|Es)$/,'E').replace(/([^aeiou])ent$/,'$1').replace(/e?s$/,m=>m.length>1?'':'').replace(/ph/g,'f').replace(/ch/g,'X').replace(/gn/g,'N').replace(/h/g,'').replace(/eau|au/g,'o').replace(/(ain|ein|in|im|un|um)(?![aeiouEnm])/g,'I').replace(/(an|am|en|em)(?![aeiouEnm])/g,'A').replace(/(on|om)(?![aeiouEnm])/g,'O').replace(/oi/g,'wa').replace(/ou/g,'U').replace(/ai|ei/g,'E').replace(/eu/g,'e')
+      .replace(/qu/g,'k').replace(/c(?=[eiyE])/g,'s').replace(/g(?=[eiyE])/g,'j').replace(/c/g,'k').replace(/y/g,'i').replace(/z/g,'s').replace(/(.)\1+/g,'$1');
+    while(k.length>1&&/[stdxpe]$/.test(k))k=k.slice(0,-1);return k.replace(/[^a-zA-Z]/g,'');}
+  return soundKey(w);}
+/* what the phone wrote, as words: 8:00, 8h and 15 € are said in words */
+function sayWords(t){const cur={lt:'eurų',es:'euros',fr:'euros'}[LANG.code]||'';
+  return norm(String(t).replace(/(\d{1,2})\s?[h:.](\d\d)\b/gi,(m,a,b)=>a+(LANG.code==='fr'?' heures ':' ')+(b==='00'?'':b)).replace(/(\d)\s?h\b/gi,'$1 heures').replace(/€\s?(\d+)/g,'$1 '+cur+' ').replace(/(\d)\s?€/g,'$1 '+cur+' ').replace(/\$\s?(\d+)/g,'$1 pesos ').replace(/(\d)\s?\$/g,'$1 pesos ').replace(/[’]/g,"'").replace(/[-–…]/g,' ')).split(' ').filter(Boolean);}
+/* number words side by side as one number, so "treinta y cinco" meets "35": [{w, ks:[places]}] */
+function sayGroups(ws,digits){if(!digits)return ws.map((w,k)=>({w,ks:[k]}));const out=[];
+  for(let k=0;k<ws.length;k++){let n=/^\d+$/.test(ws[k])?null:sayNum(ws[k]);if(n==null){out.push({w:ws[k],ks:[k]});continue;}const ks=[k];
+    for(let j=k+1;j<ws.length;j++){const and=/^(y|et|ir)$/.test(ws[j])&&j+1<ws.length,m=sayNum(ws[and?j+1:j]);if(m==null)break;
+      const v=m===100&&n<10&&n>0?n*100:n===4&&m===20?80:n>=20&&n%10===0&&m<(n===60||n===80?20:10)&&m>0?n+m:n>=100&&n%100===0&&m<100?n+m:null;if(v==null)break;n=v;if(and)ks.push(j++);ks.push(j);k=j;}
+    out.push({w:String(n),ks});}return out;}
+/* Which words of the line were said. {ok: all of it, got: places heard, text} */
+function sayCheck(said,target,before){const tw=sayWords(target),raw=sayWords(said),no=SAY_NO[LANG.code]||/^$/,mine=w=>GLUE[w]==='your name'||PERS.baseNames.includes(w)||!!(S.me&&S.me.name)&&norm(S.me.name+' '+(typeof ltName==='function'?ltName(S.me.name,S.me.g)||'':'')).split(' ').includes(w);
+  const sw=raw.filter((w,i)=>tw.includes(w)||!SAY_UM.test(w)).filter((w,i,a)=>i===0||w!==a[i-1]||tw.some((x,k)=>k&&x===w&&tw[k-1]===w));
+  /* the whole line said twice is the line */
+  for(let r=3;r>1;r--)if(sw.length>tw.length&&sw.length%r===0){const n=sw.length/r;if(sw.every((w,i)=>sayKey(w)===sayKey(sw[i%n]))){sw.length=n;break;}}
+  const tg=sayGroups(tw,sw.some(w=>/^\d+$/.test(w))),sg=sayGroups(sw,tw.some(w=>/^\d+$/.test(w)));
+  const near=(a,b)=>{if(a===b)return true;if(/\d/.test(a+b))return false;
+    /* a word on its own: druska or druską can't be told apart by ear; in a sentence the ending counts */
+    if(strip(a)===strip(b))return judgeTyped(a,[b]).ok||tw.length===1||LANG.code!=='lt'&&(strip(a).length<=3||!(realWord(a)&&realWord(b)));
+    if(LANG.code==='lt'&&(strip(a)==='ne'+strip(b)||strip(b)==='ne'+strip(a)))return false;
+    const ka=sayKey(a),kb=sayKey(b);if(!ka||!kb)return false;if(LANG.code!=='lt'&&ka===kb)return true;
+    if(realWord(a)&&realWord(b))return false;if(ka===kb)return true;const n=Math.max(ka.length,kb.length);if(n<4)return false;
+    if(ka.slice(-1)!==kb.slice(-1))return false;return editDistance(ka,kb)<=(n>=8?2:1);};
+  const owners=new Map(),fits=(t,w)=>near(t,w)||mine(t)&&!no.test(w)&&!tw.some(x=>x!==t&&near(x,w));
+  const take=(k,seen)=>{const c=sg.map((x,i)=>({w:x.w,i})).filter(x=>fits(tg[k].w,x.w)).sort((a,b)=>(b.w===tg[k].w)-(a.w===tg[k].w)||Math.abs(a.i-k)-Math.abs(b.i-k));
+    for(const {i} of c){if(seen.has(i))continue;seen.add(i);if(!owners.has(i)||take(owners.get(i),seen)){owners.set(i,k);return true;}}return false;};
+  tg.forEach((x,k)=>take(k,new Set()));
+  const got=new Set([...owners.values()].flatMap(k=>tg[k].ks)),extra=sg.filter((x,i)=>!owners.has(i)).map(x=>x.w),named=tw.some(mine);
+  /* je (ne) sais pas: the ne is hardly ever said */
+  if(LANG.code==='fr')tw.forEach((w,k)=>{if(/^(ne|n')$/.test(w)&&tw.some((x,j)=>j>k&&got.has(j)&&/^(pas|jamais|plus|rien)$/.test(x)))got.add(k);});
+  const all=new Set([...got,...(before||[])]),mapped=sg.map((x,i)=>owners.has(i)?tg[owners.get(i)].ks.map(k=>tw[k]).join(' '):null).filter(Boolean).join(' ');
+  const again=w=>tw.some(t=>{const x=sayKey(t),y=sayKey(w);return near(t,w)||!realWord(w)&&x.length>=4&&editDistance(x,y)<=2;}),known=extra.filter(w=>realWord(w)&&!again(w)),strange=extra.filter(w=>!known.includes(w)&&!again(w)),bad=extra.some(w=>no.test(w)||/\d/.test(w))||known.length>(before&&before.size?1:0)||strange.length>(tw.length>=3?1:0)+(named?1:0);
+  const ordered=got.size<tw.length||mapped===tw.join(' ')||(LANG.freeOrder===false?mapped===tw.filter((w,k)=>[...owners.values()].some(o=>tg[o].ks.includes(k))).join(' '):fixedOk(mapped,tw.join(' ')));
+  /* the same sounds cut into words another way (iki pasimatymo, ikipasimatymo) */
+  const glued=sg.length!==tw.length&&!extra.some(w=>no.test(w))&&sw.map(sayKey).join('')===tw.map(sayKey).join('')&&sayKey(tw.join('')).length>=4;
+  const ok=glued||all.size===tw.length&&!bad&&ordered;return {ok,got:ok?new Set(tw.keys()):all,tw,text:said,share:ok?1:Math.min(.74,all.size/Math.max(tw.length,1)*(bad?.6:1))};}
+function matchScore(said,target){return sayCheck(said,target).share;}
 function speechTargets(target){return [...new Set([].concat(target).flatMap(t=>{const d=dropWho(t);return dropOk(t)&&sayable(d)?[t,d]:[t];}))];}
 /* Listens once in Lithuanian and scores what the browser heard against the target line.
    onResult(score, heardText) on a result, or onResult(0, '', errorCode) when it could not listen at all. */
@@ -4889,28 +4932,55 @@ let autoMicT=null;
    by itself after the voice */
 document.addEventListener('click',e=>{if(e.isTrusted&&e.target.closest&&e.target.closest('#mic,.spk.mic')&&typeof S!=='undefined'&&S&&!S.micUsed){S.micUsed=today();save();}},true);
 function autoMic(mic,ms){clearTimeout(autoMicT);if(!S.micUsed)return;autoMicT=setTimeout(()=>{if(document.contains(mic)&&!activeRec&&$('#guide').hidden&&!$('#sheet').hidden){mic.__auto=true;mic.click();}},ms);}
-function stopHearing(){clearTimeout(autoMicT);recStop();if(activeRec){activeRec.__stopped=true;try{activeRec.abort();}catch(e){}activeRec=null;}document.querySelectorAll('.spk.mic.on').forEach(m=>m.classList.remove('on'));}
+function stopHearing(){hearRun++;clearTimeout(autoMicT);recStop();if(activeRec){activeRec.__stopped=true;try{activeRec.abort();}catch(e){}activeRec=null;}document.querySelectorAll('.spk.mic.on,.spk.mic.wait').forEach(m=>m.classList.remove('on','wait'));}
+/* (3.232) Listens until it has really heard you. "Say it now" waits for the microphone to be open (it came first, and your first
+   word was lost); what was heard so far counts even when the phone never calls it final; a silence, or a phone that stops by itself,
+   starts it again without a tap; the words it caught stay caught, so you never have to say it all again.
+   A short word said once often comes back as nothing at all, however clear it was (cero, vous: measured with the course's own
+   recordings); said twice with the microphone kept open it is heard. So a short word is asked for twice, and once is enough. */
+let hearRun=0;
+const SAY_WAIT=1500;
 function hear(target,mic,out,onResult,english){const targets=speechTargets(target);
   if(!SR){out.textContent='This browser can\'t listen. Say it out loud and compare with the recording.';return onResult(0,'','unsupported');}
   if(!navigator.onLine){out.textContent='The microphone check needs internet. Say it out loud and compare with the recording.';return onResult(0,'','offline');}
-  stopHearing();stopAllAudio();const rec=new SR();activeRec=rec;rec.lang=LANG.speech;rec.interimResults=false;rec.maxAlternatives=5;
-  mic.classList.add('on');out.innerHTML='<b>Listening…</b> say it now.';let got=false;
-  rec.onresult=e=>{got=true;const alts=[...e.results[0]].map(a=>a.transcript);let best=alts[0]||'',score=0;
-    let hit=targets[0];alts.forEach(a=>targets.forEach(t=>{const sc=matchScore(a,t);if(sc>score){score=sc;best=a;hit=t;}}));
-    if(score>=0.75){sfx('good');out.innerHTML='I heard “<b>'+esc(best)+'</b>”. <span class="ok">That matches.</span>';}
-    else if(score>=0.4)out.innerHTML='I heard “<b>'+esc(best)+'</b>”. Close! Play the recording once more and try again.';
-    else out.innerHTML='I heard “<b>'+esc(best)+'</b>”. Not quite. Listen again (try the slow button), then have another go.';
-    onResult(score,best,null,hit);};
-  rec.onerror=ev=>{got=true;const why={'not-allowed':'The microphone is blocked for this page. Allow it in your browser\'s site settings. Meanwhile you record yourself and compare.',
-      'service-not-allowed':'The microphone is blocked for this page. Allow it in your browser\'s site settings. Meanwhile you record yourself and compare.',
-      'language-not-supported':'Your device\'s speech recognition doesn\'t understand '+LANG.en+'. You record yourself and compare instead.',
-      'network':'The microphone check needs internet. You record yourself and compare instead.',
-      'no-speech':'I didn\'t hear anything. Tap the microphone and speak a little louder.',
-      'audio-capture':'No microphone was found. You record yourself and compare instead.'}[ev.error];
-    if(ev.error==='aborted')return;out.textContent=why||'I couldn\'t hear that. Tap the microphone and try again.';
-    onResult(0,'',ev.error==='no-speech'?null:ev.error);};
-  rec.onend=()=>{mic.classList.remove('on');if(activeRec===rec)activeRec=null;if(!got&&!rec.__stopped)out.textContent='I didn\'t catch that. Tap the microphone and try again.';};
-  try{rec.start();}catch(e){mic.classList.remove('on');out.textContent='I couldn\'t start the microphone. Try again.';}}
+  stopHearing();stopAllAudio();const run=hearRun,hold=mic.__hold||(mic.__hold={tries:0,got:new Map()}),live=()=>run===hearRun&&document.contains(mic)||run===hearRun&&!mic.isConnected;
+  let over=false,again=0,voice=false,heardNow=[],passT=null,openT=null,holdT=null;const short=targets.every(t=>sayWords(t).join('').length<=8&&sayWords(t).length<=2),ask=short?'say it now, <b>twice</b>.':'say it now.';
+  /* the big button at the bottom is always in view: it says what the microphone is doing, and the rest is scrolled up to it */
+  const foot=$('#btn-check'),footed=()=>foot&&foot.disabled&&$('#stage')?.contains(mic),was=footed()?(mic.__foot=mic.__foot||foot.textContent):'';
+  const cue=t=>{if(was&&footed())foot.textContent=t||was;},see=()=>{if(!mic.isConnected)return;const box=$('#stage')?.parentElement,end=Math.max(out.getBoundingClientRect().bottom,mic.getBoundingClientRect().bottom),edge=document.querySelector('#sheet .foot')?.getBoundingClientRect().top;if(box&&edge&&end>edge-8)box.scrollTop+=end-edge+8;};
+  const line=b=>'<span class="caught" lang="'+LANG.code+'">'+sayWords(b.hit).map((w,k)=>b.got.has(k)?'<b class="ok">'+esc(w)+'</b>':'<span class="miss" aria-label="not heard yet">'+'_'.repeat(Math.min(8,Math.max(2,w.length)))+'</span>').join(' ')+'</span>';
+  const judge=alts=>{let best=null;alts.forEach(a=>targets.forEach(t=>{const c=sayCheck(a,t,hold.got.get(t));c.hit=t;c.full=c.ok&&sayCheck(a,t).ok;if(!best||c.share>best.share)best=c;}));return best;};
+  const close=()=>{over=true;clearTimeout(passT);clearTimeout(openT);clearTimeout(holdT);mic.classList.remove('on','wait');cue('');const r=activeRec;activeRec=null;if(r){r.__stopped=true;try{r.abort();}catch(e){}}};
+  const finish=b=>{if(over||!live())return;close();hold.tries++;
+    if(b.ok){sfx('good');out.innerHTML='I heard “<b>'+esc(b.full?b.text:b.hit)+'</b>”. <span class="ok">That matches.</span>';return onResult(1,b.full?b.text:b.hit,null,b.hit);}
+    hold.got.set(b.hit,b.got);const left=b.tw.length-b.got.size,some=b.got.size>0;
+    out.innerHTML=some&&left?line(b)+'<br>Got '+(b.got.size===1?'that word':'those '+b.got.size+' words')+'. Now just say the missing '+(left===1?'one':left)+', or all of it.':'I heard “<b>'+esc(b.text)+'</b>”. '+(some?'There was something extra in there. Try once more.':'Not quite. Listen again (try the slow button), then have another go.');see();
+    onResult(b.share,b.text,null,b.hit);if(some&&left&&hold.tries<4&&document.contains(mic))autoMic(mic,1100);};
+  const quiet=()=>{if(over||!live())return;if(heardNow.length)return finish(judge(heardNow));
+    if(again<2){again++;activeRec=null;setTimeout(()=>{if(!over&&live())open();},250);return;}
+    close();hold.tries++;out.textContent=voice?'I can hear your voice, but I couldn\'t make out the words. Hold the phone a little closer and tap the microphone, or record yourself and compare.':'No sound is reaching me. Check that nothing else is using the microphone, then tap it and try again, or record yourself and compare.';onResult(0,'',null);const r=document.querySelector('#torec,#ctorec');if(r)r.hidden=false;see();};
+  const open=()=>{const rec=new SR();let ended=false,ready=false;activeRec=rec;rec.lang=LANG.speech;rec.interimResults=true;rec.maxAlternatives=8;rec.continuous=short;
+    const on=()=>{if(ready||over||activeRec!==rec)return;ready=true;clearTimeout(openT);mic.classList.remove('wait');mic.classList.add('on');cue(short?'Listening. Say it now, twice':'Listening. Say it now');if(!heardNow.length)out.innerHTML=again?'<b>Still listening…</b> '+ask:'<b>Listening…</b> '+ask;see();if(short)wait(9000);};
+    /* kept open, it has to be told when to stop */
+    const wait=ms=>{clearTimeout(holdT);holdT=setTimeout(()=>{if(over||activeRec!==rec)return;rec.__stopped=true;try{rec.abort();}catch(e){}quiet();},ms);};
+    const end=()=>{if(ended||rec.__stopped||activeRec!==rec)return;ended=true;quiet();};
+    mic.classList.add('wait');cue('Opening the microphone…');if(!again)out.textContent='Opening the microphone…';see();clearTimeout(openT);openT=setTimeout(on,SAY_WAIT);
+    rec.onaudiostart=on;rec.onspeechstart=()=>{voice=true;on();cue('I can hear you…');if(!heardNow.length&&!over)out.innerHTML='<b>I can hear you…</b>'+(short?' Say it once more.':'');if(short)wait(6000);};
+    rec.onresult=e=>{if(over||rec.__stopped)return;on();const rs=[...e.results].map(r=>({final:r.isFinal!==false,alts:[...r].map(a=>a.transcript)})).filter(r=>r.alts.some(a=>a&&a.trim()));if(!rs.length)return;
+      const top=rs.map(r=>r.alts[0]),alts=[...new Set([top.join(' ')].concat(rs.flatMap((r,i)=>r.alts.map(a=>top.map((t,j)=>j===i?a:t).join(' ')))).concat(top[top.length-1]))];
+      heardNow=alts;const b=judge(alts),fin=rs.every(r=>r.final);clearTimeout(passT);
+      if(fin&&(b.ok||!short))return finish(b);if(short)wait(1800);out.innerHTML=b.got.size?line(b):'<b>I can hear you…</b>';cue('I can hear you…');see();if(b.ok)passT=setTimeout(()=>finish(b),350);};
+    rec.onerror=ev=>{if(over||rec.__stopped)return;const er=ev.error;
+      if(/^(no-speech|aborted)$/.test(er)||er==='network'&&again<1||er==='not-allowed'&&again>0){if(er==='not-allowed')again=2;setTimeout(end,400);return;}
+      const why={'not-allowed':'The microphone is blocked for this page. Allow it in your browser\'s site settings. Meanwhile you record yourself and compare.',
+        'service-not-allowed':'The microphone is blocked for this page. Allow it in your browser\'s site settings. Meanwhile you record yourself and compare.',
+        'language-not-supported':'Your device\'s speech recognition doesn\'t understand '+LANG.en+'. You record yourself and compare instead.',
+        'network':'The microphone check needs internet. You record yourself and compare instead.',
+        'audio-capture':'No microphone was found. You record yourself and compare instead.'}[er];
+      close();out.textContent=why||'I couldn\'t hear that. Tap the microphone and try again.';onResult(0,'',er);};
+    rec.onend=end;
+    try{rec.start();}catch(e){if(again){again=2;return end();}close();out.textContent='I couldn\'t start the microphone. Try again.';}};
+  open();}
 function convFinish(){lvHints(CV&&CV.c,false);cvDrop();const C=CV;const secs=Math.round((Date.now()-C.startedAt)/1000);const st=convState(C.c.id);
   if(C.redo)return redoFinish(C,st);
   /* (Round 11) every reply said (into the mic, recorded, or out loud and checked yourself) finishes Say it; only the microphone
