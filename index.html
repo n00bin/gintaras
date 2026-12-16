@@ -604,6 +604,7 @@ div.done:not(.unit){text-align:center;display:grid;gap:14px;padding-top:24px}
 .turn .lb.right{border-color:var(--ok);background:var(--ok-soft)}
 .gfill{font-family:var(--display);font-size:28px;font-weight:600;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 16px;margin:16px 0 10px}
 .gfill .fw{display:inline-flex;align-items:flex-end;gap:2px}
+.hintline{font-size:20px;gap:6px 14px;margin:8px 0 4px;color:var(--muted)}.hintline .hl{width:.62em;border-bottom:2px solid currentColor;margin:0 1px 4px}
 .gfill .lb{width:1.05em;height:1.45em;padding:0;text-align:center;font:inherit;color:var(--fg);background:var(--surface-2);border:none;border-bottom:3px solid var(--amber);border-radius:6px 6px 0 0}
 .gfill .lb:focus{outline:2px solid var(--amber);outline-offset:-2px}
 .turn .hint.big{font-family:var(--display);font-size:24px;font-weight:600;color:var(--fg)}
@@ -1252,9 +1253,9 @@ details.tipcard.tipmore{padding-top:12px;padding-bottom:12px}details.tipcard.tip
 /* APP_RELEASE is the version people see (1.0, 1.0.1 for fixes, 1.1 for new features, 2.0 for big changes).
    APP_VERSION is the build number behind it: raise it by one with every release, together with SHELL in sw.js.
    Add each release to CHANGELOG.md. */
-const APP_RELEASE='3.230';
-const APP_VERSION=302;
-const WHATS_NEW='Spanish has more to do: write your own message, spoken requests, full conversations and new grammar practice.';
+const APP_RELEASE='3.231';
+const APP_VERSION=303;
+const WHATS_NEW='New words now go from easy to hard, and a word is no longer asked for right after you were shown it.';
 if(typeof document!=='undefined'){const v=document.getElementById('splash-v');if(v)v.textContent='Version '+APP_RELEASE;}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function norm(s){return s.toLowerCase().replace(/[.,!?;:"'¿¡]/g,'').replace(/\s+/g,' ').trim();}
@@ -2310,17 +2311,35 @@ const REVIEW_CUE={build:1,tiles:1,gaps:1,mc_en_lt:1,mc_lt_en:1,listen:1};
 /* written from the audio only once you have recalled it from memory yourself (a step reached by right answers, not one
    assumed from a long interval: the audio would otherwise be the first time you meet it in the review) */
 const recalledBefore=it=>{const r=rec(it.id);return r.st!=null&&r.st>=2&&!!r.recD;};
+/* (3.231) Every step is harder than the one before: typed with the first letter given, a gap in its phrase, typed or said from
+   nothing, written from the audio. (3.199 had put the whole word first, then the gap: harder, then easier.) The hint never
+   shows the answer, so the word is still recalled before anything gives it away. */
+const firstTimeBack=it=>{const r=rec(it.id);return !(r.lvl>0)||ladderStep(it)<=0;};
 function recallTypes(it){const r=rec(it.id),s=r.lvl>0?ladderStep(it):0;
   return s<=0?['type']:s===1?['cloze']:s>=3&&recalledBefore(it)?['type','speak','dictate']:['type','type','speak'];}
 function recallEx(it){const ex=exFor(it,recallTypes(it));
-  return !ex.passage&&!ex.functionReady&&REVIEW_CUE[ex.type]?contextualExercise({type:'type',item:it}):ex;}
+  const out=!ex.passage&&!ex.functionReady&&REVIEW_CUE[ex.type]?contextualExercise({type:'type',item:it}):ex;
+  return out.type==='type'&&!out.passage&&!out.functionReady&&firstTimeBack(it)?Object.assign(out,{hint:true}):out;}
+/* the first letter of each word, and a line for every other one; a word of one or two letters keeps its first letter to itself */
+function hintHtml(it){const L=c=>/\p{L}/u.test(c),ws=it.lt.split(/\s+/).map(w=>{const cs=[...w],n=cs.filter(L).length;let k=0;return '<span class="fw">'+cs.map(c=>!L(c)?'<span>'+esc(c)+'</span>':!k++&&n>2?'<span>'+esc(c)+'</span>':'<span class="hl"></span>').join('')+'</span>';});
+  const n=[...it.lt].filter(L).length;return '<div class="gfill hintline" role="img" aria-label="Hint: '+n+' letter'+(n===1?'':'s')+(it.lt.split(/\s+/).some(w=>[...w].filter(L).length>2)?', first letter '+esc(it.lt.split(/\s+/).filter(w=>[...w].filter(L).length>2).map(w=>[...w].find(L)).join(', ')):'')+'">'+ws.join('')+'</div>';}
+/* (3.231) A new word's cards in one lesson go from easy to hard, whatever order the shuffle gave: picked, then spelled with help
+   (tiles, missing letters, the words of a phrase), a gap, then written or said from nothing. The places stay, only the cards move. */
+const CLIMB={mc_lt_en:0,mc_en_lt:0,listen:0,tiles:1,build:1,gaps:1,cloze:2,type:3,speak:3,dictate:4};
+function climb(q){const met=q.filter(e=>e.type==='intro'&&e.item).map(e=>e.item);
+  for(const it of met){const at=q.findIndex(e=>e.type==='intro'&&e.item===it),ks=[];q.forEach((e,k)=>{if(k>at&&e.item===it&&CLIMB[e.type]!=null&&!e.mixed)ks.push(k);});
+    const cards=ks.map(k=>q[k]).map((e,i)=>({e,i})).sort((a,b)=>CLIMB[a.e.type]-CLIMB[b.e.type]||a.i-b.i).map(x=>x.e);ks.forEach((k,i)=>{q[k]=cards[i];});}
+  return q;}
+/* a new word's first card you make yourself: spelled with help */
+function helpEx(it){const single=it.lt.split(' ').length<2,n=[...it.lt].filter(c=>/\p{L}/u.test(c)).length,ex=exFor(it,single?n>13?['gaps']:n>=4?['gaps','tiles']:['tiles']:['gaps','build']);
+  return /^(tiles|build|gaps)$/.test(ex.type)?ex:single?{type:'tiles',item:it}:{type:'build',item:it};}
 /* Picking from choices is only for the very first check of a word. From its second showing on you produce it:
    type it, spell it, fill the gap. */
 const SECOND=['type','type','gaps','tiles','cloze'];
 const PROD={type:1,cloze:1,dictate:1,speak:1,tiles:1,build:1,frame:1,gaps:1};
 /* Known words climb a ladder at their reviews, one step for each right answer, down one for a miss:
    build it from pieces → fill the gap → type it (or say it) → write what you hear. */
-const LADDER=['build','cloze','type','dictate'],LADDER_NAME=['build it','fill the gap','type it','write what you hear'];
+const LADDER=['build','cloze','type','dictate'],LADDER_NAME=['type it with a hint','fill the gap','type it','write what you hear'];
 function ladderStep(it){const r=rec(it.id),s=r.st!=null?r.st:Math.max(0,Math.min(3,r.lvl-1));
   /* a word you've known for a week or more starts at typing it: tiles and gaps are for the first days */
   return (r.ivl||0)>=7||r.lvl>=3?Math.max(2,s):s;}
@@ -2444,10 +2463,10 @@ function buildSession(items,mode,lesson,part,deferDraw=false){personalise();cons
        A phrase made only of words you already know ("Gerai, ačiū") skips its New word card and gets just the second check. */
     shuffle(items).forEach((it,k)=>{const meet=(!taught(it)||freshHere(it,lesson))&&!mine.includes(norm(it.lt));
       /* (Round 11) a phrase of words you know is made three times too: built or filled in, then written in full twice */
-      if(meet&&isCombo(it)){head.push({type:'intro',item:it});rest.push(Object.assign(exFor(it,['gaps','build']),{combo:true}));rest.push({type:'type',item:it,combo:true});rest.push({type:'type',item:it,combo:true,late:true});return;}
+      if(meet&&isCombo(it)){head.push({type:'intro',item:it});rest.push(Object.assign(helpEx(it),{combo:true}));rest.push({type:'type',item:it,combo:true});rest.push({type:'type',item:it,combo:true,late:true});return;}
       if(meet)head.push({type:'intro',item:it});const a=exFor(it,meet?EASY.filter(t=>t!=='listen'&&t!=='tiles'):typesFor(it)); /* (Round 9) a new word is picked first, then spelled */
       if(wait)head.push(wait);wait=a;
-      let b=exFor(it,meet?SECOND:typesFor(it),a.type);if(meet&&!PROD[b.type])b={type:'type',item:it};if(b.type===a.type&&a.type!=='type')b={type:'type',item:it}; /* a fallback (no gap for a one-word cloze) can land on the first card's kind */
+      let b=meet?helpEx(it):exFor(it,typesFor(it),a.type);if(b.type===a.type&&a.type!=='type')b={type:'type',item:it}; /* a fallback (no gap for a one-word cloze) can land on the first card's kind */
       rest.push(b);
       /* (Round 11) about one word in three is also said, from the English. (Round 12) it is one of its three cards you make */
       const said=a.type!=='speak'&&k%3===1;if(said)rest.push({type:'speak',item:it,fresh:meet,blind:true});
@@ -2529,6 +2548,7 @@ function buildSession(items,mode,lesson,part,deferDraw=false){personalise();cons
   if(mode==='lesson'&&lesson&&!lesson.speak&&!trickyNow){const mk=makePick(lesson,items.length>=6?3:2,items);if(mk.length)queue.push(...mk.map(m=>({type:'make',sent:m})));}
   if(mode==='lesson'&&!trickyNow)queue=spreadCards(queue,head.length);
   if(!trickyNow)queue=planPrune(queue,mode,lesson);
+  if(mode==='lesson'&&!trickyNow)queue=climb(queue);
   if(mode==='review'&&!trickyNow&&!queue.some(e=>!STEPLESS[e.type])){Q=null;return nothingToReview();}
   prePics(queue.map(e=>e.item).filter(Boolean));
   Q={queue,idx:0,correct:0,total:queue.filter(e=>!STEPLESS[e.type]).length,items,mode,lesson,part:part||null,answer:null,startedAt:Date.now(),wrongOnce:{},barPct:0,knownBefore:learned().length,crownsBefore:crownSnap()};
@@ -2622,7 +2642,7 @@ function keepPlace(){if(!Q||!['lesson','review','check'].includes(Q.mode))return
   try{const old=localStorage.getItem(RESKEY),p=old&&JSON.parse(old);if(Q.mode==='lesson')localStorage.removeItem(RESKEY+'.held');
     else if(p&&p.mode==='lesson'&&p.idx<p.queue.length)localStorage.setItem(RESKEY+'.held',old);}catch(e){}
   try{localStorage.setItem(RESKEY,JSON.stringify({at:Date.now(),mode:Q.mode,lesson:id(Q.lesson),idx:Q.idx,correct:Q.correct,total:Q.total,items:Q.items.map(id),wrongOnce:Q.wrongOnce,
-    ups:Q.ups||0,nearly:Q.nearly||0,selfRated:Q.selfRated||0,selfOk:Q.selfOk||0,dueN:Q.dueN||0,waitN:Q.waitN||0,planN:Q.planN,totMax:Q.totMax||0,barPct:Q.barPct||0,gone:Q.gone||0,missN:Q.missN||0,fillN:Q.fillN||0,spkOk:Q.spkOk,spkSelfOk:Q.spkSelfOk,spkMic:Q.spkMic||0,spkRec:Q.spkRec||0,spkSelf:Q.spkSelf||0,laterN:Q.laterN||0,selfBare:Q.selfBare||0,saidSelf:Q.saidSelf||0,typedSay:Q.typedSay||0,recall:Q.recall||0,shownN:Q.shownN||0,tricky:Q.tricky,part:Q.part,okP:Q.okP,mkTip:Q.mkTip,draft:Q.draft,startedAt:Q.startedAt,unit:id(Q.unit),boss:Q.boss,missed:Q.missed&&Q.missed.map(id),backN:Q.backN,madeLt:Q.madeLt,knownBefore:Q.knownBefore,crownsBefore:Q.crownsBefore,
+    ups:Q.ups||0,nearly:Q.nearly||0,selfRated:Q.selfRated||0,selfOk:Q.selfOk||0,dueN:Q.dueN||0,waitN:Q.waitN||0,planN:Q.planN,totMax:Q.totMax||0,barPct:Q.barPct||0,gone:Q.gone||0,missN:Q.missN||0,fillN:Q.fillN||0,spkOk:Q.spkOk,spkSelfOk:Q.spkSelfOk,spkMic:Q.spkMic||0,spkRec:Q.spkRec||0,spkSelf:Q.spkSelf||0,laterN:Q.laterN||0,selfBare:Q.selfBare||0,saidSelf:Q.saidSelf||0,typedSay:Q.typedSay||0,recall:Q.recall||0,shownN:Q.shownN||0,tricky:Q.tricky,part:Q.part,okP:Q.okP,mkTip:Q.mkTip,draft:Q.draft,startedAt:Q.startedAt,unit:id(Q.unit),boss:Q.boss,missed:Q.missed&&Q.missed.map(id),backN:Q.backN,madeLt:Q.madeLt,leaks:Q.leaks,knownBefore:Q.knownBefore,crownsBefore:Q.crownsBefore,
     queue:Q.queue.map(e=>Object.assign({},e,{item:id(e.item),items:e.items&&e.items.map(id),unit:id(e.unit),lesson:id(e.lesson),drill:e.drill?DRILLS.indexOf(e.drill):undefined,line:id(e.line),others:e.others&&e.others.map(id)}))}));}catch(e){}}
 function dropPlace(){try{localStorage.removeItem(RESKEY);const h=localStorage.getItem(RESKEY+'.held');if(h){const p=JSON.parse(h);p.gone=1;localStorage.setItem(RESKEY,JSON.stringify(p));localStorage.removeItem(RESKEY+'.held');}}catch(e){}}
 function savedPlace(){try{const p=JSON.parse(localStorage.getItem(RESKEY)||'null');if(!p||Date.now()-p.at>12*3600e3||p.idx>=p.queue.length)return null;
@@ -2634,7 +2654,7 @@ function resumePlace(){const p=savedPlace();if(!p)return renderBite();personalis
   let idx0=p.idx;const raw=queue.slice();queue.length=0;raw.forEach((e,k)=>{if(bad(e,k)){if(k<p.idx)idx0--;}else queue.push(e);});
   if(!queue.slice(idx0).some(e=>!STEPLESS[e.type])){dropPlace();return renderBite();}p.idx=Math.max(0,idx0);
   Q={queue,idx:p.idx,correct:p.correct,total:p.total,items:p.items.map(i=>BYID[i]).filter(Boolean),mode:p.mode,lesson:p.lesson?LESSON_BY[p.lesson]:null,part:p.part||null,okP:p.okP||{},mkTip:p.mkTip,draft:p.draft,answer:null,startedAt:Date.now()-Math.max(0,(p.at||Date.now())-(p.startedAt||p.at||Date.now())),tricky:p.tricky,
-    wrongOnce:p.wrongOnce||{},barPct:p.barPct||0,knownBefore:p.knownBefore,crownsBefore:p.crownsBefore,ups:p.ups,nearly:p.nearly,selfRated:p.selfRated,selfOk:p.selfOk||0,dueN:p.dueN||0,waitN:p.waitN||0,planN:p.planN,totMax:p.totMax||0,gone:p.gone||0,missN:p.missN||0,fillN:p.fillN||0,spkOk:p.spkOk||{},spkSelfOk:p.spkSelfOk||{},spkMic:p.spkMic||0,spkRec:p.spkRec||0,spkSelf:p.spkSelf||0,laterN:p.laterN||0,selfBare:p.selfBare||0,saidSelf:p.saidSelf||0,typedSay:p.typedSay||0,recall:p.recall||0,shownN:p.shownN||0,unit:p.unit?UNIT_BY[p.unit]:undefined,boss:p.boss,missed:p.missed?p.missed.map(i=>BYID[i]).filter(Boolean):undefined,backN:p.backN,madeLt:p.madeLt};
+    wrongOnce:p.wrongOnce||{},barPct:p.barPct||0,leaks:p.leaks,knownBefore:p.knownBefore,crownsBefore:p.crownsBefore,ups:p.ups,nearly:p.nearly,selfRated:p.selfRated,selfOk:p.selfOk||0,dueN:p.dueN||0,waitN:p.waitN||0,planN:p.planN,totMax:p.totMax||0,gone:p.gone||0,missN:p.missN||0,fillN:p.fillN||0,spkOk:p.spkOk||{},spkSelfOk:p.spkSelfOk||{},spkMic:p.spkMic||0,spkRec:p.spkRec||0,spkSelf:p.spkSelf||0,laterN:p.laterN||0,selfBare:p.selfBare||0,saidSelf:p.saidSelf||0,typedSay:p.typedSay||0,recall:p.recall||0,shownN:p.shownN||0,unit:p.unit?UNIT_BY[p.unit]:undefined,boss:p.boss,missed:p.missed?p.missed.map(i=>BYID[i]).filter(Boolean):undefined,backN:p.backN,madeLt:p.madeLt};
   if(Q.mode==='check'&&(!Q.unit||!Q.boss)){Q=null;dropPlace();return renderBite();}
   new Set(queue.map(e=>e.item?unitOf(e.item.id):null).filter(Boolean)).forEach(u=>preloadUnit(u));preloadPics();openSheet();renderStep();putDraft();}
 /* New words become future reviews, so with a big pile waiting (30 or more) a new lesson asks you to review first. Once a day you can say "Learn anyway". */
@@ -2753,8 +2773,29 @@ function renderStep(){if(Q){Q.__rd=Q.__rdk===Q.idx?(Q.__rd||0)+1:0;Q.__rdk=Q.idx
 /* (Round 7) What happens to the card about to be shown, before anything is drawn: its New word card goes in first, a card
    that can't be asked yet is taken out or moved. drawStep runs it, and so does "Move on by itself", to see what comes next. */
 /* (Round 7) praise is in Lithuanian only with a word you've met ("Gerai!" showed before Gerai's card, "Šaunu!" never has one) */
-function praiseTitle(){const met=(LANG.praise||[]).filter(p=>{const i=ITEMS.find(x=>norm(x.lt)===norm(p));return !!i&&taught(i);}),all=['Correct!'].concat(met);
+function praiseTitle(){const met=(LANG.praise||[]).filter(p=>{const i=ITEMS.find(x=>norm(x.lt)===norm(p));return !!i&&taught(i)&&!(Q&&Q.queue&&askedSoon().some(t=>hasWords(p,t)||hasWords(t,p)));}),all=['Correct!'].concat(met);
   return all[Math.floor(Math.random()*all.length)];}
+/* (3.231) Never ask for a word the learner has just been shown or told. Every card leaves a note of what it gave away (its own
+   word, the choices, the spare tiles, a phrase around it, the answer under it); a card that asks for one of those waits
+   until other cards have come between. */
+const ASKS=/^(type|cloze|speak|dictate|tiles|build|gaps)$/;
+const hasWords=(text,target)=>{const b=ltWords(target);if(!b.length)return false;return (' '+ltWords(text).join(' ')+' ').includes(' '+b.join(' ')+' ');};
+const askedFor=e=>e.type==='cloze'&&e.word?e.word:e.item.lt;
+function noteShown(){if(!Q||!Q.__drawn||Q.__drawn.k===Q.idx)return;const e=Q.__drawn.e,n=Q.shownN||0,st=$('#stage'),out=[];Q.__drawn=null;
+  if(e.item)out.push(e.item.lt);if(e.line)out.push(e.line.lt);if(e.sent)out.push(e.sent.lt);(e.items||[]).forEach(i=>out.push(i.lt));
+  const en=/^(mc_lt_en|listen)$/.test(e.type);
+  st.querySelectorAll('[lang="'+LANG.code+'"],.chip,.opt,.frame,.ctxline,.lt-after,'+(STEPLESS[e.type]?'b,i,em,':'')+'.gap').forEach(x=>{if(en&&x.matches('.opt'))return;out.push(x.innerText||x.textContent||'');});
+  if(/[^\x00-\x7f]|^(?!Correct|Nearly|Not|No |That|Here)/.test($('#fb-title').textContent||''))out.push($('#fb-title').textContent);
+  document.querySelectorAll('#fb-ans b,#fb-ans [lang="'+LANG.code+'"]').forEach(x=>out.push(x.innerText||x.textContent||''));
+  Q.leaks=(Q.leaks||[]).filter(x=>n-x[0]<3);Q.leaks.push([n,[...new Set(out.map(x=>ltWords(x).join(' ')).filter(Boolean))]]);}
+/* how many cards ago (1 = the card before, 3 at most) this card's answer was given away; 0 = not lately. A word spelled like its
+   English (hotel) can't be kept back, and help the learner asked for is theirs. */
+function leakedAgo(e){if(!e||!e.item||!ASKS.test(e.type)||e.helped||hasWords(e.item.en||'',askedFor(e)))return 0;const t=askedFor(e),n=Q.shownN||0;let d=0;
+  (Q.leaks||[]).forEach(([k,ws])=>{const a=n-k+1;if(a<=3&&(!d||a<d)&&ws.some(w=>hasWords(w,t)))d=a;});return d;}
+/* the words the next few cards ask for: never a wrong choice or a spare tile now */
+const askedSoon=()=>{const out=[];for(let m=Q.idx+1;m<Q.queue.length&&out.length<4;m++){const e=Q.queue[m];if(e.item&&ASKS.test(e.type))out.push(askedFor(e));}return out;};
+/* a later card that can come now: a word already met, its own cards still in order, nothing it asks for just shown */
+const canJump=(q,m)=>{const x=q[m];return !!x.item&&!STEPLESS[x.type]&&rec(x.item.id).seen&&!(x.at!=null&&(Q.shownN||0)-x.at<5)&&!leakedAgo(x)&&!q.slice(Q.idx,m).some(y=>y.item===x.item||(y.items||[]).includes(x.item));};
 function settleCard(){if(!Q||Q.idx>=Q.queue.length)return false;
   // All entry points, including raw, resumed and retry cards, pass this policy before conversion or drawing.
   {const ex=Q.queue[Q.idx];if(ex.type==='match'&&ex.items.some(contextualPassage)){const items=ex.items.filter(i=>!contextualPassage(i));if(items.length<3){Q.queue.splice(Q.idx,1);Q.total=Math.max(1,Q.total-1);Q.gone=(Q.gone||0)+1;}else Q.queue[Q.idx]={...ex,items};return true;}
@@ -2775,7 +2816,7 @@ function settleCard(){if(!Q||Q.idx>=Q.queue.length)return false;
       /* (Round 6) a sentence card's other words (and its choices), a listening card's lines: taught first, or the card waits */
       if(!need&&(e.drill||e.type==='hear'||e.type==='make')){const c=wordsNeed(cardWords(e),(Q.items||[]).concat(!Q.part&&Q.lesson&&Q.lesson.items||[]));
         if(c.bad||e.drill&&!c.need.length&&!optsNow(persDrill(e.drill)).length){Q.queue.splice(Q.idx,1);Q.total=Math.max(1,Q.total-1);Q.gone=(Q.gone||0)+1;return true;}need=c.need.find(i=>!shown(i));}
-      if(need){Q.queue.splice(Q.idx,0,{type:'intro',item:need});return true;}}
+      if(need){if(need===e.item&&/^(type|speak|dictate)$/.test(e.type)&&!e.passage&&!e.functionReady)Q.queue[Q.idx]=Object.assign({},e,{type:'type',hint:true});Q.queue.splice(Q.idx,0,{type:'intro',item:need});return true;}}
     /* (offline) a listening card whose recording isn't on this device is asked another way: never a silent card */
     if(e.item&&/^(listen|dictate)$/.test(e.type)&&!hearable(e.item)){Q.queue[Q.idx]=Object.assign({},e,{type:e.type==='listen'?'mc_en_lt':'type'});return true;}
     if(e.type==='hear'&&e.line&&!hearable(e.line,castVoice(e.line.conv.cast[e.line.who]||e.line.conv.cast[0]))){Q.queue.splice(Q.idx,1);Q.total=Math.max(1,Q.total-1);Q.gone=(Q.gone||0)+1;return true;}
@@ -2786,7 +2827,7 @@ function settleCard(){if(!Q||Q.idx>=Q.queue.length)return false;
     else if(learn&&(Q.mode==='review'||e.mixed)&&e.type==='cloze'&&e.word&&!e.passage&&!e.retry&&!e._gapOk){const asked=new Set(Q.queue.slice(0,Q.idx).filter(x=>x.item&&x.item!==e.item&&!STEPLESS[x.type]&&ltWords(x.item.lt).length===1).map(x=>norm(x.item.lt.replace(/[.,!?¿¡…–]/g,''))));
       if(asked.has(norm(e.word))){const g=clozePick(e.item,asked);Q.queue[Q.idx]=g?Object.assign({},e,g,{_gapOk:1}):Object.assign({},e,{type:'type',_gapOk:1});return true;}}
     /* (3.199) the same for a review card saved by an older version (a resumed review): recall first, tiles only when asked for */
-    else if((Q.mode==='review'||e.mixed)&&e.item&&!e.passage&&!e.functionReady&&!e.easy&&!e.helped&&!e.retry&&!e.owed&&!e.extra&&REVIEW_CUE[e.type]){Q.queue[Q.idx]=Object.assign({},e,{type:'type'});return true;}
+    else if((Q.mode==='review'||e.mixed)&&e.item&&!e.passage&&!e.functionReady&&!e.easy&&!e.helped&&!e.retry&&!e.owed&&!e.extra&&REVIEW_CUE[e.type]){Q.queue[Q.idx]=Object.assign({},e,{type:'type',hint:firstTimeBack(e.item)});return true;}
     /* (3.199) a review asks the shorter word first: a phrase that contains it (Labas rytas, then Labas) shows and plays it in
        its result, and a listening card owed from an older saved review waits until the word's own card has been asked */
     if(learn&&!Q.tricky&&(Q.mode==='review'||e.mixed)&&e.item&&!e.retry&&!STEPLESS[e.type]){const q=Q.queue,ws=new Set(ltWords(e.item.lt)),first=(x,m)=>!q.slice(0,m).some(y=>y.item===x.item);
@@ -2794,14 +2835,21 @@ function settleCard(){if(!Q||Q.idx>=Q.queue.length)return false;
       const j=q.findIndex((x,m)=>m>Q.idx&&x.item&&x.item!==e.item&&!x.retry&&!x.owed&&!STEPLESS[x.type]&&(Q.mode==='review'||x.mixed)&&first(x,m)&&first(x,Q.idx)&&
         ltWords(x.item.lt).length<ws.size&&ltWords(x.item.lt).every(w=>ws.has(w)));
       if(j>0){const x=q[j];q.splice(j,1);q.splice(Q.idx,0,x);return true;}}
+    {const d=learn&&!Q.__calm?leakedAgo(e):0;if(d){const q=Q.queue,t=askedFor(e),j=q.findIndex((x,m)=>m>Q.idx&&canJump(q,m)&&!hasWords(x.item.lt,t));
+      if(j>0){const x=q[j];q.splice(j,1);q.splice(Q.idx,0,x);return true;}
+      if(d<3){if((Q.gapN||0)<6){const ok=i=>i!==e.item&&!hasWords(i.lt,t)&&peek(i.id).intro&&!q.slice(Math.max(0,Q.idx-3)).some(x=>x.item===i||(x.items||[]).includes(i)),mine=i=>(Q.items||[]).includes(i),pool=shuffle(practised().filter(ok)),o=pool.find(i=>!mine(i))||pool[0]||shuffle((Q.items||[]).filter(ok))[0];
+          if(o){Q.gapN=(Q.gapN||0)+1;q.splice(Q.idx,0,{type:'mc_lt_en',item:o,extra:true,force:true});return true;}}
+        /* nothing left to put in between: a missed word comes back another day, not straight after its answer */
+        if(q.length>1&&(e.retry||q.slice(0,Q.idx).some(x=>x.item===e.item&&ASKS.test(x.type)))){q.splice(Q.idx,1);Q.total=Math.max(1,Q.total-1);Q.gone=(Q.gone||0)+1;return true;}}}}
     /* never the same word on two cards in a row, even after cards were taken out or came back: a later card about another
        word (one you've met) is shown first */
     {const q=Q.queue,same=(a,b)=>a===b||!!a&&!!b&&norm(a.lt)===norm(b.lt),about=(x,i)=>!!x&&(same(x.item,i)||(x.items||[]).some(y=>same(y,i)));let pv=Q.idx-1;while(pv>=0&&STEPLESS[q[pv].type])pv--;
       /* (Round 12) three other cards between two about one word, not only one */
       const back=[];for(let m=Q.idx-1;m>=0&&back.length<3;m--)if(!STEPLESS[q[m].type])back.push(q[m]);
       if(learn&&!Q.__calm&&e.item&&!STEPLESS[e.type]&&back.some(x=>about(x,e.item))){
-        const j=q.findIndex((x,m)=>m>Q.idx&&(x.type==='make'&&!x.retry&&!e.retry||x.item&&!STEPLESS[x.type]&&!about(x,e.item)&&rec(x.item.id).seen&&!(x.at!=null&&(Q.shownN||0)-x.at<5)&&!back.some(b=>about(b,x.item))&&!about(q[m-1]===e?null:q[m-1],e.item)&&!about(q[m+1],e.item)));
-        if(j>0){q[Q.idx]=q[j];q[j]=e;return true;}
+        const j=q.findIndex((x,m)=>m>Q.idx&&(x.type==='make'&&!x.retry&&!e.retry||x.item&&!STEPLESS[x.type]&&!about(x,e.item)&&rec(x.item.id).seen&&!(x.at!=null&&(Q.shownN||0)-x.at<5)&&!back.some(b=>about(b,x.item))&&!leakedAgo(x)&&(!x.item||!q.slice(Q.idx,m).some(y=>about(y,x.item)))));
+        /* pulled forward, so every word keeps its cards in order, easy to hard */
+        if(j>0){const x=q[j];q.splice(j,1);q.splice(Q.idx,0,x);return true;}
         /* nothing later to put first: a card that isn't a miss coming back sits out once the word has had two; a miss coming
            back gets a quick card about another word before it (never shown straight away again) */
         const had=Q.queue.slice(0,Q.idx).filter(x=>!STEPLESS[x.type]&&about(x,e.item)).length;
@@ -2828,7 +2876,7 @@ function settleCard(){if(!Q||Q.idx>=Q.queue.length)return false;
   {const e=Q.queue[Q.idx];if(e&&!Q.__calm&&e.at!=null&&e.item&&(Q.shownN||0)-e.at<5&&!e.moved){const q=Q.queue,about=x=>!!x&&(x.item===e.item||(x.items||[]).includes(e.item));
       const j=q.findIndex((x,m)=>m>Q.idx&&!STEPLESS[x.type]&&!about(x));if(j>0){q.splice(Q.idx,1);let n=0,p=Q.idx;while(p<q.length&&n<5-((Q.shownN||0)-e.at)){if(!STEPLESS[q[p].type]&&!about(q[p]))n++;p++;}q.splice(p,0,Object.assign(e,{moved:p>=q.length}));return true;}}}
   return false;}
-function drawStep(){bossDraw();if(!Q)return;stopHearing();Q.shownAt=Date.now();progressUI();const st=$('#stage');st.classList.remove('picture-writing-stage');st.parentElement?.classList.remove('picture-writing-wrap');st.innerHTML='';st.scrollTop=0;if(st.parentElement)st.parentElement.scrollTop=0;Q.answer=null;setFoot('');
+function drawStep(){bossDraw();if(!Q)return;noteShown();stopHearing();Q.shownAt=Date.now();progressUI();const st=$('#stage');st.classList.remove('picture-writing-stage');st.parentElement?.classList.remove('picture-writing-wrap');st.innerHTML='';st.scrollTop=0;if(st.parentElement)st.parentElement.scrollTop=0;Q.answer=null;setFoot('');
   const btn=$('#btn-check');btn.disabled=true;btn.textContent='Check';btn.onclick=check;
   const idk=$('#btn-idk');idk.hidden=true;
   /* a pass can't happen any more: the rest of that unit's words aren't asked */
@@ -2839,7 +2887,7 @@ function drawStep(){bossDraw();if(!Q)return;stopHearing();Q.shownAt=Date.now();p
   if(!contextualReceipt(Q.queue[Q.idx])&&!wordSpeechReceipt(Q.queue[Q.idx])&&!wordWritingReceipt(Q.queue[Q.idx])&&settleCard())return renderStep();
   const ex=Q.queue[Q.idx];const it=ex.item;
   if(IDK_TYPES[ex.type]){idk.hidden=false;idk.onclick=()=>reveal(false,'',true);}
-  const ls=ex.passage||ex.type==='speak'?-1:ladderAt(ex.type),lad=ex.item&&Q.mode==='review'&&rec(it.id).lvl>=1&&ls>=0&&!ex.helped&&!ex.easy;
+  const ls=ex.passage||ex.type==='speak'?-1:ex.hint?0:ladderAt(ex.type),lad=ex.item&&Q.mode==='review'&&rec(it.id).lvl>=1&&ls>=0&&!ex.helped&&!ex.easy;
   /* (Round 9) "Me too" depends on what it answers (Aš irgi / Man irgi), so those cards show the sentence */
   const ctxl=ex.ctx?'<p class="note ctxline"><b>'+esc(ex.ctx.who)+':</b> <span lang="'+LANG.code+'">'+esc(ex.ctx.lt)+'</span> ('+esc(ex.ctx.en)+'). Answer in '+LANG.en+':</p>':it&&typeof ANSWERS_TO!=='undefined'&&ANSWERS_TO[it.lt0||it.lt]?'<p class="note ctxline">Answering: <b>'+esc(ANSWERS_TO[it.lt0||it.lt][0])+'</b> ('+esc(ANSWERS_TO[it.lt0||it.lt][1])+')</p>':'';
   const from=(ex.owed?'<span class="eyebrow">🎧 Listening you skipped earlier</span>':(ex.helped||ex.easy)&&Q.mode==='review'?'<span class="eyebrow">With help · its step stays the same</span>':lad?'<span class="eyebrow">This word: step '+(ls+1)+' of 4 · '+LADDER_NAME[ls]+'</span>':ex.mixed&&!(Q.lesson&&Q.lesson.items&&Q.lesson.items.includes(it))?'<span class="eyebrow">From an earlier lesson</span>':'')+ctxl;
@@ -2849,6 +2897,7 @@ function drawStep(){bossDraw();if(!Q)return;stopHearing();Q.shownAt=Date.now();p
   const savedContext=ex.item&&contextualReceipt(ex);if(savedContext){st.innerHTML=from+'<span class="eyebrow">Saved practice result</span>'+modelContextHtml(it)+(savedContext.ask?'<p class="prompt small">'+esc(savedContext.ask)+'</p>':'')+'<div class="word"><span class="lt" lang="'+LANG.code+'">'+esc(savedContext.text)+'</span></div>'+(savedContext.choice?'<p class="note">Your response: '+esc(savedContext.choice)+'</p>':'');contextualFeedback(ex,savedContext);return;}
   const savedSpeech=wordSpeechReceipt(ex);if(savedSpeech){st.innerHTML=from+'<span class="eyebrow">Saved speaking result</span><div class="word"><span class="lt" lang="'+LANG.code+'">'+esc(savedSpeech.text)+'</span></div>';wordSpeechFeedback(savedSpeech);return;}
   if(!STEPLESS[ex.type])Q.shownN=(Q.shownN||0)+1;
+  Q.__drawn={k:Q.idx,e:ex};
   /* (3.212) a long tip shows its first sentences; the rest waits behind "Read more" (learners said tips were long) */
   function foldTip(h,limit=180){const html=String(h||''),plain=x=>x.replace(/<[^>]+>/g,'');if(plain(html).length<=limit+60)return html;
     const parts=html.split(/(?<=[.!?])\s+(?=[A-ZĄČĘĖĮŠŲŪŽ<"“(])/);let head='',i=0;
@@ -2992,6 +3041,7 @@ function drawStep(){bossDraw();if(!Q)return;stopHearing();Q.shownAt=Date.now();p
     const toEn=ex.type!=='mc_en_lt';const field=toEn?'en':'lt';
     const ear=ex.type==='listen';let ds=distractors(it,3,field,ear);
     /* (3.201) in a review, no choice is a word still to be asked: its Lithuanian shows once you pick */
+    {const soon=askedSoon();if(soon.length){const ok=d=>!soon.some(t=>hasWords(d.lt,t));if(!ds.every(ok)){const more=distractors(it,14,field,ear).filter(ok);if(more.length>=3)ds=more.slice(0,3);}}}
     if(Q.mode==='review'||ex.mixed){const later=new Set(Q.queue.slice(Q.idx+1).filter(e=>!STEPLESS[e.type]).flatMap(e=>e.item?[e.item]:e.items||[]));if(ds.some(d=>later.has(d)))ds=distractors(it,12,field,ear).filter(d=>!later.has(d)).slice(0,3);}
     if(field==='lt'&&!ds.length&&!ear){Q.queue[Q.idx]=Object.assign({},ex,{type:'mc_lt_en'});return renderStep();}
     if(Array.isArray(ex.force)){const f=ex.force.map(id=>BYID[id]).filter(x=>x&&x!==it&&norm(x[field])!==norm(it[field])&&(field!=='lt'||taught(x)));ds=f.concat(ds.filter(d=>!f.includes(d))).slice(0,3);}
@@ -3028,7 +3078,7 @@ function drawStep(){bossDraw();if(!Q)return;stopHearing();Q.shownAt=Date.now();p
   else if(ex.type==='type'){
     /* stuck: the letters to pick from (or the words, for a phrase); it counts as nearly and comes back to type */
     const stuck=Q.mode!=='check'&&Q.mode!=='place'&&it.lt.replace(/[?!.,]/g,'').length<=24;
-    st.innerHTML=from+(ex.trickyRecall?'<p class="note">Try to recall it from memory. The answer appears after you check.</p>':'')+'<div class="prompt small">Write this in '+LANG.en+'</div><div class="word">'+emo(it)+'<span class="lt" style="color:var(--fg);font-size:28px">'+esc(it.en)+'</span></div><div class="typing"><input id="ans" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" lang="'+LANG.code+'" placeholder="Type in '+LANG.en+'"><div class="keys-label">'+LANG.en+' letters your keyboard may not have. Tap one to add it'+(LANG.dblTip?', '+(Q.mode==='review'||ex.mixed||ex.trickyRecall?LANG.dblTip:dblTipFor(it.lt)):'')+'.</div><div class="keys">'+LANG.letters.split('').map(c=>'<button type="button" data-k="'+c+'">'+c+'</button>').join('')+'</div></div>'+
+    st.innerHTML=from+(ex.trickyRecall?'<p class="note">Try to recall it from memory. The answer appears after you check.</p>':'')+'<div class="prompt small">Write this in '+LANG.en+'</div><div class="word">'+emo(it)+'<span class="lt" style="color:var(--fg);font-size:28px">'+esc(it.en)+'</span></div>'+(ex.hint?hintHtml(it):'')+'<div class="typing"><input id="ans" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" lang="'+LANG.code+'" placeholder="Type in '+LANG.en+'"><div class="keys-label">'+LANG.en+' letters your keyboard may not have. Tap one to add it'+(LANG.dblTip?', '+(Q.mode==='review'||ex.mixed||ex.trickyRecall?LANG.dblTip:dblTipFor(it.lt)):'')+'.</div><div class="keys">'+LANG.letters.split('').map(c=>'<button type="button" data-k="'+c+'">'+c+'</button>').join('')+'</div></div>'+
       (stuck?'<button type="button" class="linkbtn" id="showletters">Stuck? Show me the '+(it.lt.includes(' ')?'words':'letters')+'</button>':'');
     {const sl=st.querySelector('#showletters');if(sl)st.querySelector('#ans').after(sl);if(sl)sl.onclick=()=>{Q.queue[Q.idx]=Object.assign({},ex,{type:it.lt.includes(' ')?'build':'tiles',helped:true,easy:true});renderStep();};}
     const inp=st.querySelector('#ans');dblType(inp);inp.oninput=()=>{Q.answer=inp.value;btn.disabled=!inp.value.trim();};
@@ -3040,6 +3090,7 @@ function drawStep(){bossDraw();if(!Q)return;stopHearing();Q.shownAt=Date.now();p
     /* the extra tiles are words you've met, from this unit first */
     let pool=spare((it.me?Q.items:ITEMS).filter(i=>(it.me||i.unit===it.unit)&&i!==it&&(it.me?peek(i.id).seen:taught(i))));
     if(pool.length<wn&&!it.me)pool=pool.concat(spare(ITEMS.filter(i=>i!==it&&i.unit!==it.unit&&taught(i))).filter(w=>!pool.includes(w)));
+    {const soon=askedSoon(),rest=pool.filter(w=>!soon.some(t=>hasWords(t,w)));if(rest.length)pool=rest;}
     const extra=sample(pool,wn);
     const chip=w=>{w=w.replace(/[.,!?¿¡]/g,'');return GLUE[norm(w)]==='your name'||PERS.baseNames.includes(norm(w))||properNoun(w)?w[0].toUpperCase()+w.slice(1):w.toLowerCase();};
     const bank=shuffle([...new Set(words.concat(extra).map(chip))]);let chosen=[];
@@ -3879,7 +3930,7 @@ function reveal(ok,almost,idk,why,title){const ex=Q.queue[Q.idx];const it=ex.ite
   else{if(!idk)sfx('bad');const snap=JSON.stringify(rec(it.id)),wasFirst=first;if(Q.mode!=='place')grade(it,false,false);Q.wrongOnce[it.id]=true;
     const pk=Q.answer&&Q.answer.lt&&Q.answer!==it?Q.answer:null;
     if(!idk&&Q.mode!=='place'){const r=rec(it.id);r.missT=ex.type;r.missG=typeof Q.answer==='string'?Q.answer.slice(0,60):undefined;r.missPick=pk?pk.id:undefined;}
-    if(idk)setFoot('idk','No problem. Here it is',answer+'<div class="note">Say it once out loud.'+(Q.mode==='place'||Q.mode==='check'?'':' You will see it again in a moment.')+'</div>');
+    if(idk)setFoot('idk','No problem. Here it is',answer+'<div class="note">Say it once out loud.'+(Q.mode==='place'||Q.mode==='check'?'':' You will see it again soon.')+'</div>');
     else setFoot('bad','Not quite',(typeof Q.answer==='string'&&Q.answer.trim()&&!/class="cmp"/.test(why||'')?'<div class="note">You wrote <b>'+esc(Q.answer.trim())+'</b></div>':'')+'Correct answer: '+answer+(pk?'<div class="note">You picked <b>'+esc(pk.lt)+'</b>, which means "'+esc(pk.en)+'".</div>':'')+(why?'<div class="whybox"><span class="eyebrow">Why</span>'+why+'</div>':''));
     /* it comes back a few cards later, asked another way where it can be, so the answer you just saw isn't simply tapped again */
     const back=ex.type==='listen'||ex.type==='mc_lt_en'?'mc_en_lt':ex.type==='mc_en_lt'?'tiles':
