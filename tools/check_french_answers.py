@@ -1,0 +1,65 @@
+"""French answers: right ones count (other wordings, missing accents, joined or split words), wrong ones don't, and the reasons given
+are true. Run: python tools/check_french_answers.py"""
+import http.server, json, sys, threading
+from functools import partial
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from check_moving_shopping_context import Quiet, ROOT
+sys.stdout.reconfigure(encoding='utf-8')
+# (conversation line, typed, counts?)
+CONV = [('cv1:1', 'bonjour', 1), ('cv1:1', 'Salut !', 1), ('cv1:1', 'Bonne nuit', 0), ('cv1:3', 'merci beaucoup', 1), ('cv1:3', 'De rien', 0), ('cv1:5', "Bonjour, moi c'est Ava", 1), ('cv1:5', 'Je suis Ava', 1), ('cv1:5', "Tu t'appelles Ava", 0), ('cv1:5', "Il s'appelle Ava", 0),
+        ('cv1:7', 'Enchantée', 1), ('cv1:7', 'Ravie de vous rencontrer', 1), ('cv1:9o0', 'Je vais très bien, merci', 1), ('cv1:9o0', 'Très mal, merci', 0), ('cv1:9o1', 'Bien, merci. Et vous ?', 1), ('cv1:9o1', 'Bien, merci. Et toi ?', 0), ('cv1:14', 'Bonjour, non merci', 1), ('cv1:14', 'Non merci', 0), ('cv1:14', 'Bonjour. Oui, merci', 0), ('cv1:16', 'Oui, merci', 1), ('cv1:16', 'Non, merci', 0),
+        ('cv16:1o0', 'Très bien, et toi ?', 1), ('cv16:1o0', 'Très bien, et vous ?', 0), ('cv16:5', 'Un petit peu', 1), ('cv16:5', 'Je ne parle pas français', 0), ('cv16:7', 'Pardon ? Je comprends pas', 1), ('cv16:7', 'Pardon ? Je comprends', 0), ('cv16:9', 'Moins vite, s\'il te plait', 1), ('cv16:9', 'Plus vite, s\'il te plaît', 0),
+        ('cv2:1', 'Bonjour, je vais prendre un café, s\'il vous plaît', 1), ('cv2:1', 'Bonjour. Un cafe svp', 1), ('cv2:1', 'Bonjour, je voudrais un thé, s\'il vous plaît', 0), ('cv2:5', 'Et un croissant, s\'il vous plaît', 1), ('cv2:5', 'Une croissant, s\'il vous plaît', 0), ('cv2:11', 'Je peux payer en carte ?', 1), ('cv2:11', 'Vous prenez la carte ?', 1),
+        ('cv3:0', 'Pardon madame, je cherche la gare', 1), ('cv3:0', 'Excusez moi, ou est la gare ?', 1), ('cv3:0', 'Excusez-moi, où est le gare ?', 0), ('cv3:4', 'Tout droit puis à gauche, d\'accord. C\'est loin ?', 1), ('cv3:4', 'Tout droit et à droite. D\'accord. C\'est loin ?', 0), ('cv3:7', 'À 11 heures', 1), ('cv3:7', 'À une heure', 0)]
+LESSON = [('ma mère', 'ma mere', 1), ('ma mère', 'mon mère', 0), ('mes parents', 'mon parents', 0), ('ma sœur', 'ma soeur', 1), ("J'ai faim", 'Je suis faim', 0), ("J'ai faim", "j ai faim", 1), ('Excusez-moi', 'excusez moi', 1), ("Je n'aime pas le thé", "J'aime pas le thé", 1), ("Je n'aime pas le thé", "J'aime le thé", 0), ('Où est la gare ?', 'La gare, c\'est où ?', 1), ('Où sont les toilettes ?', 'Où est les toilettes ?', 0),
+          ('une bière', 'un bière', 0), ('Et vous ?', 'Et toi ?', 0), ("Je m'appelle Thomas", 'Je suis Ava', 1), ("Je viens des États-Unis", 'Je viens du Canada', 1), ('Je suis content', 'Je suis contente', 1), ('À droite', 'a droite', 1), ('À gauche', 'À droite', 0), ('garçon', 'garcon', 1), ('dix-sept', 'dix sept', 1), ('dix-sept', 'dix-six', 0), ("C'est combien ?", 'Combien ça coûte ?', 1), ('Il est midi', 'Il est minuit', 0)]
+# second half of A1: cv4-cv13, with the learner set up as Ava from Canada
+CONV += [('cv4:1', "Oui, bonsoir ! Moi, c'est Ava", 1), ('cv4:1', "Non, bonsoir ! Je m'appelle Ava", 0), ('cv4:3', 'Oui, maintenant je vis à Paris', 1), ('cv4:3', "Oui, j'habite à Lyon maintenant", 0), ('cv4:3', "Non, j'habite à Paris maintenant", 0), ('cv4:5o0', "J'étudie à Paris", 1), ('cv4:5o1', 'je travaille à Paris', 1), ('cv4:5o1', 'je ne travaille pas ici', 0), ('cv4:6', 'Merci, je parle un petit peu. J\'apprends', 1), ('cv4:6', 'Merci, mais je ne parle pas. J\'apprends', 0), ('cv4:8', "J'adore la France", 1), ('cv4:8', "Parce que je n'aime pas la France", 0), ('cv4:10', "Oui, de l'eau svp", 1), ('cv4:10', "Non, de l'eau, s'il vous plaît", 0),
+        ('cv5:1', "Bonsoir, on est deux", 1), ('cv5:1', "Bonsoir ! Une table pour trois, s'il vous plaît", 0), ('cv5:3', 'Merci. Vous recommandez quoi ?', 1), ('cv5:5o0', 'Très bien, je vais prendre le poulet', 1), ('cv5:5o0', 'D\'accord, je prends le poisson', 0), ('cv5:5o1', 'Je suis végétarienne. Vous avez du poisson ?', 1), ('cv5:5o1', 'Je mange de la viande. Vous avez du poisson ?', 0), ('cv5:7', "Je prends une carafe d'eau, merci", 1), ('cv5:10', "Non merci. C'était très bon !", 1), ('cv5:10', "Oui merci, c'est tout. C'est délicieux !", 0), ('cv5:12', 'Merci beaucoup. On peut payer par carte ?', 1),
+        ('cv6:1', "Bonjour, un billet pour Lyon, s'il vous plaît", 1), ('cv6:1', "Bonjour, un billet pour Paris, s'il vous plaît", 0), ('cv6:3o0', 'un aller-retour', 1), ('cv6:3o0', 'un aller simple', 0), ('cv6:4', 'demain matin svp', 1), ('cv6:4', "demain soir, s'il vous plaît", 0), ('cv6:6', "À dix heures, s'il vous plaît. Je me réveille tard !", 1), ('cv6:6', "À huit heures, s'il vous plaît. Je me lève tard !", 0), ('cv6:8', "Voilà. C'est quel quai ?", 1), ('cv6:10', 'Merci, au revoir, bonne journée', 1),
+        ('cv7:1', 'Bonjour, vous avez une veste bleue ?', 1), ('cv7:1', 'Bonjour, je cherche un veste bleu', 0), ('cv7:1', 'Bonjour, je cherche une veste rouge', 0), ('cv7:5o0', "C'est trop petit. Vous avez une taille plus grande ?", 1), ('cv7:5o0', "C'est trop grand. Vous avez plus grand ?", 0), ('cv7:5o1', 'Ça me va bien. Combien ça coûte ?', 1), ('cv7:6', 'Merci. Je la prends', 1), ('cv7:6', 'Merci. Je ne la prends pas', 0),
+        ('cv8:1', "Ça va, mais je travaille beaucoup. Et toi ?", 1), ('cv8:1', "Ça va, mais je n'ai pas beaucoup de travail. Et toi ?", 0), ('cv8:3', 'à neuf heures', 1), ('cv8:3', 'Je commence à dix heures', 0), ('cv8:5', 'Oui, mes parents et ma soeur', 1), ('cv8:5', 'Oui, mes parents et mon frère', 0), ('cv8:7o0', 'Elle est grande et drôle', 1), ('cv8:7o0', 'Elle est grand et très drôle', 0), ('cv8:7o1', 'Elle est jeune et vraiment sympa', 1), ('cv8:11', 'Moi aussi ! Bon appetit', 1),
+        ('cv9:1', 'Rien. Pourquoi ?', 1), ('cv9:3o0', 'Oui, volontiers ! À quelle heure ?', 1), ('cv9:3o0', "Non, avec plaisir ! C'est à quelle heure ?", 0), ('cv9:3o1', "Désolée, j'aimerais bien, mais je travaille", 1), ('cv9:3o1', "J'aimerais venir, mais je ne dois pas travailler", 0), ('cv9:4', "C'est une bonne idée ! On se voit où ?", 1), ('cv9:6', "Parfait, à six heures. À samedi !", 1), ('cv9:6', "D'accord, à sept heures. À samedi !", 0), ('cv9:8', 'En retard ? Jamais !', 1),
+        ('cv10:1', "C'était super ! Je suis allée au marché", 1), ('cv10:1', "C'était génial ! J'ai allé au marché", 0), ('cv10:1', "C'était génial ! Je ne suis pas allé au marché", 0), ('cv10:3o0', "Oui, j'ai acheté du fromage pour toi", 1), ('cv10:3o0', "Oui, je n'ai pas acheté du fromage", 0), ('cv10:3o1', "Non, j'ai perdu mon portefeuille", 0), ('cv10:5', "Oui, j'ai très bien mangé ! C'était très bon", 1), ('cv10:7', "Non, il y avait du vent et j'étais très fatiguée", 1), ('cv10:7', "Non, il n'y avait pas de vent. J'étais fatigué", 0), ('cv10:9', "Hier soir. J'ai très bien dormi", 1), ('cv10:9', "Hier soir. J'ai mal dormi", 0),
+        ('cv11:1', "Oui, j'ai réservé une chambre pour deux nuits", 1), ('cv11:1', 'Oui, une chambre pour trois nuits', 0), ('cv11:3', "C'est Ava", 1), ('cv11:5', 'Merci. Est-ce que le petit-déjeuner est inclus ?', 1), ('cv11:7o0', 'Parfait. Vous avez le wifi ?', 1), ('cv11:7o1', "D'accord. L'ascenseur, c'est où ?", 1), ('cv11:9', 'Oui. Est-ce que je peux laisser mes bagages ici dimanche ?', 1), ('cv11:9', 'Oui. Je ne peux pas laisser ma valise ici dimanche', 0),
+        ('cv12:1', "Bonjour madame, j'ai très mal à la gorge", 1), ('cv12:1', "Bonjour. Je n'ai pas mal à la gorge", 0), ('cv12:1', "Bonjour. J'ai mal à la tête", 0), ('cv12:3o0', "Oui, un peu, et j'ai aussi mal à la tête", 1), ('cv12:3o1', 'Non, mais je tousse', 1), ('cv12:5', 'Oui, à la pénicilline', 1), ('cv12:5', 'Oui, je ne suis pas allergique à la pénicilline', 0), ('cv12:7', 'Merci madame. Ça fait combien ?', 1),
+        ('cv13:1', "Oui et non. J'aime beaucoup Paris", 1), ('cv13:1', "Oui et non. Je n'aime pas Paris", 0), ('cv13:3', 'Merci, mais moins vite, s\'il te plaît', 1), ('cv13:5o0', "Oui, je reviens l'année prochaine, en été", 1), ('cv13:5o0', "Bien sûr ! L'année prochaine, en hiver", 0), ('cv13:7', "Oui, je t'écris demain", 1), ('cv13:9', 'Jamais ! Prends soin de toi', 1), ('cv13:11', 'À très bientôt !', 1)]
+LESSON += [('un pantalon', 'une pantalon', 0), ('Je suis étudiant', 'Je suis étudiante', 1), ('une veste bleue', 'une veste bleu', 0), ('je suis allé', "j'ai allé", 0), ('je suis allé', 'je suis allée', 1), ('Elle est très gentille', 'Elle est très gentil', 0), ("J'ai mal au ventre", "J'ai mal à le ventre", 0), ("J'ai mal à la tête", "J'ai un mal de tête", 1), ('Je ne mange pas de viande', 'Je mange de la viande', 0), ('Je ne mange pas de viande', 'je mange pas de viande', 1), ('un œuf', 'un oeuf', 1), ('Vous habitez ici ?', 'Vous habitez ici', 1), ('Il fait chaud', "J'ai chaud", 0), ('Il fait chaud', 'Il est chaud', 0), ('soixante-dix', 'soixante dix', 1), ('quatre-vingts', 'quatre vingts', 1), ('Je suis allergique aux fruits à coque', 'Je suis allergique aux noix', 0), ('ou', 'où', 1), ("l'été", 'été', 0), ('la maison', 'maison', 0), ("l'arrêt", 'arrêt', 0), ("l'hôpital", 'un hôpital', 0), ('Je ne suis pas d\'accord', "Je suis d'accord", 0), ('ils ont', 'ils sont', 0), ('J\'ai besoin de dormir', "j'ai besoin dormir", 0)]
+def joins():
+    """Reply patterns: a choice that ends in an apostrophe can never match, and "de avoir" or "ça ça" should never be right."""
+    import re
+    bad = []
+    for f in sorted((ROOT / 'tools/french').glob('*-convs.txt')):
+        for n, l in enumerate(f.read_text(encoding='utf-8').splitlines(), 1):
+            if not l.startswith('~ '): continue
+            g = [m[1].split('|') if m[1] is not None else [m[2]] for m in re.finditer(r'\{([^}]*)\}|([^{}\s]+)', l[2:].strip())]
+            for k in range(len(g)):
+                nx = []
+                for h in g[k + 1:]:
+                    nx += h
+                    if '' not in h: break
+                for a in filter(None, g[k]):
+                    w = a.split()[-1]
+                    if w[-1] in "'’": bad.append(f'{f.name}:{n} ends in an apostrophe: {a}')
+                    for b in filter(None, nx):
+                        if w == b.split()[0] and w not in ('nous', 'vous'): bad.append(f'{f.name}:{n} said twice: {a} + {b}')
+                        if re.fullmatch('de|que|ne|je|me|te|se|le|la|ce|jusque', w) and re.match('[aeiouyéèêàâîôû]', b) and not b.startswith(('onz', 'out')): bad.append(f'{f.name}:{n} not joined: {a} + {b}')
+    return sorted(set(bad))
+
+
+def main():
+    srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), partial(Quiet, directory=str(ROOT))); threading.Thread(target=srv.serve_forever, daemon=True).start()
+    with sync_playwright() as w:
+        b = w.chromium.launch(channel='chrome', headless=True); p = b.new_context(service_workers='block').new_page(); er = []; p.on('pageerror', lambda e: er.append(str(e)[:200])); p.goto(f'http://127.0.0.1:{srv.server_port}/?preview=1&lang=fr'); p.wait_for_function('window.gintarasReady', timeout=30000)
+        p.evaluate("()=>{S.me={g:'f',name:'Ava',from:'ca'};personalise();wordLvl('')}"); txt = "const txt=j=>(j.ok?(j.title||'Right')+': '+(j.note||''):String(j.why||'')).replace(/<[^>]+>/g,' ').replace(/\\s+/g,' ').split('You wrote:')[0].slice(0,190);"
+        r = p.evaluate("cs=>{" + txt + "return cs.map(([id,g,ok])=>{const c=CONVS.find(c=>c.all.some(l=>l.id===id)),l=c&&c.all.find(l=>l.id===id);if(!l||l.kind!=='m')return [id,'?',g,ok,null,'no such reply'];let prev=null;for(const x of c.all.slice(0,c.all.indexOf(l)))if(x.kind==='p')prev=x;CV={c,prevP:prev,lines:[],i:0};const j=replyJudge(g,l,replyOk(l));CV=null;return [id,l.lt,g,ok,!!j.ok,txt(j)]})}", CONV)
+        r += p.evaluate("cs=>{" + txt + "return cs.map(([t,g,ok])=>{const it=ITEMS.find(i=>norm(i.lt0||i.lt)===norm(t)||norm(i.lt)===norm(t));if(!it)return [t,'?',g,ok,null,'no such card'];const j=judgeAll(g,answersFor(it),it.en);return [it.id,it.lt,g,ok,!!j.ok,txt(j)]})}", LESSON)
+        r += p.evaluate("()=>{const out=[],txt=j=>String(j.why||j.note||'').replace(/<[^>]+>/g,' ').slice(0,160);for(const c of CONVS)for(const l of c.all)if(l.kind==='m'){const i=c.all.indexOf(l);let prev=null;for(const x of c.all.slice(0,i))if(x.kind==='p')prev=x;const J=g=>{CV={c,prevP:prev,lines:[],i:0};const j=replyJudge(g,l,replyOk(l));CV=null;return j};const ok=J(l.lt);out.push([l.id,l.lt,l.lt,1,!!ok.ok,txt(ok)]);for(const w of l.wrong||[]){const g=Array.isArray(w)?w[0]:w.lt||w,j=J(g);out.push([l.id,l.lt,g,0,!!j.ok,txt(j)]);}}return out;}"); b.close()
+    srv.shutdown(); bad = [x for x in r if x[4] != bool(x[3])]
+    for x in r:
+        if x in bad or '--why' in sys.argv: print('FAIL' if x in bad else 'ok  ', x[0], '|', x[1], '<-', x[2], '|', x[5])
+    lint = joins(); print(*lint, sep='\n') if lint else None; bad = bad + lint
+    print(json.dumps({'passed': not bad and not er, 'cases': len(r), 'errors': er})); return 1 if bad or er else 0
+if __name__ == '__main__': sys.exit(main())

@@ -1,6 +1,7 @@
 /* Guided checking questions reuse prepared A1 language, not held-out assessment sources. */
 (()=>{
 'use strict';
+if(!['lt','es'].includes(LANG.code))return; // written for these two courses only
 const lt=LANG.code==='lt';
 const units={
  A1:{title:'Check a meeting time',goal:'Ask a short question to check the meeting time, then respond to the clarified time.',

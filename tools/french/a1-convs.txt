@@ -1,0 +1,144 @@
+# French conversations for tools/french/build_fr.py
+# @ id | title | person:voice, person:voice | scene
+# p[n] French | English            the other person (n: who, 0 is the first)
+# m French | English | what to say | wrong French = its English ; wrong = English
+#   ~ natural ways to say the reply, {this|or this|} (an empty one may be left out)
+# t a moment later                 ? starts a choice, > French | English | what to say | wrong ; wrong     >> p ... a line that follows that choice
+@ cv1 | Bonjour, Léa ! | Léa:ona, Hugo:leonas | You are Thomas, on your first morning in Paris. The café in Montmartre is full, and the only free seat is next to a woman with a coffee.
+p Bonjour ! | Hello!
+m Bonjour ! | Hello! | Say hello back | Bonne nuit ! = Good night! ; Au revoir ! = Goodbye!
+~ {bonjour|bonjour madame|salut}
+p Je vous en prie, asseyez-vous. | Please, have a seat.
+m Merci ! | Thank you! | Thank her | Pardon ! = Sorry! ; Bonne chance ! = Good luck!
+~ merci {beaucoup|bien|madame|c'est gentil|}
+p Je m'appelle Léa. Et vous ? | My name is Léa. And you?
+m Je m'appelle Thomas. | My name is Thomas. | Tell her your name | Je viens des États-Unis. = I'm from the United States. ; Très bien. = Very well.
+~ {bonjour|} {moi|} {je m'appelle|c'est|je suis|mon nom est} thomas
+p Enchantée, Thomas ! | Nice to meet you, Thomas!
+m Enchanté ! | Nice to meet you! | Say it's nice to meet her too | À bientôt ! = See you soon! ; De rien ! = You're welcome!
+~ {enchanté|enchantée} {léa|de faire votre connaissance|}
+~ {ravi|ravie} de vous rencontrer
+~ moi {aussi|de même}
+p Comment allez-vous ? | How are you?
+?
+> Très bien, merci ! | Very well, thank you! | Say very well, thank you | Non. = No. ; Bonsoir ! = Good evening!
+~ {je vais|ça va|} très bien merci {beaucoup|}
+>> p Parfait ! | Perfect!
+> Très bien, merci. Comment allez-vous ? | Very well, thank you. How are you? | Say very well, thank you, and ask her the same | Non. = No. ; Bonne nuit ! = Good night!
+~ {je vais|ça va|} {très|} bien merci {beaucoup|} {et vous|comment allez-vous|et vous comment allez-vous}
+>> p Très bien aussi, merci ! | Very well too, thank you!
+p Vous venez d'où ? | Where are you from?
+m Je viens des États-Unis. | I'm from the United States. | Say where you are from | Je m'appelle Thomas. = My name is Thomas. ; D'accord. = OK.
+~ {je viens|je suis|} des états-unis
+t The waiter comes over
+p1 Bonjour ! Un café ? | Hello! A coffee?
+m Bonjour ! Non, merci. | Hello! No, thank you. | Say hello, and no thank you | Bonsoir ! Oui. = Good evening! Yes. ; Pardon ! Au revoir. = Sorry! Goodbye.
+~ {bonjour|bonjour monsieur} non merci {beaucoup|}
+p1 Un chocolat chaud ? | A hot chocolate, then?
+m Oui, s'il vous plaît. | Yes, please. | Say yes, please | De rien. = You're welcome. ; Non. = No.
+~ oui {s'il vous plaît|merci|avec plaisir|je veux bien|volontiers}
+~ {volontiers|avec plaisir} {merci|s'il vous plaît|}
+t Léa's phone rings
+p Oh, excusez-moi ! | Oh, excuse me!
+m Ce n'est pas grave ! | No problem! | Tell her it's no problem | Enchanté ! = Nice to meet you! ; Bonne nuit ! = Good night!
+~ {ce n'est pas grave|c'est pas grave|pas de problème|pas grave|il n'y a pas de problème|aucun problème|je vous en prie|pas de souci|ce n'est rien}
+p Je dois partir. Bonne journée, Thomas ! | I have to go. Have a good day, Thomas!
+m Merci, au revoir ! | Thank you, goodbye! | Thank her and say goodbye | Bonjour ! Oui. = Hello! Yes. ; Enchanté ! Non. = Nice to meet you! No.
+~ merci {beaucoup|à vous aussi|vous aussi|} {au revoir|bonne journée|à bientôt|au revoir léa|au revoir bonne journée|bonne journée au revoir}
+@ cv16 | Encore une fois | Léa:ona | The next day you meet Léa again, on a bench by the Canal Saint-Martin. You are on first-name terms now, so she says tu. She talks fast. That's fine: you know how to slow her down.
+p Salut, Thomas ! Ça va ? | Hi, Thomas! How are you?
+?
+> Ça va bien. Et toi ? | I'm fine. And you? | Say you're fine and ask her back | Au revoir ! = Goodbye! ; J'ai compris. = Got it.
+~ {salut|salut léa|oui|} {ça va|je vais|} {très|} bien {merci|} et toi {ça va|}
+~ {salut|oui|} ça va {merci|} et toi
+>> p Très bien, merci ! | Very well, thanks!
+> Pas mal. Et toi ? | Not bad. And you? | Say not bad and ask her back | Bonne nuit ! = Good night! ; De rien. = You're welcome.
+~ {salut|} {pas mal|pas trop mal} {merci|} et toi {ça va|}
+>> p Ça va, merci ! | Fine, thanks!
+p Quoi de neuf ? | What's new?
+m Rien de spécial. J'apprends le français. | Nothing special. I'm learning French. | Say nothing special, you're learning French | Vous aussi. Bonne journée. = You too. Have a good day. ; Enchanté. Au revoir. = Nice to meet you. Goodbye.
+~ {rien de spécial|pas grand-chose|rien de particulier|rien de neuf|rien} {j'apprends|j'étudie} le français
+p Ah, super ! Et tu parles déjà bien ? | Oh, great! And do you speak it well already?
+m Je parle un peu français. | I speak a little French. | Say you speak a little French | Quoi de neuf ? = What's new? ; Moi aussi. = Me too.
+~ {oui|} je parle un {petit|} peu {français|le français|}
+~ {oui|} un {petit|} peu
+p Il fait super beau aujourd'hui, on va se promener le long du canal et après on prend un café ? | The weather's gorgeous today, shall we go for a walk along the canal and then have a coffee?
+m Comment ? Je ne comprends pas. | Sorry, what? I don't understand. | Stop her: say sorry, what? You don't understand | Moi aussi. Merci. = Me too. Thank you. ; J'ai compris ! Salut ! = Got it! Bye!
+~ {comment|pardon|quoi|excuse-moi|désolé|désolée} {je ne comprends pas|je comprends pas|je n'ai pas compris|j'ai pas compris}
+~ {je ne comprends pas|je n'ai pas compris} {pardon|désolé|désolée}
+p Oh, pardon ! | Oh, sorry!
+m Plus lentement, s'il te plaît. | Slower, please. | Ask her, as a friend, to speak slower | Ça va bien. = I'm fine. ; Toi aussi. = You too.
+~ {tu peux parler|parle|} {un peu|} {plus lentement|moins vite|plus doucement} {s'il te plaît|}
+p On va… se promener ? | Shall we… go for a walk?
+m Que veut dire ce mot ? | What does this word mean? | Ask what this word means | Moi aussi. = Me too. ; Bonne chance. = Good luck.
+~ {que veut dire|que signifie} {ce mot|se promener|ça}
+~ qu'est-ce que {ça|ce mot} veut dire
+~ {ça|ce mot|se promener} veut dire quoi
+p Se promener… comme ça ! | To walk… like this! (She walks two fingers along the bench.)
+m J'ai compris ! D'accord. | Got it! OK. | Say you got it, and OK | Encore une fois ? = One more time? ; Bonsoir ! = Good evening!
+~ {d'accord|ok} {j'ai compris|je comprends}
+~ {ah|oh|} {j'ai compris|je comprends|je vois|ok je comprends} {d'accord|ok|oui|oui d'accord|bonne idée|avec plaisir|on y va}
+t Walking along the canal
+m Comment dit-on ça en français ? | How do you say it in French? | Point at a tree and ask how to say it in French | Quoi de neuf ? = What's new? ; J'ai compris. = Got it.
+~ comment {dit-on|on dit|tu dis|ça se dit|est-ce qu'on dit} {ça|} en français
+~ {comment ça s'appelle|ça s'appelle comment|on dit comment} {en français|}
+p Un arbre. | A tree.
+m Encore une fois, s'il te plaît. | One more time, please. | Ask her, as a friend, to say it one more time | Rien de spécial. = Nothing special. ; Pas mal. = Not bad.
+~ {encore une fois|encore|tu peux répéter|répète|redis-le} {s'il te plaît|}
+p Un ar-bre. Un arbre. | A tree. A tree.
+m Merci ! J'ai compris. | Thanks! Got it. | Thank her and say you got it | Pas mal. = Not bad. ; Comment ? = Sorry, what?
+~ {merci|merci beaucoup} {j'ai compris|je comprends|c'est compris}
+p Très bien ! Je suis contente aujourd'hui. | Very good! I'm happy today.
+m Moi aussi ! | Me too! | Say you are too | De rien ! = You're welcome! ; Comment ? = Sorry, what?
+~ moi aussi {je suis content|je suis contente|je suis très content|je suis très contente|}
+p Bon, j'y vais. Bonne journée ! | Right, I'm off. Have a good day!
+m Toi aussi ! À bientôt ! | You too! See you soon! | Say you too, and see you soon | Moi aussi ! Bonjour ! = Me too! Hello! ; J'ai compris ! Merci ! = Got it! Thanks!
+~ {toi aussi|à toi aussi|merci toi aussi|merci à toi aussi|bonne journée à toi aussi} {à bientôt|à plus|à la prochaine|salut à bientôt}
+@ cv2 | Au café | Serveur:leonas | Half past eight in the morning, at the counter of a small café near your hotel. You order breakfast, and you pay. He is a stranger, so it's vous.
+p Bonjour ! Vous désirez ? | Hello! What would you like?
+m Bonjour ! Je voudrais un café, s'il vous plaît. | Hello! I'd like a coffee, please. | Say hello and ask for a coffee, please | Bonsoir ! L'addition, s'il vous plaît. = Good evening! The bill, please. ; Au revoir ! Un thé. = Goodbye! A tea.
+~ {bonjour|bonjour monsieur} {je voudrais|je prends|je vais prendre|j'aimerais|} un café {s'il vous plaît|merci}
+p Avec du lait ? | With milk?
+?
+> Oui, avec du lait, s'il vous plaît. | Yes, with milk, please. | Say yes, with milk, please | Non, pas du tout. = No, not at all. ; De rien. = You're welcome.
+~ oui {avec du lait|} {s'il vous plaît|merci}
+>> p Très bien. | Very good.
+> Non, merci. Sans sucre, s'il vous plaît. | No, thank you. Without sugar, please. | Say no thank you, and without sugar, please | Oui, avec du lait. = Yes, with milk. ; Voilà. = Here you are.
+~ non merci {et|} sans sucre {s'il vous plaît|non plus|}
+>> p D'accord, sans sucre. | OK, without sugar.
+p Et avec ça ? | Anything else?
+m Un croissant, s'il vous plaît. | A croissant, please. | Ask for a croissant, please | Deux euros, s'il vous plaît. = Two euros, please. ; Non, c'est tout. = No, that's all.
+~ {oui|} {je voudrais|je prends|je vais prendre|et|} un croissant {s'il vous plaît|merci}
+t You finish your breakfast
+p Ça va, c'est bon ? | Is everything all right? Is it good?
+m Oui, c'est délicieux ! | Yes, it's delicious! | Say yes, it's delicious | Non, je suis perdu. = No, I'm lost. ; Oui, à gauche. = Yes, on the left.
+~ oui {c'est|} {délicieux|très bon|excellent|super bon} {merci|}
+m L'addition, s'il vous plaît. | The bill, please. | Ask for the bill, please | Un thé, s'il vous plaît. = A tea, please. ; Bonne chance ! = Good luck!
+~ {je voudrais|je peux avoir|} l'addition s'il vous plaît
+p Voilà. Ça fait cinq euros. | Here you are. That's five euros.
+m Je peux payer par carte ? | Can I pay by card? | Ask to pay by card | C'est loin ? = Is it far? ; Quelle heure est-il ? = What time is it?
+~ {je peux|est-ce que je peux|on peut|puis-je} payer {par carte|en carte|avec la carte|avec ma carte}
+~ par carte s'il vous plaît
+~ vous prenez la carte
+p Oui, bien sûr. Merci, bonne journée ! | Yes, of course. Thank you, have a good day!
+m Merci, vous aussi ! | Thank you, you too! | Thank him and say you too | Enchanté, moi aussi ! = Nice to meet you, me too! ; Pardon, à gauche ! = Sorry, on the left!
+~ merci {beaucoup|} {vous aussi|à vous aussi|bonne journée|bonne journée à vous aussi|à vous aussi au revoir|vous aussi au revoir}
+@ cv3 | Où est la gare ? | Madame Morel:ona | You have a train to Lyon. The Gare de Lyon is somewhere near, but you can't see it. A woman is waiting at the crossing. She's a stranger, so start with Excusez-moi.
+m Excusez-moi, où est la gare ? | Excuse me, where is the train station? | Say excuse me and ask where the train station is | Excusez-moi, quel âge avez-vous ? = Excuse me, how old are you? ; Bonjour, l'addition ! = Hello, the bill!
+~ {bonjour|} {excusez-moi|pardon|excusez-moi madame|pardon madame} {où est|où se trouve} la gare {s'il vous plaît|}
+~ {bonjour|} {excusez-moi|pardon|excusez-moi madame|pardon madame} {je cherche la gare|la gare c'est où} {s'il vous plaît|}
+p Bonjour ! C'est tout droit, et puis à gauche. | Hello! It's straight on, and then on the left.
+m Vous pouvez répéter, s'il vous plaît ? | Can you repeat that, please? | Ask her to repeat that, please | Vous avez des enfants ? = Do you have children? ; C'est tout, merci. = That's all, thanks.
+~ {pardon|excusez-moi|} {vous pouvez|pouvez-vous|pourriez-vous|vous pourriez} répéter {s'il vous plaît|}
+~ {encore une fois|plus lentement} s'il vous plaît
+p Bien sûr. Tout droit… et à gauche. | Of course. Straight on… and left.
+m Tout droit, et à gauche. D'accord. C'est loin ? | Straight on, and left. OK. Is it far? | Repeat it back, say OK, and ask if it's far | À droite. Je suis malade. = On the right. I'm ill. ; Il est midi. C'est beau ? = It's noon. Is it beautiful?
+~ {alors|} tout droit {et|puis|et puis} à gauche {d'accord|ok} {et|} {c'est loin|est-ce que c'est loin}
+p Non, c'est près d'ici. Dix minutes à pied. | No, it's near here. Ten minutes on foot.
+p Vous avez un train ? À quelle heure ? | Do you have a train to catch? At what time?
+m À onze heures. | At eleven o'clock. | Say at eleven o'clock | À onze euros. = At eleven euros. ; Demain, à Paris. = Tomorrow, in Paris.
+~ {il est|mon train est|c'est|} à {onze|11} heures {du matin|}
+p Oh, il est dix heures et demie ! | Oh, it's half past ten!
+m Merci beaucoup ! Au revoir ! | Thank you very much! Goodbye! | Thank her very much and say goodbye | Enchanté ! Bonjour ! = Nice to meet you! Hello! ; De rien ! Oui ! = You're welcome! Yes!
+~ merci {beaucoup|infiniment} {madame|} {au revoir|bonne journée|bonne journée au revoir}
+p Bonne chance, et bon voyage ! | Good luck, and have a good trip!

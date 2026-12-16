@@ -1,0 +1,168 @@
+# French A2 conversations. Same format as a1-convs.txt.
+@ cv17 | Un appartement à louer | Madame Lenoir:ona | You are back in Paris, as you promised Léa. You call about a small flat near the canal, then you visit it.
+p Allô, bonjour ? | Hello?
+m Bonjour, je vous appelle pour l'appartement. | Hello, I'm calling about the flat. | Say hello and that you're calling about the flat | Bonjour, je vous appelle de l'appartement. = Hello, I'm calling you from the flat. ; Bonjour, j'ai vendu l'appartement. = Hello, I've sold the flat.
+~ {allô|} bonjour {madame|} {je vous appelle|j'appelle|je téléphone} {pour|au sujet de|à propos de} {l'appartement|l'appartement à louer|l'annonce}
+p Ah oui ! Il est toujours libre. Vous cherchez pour quand ? | Ah yes! It's still available. When are you looking for?
+m Pour le mois prochain, si possible. | For next month, if possible. | Say for next month, if possible | Pour le mois dernier, si possible. = For last month, if possible. ; Pendant un mois, c'est possible. = For a month, it's possible.
+~ {pour|} {le mois prochain|le début du mois prochain} {si possible|si c'est possible}
+p Très bien. Vous voulez le visiter demain à dix-huit heures ? | Very well. Would you like to visit it tomorrow at six?
+m Oui, parfait. Quelle est l'adresse ? | Yes, perfect. What's the address? | Say yes, perfect, and ask for the address | Oui, parfait. Quelle est la date ? = Yes, perfect. What's the date? ; Non, parfait. Quel est le prix ? = No, perfect. What's the price?
+~ oui {c'est|} {parfait|très bien|super} {quelle est l'adresse|c'est quoi l'adresse|c'est à quelle adresse|vous pouvez me donner l'adresse}
+p Douze, quai de Valmy. À demain ! | Twelve, quai de Valmy. See you tomorrow!
+t The next day, at the flat
+p Voilà le salon. C'est petit, mais très clair. | Here's the living room. It's small, but very bright.
+?
+> C'est joli ! Le quartier est calme ? | It's pretty! Is the neighbourhood quiet? | Say it's pretty, and ask if the neighbourhood is quiet | C'est joli ! Le quartier est cassé ? = It's pretty! Is the neighbourhood broken? ; C'est bruyant ! Le quartier est loin ? = It's noisy! Is the neighbourhood far?
+~ {c'est|il est} {très|} {joli|beau} {est-ce que|} {le quartier est|c'est un quartier} {calme|tranquille}
+>> p Oui, sauf le samedi : il y a le marché. | Yes, except on Saturdays: there's the market.
+> Il y a un ascenseur ? | Is there a lift? | Ask if there is a lift | Il y a un accident ? = Is there an accident? ; Il n'y a pas d'ascenseur. = There's no lift.
+~ {est-ce qu'il y a|il y a|vous avez|y a-t-il} un ascenseur
+>> p Non, désolée. Mais c'est seulement le troisième étage ! | No, sorry. But it's only the third floor!
+p Le loyer est de sept cent cinquante euros par mois. | The rent is seven hundred and fifty euros a month.
+m Les charges sont comprises ? | Are the bills included? | Ask if the bills are included | Les chaussettes sont comprises ? = Are the socks included? ; Les charges sont perdues ? = Are the bills lost?
+~ {est-ce que|} les charges sont {comprises|incluses}
+~ {c'est|est-ce que c'est|le loyer est|} charges comprises
+p Oui, sauf l'électricité. Vous avez un contrat de travail ? | Yes, except the electricity. Do you have a work contract?
+m Oui, je travaille ici depuis deux semaines. | Yes, I've been working here for two weeks. | Say yes, you've worked here for two weeks | Oui, je travaille ici dans deux semaines. = Yes, I work here in two weeks. ; Oui, j'ai travaillé ici il y a deux ans. = Yes, I worked here two years ago.
+~ oui {je travaille ici|je travaille à paris|je travaille} depuis {deux semaines|quinze jours}
+~ oui ça fait {deux semaines|quinze jours} que je travaille {ici|à paris}
+p Alors, qu'est-ce que vous en pensez ? | So, what do you think?
+m Il me plaît beaucoup. Je le prends ! | I like it a lot. I'll take it! | Say you like it a lot and you'll take it | Il me manque beaucoup. Je le perds ! = I miss it a lot. I'm losing it! ; Il me plaît beaucoup. Je le vends ! = I like it a lot. I'm selling it!
+~ {il me plaît beaucoup|ça me plaît beaucoup|je l'aime beaucoup|je l'adore} {alors|et|} je le prends
+@ cv18 | Un article défectueux | Vendeur:leonas | A week later. The kettle you bought for the new flat doesn't work, so you take it back to the shop.
+p Bonjour, je peux vous renseigner ? | Hello, can I help you?
+m Bonjour. J'ai acheté cette bouilloire hier, mais elle ne marche pas. | Hello. I bought this kettle yesterday, but it doesn't work. | Say hello, you bought this kettle yesterday, but it doesn't work | Bonjour. J'ai vendu cette bouilloire hier, et elle marche. = Hello. I sold this kettle yesterday, and it works. ; Bonjour. J'achète cette bouilloire demain, mais elle ne marche pas. = Hello. I'm buying this kettle tomorrow, but it doesn't work.
+~ bonjour {monsieur|} {j'ai acheté cette bouilloire hier|hier j'ai acheté cette bouilloire} {mais|et|} {elle ne|elle|ça ne|ça} {marche|fonctionne} {pas|plus}
+p Ah, je suis désolé. Qu'est-ce qui se passe, exactement ? | Oh, I'm sorry. What happens, exactly?
+m Elle s'allume, mais l'eau reste froide. | It switches on, but the water stays cold. | Say it switches on, but the water stays cold | Elle s'allume, mais l'eau est trop chaude. = It switches on, but the water is too hot. ; Elle parle, mais l'eau reste froide. = It talks, but the water stays cold.
+~ {elle|ça} s'allume mais l'eau {reste froide|est froide|est toujours froide|ne chauffe pas}
+p D'accord. Vous avez le ticket de caisse ? | OK. Do you have the receipt?
+?
+> Oui, le voilà. | Yes, here it is. | Say yes, here it is | Oui, la voisine. = Yes, the neighbour. ; Non, le voilà. = No, here it is.
+~ oui {bien sûr|} {le voilà|le voici|voilà|voici|tenez}
+>> p Parfait. Vous voulez un échange ou un remboursement ? | Perfect. Would you like an exchange or a refund?
+> Non, mais j'ai payé par carte. | No, but I paid by card. | Say no, but you paid by card | Non, mais j'ai payé par hasard. = No, but I paid by chance. ; Oui, mais j'ai oublié ma carte. = Yes, but I forgot my card.
+~ non {désolé|désolée|je l'ai perdu|je ne l'ai pas|} mais j'ai payé {par carte|avec ma carte|par carte bancaire}
+>> p Pas de problème, je peux le retrouver. Vous voulez un échange ou un remboursement ? | No problem, I can find it. Would you like an exchange or a refund?
+m Je préférerais l'échanger, s'il vous plaît. | I'd rather exchange it, please. | Say you'd rather exchange it, please | Je préférerais la manger, s'il vous plaît. = I'd rather eat it, please. ; Je préférerais la garder, s'il vous plaît. = I'd rather keep it, please.
+~ {je préférerais|je voudrais|j'aimerais|je préfère} {l'échanger|un échange|faire un échange} {s'il vous plaît|}
+~ un échange s'il vous plaît
+p Pas de souci. Il me reste une rouge et une noire. | No problem. I have a red one and a black one left.
+m La noire, alors. Elle est garantie ? | The black one, then. Is it guaranteed? | Choose the black one, and ask if it's guaranteed | La noire, alors. Elle est gourmande ? = The black one, then. Is it greedy? ; La rouge, alors. Elle est garantie ? = The red one, then. Is it guaranteed?
+~ {je prends|je vais prendre|je préfère|} la noire {alors|s'il vous plaît|} {et|} {est-ce qu'elle est garantie|elle est garantie|il y a une garantie|elle a une garantie}
+p Oui, deux ans. Gardez bien le ticket ! | Yes, two years. Keep the receipt!
+m C'est noté. Merci de votre aide ! | Got it. Thank you for your help! | Say noted, and thank him for his help | C'est interdit. Merci de votre aide ! = It's forbidden. Thank you for your help! ; C'est noté. Merci de votre faute ! = Got it. Thank you for your mistake!
+~ {c'est noté|noté|d'accord|très bien|entendu} merci {beaucoup|} {de votre aide|pour votre aide}
+@ cv19 | L'entretien | Madame Faure:ona | You have applied for a better job, at the front desk of a small hotel. The manager has read your CV.
+p Bonjour, asseyez-vous. Parlez-moi un peu de vous. | Hello, have a seat. Tell me a little about yourself.
+m Je suis à Paris depuis un mois et j'apprends le français. | I've been in Paris for a month and I'm learning French. | Say you've been in Paris for a month and you're learning French | J'étais à Paris il y a un mois et j'oublie le français. = I was in Paris a month ago and I'm forgetting French. ; Je suis à Paris dans un mois et j'enseigne le français. = I'm in Paris in a month and I teach French.
+~ {bonjour|merci|} je {suis|vis|travaille} à paris depuis un mois et j'apprends {le français|encore le français}
+~ j'habite à paris depuis un mois et j'apprends le français
+~ ça fait un mois que {je suis|j'habite|je vis} à paris et j'apprends le français
+p Vous avez déjà travaillé dans un hôtel ? | Have you already worked in a hotel?
+?
+> Oui, pendant deux ans, à la réception. | Yes, for two years, at reception. | Say yes, for two years, at reception | Oui, depuis demain, à la réception. = Yes, since tomorrow, at reception. ; Oui, pendant deux ans, sur le toit. = Yes, for two years, on the roof.
+~ oui {j'ai travaillé|} {pendant|} deux ans à la réception {d'un hôtel|}
+~ oui {j'ai travaillé|j'ai été|} à la réception {d'un hôtel|} pendant deux ans
+>> p Très bien. Et pourquoi l'hôtellerie ? | Very good. And why the hotel business?
+> Non, mais j'ai travaillé dans un restaurant. | No, but I've worked in a restaurant. | Say no, but you've worked in a restaurant | Non, mais j'ai mangé dans un restaurant. = No, but I've eaten in a restaurant. ; Non, mais je vais travailler dans un restaurant. = No, but I'm going to work in a restaurant.
+~ non {jamais|pas encore|} mais j'ai {déjà|} travaillé {dans un restaurant|comme serveur|comme serveuse|dans un café}
+>> p C'est utile aussi. Et pourquoi l'hôtellerie ? | That's useful too. And why the hotel business?
+m J'aime le contact avec les gens. | I like being with people. | Say you like contact with people | J'aime le contact avec les chaises. = I like being with chairs. ; Je n'aime pas les gens. = I don't like people.
+~ {parce que|} {j'aime|j'aime beaucoup|j'adore} {le contact avec les gens|le contact avec les clients|le contact|travailler avec les gens|parler avec les gens|aider les gens}
+p Quels sont vos points forts ? | What are your strong points?
+m Je suis calme, et je parle bien anglais. | I'm calm, and I speak English well. | Say you are calm and you speak English well | Je suis en retard, et je parle bien anglais. = I'm late, and I speak English well. ; Je suis calme, et je ne parle jamais. = I'm calm, and I never speak.
+~ je suis {très|} calme et {je parle bien anglais|je parle très bien anglais}
+p Ici, on travaille aussi le week-end. Ça vous convient ? | Here, we also work at weekends. Does that suit you?
+m Oui, pas de problème. Quels sont les horaires ? | Yes, no problem. What are the hours? | Say yes, no problem, and ask about the hours | Oui, pas de problème. Quels sont les oiseaux ? = Yes, no problem. What are the birds? ; Non, c'est interdit. Quels sont les horaires ? = No, it's forbidden. What are the hours?
+~ oui {pas de problème|aucun problème|sans problème|pas de souci|bien sûr|ça me convient} {quels sont les horaires|quels sont mes horaires|c'est quoi les horaires|et les horaires}
+p De sept heures à quinze heures. Vous êtes disponible quand ? | From seven to three. When are you available?
+m À partir de lundi prochain. | From next Monday. | Say from next Monday | À partir de lundi dernier. = From last Monday. ; À côté de lundi prochain. = Next to next Monday.
+~ {je suis disponible|} {à partir de|dès} lundi {prochain|}
+p Parfait. Je vous appelle demain. Et bon courage pour le français ! | Perfect. I'll call you tomorrow. And good luck with your French!
+m Merci, au revoir, et bonne journée ! | Thank you, goodbye, and have a good day! | Thank her, say goodbye, and wish her a good day | Merci, bonne nuit, et bon appétit ! = Thank you, good night, and enjoy your meal! ; Pardon, au revoir, et tant pis ! = Sorry, goodbye, and never mind!
+~ merci {beaucoup|madame|} {au revoir|à demain|à bientôt} {et|} bonne journée {à vous|madame|}
+@ cv20 | Chez le docteur | Docteur Petit:leonas | You slipped on the wet stairs (there is still no lift). Your ankle has doubled in size.
+p Bonjour. Alors, qu'est-ce qui vous arrive ? | Hello. So, what's happened to you?
+m Je suis tombé dans l'escalier. | I fell on the stairs. | Say you fell on the stairs | Je suis tombé dans l'histoire. = I fell in the story. ; Je suis monté dans l'escalier. = I went up the stairs.
+~ {bonjour|docteur|bonjour docteur|} je suis {tombé|tombée} dans {l'escalier|les escaliers}
+p Aïe ! Quand est-ce que c'est arrivé ? | Ouch! When did it happen?
+m Hier soir. J'ai mal à la cheville. | Last night. My ankle hurts. | Say last night, and your ankle hurts | Demain soir. J'ai mal à la cheville. = Tomorrow evening. My ankle hurts. ; Hier soir. J'ai mal à la valise. = Last night. My suitcase hurts.
+~ {c'est arrivé|c'était|} hier soir {et|} {maintenant|} {j'ai mal|j'ai très mal} à la cheville
+~ {c'est arrivé|c'était|} hier soir {et|} ma cheville me fait {très|} mal
+p Je vois. Vous pouvez marcher ? | I see. Can you walk?
+?
+> Oui, mais ça fait très mal. | Yes, but it hurts a lot. | Say yes, but it hurts a lot | Oui, mais ça fait très beau. = Yes, but it's very nice. ; Non, ça ne fait pas mal. = No, it doesn't hurt.
+~ oui {un peu|} mais {ça fait très mal|ça me fait très mal|ça fait mal|j'ai très mal|j'ai mal}
+>> p D'accord. Asseyez-vous là, je vais regarder. | OK. Sit there, I'm going to take a look.
+> Non, presque pas. | No, hardly at all. | Say no, hardly at all | Non, presque tout. = No, almost everything. ; Oui, pas de problème. = Yes, no problem.
+~ non {presque pas|pas vraiment|à peine}
+>> p Ne bougez pas, alors. Je vais regarder. | Don't move, then. I'm going to take a look.
+p Et là, si j'appuie, ça fait mal ? | And there, if I press, does it hurt?
+m Aïe ! Oui, juste là ! | Ouch! Yes, right there! | Say ouch, yes, right there! | Ah ! Non, pas là ! = Ah! No, not there! ; Aïe ! Oui, juste hier ! = Ouch! Yes, just yesterday!
+~ {aïe|ah|ouille|} oui {juste là|là|ici|juste ici|exactement là}
+p À mon avis, ce n'est pas cassé. C'est une entorse. | In my opinion, it isn't broken. It's a sprain.
+m Tant mieux ! Qu'est-ce que je dois faire ? | Good! What should I do? | Say good, and ask what you should do | Tant pis ! Qu'est-ce que je dois manger ? = Too bad! What should I eat? ; Tant mieux ! Qu'est-ce que vous faites ? = Good! What are you doing?
+~ {tant mieux|ouf|ah tant mieux|bonne nouvelle} {alors|} {qu'est-ce que je dois faire|qu'est-ce que je peux faire|je dois faire quoi|je fais quoi|qu'est-ce qu'il faut faire}
+p Du repos, de la glace, et pas de sport pendant trois semaines. | Rest, ice, and no sport for three weeks.
+m Je peux travailler ? | Can I work? | Ask if you can work | Je peux danser ? = Can I dance? ; Je veux travailler. = I want to work.
+~ {et|} {est-ce que|} {je peux|je pourrai} {quand même|} {travailler|aller au travail} {quand même|}
+p Oui, mais sans rester debout. Voici une ordonnance pour une radio, par sécurité. Et prenez l'ascenseur ! | Yes, but without standing. Here's a prescription for an X-ray, to be safe. And take the lift!
+m Il n'y en a pas, docteur ! | There isn't one, doctor! | Tell him there isn't one! | Il y en a trois, docteur ! = There are three, doctor! ; Je n'en veux pas, docteur ! = I don't want any, doctor!
+~ {mais|justement|} {il n'y en a pas|il y en a pas|il n'y a pas d'ascenseur|je n'en ai pas|je n'ai pas d'ascenseur} {docteur|chez moi|dans mon immeuble|}
+@ cv21 | Le dîner chez Léa | Léa:ona, Hugo:leonas | Saturday evening. Léa has invited you to dinner with Hugo. You have brought something, as one should.
+p1 Entre, entre ! On t'attendait ! | Come in, come in! We were waiting for you!
+m Désolé pour le retard. J'ai raté le bus. | Sorry I'm late. I missed the bus. | Say sorry for being late: you missed the bus | Désolé pour le retard. J'ai mangé le bus. = Sorry I'm late. I ate the bus. ; Désolé pour le bus. J'ai raté l'examen. = Sorry about the bus. I failed the exam.
+~ {désolé|désolée|pardon|excusez-moi|excuse-moi} {pour le retard|je suis en retard|d'être en retard|} {mais|} j'ai {raté|manqué} {le|mon} bus
+p0 Pas grave ! Oh, des fleurs ! Merci, elles sont magnifiques ! | It doesn't matter! Oh, flowers! Thank you, they're beautiful!
+m Je t'en prie. Ça sent bon ! Qu'est-ce que c'est ? | You're welcome. It smells good! What is it? | Say you're welcome, it smells good, and ask what it is | Je t'en prie. Ça sent mauvais ! Qui est-ce ? = You're welcome. It smells bad! Who is it? ; Je m'en vais. Ça sent bon ! Quand est-ce ? = I'm leaving. It smells good! When is it?
+~ {je t'en prie|de rien|avec plaisir} {mmm|} ça sent {très|} bon {qu'est-ce que c'est|c'est quoi|qu'est-ce que tu prépares|tu prépares quoi|qu'est-ce qu'on mange|on mange quoi}
+p0 Un bœuf bourguignon. C'est la recette de ma grand-mère. | A beef stew with red wine. It's my grandmother's recipe.
+?
+> Génial ! Je peux t'aider ? | Great! Can I help you? | Say great, and ask if you can help her | Génial ! Je peux te vendre ? = Great! Can I sell you? ; Dommage ! Tu peux m'aider ? = What a shame! Can you help me?
+~ {génial|super|miam|parfait} {est-ce que|} je peux {t'aider|faire quelque chose|aider}
+>> p0 Non, non, assieds-toi. Hugo, ouvre le vin ! | No, no, sit down. Hugo, open the wine!
+> Je n'en ai jamais mangé ! | I've never eaten it! | Say you've never eaten it | J'en ai trop mangé ! = I've eaten too much of it! ; Je n'en ai jamais vendu ! = I've never sold any!
+~ {ah|oh|} {je n'en ai jamais|j'en ai jamais} {mangé|goûté}
+~ {ah|oh|} {je n'ai jamais|j'ai jamais} {mangé|goûté} ça
+>> p0 Alors tu vas adorer ! Hugo, ouvre le vin ! | Then you're going to love it! Hugo, open the wine!
+p1 À la tienne ! Et à ton nouveau travail ! | Cheers! And to your new job!
+m Merci ! À la vôtre ! | Thank you! Cheers! | Thank them, and say cheers to both of them | Merci ! À la prochaine ! = Thank you! See you next time! ; Pardon ! À demain ! = Sorry! See you tomorrow!
+~ {merci|merci beaucoup} {à la vôtre|santé|à votre santé}
+p0 Alors, c'est bon ? | So, is it good?
+m C'est délicieux ! Tu me donnes la recette ? | It's delicious! Will you give me the recipe? | Say it's delicious, and ask for the recipe | C'est dégoûtant ! Tu me donnes l'addition ? = It's disgusting! Will you give me the bill? ; C'est délicieux ! Tu me donnes ta voiture ? = It's delicious! Will you give me your car?
+~ c'est {délicieux|trop bon|très bon|excellent|vraiment délicieux} {tu me donnes|tu peux me donner|est-ce que tu peux me donner|tu pourrais me donner|je peux avoir} la recette
+p0 Jamais ! C'est un secret de famille. Encore un peu ? | Never! It's a family secret. A little more?
+m Juste un peu, j'ai déjà trop mangé ! | Just a little, I've already eaten too much! | Say just a little, you've already eaten too much | Juste un peu, je n'ai rien mangé ! = Just a little, I've eaten nothing! ; Beaucoup, j'ai déjà trop dormi ! = A lot, I've already slept too much!
+~ {oui|d'accord|} {juste|seulement|} un {petit|tout petit|} peu {merci|alors|} {mais|parce que|} j'ai {déjà|} {trop mangé|beaucoup mangé|beaucoup trop mangé}
+p1 C'est ce qu'on dit avant le fromage ! | That's what people say before the cheese!
+m Il y a aussi du fromage ?! | There's cheese too?! | Ask, amazed, if there is cheese too | Il n'y a plus de fromage ?! = There's no cheese left?! ; Il y a aussi du savon ?! = There's soap too?!
+~ {quoi|attends|} {il y a aussi|il y a encore|il y a|y a aussi} du fromage {aussi|en plus|}
+@ cv22 | Au commissariat | Agent:leonas | Monday morning on line 4. You reach for your wallet, and your bag is open. The police station is two streets away.
+p Bonjour. Je vous écoute. | Hello. How can I help?
+m Bonjour. On m'a volé mon portefeuille. | Hello. Someone has stolen my wallet. | Say hello, and that someone stole your wallet | Bonjour. J'ai volé un portefeuille. = Hello. I stole a wallet. ; Bonjour. On m'a donné mon portefeuille. = Hello. Someone gave me my wallet.
+~ bonjour {monsieur|} {on m'a volé|on a volé|on vient de me voler|quelqu'un m'a volé|quelqu'un a volé} mon portefeuille {dans le métro|}
+~ bonjour {monsieur|} je me suis fait voler mon portefeuille {dans le métro|}
+p Ça s'est passé où ? | Where did it happen?
+m Dans le métro, il y a une heure. | In the metro, an hour ago. | Say in the metro, an hour ago | Dans le métro, dans une heure. = In the metro, in an hour. ; Dans le frigo, il y a une heure. = In the fridge, an hour ago.
+~ {ça s'est passé|c'était|} dans le métro {ligne quatre|sur la ligne quatre|} il y a {environ|} une heure
+p Vous avez vu quelqu'un ? | Did you see anyone?
+?
+> Non, je n'ai rien vu. | No, I didn't see anything. | Say no, you didn't see anything | Non, j'ai tout vu. = No, I saw everything. ; Oui, je n'ai rien bu. = Yes, I didn't drink anything.
+~ non {désolé|désolée|} {je n'ai rien vu|j'ai rien vu|je n'ai vu personne|rien|personne|je n'ai rien vu du tout}
+>> p C'est souvent comme ça. Qu'est-ce qu'il y avait dedans ? | It's often like that. What was in it?
+> Oui, un homme grand avec une veste noire. | Yes, a tall man with a black jacket. | Say yes, a tall man with a black jacket | Oui, un grand chien avec une veste noire. = Yes, a tall dog with a black jacket. ; Oui, un homme petit avec une robe noire. = Yes, a short man with a black dress.
+~ oui {j'ai vu|il y avait|} {un homme grand|un homme très grand|un homme de grande taille|un monsieur très grand} {avec une veste noire|en veste noire|qui portait une veste noire}
+>> p Très utile, merci. Qu'est-ce qu'il y avait dans le portefeuille ? | Very useful, thank you. What was in the wallet?
+m Ma carte bancaire et cinquante euros. | My bank card and fifty euros. | Say your bank card and fifty euros | Ma carte postale et cinquante escargots. = My postcard and fifty snails. ; Ma belle-mère et cinquante euros. = My mother-in-law and fifty euros.
+~ {il y avait|} ma carte {bancaire|de crédit|bleue} et cinquante euros {en liquide|en espèces|}
+p Vous avez appelé votre banque ? | Have you called your bank?
+m Oui, la carte est déjà bloquée. | Yes, the card is already blocked. | Say yes, the card is already blocked | Oui, la carte est déjà mariée. = Yes, the card is already married. ; Non, la banque est déjà bloquée. = No, the bank is already blocked.
+~ oui {j'ai déjà appelé|je l'ai appelée|} {et|} {la carte|ma carte|elle} est {déjà|} bloquée
+p Très bien. Remplissez ce formulaire et signez ici. | Very good. Fill in this form and sign here.
+m D'accord. Je peux avoir une copie ? | OK. Can I have a copy? | Say OK, and ask for a copy | D'accord. Je peux avoir un café ? = OK. Can I have a coffee? ; D'accord. Je peux avoir une crêpe ? = OK. Can I have a pancake?
+~ {d'accord|très bien|oui|bien sûr} {est-ce que|} {je peux|je pourrais|puis-je} avoir une copie {s'il vous plaît|pour la banque|pour mon assurance|}
+p Bien sûr. On vous appelle si on le retrouve. | Of course. We'll call you if we find it.
+m Merci de votre aide. Au revoir. | Thank you for your help. Goodbye. | Thank him for his help and say goodbye | Merci de votre visite. Bonjour. = Thank you for your visit. Hello. ; Pas de quoi. Au revoir. = Don't mention it. Goodbye.
+~ merci {beaucoup|} {de votre aide|pour votre aide} {et|} {au revoir|bonne journée|au revoir et bonne journée}

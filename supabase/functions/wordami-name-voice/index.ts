@@ -5,7 +5,7 @@ import { createClient } from "npm:@supabase/supabase-js@2.45.4";
 import { LINES } from "./lines.ts";
 
 const VOICES: Record<string, string> = { ona: "Achernar", leonas: "Iapetus" };
-const CODE: Record<string, string> = { lt: "lt-LT", es: "es-US" };
+const CODE: Record<string, string> = { lt: "lt-LT", es: "es-US", fr: "fr-FR" };
 const ORIGINS = ["https://n00bin.github.io"];
 const sb = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
 
@@ -32,7 +32,7 @@ Deno.serve(async (req) => {
     const saved = await sb.storage.from("name-voice").download(path);
     if (saved.data) return new Response(saved.data, { headers: audio });
 
-    const text = sentence.replace(/\{(nom|voc|ins)\}/, form);
+    const text = sentence.replace(/\{(nom|voc|ins)\}/, form).replace(/[\u00a0\u202f]/g, " "); // French puts a narrow space before ? and !
     const ip = (req.headers.get("x-forwarded-for") ?? "").split(",")[0].trim();
     const { data: allowed, error } = await sb.rpc("wordami_name_voice_take", { who: await hex(Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")! + new Date().toISOString().slice(0, 10) + ip), letters: text.length });
     if (error) throw new Error("limit check failed");

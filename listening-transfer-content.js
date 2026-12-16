@@ -2,6 +2,7 @@
    These are controlled listening tasks, not a calibrated level examination. */
 (()=>{
 'use strict';
+if(!['lt','es'].includes(LANG.code))return; // written for these two courses only
 const lt=LANG.code==='lt',q=(prompt,answers,model)=>({prompt,answers,model});
 const units={
  A1:{title:'Understand another spoken invitation',documentKind:'A short voice message from a classmate',variants:lt?[

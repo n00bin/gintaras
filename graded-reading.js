@@ -111,7 +111,7 @@ function produce(it){open();stop();head(it.title,list);
 const save_=()=>{if(typeof save==='function')save();};
 
 function show(it){if(it.kind==='write'||it.kind==='speak')return produce(it);open();stop();head(it.title,list);
-  const listening=it.kind!=='read';
+  const listening=it.kind!=='read'&&!!A[it.id]; /* a text with no recording yet is read, not listened to */
   dlg.append(el('p','note',KIND[it.kind]+' · '+it.level+(it.intro?' · '+it.intro:'')));
   dlg.append(playBar(it));
   const textWrap=el('div');const en=el('div','gr-en');en.hidden=true;en.append(...it.lines.map(l=>el('p',null,(l[0]?l[0]+': ':'')+l[2])));

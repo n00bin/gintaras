@@ -15,7 +15,7 @@ R = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(R / 'tools'))
 from check_moving_shopping_context import Quiet, ready, FOUNDATIONS_SEED
 
-O = R / 'output/review-recall-first-3.228'
+O = R / 'output/review-recall-first-3.229'
 O.mkdir(parents=True, exist_ok=True)
 FILES = ['index.html', 'sw.js', 'lang/lt.js', 'lang/es.js', 'course-path.js', 'learning-design.js', 'activity-core.js']
 H = lambda: {f: hashlib.sha256((R / f).read_bytes()).hexdigest() for f in FILES}
@@ -341,7 +341,7 @@ try:
         assert vis and all(v['bottom'] <= v['bar'] and v['top'] >= 0 for v in vis), vis
         c.close()
 
-        # 9. (3.200) Five planned languages are listed as coming soon with estimates, in order, and can never be opened
+        # 9. (3.200; French left the list when its course was built) Four planned languages are listed as coming soon with estimates, in order, and can never be opened
         c, p = page('lt', 320, 568)
         p.goto(url + '?lang=zh&preview=1')
         ready(p)
@@ -351,11 +351,17 @@ try:
         p.wait_for_timeout(300)
         p.screenshot(path=str(O / 'course-picker-320.png'))
         p.evaluate("localStorage.removeItem('gintaras.preview')")
+        # French is built but not open: without the preview flag it can't be opened by link, saved choice or picker
+        p.evaluate("localStorage.setItem('gintaras.lang','fr')")
+        p.goto(url + '?lang=fr'); p.wait_for_function("typeof LANGS!=='undefined'&&typeof S!=='undefined'")
+        fr = p.evaluate("()=>({current:LANG_CODE,ready:!!LANGS.find(l=>l.code==='fr').ready,usable:langUsable(LANGS.find(l=>l.code==='fr'))})")
+        p.evaluate("localStorage.removeItem('gintaras.lang')")
+        assert fr['ready'] or (fr['current'] != 'fr' and not fr['usable']), fr
         rep['languages'] = langs
         planned = [x for x in langs['list'] if x['planned']]
-        assert langs['current'] == 'lt' and [x['code'] for x in planned] == ['zh', 'hi', 'ar', 'fr', 'bn'], langs
+        assert langs['current'] == 'lt' and [x['code'] for x in planned] == ['zh', 'hi', 'ar', 'bn'], langs
         assert all(x['eta'] and not x['usable'] for x in planned), langs
-        assert all(bt['disabled'] and 'est.' in bt['text'] for bt in langs['buttons'] if bt['code'] in ('zh', 'hi', 'ar', 'fr', 'bn')), langs
+        assert all(bt['disabled'] and 'est.' in bt['text'] for bt in langs['buttons'] if bt['code'] in ('zh', 'hi', 'ar', 'bn')), langs
         c.close()
 
         # 10. (3.200) Speaking from a picture: a general picture (Prašau) comes with its English meaning; only a picture reviewed

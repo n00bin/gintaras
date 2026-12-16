@@ -37,8 +37,8 @@ def main():
         b = w.chromium.launch(channel='chrome', headless=True, args=['--autoplay-policy=no-user-gesture-required'])
         def page(lang, ctx=None):
             ctx = ctx or b.new_context(service_workers='block', viewport={'width': 320, 'height': 568}); ctx.add_init_script(f"window.WORDAMI_NAME_VOICE_URL='http://127.0.0.1:{api.server_port}'")
-            p = ctx.new_page(); p.errs = []; p.on('pageerror', lambda e: p.errs.append(str(e)[:200])); p.goto(f'http://127.0.0.1:{app.server_port}/?lang={lang}'); ready(p); p.evaluate(FOUNDATIONS_SEED); return p
-        for lang, heard, full, card in (('lt', 'Mano vardas', 'Mano vardas Gregas', 'u1c-2:3'), ('es', 'Me llamo', 'Me llamo Greg', 'u1c-2:4')):
+            p = ctx.new_page(); p.errs = []; p.on('pageerror', lambda e: p.errs.append(str(e)[:200])); p.goto(f'http://127.0.0.1:{app.server_port}/?lang={lang}&preview=1'); ready(p); assert p.evaluate('LANG.code') == lang; p.evaluate(FOUNDATIONS_SEED); return p
+        for lang, heard, full, card in (('lt', 'Mano vardas', 'Mano vardas Gregas', 'u1c-2:3'), ('es', 'Me llamo', 'Me llamo Greg', 'u1c-2:4'), ('fr', "Je m'appelle", "Je m'appelle Greg", 'u1c-2:4')):
             MADE.clear(); GETS.clear(); STORE.clear(); p = page(lang)
             p.evaluate("()=>{S.me=null;save();openMeForm()}"); box = p.locator('.me-pop [data-say-name]')
             say(not box.is_visible(), f'{lang}: no question before there is a name'); p.locator('#me-name').fill('Greg'); say(box.is_visible() and box.locator('.chip.in').count() == 0, f'{lang}: asks, with nothing picked')

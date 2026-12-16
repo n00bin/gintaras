@@ -1,5 +1,6 @@
 /* Original fictional readings. Every source sentence is prepared before whole-text practice. */
 (()=>{'use strict';
+if(!['lt','es'].includes(LANG.code))return; // written for these two courses only
 const lt=LANG.code==='lt';
 const rows=lt?[
 ['B1-community','The Saturday that changed our plan','narrative',

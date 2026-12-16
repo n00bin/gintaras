@@ -39,7 +39,7 @@ SCAN = r"""(where)=>{const e=Q&&Q.queue[Q.idx];if(!e)return null;const st=$(wher
   const parts=[],tw=document.createTreeWalker(c,NodeFilter.SHOW_TEXT);while(tw.nextNode())parts.push(tw.currentNode.nodeValue);
   /* (Round 7) every word counts, a sentence card's choices too: no "another ending of the answer" exception */
   /* a word with a Lithuanian letter that no card teaches at all ("Labą", "Šaunu") counts as well */
-  const words=norm(parts.join(' ')).split(/[^\p{L}]+/u).filter(w=>w.length>1&&(window.__LTW.has(w)||/[ąčęėįšųūž]/.test(w))&&!nameish(w)); /* one letter on its own is a letter tile, not a word */
+  const words=norm(parts.join(' ')).split(LANG.code==='fr'?/[^\p{L}-]+/u:/[^\p{L}]+/u).filter(w=>w.length>1&&(window.__LTW.has(w)||/[ąčęėįšųūž]/.test(w))&&!nameish(w)); /* one letter on its own is a letter tile, not a word */
   return {type:e.type,id:e.item&&e.item.id,lt:e.item&&e.item.lt||e.sent&&e.sent.lt,drill:e.drill&&e.drill.frame,blank:!STEPLESS[e.type]&&!(st.innerText||'').trim(),
     words:[...new Set(words)].map(w=>({w,items:(WORD_ITEMS[w]||[]).map(i=>i.id),app:(WORD_ITEMS[w]||[]).filter(tg).map(i=>i.id+':'+JSON.stringify(peek(i.id)))}))};}"""
 
@@ -72,6 +72,7 @@ LATE = r"""()=>{const b=$('#btn-check');if(b&&!b.hidden&&!b.disabled)b.click();}
 # (Round 8) a card it lands on (a New word card, a tip) is locked a moment: 150 ms here, still longer than the late press below
 FAST_AUTO = "()=>{AUTO_LOCK=150;if(!window.__an){window.__an=autoNext;window.autoNext=ms=>__an(40);}}"
 
+sys.stdout.reconfigure(encoding='utf-8', errors='replace')   # a narrow no-break space must not stop the run
 fails = []
 seen_types = {}
 def bad(msg):
@@ -162,12 +163,15 @@ with sync_playwright() as p:
     if QUICK: units = units[:3]
     print('Fresh learner,', len(units), 'units')
     fresh(pg); taught = set()
+    # with --units=, the units before the first one asked for count as already taught
+    earlier = lambda: set(pg.evaluate("""u=>{const ids=STEPS.filter(id=>UNIT_BY[id]&&!UNIT_BY[id].retire),out=[];for(const id of ids.slice(0,ids.indexOf(u)))unitItems(UNIT_BY[id]).forEach(i=>{S.items[i.id]={lvl:4,seen:true,intro:1,due:Date.now()+9e9,ok:5,bad:0,ivl:60};out.push(i.id);});save();return out;}""", units[0])) if ONLY_UNITS else set()
+    taught = earlier()
     course(pg, taught, units, 'fresh')
     # a learner who started with "Check my level" and missed half of the first unit
     print('After Check my level (half of', units[0], 'missed)')
     fresh(pg, 'Mark')
     got = pg.evaluate("""u=>{const its=unitItems(UNIT_BY[u]),got={};its.forEach((i,k)=>{if(k%2===0)got[i.id]=1;});creditUnit(u,got);save();return Object.keys(got);}""", units[0])
-    taught = set(got)
+    taught = set(got) | earlier()
     course(pg, taught, units[1:3], 'placed')
     # (Round 7) conversations, in path order with only the units before them taught: every word the other person uses that
     # you haven't met is underlined with a meaning (and listed before the chat), and every reply you give is taught words only

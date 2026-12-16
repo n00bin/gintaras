@@ -1,6 +1,7 @@
 /* Original cross-skill workshops. Bands are curriculum targets, not proficiency awards. */
 (()=>{
 'use strict';
+if(!['lt','es'].includes(LANG.code))return; // the workshops are written for these two courses only
 if(!window.WordamiWritingContent)return;
 const lt=LANG.code==='lt';
 const rows=[

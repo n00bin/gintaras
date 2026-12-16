@@ -20,7 +20,7 @@ import imageio_ffmpeg
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Each language: the Google voice language, and the folder its audio lives in (Lithuanian keeps the original audio/).
-LANGS = {'lt': ('lt-LT', 'audio'), 'es': ('es-US', os.path.join('audio', 'es'))}
+LANGS = {'lt': ('lt-LT', 'audio'), 'es': ('es-US', os.path.join('audio', 'es')), 'fr': ('fr-FR', os.path.join('audio', 'fr'))}
 LANG = next((a for a in sys.argv[1:] if a in LANGS), 'lt')
 INDEX = os.path.join(ROOT, 'lang', LANG + '.js')  # the language file holding the course and its audio map (SMAP)
 AUDIO = os.path.join(ROOT, LANGS[LANG][1])
@@ -62,6 +62,7 @@ def google_key():
 
 def synth(key, text, voice, dest):
     """One clip from Google. voice is a Chirp 3 HD name like 'Kore'."""
+    text = text.replace('\u202f', ' ').replace('\u00a0', ' ')  # French puts a narrow space before ? ! : ;
     body = {'input': {'text': text}, 'voice': {'languageCode': LANGS[LANG][0], 'name': GOOGLE + voice[:1].upper() + voice[1:]},
             'audioConfig': {'audioEncoding': 'MP3'}}
     req = urllib.request.Request('https://texttospeech.googleapis.com/v1/text:synthesize?key=' + key,

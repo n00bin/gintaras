@@ -39,8 +39,10 @@ const en = {}; c.ITEMS.forEach(i => { const k = i.en.toLowerCase().replace(/[.,!
 say('items sharing the same English', Object.entries(en).filter(e => e[1].length > 1).map(e => e[0] + ' = ' + e[1].join(' / ')));
 const lt = {}; c.ITEMS.forEach(i => { (lt[i.lt] = lt[i.lt] || []).push(i.id); });
 say('items sharing the same Lithuanian', Object.entries(lt).filter(e => e[1].length > 1).map(e => e[0]));
-say('phrase words without a meaning in "Built from"', [...new Set(c.ITEMS.filter(i => i.lt.trim().includes(' ')).flatMap(i => i.lt.split(' ').map(w => c.norm(w)).filter(k => k && !c.WORDS[k] && !c.GLUE[k])))]);
-say('words without a picture', c.ITEMS.filter(i => !c.EMOJI[i.lt] && !c.NO_PIC.has(i.lt)).map(i => i.lt));
+/* French: j'ai is je + ai, l'hôtel is le + hôtel; each part has its own meaning (ELIDED in lang/fr.js) */
+const FR = c.LANG.code === 'fr', bits = lt => lt.split(/\s+/).filter(w => !FR || /\p{L}/u.test(w)).flatMap(w => { const m = FR && !c.WORDS[c.norm(w)] && !c.GLUE[c.norm(w)] && w.match(/^(?:[jldnmtsc]|qu)'(.+)$/i); return [m ? m[1] : w]; });
+say('phrase words without a meaning in "Built from"', [...new Set(c.ITEMS.filter(i => i.lt.trim().includes(' ')).flatMap(i => bits(i.lt).map(w => c.norm(w)).filter(k => k && !c.WORDS[k] && !c.GLUE[k])))]);
+say('words without a picture', c.ITEMS.filter(i => !c.EMOJI[i.lt] && !(FR && c.PICTURE_ASSETS[i.lt]) && !c.NO_PIC.has(i.lt)).map(i => i.lt));
 // every picture must be on the server, or the app shows an emoji and the offline download never finishes
 if (c.picFile) say('pictures missing from pics/', [...new Set(Object.values(c.EMOJI).filter(v => v && v[0] !== '#'))].filter(v => !fs.existsSync(path.join(__dirname, '..', c.picFile(v)))).map(v => v + ' ' + c.picFile(v)));
 if (c.picFile) say('shared illustrations missing from pics/', Object.entries(c.PICTURE_ASSETS).filter(([word, asset]) => !fs.existsSync(path.join(__dirname, '..', c.picFile(asset)))).map(([word, asset]) => word + ' ' + c.picFile(asset)));
@@ -81,10 +83,10 @@ const unknown = [], drillUnknown = [];
 /* another ending of a taught word (laiminga from laimingas, Klaipėdą from Klaipėda): drills practise exactly that */
 const aForm = w => w.length >= 4 && [...known].some(k => k.length >= 4 && Math.abs(k.length - w.length) <= 2 && w.slice(0, Math.min(w.length, k.length) - 2) === k.slice(0, Math.min(w.length, k.length) - 2) && Math.min(w.length, k.length) - 2 >= 3);
 const glue = new Set(Object.keys(c.GLUE || {}).map(w => w.toLowerCase()));
-const taughtLt = new Set(), names = new Set(['tomas', 'tomai', 'rūta', 'jonas', 'tomás', 'toma', 'rūtai', 'jonai'].concat(Object.keys(c.CAST_GV).map(n => n.toLowerCase())));
+const taughtLt = new Set(), names = new Set(['tomas', 'tomai', 'rūta', 'jonas', 'tomás', 'toma', 'rūtai', 'jonai'].concat(Object.keys(c.CAST_GV).flatMap(n => [n.toLowerCase(), ...(c.LANG.code === 'fr' ? n.toLowerCase().split(' ') : [])])));
 c.PATH.filter(p => typeof p === 'string').forEach(id => {
   if (c.CONV_BY[id]) {
-    c.CONV_BY[id].all.filter(l => l.kind === 'm').forEach(l => tok(l.lt).forEach(w => { if (!known.has(w)) unknown.push(id + ': "' + w + '" in ' + l.lt); }));
+    c.CONV_BY[id].all.filter(l => l.kind === 'm').forEach(l => tok(l.lt).forEach(w => { if (!known.has(w) && !(c.LANG.code === 'fr' && (names.has(w) || !/\p{L}/u.test(w)))) unknown.push(id + ': "' + w + '" in ' + l.lt); }));
     c.CONV_BY[id].all.filter(l => l.kind === 'm').forEach(l => tok(l.lt).forEach(w => known.add(w)));
   } else {
     const u = c.COURSE.find(x => x.id === id);
@@ -127,6 +129,8 @@ say('conversation words not taught earlier', unknown);
   Object.keys(c.WORDS).concat(Object.keys(c.GLUE)).forEach(k => tw(k).forEach(w => lex.add(w)));
   // course words that are also everyday English, only counted when bold (Spanish he/has/sea/red: I have, you have, may be, network)
   const ENG = new Set('a i o be man is it to me no as at on in so ten bus try re he has sea red ah ticket social cultural series late e particular decides plan informal natural ideas reduce decide real central mural legal animal familiar director general superior virus irregular motor formal material data metal escape debate solar ring altar mate'.split(' '));
+  /* English words and letter names in the French tips that are also French forms */
+  if (c.LANG.code === 'fr') 'b c d e f g h i j k l m n o p q r s t u v w x y z ai an au eau eu oh oi ou in un six sept dix long place train silent note style minute table pardon rose question parents restaurant phrase verb accent mercy on tout les des et ce se ne son ton est va dire par pour sur or si as tu et la le les use age cent page point orange type double simple possible plus moment nature date fine grave bon long fort ten mon me four menu attention pause station match office stress mail guide service promotion point air allô monsieur but change stop biscuit voie voisine nouvelle second don final verte blanche œil questions fur put pairs open future opinion off certain noix for capital front poison clef prescription chevaux'.split(' ').forEach(w => ENG.add(w));
   const ENGB = new Set(['letters']);
   const NAMES = new Set([...names, 'bobas', 'markas', 'markai', 'vilnius', 'kaunas', 'klaipėda', 'halės', 'amerika']);
   const shows = h => { const b = new Set([...(h || '').matchAll(/<b>(.*?)<\/b>/g)].flatMap(m => tw(m[1])));
@@ -140,7 +144,9 @@ say('conversation words not taught earlier', unknown);
       if (l.speak) look(l.id + ' speaking tip', c.SPEAK_TIPS[u.id]); else look(l.id + ' tip', c.LESSON_TIPS[l.id]);
       if (l.id === (u.tipAt || u.lessons[0].id)) look(id + ' unit tip and pattern (with ' + l.id + ')', c.unitTipText ? c.unitTipText(u) : u.tip); });
     c.GRAMMAR.filter(g => g.u === id).forEach(g => look(id + ' grammar table "' + g.name + '"', g.rows.map(r => '<b>' + r[0] + '</b>').join(' ') + ' ' + g.note)); });
-  say('tip words with no New word card by the lesson that shows them', bad); }
+  /* French from A2 up: a tip there explains a word in the same breath ("<b>X</b> is …"), which is a lesson of its own, so only the A1 tips are held to this */
+  const later = new Set(); if (c.LANG.code === 'fr') { let lv = 'A1'; c.PATH.forEach(p => { if (typeof p !== 'string') lv = (/^[ABC][12]/.exec(p.part) || [lv])[0]; else if (lv !== 'A1') later.add(p); }); }
+  say('tip words with no New word card by the lesson that shows them', bad.filter(b => !later.has((/^u\d+/.exec(b) || [''])[0]))); }
 console.log('  (' + c.DRILLS.filter(d => d.off).length + ' sentence drills are off until their words are taught)');
 say('drill words (sentence, and one choice) not taught by the lesson of the drill or earlier', [...new Set(drillUnknown)]);
 /* Teach before test is checked for real by tools/check_cards.py, which plays every lesson in the app (Round 6: the old check

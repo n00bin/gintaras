@@ -11,8 +11,8 @@
 (function(scope){
 'use strict';
 const SITE='https://n00bin.github.io/',REPO='wordami-audio-';
-// which language a recording belongs to: audio/es/..., or a file named es.* / es-* / es_* in a shared folder
-function lang(path){if(path.startsWith('es/'))return 'es';const name=path.slice(path.lastIndexOf('/')+1);return /^es[._-]/.test(name)?'es':'lt';}
+// which language a recording belongs to: audio/es/..., or a file named es.* / es-* / es_* in a shared folder (the same for fr)
+function lang(path){const dir=/^(es|fr)\//.exec(path);if(dir)return dir[1];const name=/^(es|fr)[._-]/.exec(path.slice(path.lastIndexOf('/')+1));return name?name[1]:'lt';}
 // the site a recording lives on: wordami-audio-lt, wordami-audio-lt-long, wordami-audio-es, ...
 function site(path){return REPO+lang(path)+(path.startsWith('graded/')?'-long':'');}
 function local(host){return host==='localhost'||host==='127.0.0.1'||host==='[::1]';}

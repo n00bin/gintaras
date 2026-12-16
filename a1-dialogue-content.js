@@ -1,5 +1,6 @@
 /* Complete short practice dialogues, using only existing taught course phrases. */
 (()=>{
+if(!['lt','es'].includes(LANG.code))return; // written for these two courses only
 const datasets=[
  {id:'meeting-seven',title:'Making a plan · seven',lines:[['leonas','Ar nori eiti kartu?'],['ona','Taip, noriu'],['leonas','Kur susitiksime?'],['ona','Prie kavinės'],['leonas','Kelintą valandą?'],['ona','Septintą valandą']],questions:[['Where will they meet?',['By the café','At the station'],0],['What time do they agree?',['Seven','Eight'],0]]},
  {id:'meeting-eight',title:'Making a plan · eight',lines:[['leonas','Ar nori eiti kartu?'],['ona','Taip, noriu'],['leonas','Kur susitiksime?'],['ona','Prie kavinės'],['leonas','Kelintą valandą?'],['ona','Aštuntą valandą']],questions:[['Where will they meet?',['By the café','At the station'],0],['What time do they agree?',['Seven','Eight'],1]]},

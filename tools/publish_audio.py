@@ -22,11 +22,11 @@ sys.stdout.reconfigure(encoding='utf-8')
 
 
 def lang(rel):
-    """The same rule as audio-host.js: audio/es/..., or a file named es.* / es-* / es_* in a shared folder."""
-    if rel.startswith('es/'):
-        return 'es'
+    """The same rule as audio-host.js: audio/es/..., or a file named es.* / es-* / es_* in a shared folder (and the same for fr)."""
+    if rel[:3] in ('es/', 'fr/'):
+        return rel[:2]
     name = rel.rsplit('/', 1)[-1]
-    return 'es' if name[:3] in ('es.', 'es-', 'es_') else 'lt'
+    return name[:2] if name[:2] in ('es', 'fr') and name[2:3] in ('.', '-', '_') else 'lt'
 
 
 def site(rel):

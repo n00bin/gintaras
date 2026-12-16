@@ -1252,9 +1252,9 @@ details.tipcard.tipmore{padding-top:12px;padding-bottom:12px}details.tipcard.tip
 /* APP_RELEASE is the version people see (1.0, 1.0.1 for fixes, 1.1 for new features, 2.0 for big changes).
    APP_VERSION is the build number behind it: raise it by one with every release, together with SHELL in sw.js.
    Add each release to CHANGELOG.md. */
-const APP_RELEASE='3.228';
-const APP_VERSION=300;
-const WHATS_NEW='The voices can say your name. Say yes in About me, on your Profile.';
+const APP_RELEASE='3.229';
+const APP_VERSION=301;
+const WHATS_NEW='French is the next language. It’s in the course list, marked coming soon.';
 if(typeof document!=='undefined'){const v=document.getElementById('splash-v');if(v)v.textContent='Version '+APP_RELEASE;}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function norm(s){return s.toLowerCase().replace(/[.,!?;:"'¿¡]/g,'').replace(/\s+/g,' ').trim();}
@@ -1265,10 +1265,11 @@ const LANGS=[{code:'lt',en:'Lithuanian',label:'Lithuanian',own:'Lietuvių',flag:
   /* Planned next, in this order: the world's most spoken languages after English (the course language), Spanish and
      Lithuanian, by total speakers (Ethnologue 2025). planned: listed only, never picked, not even in preview (no course file
      yet). eta is an estimate: each starts once Lithuanian, then Spanish, are finished, about one a quarter. */
-  {code:'zh',en:'Chinese',label:'Chinese (Mandarin)',own:'中文',flag:'🇨🇳',ready:false,planned:true,eta:'Jul 2027'},
-  {code:'hi',en:'Hindi',label:'Hindi',own:'हिन्दी',flag:'🇮🇳',ready:false,planned:true,eta:'Oct 2027'},
-  {code:'ar',en:'Arabic',label:'Arabic',own:'العربية',flag:'🌍',ready:false,planned:true,eta:'Jan 2028'},
-  {code:'fr',en:'French',label:'French',own:'Français',flag:'🇫🇷',ready:false,planned:true,eta:'Apr 2028'},
+  /* French moved to the front on 2026-12-15 (owner's decision): being built, so it opens with ?preview=1 only */
+  {code:'fr',en:'French',label:'French (France)',own:'Français',flag:'🇫🇷',ready:false,eta:'Jul 2027'},
+  {code:'zh',en:'Chinese',label:'Chinese (Mandarin)',own:'中文',flag:'🇨🇳',ready:false,planned:true,eta:'Oct 2027'},
+  {code:'hi',en:'Hindi',label:'Hindi',own:'हिन्दी',flag:'🇮🇳',ready:false,planned:true,eta:'Jan 2028'},
+  {code:'ar',en:'Arabic',label:'Arabic',own:'العربية',flag:'🌍',ready:false,planned:true,eta:'Apr 2028'},
   {code:'bn',en:'Bengali',label:'Bengali',own:'বাংলা',flag:'🇧🇩',ready:false,planned:true,eta:'Jul 2028'}];
 /* Preview: open the page once with ?preview=1 and languages that aren't ready yet can be picked on this device (?preview=0 turns it off). */
 const LANG_PREVIEW=(()=>{try{const q=new URLSearchParams(location.search).get('preview');if(q==='1')localStorage.setItem('gintaras.preview','1');if(q==='0')localStorage.removeItem('gintaras.preview');return localStorage.getItem('gintaras.preview')==='1';}catch(e){return false;}})();
@@ -3279,7 +3280,7 @@ const meantHere=(gl,target)=>{if(LANG.code!=='es'||!gl)return gl;const en=enOfLi
 const inPlace=(ws,all)=>{if(!LANG.sense||!all||!ws.length)return '';const k=all.findIndex((_,i)=>ws.every((w,j)=>all[i+j]===w));if(k<0)return '';if(ws.length===1)return LANG.sense(all,k)||(LANG.code==='es'&&WORDS[ws[0]])||'';return ws.join(' ')==='quiere decir'?'means':'';};
 const esTaught=w=>LANG.code==='es'&&(()=>{const k=strip(w);return [WORD_ITEMS||{},WORDS,GLUE].some(o=>Object.keys(o).some(x=>strip(x)===k));})();
 function wroteLine(gs,ts,target){const gw=gs.join(' '),tw=ts.join(' '),gl=inPlace(gs,WHY_AT?.G)||bitGloss(gs),tl=meantHere(inPlace(ts,WHY_AT?.T)||bitGloss(ts),target),base=x=>x.replace(/,.*$/,'').trim();
-  if(LANG.code==='es'&&gs.length===1&&!realWord(gw)&&!esTaught(gw)&&lev(strip(gw),strip(tw))>2)return 'You wrote <b>'+esc(gw)+'</b>; this one has <b>'+esc(tw)+'</b>'+(tl?' ('+esc(tl)+')':'')+'.';
+  if(LANG.code!=='lt'&&gs.length===1&&!realWord(gw)&&!esTaught(gw)&&lev(strip(gw),strip(tw))>2)return 'You wrote <b>'+esc(gw)+'</b>; this one has <b>'+esc(tw)+'</b>'+(tl?' ('+esc(tl)+')':'')+'.';
   if(gs.length===1&&!realWord(gw)&&!esTaught(gw)&&!properNoun(gw)&&!NAMEISH(gw))return '<b>'+esc(gw)+'</b> isn\'t a word in the course'+(lev(strip(gw),strip(tw))<=Math.max(2,Math.floor(tw.length/2))?': did you mean <b>'+esc(tw)+'</b>?':'. Here it\'s <b>'+esc(tw)+'</b>'+(tl?' ('+esc(tl)+')':'')+'.');
   if(gl&&tl&&base(gl)===base(tl))return 'You wrote <b>'+esc(gw)+'</b>, but here it\'s <b>'+esc(tw)+'</b>'+fullAns(target)+(/[.!?]$/.test(String(target).trim())?'':'.');
   return 'You wrote <b>'+esc(gw)+'</b>'+(gl?' ('+esc(gl)+')':'')+', but here it\'s <b>'+esc(tw)+'</b>'+(tl?' ('+esc(tl)+')':'')+'.';}
@@ -3289,7 +3290,12 @@ function wroteLine(gs,ts,target){const gw=gs.join(' '),tw=ts.join(' '),gl=inPlac
 /* (Round 10) Words left over on both sides are paired up by their place in the sentence: a word you wrote where the answer
    has another one is ONE reason ("You wrote taip (yes), but here it's ne (no)"), not "taip isn't needed" plus "you left out
    ne". A word left out says what it means and where it goes; a word added says what it means. */
-function whyWrong(given,target){
+/* French: the reasons name words without their apostrophe (mappelle); put it back as it was written */
+function whyWrong(given,target){const r=whyWrong0(given,target);if(LANG.code!=='fr'||!r||!r.html)return r;
+  for(const w of (given+' '+target).split(/\s+/)){const c=w.replace(/^[^\p{L}]+|[^\p{L}]+$/gu,'');if(/['’]/.test(c))r.html=r.html.replace(new RegExp('(?<![\\p{L}\'’])'+norm(c)+'(?![\\p{L}])','gu'),c.toLowerCase().replace(/^\p{Lu}/u,x=>x.toLowerCase()));}
+  r.html=r.html.replace(/Spelling slip: <b>([^<]+)<\/b> is written <b>(.*?)<\/b>/g,(m,w,to)=>{const p=to.replace(/<[^>]+>/g,'').match(/^([cdjlmnst]|qu)[ '’]?(.+)$/i);return p&&norm(p[2])===norm(w)?'You left out <b>'+p[1]+'’</b>: it joins on to the next word, <b>'+p[1]+'’'+p[2]+'</b>':m;}).replace(/<b>(paris|lyon|france|thomas|léa|hugo)<\/b> \(\1\)/gi,(m,w)=>'<b>'+w[0].toUpperCase()+w.slice(1)+'</b>');
+  return r;}
+function whyWrong0(given,target){
   /* (3.225) en la mañana and por la mañana are both right: never the reason an answer was wrong */
   if(LANG.code==='es'){const m=/\b(en|por) la (?=mañana|manana|tarde|noche)/i,t=String(target).match(m),g=String(given).match(m);if(t&&g&&t[1].toLowerCase()!==g[1].toLowerCase())given=String(given).replace(m,t[0]);}
   const G=norm(given).split(' ').filter(Boolean),T=norm(target).split(' ').filter(Boolean);
@@ -3312,7 +3318,7 @@ function whyWrong(given,target){
       else if(neg||endSlip(sg,st,same)&&knownWord(g)&&!fixedWord(st)||!fixedWord(st)&&(knownWord(t)||properNoun(t))&&nounSlip(sg,st)&&!(lev(sg,st)===1&&!realWord(g)))best={k,kind:'ending'};
       else if(other)best={k,kind:'word'};
       else if(sg.length>=3&&st.length-sg.length>=3&&st.startsWith(sg))best={k,kind:'cut'};
-      else if((st.length>=4||G.length===1&&T.length===1&&st.length>=2)&&lev(sg,st)<=(st.length>=4?2:1)&&!(LANG.code==='es'&&lev(sg,st)>1&&(realWord(g)||st.length<8)))best={k,kind:'spell'};});
+      else if((st.length>=4||G.length===1&&T.length===1&&st.length>=2)&&lev(sg,st)<=(st.length>=4?2:1)&&!(LANG.code!=='lt'&&lev(sg,st)>1&&(realWord(g)||st.length<8)))best={k,kind:'spell'};});
     if(best){used.add(best.k);match[i]={g:G[best.k],k:best.k,kind:best.kind};}});
   /* Check identified source tokens in the learner's order before forgiving a spelling slip. */
   const bound=G.map((w,k)=>{const i=match.findIndex(m=>m&&m.k===k&&['ok','marks','spell'].includes(m.kind));return i>=0?T[i]:w;}).join(' ');
@@ -3347,7 +3353,7 @@ function whyWrong(given,target){
   /* (Round 7) an order that isn't accepted isn't "flexible": say which word has its place, or that the phrase is set */
   if(!issues.length&&G.join(' ')!==T.join(' ')){const lt=LANG.code==='lt',slip=lt?orderSlip(G.join(' '),T.join(' '),target):null,who=lt&&!slip&&typeof WHO_WORDS!=='undefined'?G.find(g=>WHO_WORDS.includes(g)&&!whoPlaced(G.join(' '),T.join(' '))):null;
     const fx=lt?null:T.find((t,i)=>(LANG.stay||[]).includes(t)&&i+1<T.length&&!G.some((g,k)=>g===t&&G[k+1]===T[i+1]));
-    issues.push({kind:'order',html:'All the right words, but '+(slip?(slip.set?'<b>'+esc(slip.set)+'</b> stays together':'<b>'+esc(slip.w)+'</b> '+(slip.join?'stays between the two parts it joins':slip.open?'opens its part of the sentence':'goes in front of the word it belongs to')):who?'<b>'+esc(who)+'</b> stays next to its own verb':fx?'<b>'+esc(fx)+'</b> goes in front of the word it belongs to':LANG.code==='es'?'in another order than this one':'this phrase always goes this way round')+': <b>'+esc(target)+'</b>'+(/[.!?]$/.test(String(target).trim())?'':'.')});}
+    issues.push({kind:'order',html:'All the right words, but '+(slip?(slip.set?'<b>'+esc(slip.set)+'</b> stays together':'<b>'+esc(slip.w)+'</b> '+(slip.join?'stays between the two parts it joins':slip.open?'opens its part of the sentence':'goes in front of the word it belongs to')):who?'<b>'+esc(who)+'</b> stays next to its own verb':fx?'<b>'+esc(fx)+'</b> goes in front of the word it belongs to':LANG.code!=='lt'?'in another order than this one':'this phrase always goes this way round')+': <b>'+esc(target)+'</b>'+(/[.!?]$/.test(String(target).trim())?'':'.')});}
   if(issues.length===1&&issues[0].kind==='order'&&G.length<T.length){const gone=T.filter(t=>WHO_WORDS.includes(t)&&G.filter(g=>g===t).length<T.filter(x=>x===t).length);if(gone.length)issues[0]={kind:'missing',w:1,html:'You left out <b>'+esc(gone[0])+'</b>: here it can’t be dropped.'};}
   const one=issues.length===1&&issues[0].kind==='spell'?issues[0]:null;
   /* a typo is forgiven only when it can't be a real mistake: not another real word, and not i / y / j mixed up (they are different sounds) */
@@ -3394,7 +3400,7 @@ function esMaybe(given,target){if(LANG.code!=='es')return false;const G=norm(giv
   if(pairs.slice(0,2).some(p=>uG.some(w=>p.test(w))&&uT.some(w=>p.test(w))))return false;
   return !uG.some(g=>uT.some(t=>esEnding(g,t)||g.length>3&&t.length>3&&(lev(g,t)<=2||g.slice(0,4)===t.slice(0,4)&&Math.abs(g.length-t.length)<=3)));}
 /* (3.226) an accent left off is a slip (shown, and it counts); one put where there is none, or n for ñ, makes another word */
-const esMarkAdded=(g,t)=>{const a=[...norm(g)],b=[...norm(t)];return a.some((x,i)=>x!==b[i]&&('áéíóú'.includes(x)||x==='ñ'||b[i]==='ñ'));};
+const esMarkAdded=(g,t)=>{const a=[...norm(g)],b=[...norm(t)];return a.some((x,i)=>x!==b[i]&&((LANG.code==='fr'?'éèêëàâçîïôùû':'áéíóú').includes(x)||x==='ñ'||b[i]==='ñ'));};
 const esMarksBad=(given,target)=>{const T=norm(target).split(' ');return norm(given).split(' ').some(w=>!T.includes(w)&&T.some(t=>strip(t)===strip(w)&&esMarkAdded(w,t)));};
 const esMarksOff=(given,target)=>{const G=norm(given).split(' ');return norm(target).split(' ').filter(t=>!G.includes(t)&&G.some(g=>strip(g)===strip(t)));};
 const ES_VERB=new Set('o as a amos an e es emos en imos i aste o asteis aron iste io ieron aba abas abamos aban ia ias iamos ian are aras ara aremos aran ere eras era eremos eran ire iras ira iremos iran aria arias ariamos arian eria erias erian iria irias irian ar er ir ando iendo ado ido ada ida ados idos ara aran iera ieran ase iese'.split(' '));
@@ -3465,12 +3471,12 @@ const esFlexNote=(target,en,given)=>{const off=given?esMarksOff(given,target):[]
 /* (3.226) the ways people say this reply (WordamiSpanishPatterns, per line): {a|b|} is one of these or nothing. An accent left
    off is a slip as everywhere; a hello, por favor or their name may come with it. Returns {off:[words whose accent is missing]}. */
 const ES_PAT={};
-function esPattern(given,ln,c){const P=window.WordamiSpanishPatterns?.[ln.id];if(!P)return null;
-  const K=ES_PAT[ln.id]=ES_PAT[ln.id]||(()=>{const words=new Set(),re=P.map(p=>new RegExp('^'+p.split(/(\{[^}]*\})/).filter(x=>x.trim()).map(x=>{const alts=(x[0]==='{'?x.slice(1,-1).split('|'):[x]).map(a=>{const n=norm(a);n.split(' ').forEach(w=>w&&words.add(w));return n?strip(n).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+' ':'';});return '(?:'+alts.join('|')+')';}).join('')+'$'));return {words,re};})();
+function esPattern(given,ln,c){const P=(typeof REPLY_PATTERNS!=='undefined'?REPLY_PATTERNS:window.WordamiSpanishPatterns)?.[ln.id];if(!P)return null;
+  const me=LANG.code==='fr'&&(S.me?.name||'').trim()||'',pk=ln.id+'|'+me,K=ES_PAT[pk]=ES_PAT[pk]||(()=>{const words=new Set(),re=P.map(q=>me?q.replace(/\bthomas\b/gi,me):q).map(p=>new RegExp('^'+p.split(/(\{[^}]*\})/).filter(x=>x.trim()).map(x=>{const alts=(x[0]==='{'?x.slice(1,-1).split('|'):[x]).map(a=>{const n=norm(a);n.split(' ').forEach(w=>w&&words.add(w));return n?strip(n).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+' ':'';});return '(?:'+alts.join('|')+')';}).join('')+'$'));return {words,re};})();
   const plain=new Map([...K.words].map(w=>[strip(w),w])),gw=norm(given).split(' ').filter(Boolean);
   if(gw.some(w=>!K.words.has(w)&&plain.has(strip(w))&&esMarkAdded(w,plain.get(strip(w)))))return null;
-  const names=new Set((c?.cast||[]).flatMap(p=>norm(p.name).split(' ')).map(strip)),base=gw.map(strip).join(' '),hello=/^(hola|oye|mira|bueno(?! suerte)|pues|ay|buenas tardes|buenos dias|buenas noches) /,forms=new Set([base]);
-  [...forms].forEach(x=>forms.add(x.split(' ').filter(w=>!names.has(w)).join(' ')));[...forms].forEach(x=>forms.add(x.replace(/\b(por favor|porfa)\b/g,'').replace(/\s+/g,' ').trim()));[...forms].forEach(x=>{const y=x.replace(hello,'');forms.add(y);forms.add(y.replace(hello,''));});
+  const names=new Set((c?.cast||[]).flatMap(p=>norm(p.name).split(' ')).map(strip)),base=gw.map(strip).join(' ').replace(/\bsvp\b/g,LANG.code==='fr'?'sil vous plait':'svp').replace(/\bstp\b/g,LANG.code==='fr'?'sil te plait':'stp'),hello=LANG.code==='fr'?/^(bonjour|salut|bon|euh|alors|oh|ah|bah|ben) /:/^(hola|oye|mira|bueno(?! suerte)|pues|ay|buenas tardes|buenos dias|buenas noches) /,forms=new Set([base]);
+  [...forms].forEach(x=>forms.add(x.split(' ').filter(w=>!names.has(w)).join(' ')));[...forms].forEach(x=>forms.add(x.replace(LANG.code==='fr'?/\b(sil vous plait|sil te plait|svp|stp)\b/g:/\b(por favor|porfa)\b/g,'').replace(/\s+/g,' ').trim()));[...forms].forEach(x=>{const y=x.replace(hello,'');forms.add(y);forms.add(y.replace(hello,''));});
   if(![...forms].some(x=>x&&K.re.some(r=>r.test(x+' '))))return null;
   return {off:gw.filter(w=>!K.words.has(w)&&plain.has(strip(w))).map(w=>plain.get(strip(w)))};}
 /* how are you? any ordinary answer does, with the question back when the card asks it */
@@ -4290,6 +4296,8 @@ function replyJudge(given,ln,okList){const own=ln.kind==='m'&&esOwnForm(given,ln
   if(LANG.code==='es'&&r.ok&&/^no[.,]\s/i.test(ln.lt)&&/^\W*no\s+\p{L}/iu.test(given)&&!/^no gracias\b/i.test(norm(given)))return {...r,exact:false,title:'Nearly',note:'<b>'+esc(ln.lt)+'</b><div class="why">Put a stop or a comma after <b>No</b>. Without it, it says the opposite.</div>'};
   return r;}
 function replyJudge0(given,ln,okList){let j=judgeAll(given,{own:[ln.lt],other:okList.filter(v=>norm(v)!==norm(ln.lt)),reg:[],reply:true},'');
+  /* French: the natural ways to say this reply (REPLY_PATTERNS in lang/fr.js) */
+  if(!j.ok&&LANG.code==='fr'){const pat=esPattern(given,ln,CV?.c);if(pat){if(CV)CV.lastHit=ln.lt;return {ok:true,exact:false,title:pat.off.length?'Nearly':'That works too!',note:'<b>'+esc(ln.lt)+'</b>'+(ln.en?' · '+esc(ln.en):'')+'<div class="why">Right too: this is another way to say it.'+(pat.off.length?' Note the accent: <b>'+pat.off.map(esc).join('</b>, <b>')+'</b>.':'')+'</div>',hit:ln.lt};}}
   if(!j.ok&&LANG.code==='es'){const they=CV&&(CV.quick?CV.card?.they:CV.prevP),hit=okList.find(t=>esFlex(given,t,ln.en,true))||(esHowAreYou(given,ln.lt,they?.lt)?ln.lt:''),pat=hit?null:esPattern(given,ln,CV?.c);
     if(pat){if(CV)CV.lastHit=ln.lt;return {ok:true,exact:false,title:pat.off.length?'Nearly':'That works too!',note:'<b>'+esc(ln.lt)+'</b>'+(ln.en?' · '+esc(ln.en):'')+'<div class="why">Right too: this is another way to say it.'+(pat.off.length?' Note the accent: <b>'+pat.off.map(esc).join('</b>, <b>')+'</b>.':'')+'</div>',hit:ln.lt};}
     if(hit){if(CV)CV.lastHit=hit;return {ok:true,exact:false,title:esMarksOff(given,hit).length?'Nearly':'That works too!',note:esFlexNote(ln.lt,ln.en,given),hit};}}
@@ -4483,8 +4491,12 @@ function convTurn(ln){$('#stage .chat')?.classList.remove('lv-choice');const C=C
     if(ahead&&!inp.value)inp.value=ahead;if(inp.value)inp.oninput();if(pending?.tries&&!C.support?.[ln.id]?.answer)cmsg.textContent='Your earlier attempt is saved. Edit your reply and try again.';if(C.support?.[ln.id]?.recovered)cmsg.textContent='This restored reply is practice because its unfinished attempt could not be recovered.';setTimeout(()=>inp.focus(),80);}chatScroll();}
 /* How well you know a reply's words: each word's best level in lessons, and the reply goes by its weakest word.
    Words no lesson teaches (like your own name) don't count. */
+/* French joins small words on: l'été holds été, t'envoie holds envoie, asseyez-vous holds asseyez. frParts gives the word inside and the
+   small one's meaning, so neither counts as a new word when the word inside is known. */
+const FR_SMALL={j:'I',l:'the; it',d:'of, from',n:'not',m:'me',t:'you',s:'himself, herself',c:'it',qu:'that; what',vous:'you',toi:'you',moi:'me',nous:'us',le:'it',la:'it',les:'them',lui:'him, her',ce:'it',il:'he, it',elle:'she',on:'we',ci:'here',là:'there',y:'there'};
+function frParts(t){if(LANG.code!=='fr')return null;let m=/^(qu|[jldnmtsc])['’](\p{L}.*)$/iu.exec(t);if(m)return [m[2],m[1].toLowerCase()];m=/^(\p{L}{3,}.*)-(vous|toi|moi|nous|le|la|les|lui|ce|il|elle|on|ci|là|y)$/iu.exec(t);return m?[m[1],m[2].toLowerCase()]:null;}
 let WORD_ITEMS=null;
-function wordLvl(w){if(!WORD_ITEMS){WORD_ITEMS={};ITEMS.forEach(i=>new Set([i.lt0||i.lt,i.lt].flatMap(t=>norm(t).split(' '))).forEach(x=>(WORD_ITEMS[x]=WORD_ITEMS[x]||[]).push(i)));}
+function wordLvl(w){if(!WORD_ITEMS){WORD_ITEMS={};ITEMS.forEach(i=>new Set([i.lt0||i.lt,i.lt].flatMap(t=>norm(t).split(' ').concat(LANG.code==='fr'?t.split(/\s+/).map(x=>frParts(x)).filter(Boolean).map(x=>norm(x[0])):[]))).forEach(x=>(WORD_ITEMS[x]=WORD_ITEMS[x]||[]).push(i)));}
   const its=WORD_ITEMS[norm(w)];return its?Math.max(...its.map(wlvl)):null;}
 /* Their message: words you haven't learned yet get a dotted underline, and then the English shows by itself.
    Messages made only of words you know keep the English hidden until you tap. Names don't count. */
@@ -4501,11 +4513,11 @@ function partnerPreparation(w,c,lineId){const ln=(c?.all||[]).find(l=>l.id===lin
 function conversationGlossKnown(w,c,lineId){const entry=partnerPreparation(w,c,lineId);return !!(entry&&convDone(c.id)&&(entry.kind==='greeting'||!WORD_ITEMS?.[w]?.length));}
 function newInLine(lt,c,lineId){lineId=lineId||(c?.all||[]).find(l=>l.kind==='p'&&l.lt===lt)?.id;const names=lineNames(),vocs=nameVocs(c);return lt.split(/\s+/).map(t=>t.replace(/^[¿¡"(]+|[.,!?…:;")]+$/g,'')).filter(t=>{const w=norm(t),entry=partnerPreparation(w,c,lineId);
   if(entry?.kind==='greeting')return !conversationGlossKnown(w,c,lineId);
-  return w&&/\p{L}/u.test(w)&&(vocs.has(w)&&!S.vocTip||!names.has(w)&&!knownWord(w)&&!conversationGlossKnown(w,c,lineId));});}
+  return w&&/\p{L}/u.test(w)&&(vocs.has(w)&&!S.vocTip||!names.has(w)&&!knownWord(w)&&!(frParts(t)&&(knownWord(frParts(t)[0])||names.has(norm(frParts(t)[0]))))&&!conversationGlossKnown(w,c,lineId));});}
 function newGloss(t,c,lineId){const entry=partnerPreparation(norm(t),c,lineId);if(entry?.kind==='greeting')return entry.meaning;const v=nameVocs(c).get(norm(t));
   /* (3.224) a word with several meanings shows the one it has in this line (LANG.sense: el baño, ¡qué padre!) */
   if(!v&&!entry&&LANG.sense){const ln=(c?.all||[]).find(l=>l.id===lineId),ws=ln?norm(ln.lt).split(' '):[],k=ws.indexOf(norm(t)),g=k>=0?LANG.sense(ws,k):'';if(g)return g;}
-  return v||entry?.meaning||glossOf(t);}
+  const g=v||entry?.meaning||glossOf(t);if(g)return g;const p=frParts(t),inside=p&&glossOf(p[0]);return inside?inside+' (with '+p[1]+': '+(FR_SMALL[p[1]]||'')+')':'';}
 function theirLine(ln){const nw=newInLine(ln.lt,CV.c,ln.id).map(norm);
   const lt=ln.lt.split(/(\s+)/).map(tok=>{const m=tok.match(/^(.*?)([.,!?…]*)$/);if(!nw.includes(norm(m[1])))return esc(tok);const gl=newGloss(m[1],CV.c,ln.id);
     return '<span class="nw"'+(gl?' data-gl="'+esc(gl)+'" role="button" tabindex="0"':'')+'>'+esc(m[1])+'</span>'+esc(m[2]);}).join('');
@@ -5364,7 +5376,7 @@ function pickLang(code){const l=LANGS.find(x=>x.code===code);if(!l||!langUsable(
   document.body.insertAdjacentHTML('beforeend','<div class="lang-switching" role="status"><div>'+mascot('think')+'<p>Switching to '+esc(l.en)+'…</p></div></div>');
   Promise.race([Promise.resolve(window.cloudFlush&&window.cloudFlush()).catch(()=>{}),new Promise(r=>setTimeout(r,1500))]).then(()=>{const next=new URL(location.href);if(next.searchParams.has('lang'))next.searchParams.set('lang',code);location.assign(next.href);});}
 function renderLangPick(){
-  const opts=LANGS.map(l=>'<option value="'+l.code+'"'+(l.code===LANG_CODE?' selected':'')+(langUsable(l)?'':' disabled')+'>'+esc(l.label+' · '+l.own)+(l.ready?'':l.planned?' · coming soon (est. '+l.eta+')':LANG_PREVIEW?' · preview':' · coming soon')+'</option>').join('');
+  const opts=LANGS.map(l=>'<option value="'+l.code+'"'+(l.code===LANG_CODE?' selected':'')+(langUsable(l)?'':' disabled')+'>'+esc(l.label+' · '+l.own)+(l.ready?'':LANG_PREVIEW&&!l.planned?' · preview':l.eta?' · coming soon (est. '+l.eta+')':' · coming soon')+'</option>').join('');
   const welcome=$('#lang-select-w');if(welcome){welcome.innerHTML=opts;welcome.onchange=()=>pickLang(welcome.value);}
   const flagPath=l=>'pics/'+[...l.flag].map(ch=>ch.codePointAt(0).toString(16)).join('-')+'.svg';
   const current=LANGS.find(l=>l.code===LANG_CODE),button=$('#btn-course-language'),dialog=$('#course-picker');
@@ -5664,7 +5676,7 @@ window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.ho
 <script src="pattern-application.js"></script>
 <script src="implied-meaning-content.js"></script>
 <script src="implied-meaning.js"></script>
-<script>document.write('<script src="graded-content-'+LANG_CODE+'.js"><\/script>');</script>
+<script>/* the reading library; a language still being built has none */if(LANG.graded!==false)document.write('<script src="graded-content-'+LANG_CODE+'.js"><\/script>');</script>
 <script src="graded-audio.js"></script>
 <script src="graded-reading.js"></script>
 <script src="assessment-portfolio.js"></script>

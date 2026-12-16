@@ -2082,5 +2082,1141 @@ window.WordamiNativeApplicationBlueprints={
         }
       ]
     }
+  ],
+  "fr": [
+    {
+      "unitId": "u0",
+      "title": "Hear the spelling patterns",
+      "brief": "You compare familiar words while learning the sounds French uses in them.",
+      "questions": [
+        "Which word is this?",
+        "Which familiar place or thing is named?"
+      ],
+      "cards": [
+        {
+          "id": "u0a-1:0",
+          "meaning": "boy"
+        },
+        {
+          "id": "u0a-1:1",
+          "meaning": "croissant"
+        },
+        {
+          "id": "u0a-1:2",
+          "meaning": "castle"
+        },
+        {
+          "id": "u0a-1:3",
+          "meaning": "cheese"
+        }
+      ]
+    },
+    {
+      "unitId": "u1",
+      "title": "Meet someone for the first time",
+      "brief": "You greet someone, introduce yourself, ask a name and leave.",
+      "questions": [
+        "Is this a greeting or a goodbye?",
+        "Is the speaker giving a name or asking for one?"
+      ],
+      "cards": [
+        {
+          "id": "u1a-1:0",
+          "meaning": "Hello"
+        },
+        {
+          "id": "u1a-1:3",
+          "meaning": "Goodbye"
+        },
+        {
+          "id": "u1c-2:4",
+          "meaning": "My name is Thomas"
+        },
+        {
+          "id": "u1c-3:0",
+          "meaning": "What's your name? (polite)"
+        }
+      ]
+    },
+    {
+      "unitId": "u21",
+      "title": "Keep a conversation clear",
+      "brief": "You explain that you don't understand, ask for help and confirm that you've got it.",
+      "questions": [
+        "What does the speaker say about the conversation?",
+        "What does the speaker ask for, or confirm?"
+      ],
+      "cards": [
+        {
+          "id": "u21b-1:1",
+          "meaning": "I don't understand"
+        },
+        {
+          "id": "u21b-1:2",
+          "meaning": "Can you repeat that?"
+        },
+        {
+          "id": "u21b-1:3",
+          "meaning": "Slower, please"
+        },
+        {
+          "id": "u21b-2:4",
+          "meaning": "Got it"
+        }
+      ]
+    },
+    {
+      "unitId": "u2",
+      "title": "Order and pay",
+      "brief": "You sit down in a café, order, and settle up.",
+      "questions": [
+        "What does the customer want?",
+        "What is the customer asking about?"
+      ],
+      "cards": [
+        {
+          "id": "u2a-1:0",
+          "meaning": "a coffee"
+        },
+        {
+          "id": "u2a-1:1",
+          "meaning": "a tea"
+        },
+        {
+          "id": "u2b-2:0",
+          "meaning": "The bill, please"
+        },
+        {
+          "id": "u2b-2:2",
+          "meaning": "Can I pay by card?"
+        }
+      ]
+    },
+    {
+      "unitId": "u4",
+      "title": "Agree on a time",
+      "brief": "You and a friend compare times and days.",
+      "questions": [
+        "What time is it?",
+        "Which day is it?"
+      ],
+      "cards": [
+        {
+          "id": "u4b-1:2",
+          "meaning": "It's three o'clock"
+        },
+        {
+          "id": "u4b-1:3",
+          "meaning": "It's noon"
+        },
+        {
+          "id": "u4a-1:0",
+          "meaning": "Monday"
+        },
+        {
+          "id": "u4a-2:0",
+          "meaning": "Saturday"
+        }
+      ]
+    },
+    {
+      "unitId": "u6",
+      "title": "Find your way",
+      "brief": "You stop someone in the street and follow the answer.",
+      "questions": [
+        "What is the visitor looking for?",
+        "Which way do you go?"
+      ],
+      "cards": [
+        {
+          "id": "u6b-1:0",
+          "meaning": "Where is the train station?"
+        },
+        {
+          "id": "u6b-2:2",
+          "meaning": "I'm looking for the metro"
+        },
+        {
+          "id": "u6b-1:3",
+          "meaning": "On the right"
+        },
+        {
+          "id": "u6b-1:2",
+          "meaning": "On the left"
+        }
+      ]
+    },
+    {
+      "unitId": "u5",
+      "title": "Introduce your family",
+      "brief": "You show a photo and say who is who.",
+      "questions": [
+        "Who is in the photo?",
+        "Who else is there?"
+      ],
+      "cards": [
+        {
+          "id": "u5a-1:0",
+          "meaning": "my mother"
+        },
+        {
+          "id": "u5a-1:1",
+          "meaning": "my father"
+        },
+        {
+          "id": "u5a-1:3",
+          "meaning": "my brother"
+        },
+        {
+          "id": "u5a-1:2",
+          "meaning": "my sister"
+        }
+      ]
+    },
+    {
+      "unitId": "u7",
+      "title": "Say how you are and what you like",
+      "brief": "You compare tastes and say how you feel.",
+      "questions": [
+        "What does the speaker say about the drink?",
+        "How does the speaker feel?"
+      ],
+      "cards": [
+        {
+          "id": "u7a-1:0",
+          "meaning": "I like coffee"
+        },
+        {
+          "id": "u7a-1:1",
+          "meaning": "I don't like tea"
+        },
+        {
+          "id": "u7b-1:2",
+          "meaning": "I'm hungry"
+        },
+        {
+          "id": "u7b-1:3",
+          "meaning": "I'm thirsty"
+        }
+      ]
+    },
+    {
+      "unitId": "u8",
+      "title": "Say who you are and what you have",
+      "brief": "You meet a new neighbour and share a few facts.",
+      "questions": [
+        "Who or what is described?",
+        "What does the speaker say?"
+      ],
+      "cards": [
+        {
+          "id": "u8a-2:3",
+          "meaning": "I'm a student"
+        },
+        {
+          "id": "u8a-2:4",
+          "meaning": "She's French"
+        },
+        {
+          "id": "u8b-2:1",
+          "meaning": "I have a question"
+        },
+        {
+          "id": "u8b-2:4",
+          "meaning": "She's twenty"
+        }
+      ]
+    },
+    {
+      "unitId": "u9",
+      "title": "Work, home and food",
+      "brief": "You chat with someone about everyday life.",
+      "questions": [
+        "What does the speaker say about work or home?",
+        "What does the speaker say about food or drink?"
+      ],
+      "cards": [
+        {
+          "id": "u9a-2:0",
+          "meaning": "I work here"
+        },
+        {
+          "id": "u9a-2:3",
+          "meaning": "We live in Paris"
+        },
+        {
+          "id": "u9b-2:1",
+          "meaning": "I drink water"
+        },
+        {
+          "id": "u9b-2:2",
+          "meaning": "I don't eat meat"
+        }
+      ]
+    },
+    {
+      "unitId": "u10",
+      "title": "Ask for what you need to know",
+      "brief": "You meet someone new and point at something you don't recognise.",
+      "questions": [
+        "What does the question ask about?",
+        "What does the speaker want to know about you?"
+      ],
+      "cards": [
+        {
+          "id": "u10a-2:2",
+          "meaning": "What is it?"
+        },
+        {
+          "id": "u10a-2:3",
+          "meaning": "Who is it?"
+        },
+        {
+          "id": "u10b-1:0",
+          "meaning": "Do you speak English?"
+        },
+        {
+          "id": "u10b-1:1",
+          "meaning": "Where do you live? (polite)"
+        }
+      ]
+    },
+    {
+      "unitId": "u25",
+      "title": "Give a reason",
+      "brief": "You say what you'd like, and why you can't.",
+      "questions": [
+        "What does the speaker say?",
+        "What is being asked, or told?"
+      ],
+      "cards": [
+        {
+          "id": "u25b-2:2",
+          "meaning": "I'm staying because I'm tired"
+        },
+        {
+          "id": "u25b-2:3",
+          "meaning": "I'd like to come, but I can't"
+        },
+        {
+          "id": "u25b-2:1",
+          "meaning": "Tea or coffee?"
+        },
+        {
+          "id": "u25b-1:4",
+          "meaning": "There's nobody here"
+        }
+      ]
+    },
+    {
+      "unitId": "u11",
+      "title": "Explain your day",
+      "brief": "You tell a friend when you get up and go to bed.",
+      "questions": [
+        "What does the speaker do?",
+        "Is it early or late?"
+      ],
+      "cards": [
+        {
+          "id": "u11a-2:0",
+          "meaning": "I go to work"
+        },
+        {
+          "id": "u11a-2:1",
+          "meaning": "I go home"
+        },
+        {
+          "id": "u11b-2:0",
+          "meaning": "I get up early"
+        },
+        {
+          "id": "u11b-2:4",
+          "meaning": "I go to bed late"
+        }
+      ]
+    },
+    {
+      "unitId": "u12",
+      "title": "Shop for dinner",
+      "brief": "You read a shopping list and check what you have.",
+      "questions": [
+        "What is on the list?",
+        "What else is on the list?"
+      ],
+      "cards": [
+        {
+          "id": "u12a-1:2",
+          "meaning": "the chicken"
+        },
+        {
+          "id": "u12a-1:3",
+          "meaning": "the fish"
+        },
+        {
+          "id": "u12b-1:1",
+          "meaning": "the vegetables"
+        },
+        {
+          "id": "u12b-1:2",
+          "meaning": "the fruit"
+        }
+      ]
+    },
+    {
+      "unitId": "u13",
+      "title": "A meal at a restaurant",
+      "brief": "You arrive with a friend, order, and mention an allergy.",
+      "questions": [
+        "What does the customer ask for?",
+        "What does the customer say about food?"
+      ],
+      "cards": [
+        {
+          "id": "u13a-1:0",
+          "meaning": "a table for two"
+        },
+        {
+          "id": "u13a-1:1",
+          "meaning": "the menu"
+        },
+        {
+          "id": "u13a-1:4",
+          "meaning": "I'll have the chicken"
+        },
+        {
+          "id": "u13a-2:4",
+          "meaning": "I'm allergic to nuts"
+        }
+      ]
+    },
+    {
+      "unitId": "u14",
+      "title": "Help a guest at home",
+      "brief": "A friend is staying with you and needs to find things.",
+      "questions": [
+        "Which room is it?",
+        "What does the speaker tell you?"
+      ],
+      "cards": [
+        {
+          "id": "u14a-1:2",
+          "meaning": "the kitchen"
+        },
+        {
+          "id": "u14a-1:4",
+          "meaning": "the bedroom"
+        },
+        {
+          "id": "u14b-1:1",
+          "meaning": "There's a table"
+        },
+        {
+          "id": "u14b-1:2",
+          "meaning": "There's no hot water"
+        }
+      ]
+    },
+    {
+      "unitId": "u15",
+      "title": "Catch the right train",
+      "brief": "You buy a ticket and check the train.",
+      "questions": [
+        "What does the traveller want to know?",
+        "Which ticket is it?"
+      ],
+      "cards": [
+        {
+          "id": "u15b-1:1",
+          "meaning": "Does this train go to Lyon?"
+        },
+        {
+          "id": "u15b-1:2",
+          "meaning": "What time does the train leave?"
+        },
+        {
+          "id": "u15b-1:3",
+          "meaning": "a return ticket"
+        },
+        {
+          "id": "u15b-1:4",
+          "meaning": "a one-way ticket"
+        }
+      ]
+    },
+    {
+      "unitId": "u35",
+      "title": "Understand bigger numbers",
+      "brief": "You check prices and house numbers.",
+      "questions": [
+        "Which number is it?",
+        "Which number is it now?"
+      ],
+      "cards": [
+        {
+          "id": "u35a-1:1",
+          "meaning": "seventy"
+        },
+        {
+          "id": "u35a-1:2",
+          "meaning": "eighty"
+        },
+        {
+          "id": "u35a-1:4",
+          "meaning": "a hundred"
+        },
+        {
+          "id": "u35a-2:3",
+          "meaning": "a thousand"
+        }
+      ]
+    },
+    {
+      "unitId": "u16",
+      "title": "Check before you buy",
+      "brief": "You look at a price and decide.",
+      "questions": [
+        "What does the customer think of the price?",
+        "What does the customer tell the assistant?"
+      ],
+      "cards": [
+        {
+          "id": "u16a-1:3",
+          "meaning": "It's expensive"
+        },
+        {
+          "id": "u16a-2:0",
+          "meaning": "cheap"
+        },
+        {
+          "id": "u16a-2:3",
+          "meaning": "Do you have another one?"
+        },
+        {
+          "id": "u16a-2:4",
+          "meaning": "I'm just looking, thanks"
+        }
+      ]
+    },
+    {
+      "unitId": "u17",
+      "title": "Choose something that fits",
+      "brief": "You try on clothes with a friend.",
+      "questions": [
+        "Which piece of clothing is it?",
+        "What does the customer say?"
+      ],
+      "cards": [
+        {
+          "id": "u17b-2:2",
+          "meaning": "a red dress"
+        },
+        {
+          "id": "u17b-2:3",
+          "meaning": "a blue jacket"
+        },
+        {
+          "id": "u17a-2:3",
+          "meaning": "Can I try it on?"
+        },
+        {
+          "id": "u17a-2:4",
+          "meaning": "It suits me"
+        }
+      ]
+    },
+    {
+      "unitId": "u34",
+      "title": "Check the weather",
+      "brief": "You decide what to wear before going out.",
+      "questions": [
+        "What is the weather doing?",
+        "What is it like outside?"
+      ],
+      "cards": [
+        {
+          "id": "u34a-1:1",
+          "meaning": "It's raining"
+        },
+        {
+          "id": "u34a-1:2",
+          "meaning": "It's snowing"
+        },
+        {
+          "id": "u34a-1:3",
+          "meaning": "It's hot (weather)"
+        },
+        {
+          "id": "u34a-1:4",
+          "meaning": "It's windy"
+        }
+      ]
+    },
+    {
+      "unitId": "u18",
+      "title": "Describe and compare",
+      "brief": "You talk about two people and two things.",
+      "questions": [
+        "Who is described?",
+        "How do the two things compare?"
+      ],
+      "cards": [
+        {
+          "id": "u18b-1:0",
+          "meaning": "My brother is tall"
+        },
+        {
+          "id": "u18b-1:1",
+          "meaning": "My sister is tall"
+        },
+        {
+          "id": "u18b-1:3",
+          "meaning": "bigger"
+        },
+        {
+          "id": "u18b-1:4",
+          "meaning": "cheaper"
+        }
+      ]
+    },
+    {
+      "unitId": "u40",
+      "title": "Say who's who",
+      "brief": "You point people out at a party.",
+      "questions": [
+        "Who is this?",
+        "Who else is there?"
+      ],
+      "cards": [
+        {
+          "id": "u40a-1:1",
+          "meaning": "the grandmother"
+        },
+        {
+          "id": "u40a-1:2",
+          "meaning": "the grandfather"
+        },
+        {
+          "id": "u40a-2:1",
+          "meaning": "a neighbour (a man)"
+        },
+        {
+          "id": "u40a-2:0",
+          "meaning": "a friend (a woman)"
+        }
+      ]
+    },
+    {
+      "unitId": "u19",
+      "title": "Talk about work",
+      "brief": "A new acquaintance asks about your job.",
+      "questions": [
+        "What does the speaker say about work?",
+        "When does it happen?"
+      ],
+      "cards": [
+        {
+          "id": "u19b-1:1",
+          "meaning": "I work in an office"
+        },
+        {
+          "id": "u19b-1:4",
+          "meaning": "I'm looking for work"
+        },
+        {
+          "id": "u19b-1:2",
+          "meaning": "I start at nine"
+        },
+        {
+          "id": "u19b-1:3",
+          "meaning": "I finish at five"
+        }
+      ]
+    },
+    {
+      "unitId": "u20",
+      "title": "Compare free time",
+      "brief": "You and a friend plan something you both like.",
+      "questions": [
+        "What does the speaker like to do?",
+        "What is the plan?"
+      ],
+      "cards": [
+        {
+          "id": "u20a-1:0",
+          "meaning": "to cook"
+        },
+        {
+          "id": "u20a-1:3",
+          "meaning": "to swim"
+        },
+        {
+          "id": "u20a-2:0",
+          "meaning": "to watch a film"
+        },
+        {
+          "id": "u20a-2:1",
+          "meaning": "to play football"
+        }
+      ]
+    },
+    {
+      "unitId": "u22",
+      "title": "Ask, accept, explain",
+      "brief": "Someone needs help and you have to work.",
+      "questions": [
+        "What does the speaker ask?",
+        "What does the speaker explain?"
+      ],
+      "cards": [
+        {
+          "id": "u22b-1:0",
+          "meaning": "Can I come in?"
+        },
+        {
+          "id": "u22b-1:1",
+          "meaning": "Can you help me?"
+        },
+        {
+          "id": "u22a-2:3",
+          "meaning": "I have to work"
+        },
+        {
+          "id": "u22b-2:0",
+          "meaning": "I want to learn"
+        }
+      ]
+    },
+    {
+      "unitId": "u23",
+      "title": "Make a plan and answer",
+      "brief": "A friend invites you out.",
+      "questions": [
+        "What is suggested?",
+        "Is the answer yes or no?"
+      ],
+      "cards": [
+        {
+          "id": "u23b-1:0",
+          "meaning": "Shall we go to the cinema?"
+        },
+        {
+          "id": "u23b-1:1",
+          "meaning": "Do you want to have dinner with me?"
+        },
+        {
+          "id": "u23b-1:2",
+          "meaning": "With pleasure"
+        },
+        {
+          "id": "u23b-1:3",
+          "meaning": "Sorry, I can't"
+        }
+      ]
+    },
+    {
+      "unitId": "u24",
+      "title": "Read a calendar",
+      "brief": "You check a date and a birthday.",
+      "questions": [
+        "Which season is it?",
+        "What does the calendar say?"
+      ],
+      "cards": [
+        {
+          "id": "u24b-1:2",
+          "meaning": "the spring"
+        },
+        {
+          "id": "u24b-2:0",
+          "meaning": "the winter"
+        },
+        {
+          "id": "u24b-2:3",
+          "meaning": "My birthday is in May"
+        },
+        {
+          "id": "u24b-2:4",
+          "meaning": "It's the fifth of May"
+        }
+      ]
+    },
+    {
+      "unitId": "u26",
+      "title": "Tell what you did",
+      "brief": "You come back on Monday and talk about the weekend.",
+      "questions": [
+        "What did the speaker do?",
+        "What was it like?"
+      ],
+      "cards": [
+        {
+          "id": "u26b-1:1",
+          "meaning": "I bought some bread"
+        },
+        {
+          "id": "u26b-1:4",
+          "meaning": "I've lost my keys"
+        },
+        {
+          "id": "u26b-2:1",
+          "meaning": "It was delicious"
+        },
+        {
+          "id": "u26b-2:2",
+          "meaning": "I was tired"
+        }
+      ]
+    },
+    {
+      "unitId": "u39",
+      "title": "Find what you need",
+      "brief": "You look for something in your bag.",
+      "questions": [
+        "What is it?",
+        "What else is in the bag?"
+      ],
+      "cards": [
+        {
+          "id": "u39a-1:0",
+          "meaning": "a book"
+        },
+        {
+          "id": "u39a-1:1",
+          "meaning": "a pen"
+        },
+        {
+          "id": "u39a-1:2",
+          "meaning": "glasses"
+        },
+        {
+          "id": "u39a-1:3",
+          "meaning": "an umbrella"
+        }
+      ]
+    },
+    {
+      "unitId": "u27",
+      "title": "Check in",
+      "brief": "You arrive at a hotel and ask two questions.",
+      "questions": [
+        "What has the guest booked, or said?",
+        "What does the guest want to know?"
+      ],
+      "cards": [
+        {
+          "id": "u27a-1:1",
+          "meaning": "I have a booking"
+        },
+        {
+          "id": "u27a-1:2",
+          "meaning": "a room for two"
+        },
+        {
+          "id": "u27a-1:4",
+          "meaning": "Is breakfast included?"
+        },
+        {
+          "id": "u27a-2:0",
+          "meaning": "Is there wifi?"
+        }
+      ]
+    },
+    {
+      "unitId": "u28",
+      "title": "Handle a problem at the airport",
+      "brief": "You have arrived, but not everything has.",
+      "questions": [
+        "What does the traveller ask or show?",
+        "What went wrong?"
+      ],
+      "cards": [
+        {
+          "id": "u28a-2:0",
+          "meaning": "Where is the exit?"
+        },
+        {
+          "id": "u28a-2:3",
+          "meaning": "Here's my passport"
+        },
+        {
+          "id": "u28a-2:1",
+          "meaning": "My flight is late"
+        },
+        {
+          "id": "u28a-2:2",
+          "meaning": "I've lost my suitcase"
+        }
+      ]
+    },
+    {
+      "unitId": "u29",
+      "title": "Explain a symptom",
+      "brief": "You speak to a pharmacist and say what you need.",
+      "questions": [
+        "What hurts?",
+        "What does the patient say?"
+      ],
+      "cards": [
+        {
+          "id": "u29a-2:1",
+          "meaning": "My head hurts"
+        },
+        {
+          "id": "u29a-2:2",
+          "meaning": "My stomach hurts"
+        },
+        {
+          "id": "u29a-2:3",
+          "meaning": "I have a fever"
+        },
+        {
+          "id": "u29b-1:1",
+          "meaning": "I need a doctor"
+        }
+      ]
+    },
+    {
+      "unitId": "u36",
+      "title": "Name what you mean",
+      "brief": "You point to a part of the body.",
+      "questions": [
+        "Which part is it?",
+        "And this one?"
+      ],
+      "cards": [
+        {
+          "id": "u36a-1:0",
+          "meaning": "the eyes"
+        },
+        {
+          "id": "u36a-1:2",
+          "meaning": "the mouth"
+        },
+        {
+          "id": "u36a-1:4",
+          "meaning": "the arm"
+        },
+        {
+          "id": "u36a-2:0",
+          "meaning": "the leg"
+        }
+      ]
+    },
+    {
+      "unitId": "u30",
+      "title": "Say what you think",
+      "brief": "A friend asks for your opinion.",
+      "questions": [
+        "Does the speaker agree?",
+        "What does the speaker say?"
+      ],
+      "cards": [
+        {
+          "id": "u30a-1:4",
+          "meaning": "I agree"
+        },
+        {
+          "id": "u30a-2:0",
+          "meaning": "I disagree"
+        },
+        {
+          "id": "u30a-1:2",
+          "meaning": "It's interesting"
+        },
+        {
+          "id": "u30a-2:1",
+          "meaning": "I don't know"
+        }
+      ]
+    },
+    {
+      "unitId": "u31",
+      "title": "Keep a friendly chat going",
+      "brief": "You react to a story and say goodbye.",
+      "questions": [
+        "How does the listener react?",
+        "What does the speaker say at the end?"
+      ],
+      "cards": [
+        {
+          "id": "u31a-1:1",
+          "meaning": "That's great!"
+        },
+        {
+          "id": "u31a-1:2",
+          "meaning": "What a shame!"
+        },
+        {
+          "id": "u31a-2:3",
+          "meaning": "Take care (to a friend)"
+        },
+        {
+          "id": "u31a-2:4",
+          "meaning": "Let's keep in touch"
+        }
+      ]
+    },
+    {
+      "unitId": "u32",
+      "title": "Swap numbers",
+      "brief": "You try to keep in touch, and the phone doesn't help.",
+      "questions": [
+        "What does the speaker ask or promise?",
+        "What is the problem?"
+      ],
+      "cards": [
+        {
+          "id": "u32a-2:0",
+          "meaning": "What's your number? (polite)"
+        },
+        {
+          "id": "u32a-2:1",
+          "meaning": "I'll send you a message"
+        },
+        {
+          "id": "u32a-2:3",
+          "meaning": "It doesn't work"
+        },
+        {
+          "id": "u32a-2:4",
+          "meaning": "My battery is dead"
+        }
+      ]
+    },
+    {
+      "unitId": "u33",
+      "title": "Talk about animals and places",
+      "brief": "You describe a picture of the countryside.",
+      "questions": [
+        "Which animal is it?",
+        "Which place is it?"
+      ],
+      "cards": [
+        {
+          "id": "u33a-1:0",
+          "meaning": "a dog"
+        },
+        {
+          "id": "u33a-1:3",
+          "meaning": "a horse"
+        },
+        {
+          "id": "u33a-2:2",
+          "meaning": "the sea"
+        },
+        {
+          "id": "u33a-2:3",
+          "meaning": "the mountain"
+        }
+      ]
+    },
+    {
+      "unitId": "u37",
+      "title": "Set the table",
+      "brief": "You help in the kitchen.",
+      "questions": [
+        "What is it?",
+        "What else is needed?"
+      ],
+      "cards": [
+        {
+          "id": "u37a-1:1",
+          "meaning": "a glass"
+        },
+        {
+          "id": "u37a-1:2",
+          "meaning": "a plate"
+        },
+        {
+          "id": "u37a-1:3",
+          "meaning": "a knife"
+        },
+        {
+          "id": "u37a-1:4",
+          "meaning": "a fork"
+        }
+      ]
+    },
+    {
+      "unitId": "u38",
+      "title": "Meet in town",
+      "brief": "You agree on a place to meet.",
+      "questions": [
+        "Where is it?",
+        "Which building is it?"
+      ],
+      "cards": [
+        {
+          "id": "u38a-1:0",
+          "meaning": "the park"
+        },
+        {
+          "id": "u38a-1:4",
+          "meaning": "the market"
+        },
+        {
+          "id": "u38a-1:3",
+          "meaning": "the hospital"
+        },
+        {
+          "id": "u38a-2:0",
+          "meaning": "the church"
+        }
+      ]
+    },
+    {
+      "unitId": "u41",
+      "title": "Say what it's like",
+      "brief": "You describe a room and a train journey.",
+      "questions": [
+        "What is it like?",
+        "How fast is it?"
+      ],
+      "cards": [
+        {
+          "id": "u41a-1:0",
+          "meaning": "clean"
+        },
+        {
+          "id": "u41a-1:1",
+          "meaning": "dirty"
+        },
+        {
+          "id": "u41a-2:1",
+          "meaning": "slow"
+        },
+        {
+          "id": "u41a-2:2",
+          "meaning": "fast"
+        }
+      ]
+    },
+    {
+      "unitId": "u42",
+      "title": "Say what needs doing",
+      "brief": "You read a to-do list.",
+      "questions": [
+        "What has to be done?",
+        "What else is on the list?"
+      ],
+      "cards": [
+        {
+          "id": "u42a-1:2",
+          "meaning": "to buy"
+        },
+        {
+          "id": "u42a-1:3",
+          "meaning": "to sell"
+        },
+        {
+          "id": "u42b-2:0",
+          "meaning": "to call"
+        },
+        {
+          "id": "u42b-2:1",
+          "meaning": "to write"
+        }
+      ]
+    }
   ]
 };

@@ -2,6 +2,7 @@
    These short checks do not establish a CEFR level or independent productive ability. */
 (()=>{
 'use strict';
+if(!['lt','es'].includes(LANG.code))return; // written for these two courses only
 const lt=LANG.code==='lt';
 const q=(prompt,answers,model)=>({prompt,answers,model});
 const units={

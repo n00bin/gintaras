@@ -1,6 +1,7 @@
 /* Narrow, local feedback on prepared patterns. Never a semantic/proficiency grader. */
 (()=>{
 'use strict';
+if(!['lt','es'].includes(LANG.code))return; // written for these two courses only
 const lt=LANG.code==='lt';
 const fold=s=>String(s).normalize('NFD').replace(/\p{M}/gu,'').toLocaleLowerCase().replace(/[¡¿]/g,'').replace(/\s+/g,' ').trim();
 const rule=(label,pattern,example)=>({label,pattern,example});

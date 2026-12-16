@@ -7,7 +7,7 @@ from curriculum_fixtures import FOUNDATIONS_SEED
 from check_teaching_pilot import frozen_source
 OUT=ROOT/('output/quick-chat-help-'+RELEASE);OUT.mkdir(exist_ok=True,parents=True)
 def ready(p):
-    p.wait_for_function('window.gintarasReady&&window.WordamiCoursePath');p.locator('#splash').wait_for(state='detached')
+    p.wait_for_function("window.gintarasReady&&(window.WordamiCoursePath||!['lt','es'].includes(LANG.code))");p.locator('#splash').wait_for(state='detached')
     p.evaluate("S.welcomed=true;S.toured=true;S.meAsked=1;S.signinAsked='qc-regression';document.querySelector('#welcome').hidden=true;")
 SETUP="""ear=>{const now=Date.now();S.sound=ear;S.autoNext=false;S.repliesSeeded=1;S.replies={'cv0:9':{lvl:ear?4:3,ok:7,bad:1,ivl:7,due:now-86400000,up:'2000-01-01',fs:{s:7,d:4,t:now-7*86400000,day:'2000-01-01'}}};S.items['u1a-2:4']={seen:true,intro:true,lvl:3,ok:7,bad:1,st:3,ivl:7,due:now-86400000,up:'2000-01-01',okD:'2000-01-01',okN:0,fs:{s:7,d:4,t:now-7*86400000,day:'2000-01-01'}};save();showView('practice');renderQuick();return {word:structuredClone(S.items['u1a-2:4']),reply:structuredClone(S.replies['cv0:9'])};}"""
 def turn(p):p.wait_for_function("CV?.quick&&CV.card?.id==='cv0:9'&&!!document.querySelector('#cin')");p.locator('#cin').wait_for(state='visible')
