@@ -1,0 +1,602 @@
+{
+ "id": "B2-workplace",
+ "band": "B2",
+ "skills": {
+  "id": "B2-workplace",
+  "band": "B2",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "B2-workplace",
+   "title": "Negotiate a working arrangement",
+   "focus": "Evaluate competing needs, negotiate conditions and make a qualified recommendation.",
+   "phrases": [
+    [
+     "El modelo propuesto debería ser flexible.",
+     "The proposed model should be flexible."
+    ],
+    [
+     "Es importante acordar criterios claros.",
+     "It is important to agree clear criteria."
+    ],
+    [
+     "La productividad no se puede medir solo por la presencia en la oficina.",
+     "Productivity cannot be judged only by office attendance."
+    ],
+    [
+     "Aun así, colaborar requiere tiempo compartido.",
+     "Nevertheless, collaboration requires shared time."
+    ],
+    [
+     "Podríamos poner a prueba esta opción.",
+     "We could trial this option."
+    ],
+    [
+     "Esta excepción debería justificarse por el tipo de tarea.",
+     "This exception should be justified by the nature of the task."
+    ],
+    [
+     "Revisaríamos los resultados después de dos meses.",
+     "We would review results after two months."
+    ],
+    [
+     "Estoy dispuesto a considerar otra opción.",
+     "I am willing to consider another option (male speaker)."
+    ]
+   ],
+   "lesson": [
+    "Negotiation can accept a shared goal while disagreeing about the rule used to achieve it.",
+    "Distinguish a trial, its exceptions and the criteria for deciding whether it worked.",
+    "A qualified recommendation names a limitation without abandoning its central position."
+   ],
+   "model": "La directora propone que todo el personal trabaje en la oficina tres días por semana. Considera que así sería más fácil transmitir conocimientos a los nuevos compañeros. Un grupo de empleados acepta la importancia del tiempo compartido, pero duda de que una regla idéntica convenga a todas las tareas. El análisis y la redacción a veces necesitan periodos de concentración, mientras que las reuniones pueden agruparse en días acordados. El grupo propone una prueba de dos meses: dos días comunes en la oficina y otro según las necesidades del equipo. También pide evaluar la calidad del trabajo, los retrasos y el apoyo que reciben los nuevos compañeros. La objeción sobre las condiciones desiguales es razonable: distintos horarios pueden parecer injustos. Por eso, las excepciones deberían depender del tipo de trabajo, no de las relaciones personales de cada empleado.",
+   "meaning": "The director proposes three office days to help transfer knowledge to new staff. Employees accept shared time but question a uniform rule. They propose a two-month trial of two common office days plus one according to team need, evaluated by quality, delays and support for newcomers. They acknowledge a fairness objection and propose task-based, transparent exceptions rather than personal favouritism.",
+   "questions": [
+    [
+     "What common goal do the two sides accept?",
+     [
+      "Time together supports collaboration",
+      "Everyone must keep exactly the same schedule",
+      "Attendance alone proves quality"
+     ],
+     0
+    ],
+    [
+     "How should exceptions be justified?",
+     [
+      "Through personal relationships",
+      "By the nature of the work",
+      "By whoever complains most"
+     ],
+     1
+    ],
+    [
+     "Which evaluation matches the group’s proposal?",
+     [
+      "Only count office visits",
+      "Only measure staff age",
+      "Assess quality, delays and support"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Balance two legitimate needs.",
+    "Address fairness and explain any exception.",
+    "Give evaluation criteria and a revision condition."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "Quisiera proponer un acuerdo sobre los horarios. Dos días comunes darían tiempo para la mayoría de las reuniones, pero el personal nuevo podría necesitar más apoyo presencial durante el primer mes. Sugiero que cada persona nueva acuerde un tercer día con su mentor. No sería una regla permanente para todo el equipo. Entiendo la preocupación por las excepciones; sus motivos deberían quedar por escrito y revisarse regularmente. Al terminar la prueba no bastaría contar cuántas personas asistieron. Habría que preguntar si los nuevos compañeros recibieron respuestas a tiempo, si las reuniones permitieron tomar decisiones y si quedó tiempo para concentrarse. Si faltara apoyo, habría que ajustar el horario aunque la mayoría estuviera satisfecha.",
+  "translation": "The speaker proposes a third day for newcomers and mentors during the first month, not permanently for everyone. Reasons for exceptions should be documented and reviewed. Attendance alone is insufficient: evaluate timely answers, useful decisions and concentration time. Insufficient support should trigger changes even if the majority is satisfied.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "Who would initially agree a third day?",
+    [
+     "Every employee permanently",
+     "New staff and their mentors",
+     "Only the director"
+    ],
+    1
+   ],
+   [
+    "Why document exceptions?",
+    [
+     "To make their reasons transparent and reviewable",
+     "To prevent any future adjustment",
+     "To replace the trial with a permanent rule"
+    ],
+    0
+   ],
+   [
+    "What could justify changing a popular schedule?",
+    [
+     "A high attendance total alone",
+     "The existence of meeting rooms",
+     "Inadequate support for newcomers"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "¿Qué horario recomendaría para nuestro equipo?",
+    "Which schedule would you recommend?",
+    "Propose a model and explain how it addresses two needs."
+   ],
+   [
+    "¿No serían injustas esas excepciones para los demás?",
+    "Would those exceptions not be unfair to others?",
+    "Acknowledge the fairness concern and propose a transparent condition."
+   ],
+   [
+    "¿Cuándo deberíamos cambiar el acuerdo?",
+    "When should we change the agreement?",
+    "Give a review point and a concrete trigger for adjustment."
+   ]
+  ],
+  "strategies": [
+   [
+    "El modelo propuesto debería ser flexible.",
+    "The proposed model should be flexible."
+   ],
+   [
+    "Podríamos poner a prueba esta opción.",
+    "We could trial this option."
+   ],
+   [
+    "Estoy dispuesto a considerar otra opción.",
+    "I am willing to consider another option (male speaker)."
+   ]
+  ],
+  "production": [
+   "Recommend a working arrangement while balancing collaboration, concentration and fairness.",
+   [
+    "Develop a clear recommendation.",
+    "Address a credible objection.",
+    "Explain how the trial will be judged and revised."
+   ]
+  ],
+  "mediation": "Brief a new team member on the difference between the written general trial and the spoken temporary mentoring exception.",
+  "project": {
+   "title": "A negotiated proposal",
+   "audience": "A manager and employee representatives",
+   "brief": "Write a proposal for a working arrangement, showing conditions and a review process.",
+   "goals": [
+    "Balance two legitimate needs.",
+    "Address fairness and explain any exception.",
+    "Give evaluation criteria and a revision condition."
+   ],
+   "range": [
+    190,
+    280
+   ]
+  },
+  "language": "es"
+ },
+ "vocabulary": [
+  {
+   "text": "directora",
+   "meaning": "director (female)"
+  },
+  {
+   "text": "empleados",
+   "meaning": "employees"
+  },
+  {
+   "text": "tareas",
+   "meaning": "tasks"
+  },
+  {
+   "text": "calidad",
+   "meaning": "quality"
+  },
+  {
+   "text": "retrasos",
+   "meaning": "delays"
+  },
+  {
+   "text": "mentor",
+   "meaning": "mentor"
+  },
+  {
+   "text": "excepciones",
+   "meaning": "exceptions"
+  },
+  {
+   "text": "necesidades",
+   "meaning": "needs"
+  }
+ ],
+ "support": [
+  {
+   "text": "La directora propone que todo el personal trabaje en la oficina tres días por semana.",
+   "meaning": "The director proposes that all staff work in the office three days a week.",
+   "context": "La directora propone que todo el personal trabaje en la oficina tres días por semana.",
+   "source": "reading"
+  },
+  {
+   "text": "Considera que así sería más fácil transmitir conocimientos a los nuevos compañeros.",
+   "meaning": "She considers that this would make it easier to pass knowledge to new colleagues.",
+   "context": "Considera que así sería más fácil transmitir conocimientos a los nuevos compañeros.",
+   "source": "reading"
+  },
+  {
+   "text": "Un grupo de empleados acepta la importancia del tiempo compartido, pero duda de que una regla idéntica convenga a todas las tareas.",
+   "meaning": "A group of employees accepts the importance of shared time but doubts that an identical rule suits every task.",
+   "context": "Un grupo de empleados acepta la importancia del tiempo compartido, pero duda de que una regla idéntica convenga a todas las tareas.",
+   "source": "reading"
+  },
+  {
+   "text": "El análisis y la redacción a veces necesitan periodos de concentración, mientras que las reuniones pueden agruparse en días acordados.",
+   "meaning": "Analysis and writing sometimes require periods of concentration, whereas meetings can be grouped on agreed days.",
+   "context": "El análisis y la redacción a veces necesitan periodos de concentración, mientras que las reuniones pueden agruparse en días acordados.",
+   "source": "reading"
+  },
+  {
+   "text": "El grupo propone una prueba de dos meses: dos días comunes en la oficina y otro según las necesidades del equipo.",
+   "meaning": "The group proposes a two-month trial: two shared office days and another according to team needs.",
+   "context": "El grupo propone una prueba de dos meses: dos días comunes en la oficina y otro según las necesidades del equipo.",
+   "source": "reading"
+  },
+  {
+   "text": "También pide evaluar la calidad del trabajo, los retrasos y el apoyo que reciben los nuevos compañeros.",
+   "meaning": "It also asks for evaluation of work quality, delays and the support new colleagues receive.",
+   "context": "También pide evaluar la calidad del trabajo, los retrasos y el apoyo que reciben los nuevos compañeros.",
+   "source": "reading"
+  },
+  {
+   "text": "La objeción sobre las condiciones desiguales es razonable: distintos horarios pueden parecer injustos.",
+   "meaning": "The objection about unequal conditions is reasonable: different schedules can seem unfair.",
+   "context": "La objeción sobre las condiciones desiguales es razonable: distintos horarios pueden parecer injustos.",
+   "source": "reading"
+  },
+  {
+   "text": "Por eso, las excepciones deberían depender del tipo de trabajo, no de las relaciones personales de cada empleado.",
+   "meaning": "That is why exceptions should depend on the kind of work, not employees’ personal relationships.",
+   "context": "Por eso, las excepciones deberían depender del tipo de trabajo, no de las relaciones personales de cada empleado.",
+   "source": "reading"
+  },
+  {
+   "text": "Quisiera proponer un acuerdo sobre los horarios.",
+   "meaning": "I would like to propose an agreement about schedules.",
+   "context": "Quisiera proponer un acuerdo sobre los horarios.",
+   "source": "listen"
+  },
+  {
+   "text": "Dos días comunes darían tiempo para la mayoría de las reuniones, pero el personal nuevo podría necesitar más apoyo presencial durante el primer mes.",
+   "meaning": "Two common days would provide time for most meetings, but new staff might need more in-person support during the first month.",
+   "context": "Dos días comunes darían tiempo para la mayoría de las reuniones, pero el personal nuevo podría necesitar más apoyo presencial durante el primer mes.",
+   "source": "listen"
+  },
+  {
+   "text": "Sugiero que cada persona nueva acuerde un tercer día con su mentor.",
+   "meaning": "I suggest that each new person agree on a third day with their mentor.",
+   "context": "Sugiero que cada persona nueva acuerde un tercer día con su mentor.",
+   "source": "listen"
+  },
+  {
+   "text": "No sería una regla permanente para todo el equipo.",
+   "meaning": "It would not be a permanent rule for the whole team.",
+   "context": "No sería una regla permanente para todo el equipo.",
+   "source": "listen"
+  },
+  {
+   "text": "Entiendo la preocupación por las excepciones; sus motivos deberían quedar por escrito y revisarse regularmente.",
+   "meaning": "I understand concern about exceptions; their reasons should be recorded and reviewed regularly.",
+   "context": "Entiendo la preocupación por las excepciones; sus motivos deberían quedar por escrito y revisarse regularmente.",
+   "source": "listen"
+  },
+  {
+   "text": "Al terminar la prueba no bastaría contar cuántas personas asistieron.",
+   "meaning": "At the end of the trial it would not be enough to count how many people attended.",
+   "context": "Al terminar la prueba no bastaría contar cuántas personas asistieron.",
+   "source": "listen"
+  },
+  {
+   "text": "Habría que preguntar si los nuevos compañeros recibieron respuestas a tiempo, si las reuniones permitieron tomar decisiones y si quedó tiempo para concentrarse.",
+   "meaning": "We should ask whether new colleagues received timely answers, whether meetings enabled decisions and whether time remained for concentration.",
+   "context": "Habría que preguntar si los nuevos compañeros recibieron respuestas a tiempo, si las reuniones permitieron tomar decisiones y si quedó tiempo para concentrarse.",
+   "source": "listen"
+  },
+  {
+   "text": "Si faltara apoyo, habría que ajustar el horario aunque la mayoría estuviera satisfecha.",
+   "meaning": "If support were lacking, the schedule should be adjusted even if the majority were satisfied.",
+   "context": "Si faltara apoyo, habría que ajustar el horario aunque la mayoría estuviera satisfecha.",
+   "source": "listen"
+  },
+  {
+   "text": "¿No serían injustas esas excepciones para los demás?",
+   "meaning": "Would those exceptions not be unfair to others?",
+   "context": "¿No serían injustas esas excepciones para los demás?",
+   "source": "partner"
+  },
+  {
+   "text": "¿Cuándo deberíamos cambiar el acuerdo?",
+   "meaning": "When should we change the agreement?",
+   "context": "¿Cuándo deberíamos cambiar el acuerdo?",
+   "source": "partner"
+  }
+ ],
+ "transfer": {
+  "title": "Evaluate another working arrangement",
+  "documentKind": "A negotiated proposal with temporary exceptions",
+  "variants": [
+   {
+    "id": "third-day-temporary",
+    "text": "Dos días comunes darían tiempo para la mayoría de las reuniones. Aun así, el personal nuevo podría necesitar más apoyo presencial durante el primer mes. Sugiero que cada persona nueva acuerde un tercer día con su mentor. No sería una regla permanente para todo el equipo. Entiendo la preocupación por las excepciones; sus motivos deberían quedar por escrito y revisarse regularmente. La productividad no se puede medir solo por la presencia en la oficina. Revisaríamos los resultados después de dos meses. Si faltara apoyo, habría que ajustar el horario aunque la mayoría estuviera satisfecha.",
+    "questions": [
+     {
+      "prompt": "What is the scope of the third day?",
+      "options": [
+       "Permanent attendance for everyone",
+       "A temporary arrangement for newcomers and mentors",
+       "A ban on every third office day"
+      ],
+      "answer": 1,
+      "model": "el personal nuevo podría necesitar más apoyo presencial durante el primer mes.",
+      "explanation": "The proposal limits both who needs the exception and its initial period."
+     },
+     {
+      "prompt": "How is the fairness concern addressed?",
+      "options": [
+       "By refusing to record any reason",
+       "By treating personal connections as the criterion",
+       "By recording reasons and reviewing them"
+      ],
+      "answer": 2,
+      "model": "sus motivos deberían quedar por escrito y revisarse regularmente.",
+      "explanation": "Transparency and review explain the exception rather than pretending unequal schedules cannot raise concerns."
+     },
+     {
+      "prompt": "What could require revision despite majority satisfaction?",
+      "options": [
+       "Insufficient support for newcomers",
+       "Any employee attending the office",
+       "A lower attendance count by itself"
+      ],
+      "answer": 0,
+      "model": "Si faltara apoyo, habría que ajustar el horario",
+      "explanation": "A minority’s unmet support need is a concrete trigger; satisfaction alone is not the success criterion."
+     }
+    ]
+   },
+   {
+    "id": "task-based-two-month-trial",
+    "text": "La directora propone que todo el personal trabaje en la oficina tres días por semana. Un grupo de empleados acepta la importancia del tiempo compartido, pero duda de que una regla idéntica convenga a todas las tareas. El análisis y la redacción a veces necesitan periodos de concentración. El grupo propone una prueba de dos meses: dos días comunes en la oficina y otro según las necesidades del equipo. Las excepciones deberían depender del tipo de trabajo, no de las relaciones personales de cada empleado. Es importante acordar criterios claros.",
+    "questions": [
+     {
+      "prompt": "What part of the director’s reasoning does the group accept?",
+      "options": [
+       "A fixed identical schedule must suit every task",
+       "Shared time has value",
+       "Personal relationships should determine exceptions"
+      ],
+      "answer": 1,
+      "model": "acepta la importancia del tiempo compartido",
+      "explanation": "Accepting a purpose does not mean accepting the proposed universal rule."
+     },
+     {
+      "prompt": "What alternative is actually proposed?",
+      "options": [
+       "A two-month trial with two common days and another according to need",
+       "No shared office time under any circumstances",
+       "Three permanent common days for every employee"
+      ],
+      "answer": 0,
+      "model": "una prueba de dos meses: dos días comunes en la oficina y otro según las necesidades del equipo.",
+      "explanation": "The trial preserves common time while allowing task-related variation."
+     },
+     {
+      "prompt": "Which exception would conflict with the stated principle?",
+      "options": [
+       "One justified by the task",
+       "One explained through a clear criterion",
+       "One granted because of personal connections"
+      ],
+      "answer": 2,
+      "model": "no de las relaciones personales de cada empleado.",
+      "explanation": "The contrast explicitly excludes personal favouritism as the basis."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Follow another spoken workplace negotiation",
+  "documentKind": "A colleague qualifies a schedule proposal",
+  "variants": [
+   {
+    "id": "newcomers-not-permanent-rule",
+    "text": "Sugiero que cada persona nueva acuerde un tercer día con su mentor durante el primer mes. No sería una regla permanente para todo el equipo. Entiendo la preocupación por las excepciones; sus motivos deberían quedar por escrito y revisarse regularmente. Al terminar la prueba no bastaría contar cuántas personas asistieron. Habría que preguntar si los nuevos compañeros recibieron respuestas a tiempo y si quedó tiempo para concentrarse. Si faltara apoyo, habría que ajustar el horario.",
+    "questions": [
+     {
+      "prompt": "Which interpretation overstates the proposal?",
+      "options": [
+       "A temporary extra day for newcomers and mentors",
+       "A permanent third day for the whole team",
+       "A need to review exceptions"
+      ],
+      "answer": 1,
+      "model": "No sería una regla permanente para todo el equipo.",
+      "explanation": "The explicit exclusion prevents broadening the exception into a universal permanent rule."
+     },
+     {
+      "prompt": "Why is counting attendance insufficient?",
+      "options": [
+       "It does not show timely support or time for concentration",
+       "Attendance has been proved impossible to count",
+       "The speaker forbids any evaluation"
+      ],
+      "answer": 0,
+      "model": "si los nuevos compañeros recibieron respuestas a tiempo y si quedó tiempo para concentrarse.",
+      "explanation": "The evaluation concerns whether the arrangement achieves its purposes."
+     },
+     {
+      "prompt": "What would require changing the arrangement?",
+      "options": [
+       "Any documented exception",
+       "Any colleague enjoying the schedule",
+       "Insufficient support"
+      ],
+      "answer": 2,
+      "model": "Si faltara apoyo, habría que ajustar el horario.",
+      "explanation": "The speaker supplies a specific practical trigger rather than declaring success from attendance."
+     }
+    ],
+    "voice": "Iapetus"
+   },
+   {
+    "id": "concentration-shared-time",
+    "text": "Aun así, colaborar requiere tiempo compartido. El análisis y la redacción a veces necesitan periodos de concentración, mientras que las reuniones pueden agruparse en días acordados. Podríamos poner a prueba dos días comunes en la oficina y otro según las necesidades del equipo. Esta excepción debería justificarse por el tipo de tarea. Revisaríamos los resultados después de dos meses. Estoy dispuesto a considerar otra opción.",
+    "questions": [
+     {
+      "prompt": "Does the speaker reject shared working time?",
+      "options": [
+       "Yes, all meetings should disappear",
+       "No, they acknowledge collaboration needs time together",
+       "Yes, concentration is the only legitimate need"
+      ],
+      "answer": 1,
+      "model": "colaborar requiere tiempo compartido.",
+      "explanation": "The proposal balances shared time with uninterrupted work instead of choosing one universally."
+     },
+     {
+      "prompt": "What justifies variation in the schedule?",
+      "options": [
+       "Personal favouritism",
+       "A fixed rule without review",
+       "The nature of the task"
+      ],
+      "answer": 2,
+      "model": "justificarse por el tipo de tarea.",
+      "explanation": "The exception is tied to work needs rather than the employee’s relationships."
+     },
+     {
+      "prompt": "How final is this proposal?",
+      "options": [
+       "It is a trial to review after two months, with other options open",
+       "It is an unchangeable permanent decision",
+       "It has already demonstrated success"
+      ],
+      "answer": 0,
+      "model": "Revisaríamos los resultados después de dos meses. Estoy dispuesto a considerar otra opción.",
+      "explanation": "The review point and willingness to consider alternatives preserve the negotiated status."
+     }
+    ],
+    "voice": "Iapetus"
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Negotiate an exception and review",
+  "goal": "Challenge fairness or clarify the trigger for adjusting a workplace arrangement.",
+  "supportMode": "intent_first",
+  "selectionGuide": "Choose the purpose of your question, then formulate it yourself. A prepared question frame and audio model are optional. Your selection drives the recorded reply; the app does not interpret your voice.",
+  "sourceGuide": "Hear the unit’s familiar message as background. In this exchange, use a question to clarify or challenge the speaker’s arrangement or reasoning. This reuses prepared material.",
+  "questionTitle": "2 · Ask, clarify or challenge",
+  "replyTitle": "3 · Hear the partner’s reply",
+  "questionGuide": "Choose an intention. Ask in your own words before opening a frame if you can. Valid paraphrases are welcome; the app records your practice without grading speech meaning.",
+  "questionRecordingPrompt": "Record a question that achieves the selected intention. You may use your own formulation.",
+  "questionReview": "I replayed my question and checked that it achieved the selected intention clearly.",
+  "questions": [
+   [
+    "fairness",
+    "¿No serían injustas esas excepciones para los demás?",
+    "Would those exceptions not be unfair to others?"
+   ],
+   [
+    "review",
+    "¿Cuándo deberíamos cambiar el acuerdo?",
+    "When should we change the agreement?"
+   ]
+  ],
+  "replies": {
+   "fairness": "Sugiero que cada persona nueva acuerde un tercer día con su mentor durante el primer mes. No sería una regla permanente para todo el equipo. Sus motivos deberían quedar por escrito y revisarse regularmente.",
+   "review": "Si faltara apoyo, habría que ajustar el horario aunque la mayoría estuviera satisfecha. La productividad no se puede medir solo por la presencia en la oficina."
+  },
+  "branches": {
+   "fairness": {
+    "id": "fairness",
+    "question": [
+     "¿No serían injustas esas excepciones para los demás?",
+     "Would those exceptions not be unfair to others?"
+    ],
+    "reply": "Sugiero que cada persona nueva acuerde un tercer día con su mentor durante el primer mes. No sería una regla permanente para todo el equipo. Sus motivos deberían quedar por escrito y revisarse regularmente.",
+    "detailQuestion": "What limits the exception?",
+    "options": [
+     "It applies forever to anyone with personal connections",
+     "It removes every shared day",
+     "It concerns newcomers and mentors initially, with written reasons and review"
+    ],
+    "answer": 2,
+    "detailModel": "Sugiero que cada persona nueva acuerde un tercer día con su mentor durante el primer mes. No sería una regla permanente para todo el equipo. Sus motivos deberían quedar por escrito y revisarse regularmente.",
+    "responseGoal": "Respond to the fairness issue, preserving the temporary scope. Propose a transparent condition rather than accepting or rejecting every exception.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   },
+   "review": {
+    "id": "review",
+    "question": [
+     "¿Cuándo deberíamos cambiar el acuerdo?",
+     "When should we change the agreement?"
+    ],
+    "reply": "Si faltara apoyo, habría que ajustar el horario aunque la mayoría estuviera satisfecha. La productividad no se puede medir solo por la presencia en la oficina.",
+    "detailQuestion": "What can require a change despite majority satisfaction?",
+    "options": [
+     "Insufficient support, not attendance totals alone",
+     "Any person liking the arrangement",
+     "A promise that no one will ever need help"
+    ],
+    "answer": 0,
+    "detailModel": "Si faltara apoyo, habría que ajustar el horario aunque la mayoría estuviera satisfecha. La productividad no se puede medir solo por la presencia en la oficina.",
+    "responseGoal": "Acknowledge majority preferences and explain why a specific unmet support need could still require an adjustment.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   }
+  }
+ },
+ "preparation": {
+  "B2-workplace.writing": {
+   "range": [
+    140,
+    300
+   ],
+   "lines": [
+    {
+     "id": "needs",
+     "goal": "Balance shared work with focused work",
+     "text": "Aun así, colaborar requiere tiempo compartido. El análisis y la redacción a veces necesitan periodos de concentración, mientras que las reuniones pueden agruparse en días acordados. El grupo propone una prueba de dos meses: dos días comunes en la oficina y otro según las necesidades del equipo.",
+     "why": "Both legitimate needs are named and linked to a trial arrangement. A model that only lists preferred office days would not explain the compromise."
+    },
+    {
+     "id": "fairness",
+     "goal": "Explain a temporary exception and its safeguards",
+     "text": "Dos días comunes darían tiempo para la mayoría de las reuniones, pero el personal nuevo podría necesitar más apoyo presencial durante el primer mes. Sugiero que cada persona nueva acuerde un tercer día con su mentor. No sería una regla permanente para todo el equipo. Entiendo la preocupación por las excepciones; sus motivos deberían quedar por escrito y revisarse regularmente.",
+     "why": "Newcomers and mentors have a specific temporary need. Written reasons and regular review prevent an exception becoming unexplained personal favouritism."
+    },
+    {
+     "id": "review",
+     "goal": "State evaluation criteria and a trigger for changing course",
+     "text": "Revisaríamos los resultados después de dos meses. Al terminar la prueba no bastaría contar cuántas personas asistieron. Habría que preguntar si los nuevos compañeros recibieron respuestas a tiempo, si las reuniones permitieron tomar decisiones y si quedó tiempo para concentrarse. Si faltara apoyo, habría que ajustar el horario aunque la mayoría estuviera satisfecha.",
+     "why": "The review considers support, useful decisions and concentration rather than attendance alone. Insufficient support can require change even when most people like the schedule."
+    }
+   ],
+   "id": "B2-workplace.writing",
+   "model": "Aun así, colaborar requiere tiempo compartido. El análisis y la redacción a veces necesitan periodos de concentración, mientras que las reuniones pueden agruparse en días acordados. El grupo propone una prueba de dos meses: dos días comunes en la oficina y otro según las necesidades del equipo.\n\nDos días comunes darían tiempo para la mayoría de las reuniones, pero el personal nuevo podría necesitar más apoyo presencial durante el primer mes. Sugiero que cada persona nueva acuerde un tercer día con su mentor. No sería una regla permanente para todo el equipo. Entiendo la preocupación por las excepciones; sus motivos deberían quedar por escrito y revisarse regularmente.\n\nRevisaríamos los resultados después de dos meses. Al terminar la prueba no bastaría contar cuántas personas asistieron. Habría que preguntar si los nuevos compañeros recibieron respuestas a tiempo, si las reuniones permitieron tomar decisiones y si quedó tiempo para concentrarse. Si faltara apoyo, habría que ajustar el horario aunque la mayoría estuviera satisfecha.",
+   "guidance": "Plan a clear position, the evidence that supports it and a credible objection. Attempt your own outline before opening the model. Check that the conclusion follows from the reasons and preserves a real limitation; another well-supported position can be valid. Length guidance is not a CEFR pass mark."
+  }
+ },
+ "pattern": {
+  "explanation": "Debería and podríamos make qualified proposals. No se puede medir solo rejects presence as the sole measure, not as an entirely irrelevant factor.",
+  "phraseNumbers": [
+   0,
+   2,
+   4
+  ]
+ }
+}

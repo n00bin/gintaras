@@ -2,6 +2,7 @@
 (()=>{
 'use strict';
 const base=window.WordamiSkillsContent;if(!base)return;
+if(window.WordamiCourseContent){window.WordamiSkillsContent=Object.freeze({...base,units:WordamiCourseContent.units.map(u=>u.level?base.levels.find(l=>l.id===u.id):{...u.skills,language:LANG.code})});return;}
 const lt=LANG.code==='lt',pick=p=>p[lt?0:1];
 const rows=[
 {id:'A1-shopping',band:'A1',theme:'Buy everyday things',focus:'Understand an item, quantity and price, and make a short purchase request.',

@@ -1,0 +1,704 @@
+{
+ "id": "B2-workplace",
+ "band": "B2",
+ "skills": {
+  "id": "B2-workplace",
+  "band": "B2",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "B2-workplace",
+   "title": "Negotiate a working arrangement",
+   "focus": "Weigh different needs, negotiate conditions and make a recommendation with its limits.",
+   "phrases": [
+    [
+     "Le dispositif proposé devrait rester souple.",
+     "The proposed arrangement should stay flexible."
+    ],
+    [
+     "Il est important de se mettre d'accord sur des critères clairs.",
+     "It is important to agree on clear criteria."
+    ],
+    [
+     "La productivité ne se mesure pas uniquement à la présence au bureau.",
+     "Productivity is not measured only by time spent in the office."
+    ],
+    [
+     "Malgré tout, collaborer demande du temps en commun.",
+     "Even so, working together takes shared time."
+    ],
+    [
+     "Nous pourrions mettre cette solution à l'essai.",
+     "We could try out this solution."
+    ],
+    [
+     "Cette exception devrait être justifiée par la nature de la tâche.",
+     "This exception should be justified by the nature of the task."
+    ],
+    [
+     "Nous ferions le bilan au bout de deux mois.",
+     "We would look at the results after two months."
+    ],
+    [
+     "Je suis prêt à envisager une autre solution.",
+     "I am willing to consider another solution (a man speaking; a woman says prête)."
+    ]
+   ],
+   "lesson": [
+    "In a negotiation you can share a goal and still disagree about the rule used to reach it.",
+    "Keep three things apart: the trial, its exceptions, and the criteria that will show whether it worked.",
+    "A careful recommendation names a limit without giving up its main point."
+   ],
+   "model": "La directrice propose que l'ensemble du personnel soit au bureau trois jours par semaine et en télétravail le reste du temps. Selon elle, il serait ainsi plus facile de transmettre des connaissances aux nouveaux collègues. Un groupe de salariés reconnaît l'importance du temps passé ensemble, mais doute qu'une règle unique convienne à toutes les tâches. L'analyse et la rédaction exigent parfois de longs moments de concentration, tandis que les réunions peuvent être regroupées sur des jours fixés d'un commun accord. Le groupe propose un essai de deux mois : deux jours communs au bureau et un troisième selon les besoins de l'équipe. Il demande aussi qu'on évalue la qualité du travail, les retards et l'accompagnement des nouveaux collègues. Certains craignent une inégalité de traitement, et l'objection est légitime : des règles différentes peuvent sembler injustes. Les exceptions devraient donc dépendre du type de travail, et non des relations personnelles de chacun.",
+   "meaning": "The director proposes that all staff should be in the office three days a week and work from home the rest of the time. She thinks this would make it easier to pass on knowledge to new colleagues. A group of employees agrees that time together matters, but doubts that one rule suits every task. Analysis and writing sometimes need long periods of concentration, while meetings can be grouped on agreed days. The group proposes a two-month trial: two shared days in the office and a third according to the team’s needs. It also asks for a review of the quality of the work, the delays and the support given to new colleagues. Some people are afraid of unequal treatment, and the objection is fair: different rules can seem unjust. So exceptions should depend on the type of work, not on anyone’s personal relationships.",
+   "questions": [
+    [
+     "What do the director and the employees agree on?",
+     [
+      "Time spent together matters",
+      "The same rule suits every task",
+      "Being in the office proves that the work is good"
+     ],
+     0
+    ],
+    [
+     "How should exceptions be justified?",
+     [
+      "By personal relationships",
+      "By the type of work",
+      "By the number of complaints"
+     ],
+     1
+    ],
+    [
+     "What does the group want to look at during the trial?",
+     [
+      "Only the number of days in the office",
+      "Only the cost of the office",
+      "Quality, delays and support for new colleagues"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Balance two needs that are both fair.",
+    "Answer the question of fairness and explain any exception.",
+    "Give criteria for judging the trial and say what would lead to a change."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "Je voudrais vous proposer un accord sur les jours de présence au bureau. Deux jours communs suffiraient pour la plupart des réunions, mais les nouveaux collègues pourraient avoir besoin d'un accompagnement plus soutenu pendant le premier mois. Je suggère que chacun d'eux convienne d'un troisième jour avec son tuteur. Ce ne serait pas une règle permanente pour toute l'équipe. Je comprends vos inquiétudes au sujet des exceptions : leurs motifs devraient être mis par écrit et réexaminés régulièrement. À la fin de l'essai, il ne suffirait pas de compter les présents. Il faudrait demander si les nouveaux collègues ont obtenu des réponses à temps, si les réunions ont permis de prendre des décisions et s'il leur est resté du temps pour se concentrer. Si l'accompagnement se révélait insuffisant, il faudrait revoir le planning, même si la majorité était satisfaite.",
+  "translation": "The speaker proposes an agreement on office days. Two shared days would be enough for most meetings, but new colleagues might need closer support during their first month. Each of them would agree on a third day with their mentor; it would not be a permanent rule for the whole team. The reasons for exceptions should be put in writing and looked at again regularly. At the end of the trial, counting who was there would not be enough. We should ask whether new colleagues got answers in time, whether meetings led to decisions, and whether they had time left to concentrate. If the support turned out to be insufficient, the schedule would have to change, even if most people were happy.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "Who would agree on a third day in the office?",
+    [
+     "All employees, permanently",
+     "Each new colleague, with a mentor",
+     "Only the director"
+    ],
+    1
+   ],
+   [
+    "Why should the reasons for exceptions be put in writing?",
+    [
+     "So that they are clear and can be looked at again",
+     "So that nothing can be changed later",
+     "So that the trial becomes a permanent rule"
+    ],
+    0
+   ],
+   [
+    "What could lead to a change in a schedule that most people like?",
+    [
+     "A large number of people in the office",
+     "Too many meeting rooms",
+     "Not enough support for new colleagues"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "Quelle organisation recommanderiez-vous pour notre équipe ?",
+    "Which arrangement would you recommend for our team?",
+    "Suggest an arrangement and explain how it meets two different needs."
+   ],
+   [
+    "Ces exceptions ne seraient-elles pas injustes pour les autres ?",
+    "Wouldn’t these exceptions be unfair to the others?",
+    "Recognise the worry about fairness and suggest a clear condition."
+   ],
+   [
+    "Dans quel cas faudrait-il revoir l'accord ?",
+    "In what case should we revise the agreement?",
+    "Give a date for the review and one concrete reason to change."
+   ]
+  ],
+  "strategies": [
+   [
+    "Le dispositif proposé devrait rester souple.",
+    "The proposed arrangement should stay flexible."
+   ],
+   [
+    "Nous pourrions mettre cette solution à l'essai.",
+    "We could try out this solution."
+   ],
+   [
+    "Je suis prêt à envisager une autre solution.",
+    "I am willing to consider another solution (a man speaking; a woman says prête)."
+   ]
+  ],
+  "production": [
+   "Recommend a working arrangement that takes account of teamwork, concentration and fairness.",
+   [
+    "Develop a clear recommendation.",
+    "Answer a serious objection.",
+    "Explain how the trial will be judged and changed if necessary."
+   ]
+  ],
+  "mediation": "Explain to a new colleague the difference between the trial for the whole team, in the written text, and the temporary extra day with a mentor, in the recording.",
+  "project": {
+   "title": "A negotiated proposal",
+   "audience": "A manager and the staff representatives",
+   "brief": "Write a proposal for a working arrangement, with its conditions and a date to review it.",
+   "goals": [
+    "Balance two needs that are both fair.",
+    "Answer the question of fairness and explain any exception.",
+    "Give criteria for judging the trial and say what would lead to a change."
+   ],
+   "range": [
+    190,
+    280
+   ]
+  },
+  "language": "fr"
+ },
+ "vocabulary": [
+  {
+   "text": "salariés",
+   "meaning": "employees"
+  },
+  {
+   "text": "télétravail",
+   "meaning": "working from home"
+  },
+  {
+   "text": "tâches",
+   "meaning": "tasks"
+  },
+  {
+   "text": "retards",
+   "meaning": "delays"
+  },
+  {
+   "text": "accompagnement",
+   "meaning": "support, guidance"
+  },
+  {
+   "text": "tuteur",
+   "meaning": "mentor (at work)"
+  },
+  {
+   "text": "motifs",
+   "meaning": "reasons"
+  },
+  {
+   "text": "besoins",
+   "meaning": "needs"
+  }
+ ],
+ "support": [
+  {
+   "text": "l'ensemble du personnel",
+   "meaning": "all the staff",
+   "context": "La directrice propose que l'ensemble du personnel soit au bureau trois jours par semaine et en télétravail le reste du temps.",
+   "source": "reading"
+  },
+  {
+   "text": "propose que",
+   "meaning": "suggests that; the subjunctive follows",
+   "context": "La directrice propose que l'ensemble du personnel soit au bureau trois jours par semaine et en télétravail le reste du temps.",
+   "source": "reading"
+  },
+  {
+   "text": "selon elle",
+   "meaning": "in her opinion",
+   "context": "Selon elle, il serait ainsi plus facile de transmettre des connaissances aux nouveaux collègues.",
+   "source": "reading"
+  },
+  {
+   "text": "transmettre des connaissances",
+   "meaning": "to pass on knowledge",
+   "context": "Selon elle, il serait ainsi plus facile de transmettre des connaissances aux nouveaux collègues.",
+   "source": "reading"
+  },
+  {
+   "text": "reconnaît l'importance du temps passé ensemble",
+   "meaning": "accepts that time spent together is important",
+   "context": "Un groupe de salariés reconnaît l'importance du temps passé ensemble, mais doute qu'une règle unique convienne à toutes les tâches.",
+   "source": "reading"
+  },
+  {
+   "text": "doute qu'une règle unique convienne à",
+   "meaning": "doubts that a single rule suits; convienne is the subjunctive of convenir",
+   "context": "Un groupe de salariés reconnaît l'importance du temps passé ensemble, mais doute qu'une règle unique convienne à toutes les tâches.",
+   "source": "reading"
+  },
+  {
+   "text": "la rédaction",
+   "meaning": "writing (reports, texts)",
+   "context": "L'analyse et la rédaction exigent parfois de longs moments de concentration, tandis que les réunions peuvent être regroupées sur des jours fixés d'un commun accord.",
+   "source": "reading"
+  },
+  {
+   "text": "exigent",
+   "meaning": "require",
+   "context": "L'analyse et la rédaction exigent parfois de longs moments de concentration, tandis que les réunions peuvent être regroupées sur des jours fixés d'un commun accord.",
+   "source": "reading"
+  },
+  {
+   "text": "de longs moments de concentration",
+   "meaning": "long periods of concentration",
+   "context": "L'analyse et la rédaction exigent parfois de longs moments de concentration, tandis que les réunions peuvent être regroupées sur des jours fixés d'un commun accord.",
+   "source": "reading"
+  },
+  {
+   "text": "tandis que",
+   "meaning": "while, whereas",
+   "context": "L'analyse et la rédaction exigent parfois de longs moments de concentration, tandis que les réunions peuvent être regroupées sur des jours fixés d'un commun accord.",
+   "source": "reading"
+  },
+  {
+   "text": "regroupées sur des jours fixés d'un commun accord",
+   "meaning": "grouped on days that everyone has agreed on",
+   "context": "L'analyse et la rédaction exigent parfois de longs moments de concentration, tandis que les réunions peuvent être regroupées sur des jours fixés d'un commun accord.",
+   "source": "reading"
+  },
+  {
+   "text": "deux jours communs au bureau",
+   "meaning": "two days when everyone is in the office",
+   "context": "Le groupe propose un essai de deux mois : deux jours communs au bureau et un troisième selon les besoins de l'équipe.",
+   "source": "reading"
+  },
+  {
+   "text": "un troisième selon les besoins de l'équipe",
+   "meaning": "a third one according to the team’s needs",
+   "context": "Le groupe propose un essai de deux mois : deux jours communs au bureau et un troisième selon les besoins de l'équipe.",
+   "source": "reading"
+  },
+  {
+   "text": "demande aussi qu'on évalue",
+   "meaning": "also asks for an assessment of",
+   "context": "Il demande aussi qu'on évalue la qualité du travail, les retards et l'accompagnement des nouveaux collègues.",
+   "source": "reading"
+  },
+  {
+   "text": "craignent une inégalité de traitement",
+   "meaning": "are afraid that people won’t all be treated the same",
+   "context": "Certains craignent une inégalité de traitement, et l'objection est légitime : des règles différentes peuvent sembler injustes.",
+   "source": "reading"
+  },
+  {
+   "text": "peuvent sembler injustes",
+   "meaning": "can seem unfair",
+   "context": "Certains craignent une inégalité de traitement, et l'objection est légitime : des règles différentes peuvent sembler injustes.",
+   "source": "reading"
+  },
+  {
+   "text": "et non des relations personnelles de chacun",
+   "meaning": "and not on who is friends with whom",
+   "context": "Les exceptions devraient donc dépendre du type de travail, et non des relations personnelles de chacun.",
+   "source": "reading"
+  },
+  {
+   "text": "les jours de présence au bureau",
+   "meaning": "the days spent in the office",
+   "context": "Je voudrais vous proposer un accord sur les jours de présence au bureau.",
+   "source": "listen"
+  },
+  {
+   "text": "suffiraient pour la plupart des réunions",
+   "meaning": "would be enough for most meetings",
+   "context": "Deux jours communs suffiraient pour la plupart des réunions, mais les nouveaux collègues pourraient avoir besoin d'un accompagnement plus soutenu pendant le premier mois.",
+   "source": "listen"
+  },
+  {
+   "text": "un accompagnement plus soutenu",
+   "meaning": "closer, more regular support",
+   "context": "Deux jours communs suffiraient pour la plupart des réunions, mais les nouveaux collègues pourraient avoir besoin d'un accompagnement plus soutenu pendant le premier mois.",
+   "source": "listen"
+  },
+  {
+   "text": "convienne d'un troisième jour",
+   "meaning": "should agree on a third day; convenir de means “to agree on”",
+   "context": "Je suggère que chacun d'eux convienne d'un troisième jour avec son tuteur.",
+   "source": "listen"
+  },
+  {
+   "text": "au sujet des exceptions",
+   "meaning": "about the exceptions",
+   "context": "Je comprends vos inquiétudes au sujet des exceptions : leurs motifs devraient être mis par écrit et réexaminés régulièrement.",
+   "source": "listen"
+  },
+  {
+   "text": "mis par écrit et réexaminés régulièrement",
+   "meaning": "put in writing and looked at again regularly",
+   "context": "Je comprends vos inquiétudes au sujet des exceptions : leurs motifs devraient être mis par écrit et réexaminés régulièrement.",
+   "source": "listen"
+  },
+  {
+   "text": "il ne suffirait pas de compter les présents",
+   "meaning": "counting who was there would not be enough",
+   "context": "À la fin de l'essai, il ne suffirait pas de compter les présents.",
+   "source": "listen"
+  },
+  {
+   "text": "ont obtenu des réponses à temps",
+   "meaning": "got answers in time",
+   "context": "Il faudrait demander si les nouveaux collègues ont obtenu des réponses à temps, si les réunions ont permis de prendre des décisions et s'il leur est resté du temps pour se concentrer.",
+   "source": "listen"
+  },
+  {
+   "text": "s'il leur est resté du temps",
+   "meaning": "whether they had any time left",
+   "context": "Il faudrait demander si les nouveaux collègues ont obtenu des réponses à temps, si les réunions ont permis de prendre des décisions et s'il leur est resté du temps pour se concentrer.",
+   "source": "listen"
+  },
+  {
+   "text": "se révélait insuffisant",
+   "meaning": "turned out to be insufficient",
+   "context": "Si l'accompagnement se révélait insuffisant, il faudrait revoir le planning, même si la majorité était satisfaite.",
+   "source": "listen"
+  },
+  {
+   "text": "revoir le planning",
+   "meaning": "change the schedule",
+   "context": "Si l'accompagnement se révélait insuffisant, il faudrait revoir le planning, même si la majorité était satisfaite.",
+   "source": "listen"
+  },
+  {
+   "text": "même si la majorité était satisfaite",
+   "meaning": "even if most people were happy",
+   "context": "Si l'accompagnement se révélait insuffisant, il faudrait revoir le planning, même si la majorité était satisfaite.",
+   "source": "listen"
+  },
+  {
+   "text": "recommanderiez-vous",
+   "meaning": "would you recommend",
+   "context": "Quelle organisation recommanderiez-vous pour notre équipe ?",
+   "source": "partner"
+  },
+  {
+   "text": "ne seraient-elles pas injustes",
+   "meaning": "wouldn’t they be unfair",
+   "context": "Ces exceptions ne seraient-elles pas injustes pour les autres ?",
+   "source": "partner"
+  },
+  {
+   "text": "dans quel cas faudrait-il",
+   "meaning": "in what case should we",
+   "context": "Dans quel cas faudrait-il revoir l'accord ?",
+   "source": "partner"
+  },
+  {
+   "text": "dispositif",
+   "meaning": "arrangement, system that is put in place",
+   "context": "Le dispositif proposé devrait rester souple.",
+   "source": "strategy"
+  },
+  {
+   "text": "mettre cette solution à l'essai",
+   "meaning": "to try out this solution",
+   "context": "Nous pourrions mettre cette solution à l'essai.",
+   "source": "strategy"
+  },
+  {
+   "text": "envisager",
+   "meaning": "to consider (a possibility)",
+   "context": "Je suis prêt à envisager une autre solution.",
+   "source": "strategy"
+  }
+ ],
+ "transfer": {
+  "title": "Judge another working arrangement",
+  "documentKind": "A negotiated proposal with an exception or a trial",
+  "variants": [
+   {
+    "id": "third-day-temporary",
+    "text": "Deux jours communs suffiraient pour la plupart des réunions. Les nouveaux collègues pourraient toutefois avoir besoin d'un accompagnement plus soutenu pendant les six premières semaines. Je suggère que chacun d'eux convienne d'un troisième jour avec son tuteur. Ce ne serait pas une règle permanente pour toute l'équipe. Je comprends vos inquiétudes au sujet des exceptions : leurs motifs devraient être mis par écrit et réexaminés régulièrement. La productivité ne se mesure pas uniquement à la présence au bureau. Nous ferions le bilan au bout de trois mois. Si l'accompagnement se révélait insuffisant, il faudrait revoir le planning, même si la majorité était satisfaite.",
+    "questions": [
+     {
+      "prompt": "Who is the third day for, and for how long?",
+      "options": [
+       "Everyone, permanently",
+       "New colleagues, during their first six weeks",
+       "New colleagues, during their first month"
+      ],
+      "answer": 1,
+      "model": "un accompagnement plus soutenu pendant les six premières semaines.",
+      "explanation": "The proposal limits both the people and the time. Here it is six weeks, not one month."
+     },
+     {
+      "prompt": "How does the writer answer the worry about exceptions?",
+      "options": [
+       "By refusing to give any reasons",
+       "By giving exceptions to friends of the manager",
+       "By putting the reasons in writing and looking at them again"
+      ],
+      "answer": 2,
+      "model": "leurs motifs devraient être mis par écrit et réexaminés régulièrement.",
+      "explanation": "Written reasons and regular checks keep the exception open and fair. The worry isn’t brushed aside."
+     },
+     {
+      "prompt": "What would mean changing the schedule, even if most people were happy?",
+      "options": [
+       "Not enough support for new colleagues",
+       "Any exception to the general rule",
+       "One person missing from the office"
+      ],
+      "answer": 0,
+      "model": "Si l'accompagnement se révélait insuffisant, il faudrait revoir le planning",
+      "explanation": "A happy majority isn’t enough here. The support given to new colleagues is the test."
+     }
+    ]
+   },
+   {
+    "id": "task-based-two-month-trial",
+    "text": "La directrice propose que l'ensemble du personnel soit au bureau quatre jours par semaine. Un groupe de salariés reconnaît l'importance du temps passé ensemble, mais doute qu'une règle unique convienne à toutes les tâches. L'analyse et la rédaction exigent parfois de longs moments de concentration. Le groupe propose un essai de deux mois : deux jours communs au bureau et un troisième selon les besoins de l'équipe. Les exceptions devraient dépendre du type de travail, et non des relations personnelles de chacun. Il est important de se mettre d'accord sur des critères clairs.",
+    "questions": [
+     {
+      "prompt": "Which part of the director’s thinking does the group accept?",
+      "options": [
+       "One rule must suit every task",
+       "Time spent together matters",
+       "Personal relationships should decide the exceptions"
+      ],
+      "answer": 1,
+      "model": "reconnaît l'importance du temps passé ensemble",
+      "explanation": "The group shares the goal but doubts the rule: doute qu'une règle unique convienne à toutes les tâches."
+     },
+     {
+      "prompt": "What does the group propose instead?",
+      "options": [
+       "Two shared days and a third according to need, for two months",
+       "No shared days at all",
+       "Four fixed days for every employee"
+      ],
+      "answer": 0,
+      "model": "un essai de deux mois : deux jours communs au bureau et un troisième selon les besoins de l'équipe.",
+      "explanation": "Four days is the director’s plan. The group keeps some shared time and leaves room for different tasks."
+     },
+     {
+      "prompt": "Which exception would go against the group’s principle?",
+      "options": [
+       "One that is justified by the task",
+       "One that follows a clear criterion",
+       "One that is given to a friend"
+      ],
+      "answer": 2,
+      "model": "et non des relations personnelles de chacun.",
+      "explanation": "Et non means “and not”: personal relationships are ruled out as a reason."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Follow another spoken negotiation at work",
+  "documentKind": "A colleague sets conditions for a proposal",
+  "variants": [
+   {
+    "id": "newcomers-not-permanent-rule",
+    "text": "Je suggère que chaque nouveau collègue convienne d'un troisième jour avec son tuteur pendant les deux premiers mois. Ce ne serait pas une règle permanente pour toute l'équipe. Je comprends vos inquiétudes au sujet des exceptions : leurs motifs devraient être mis par écrit et réexaminés régulièrement. À la fin de l'essai, il ne suffirait pas de compter les présents. Il faudrait demander si les nouveaux collègues ont obtenu des réponses à temps et s'il leur est resté du temps pour se concentrer. Si l'accompagnement se révélait insuffisant, il faudrait revoir le planning.",
+    "questions": [
+     {
+      "prompt": "Which summary goes further than the speaker does?",
+      "options": [
+       "New colleagues would have an extra day for two months",
+       "The whole team would have a third day for good",
+       "The reasons for exceptions would be looked at again"
+      ],
+      "answer": 1,
+      "model": "Ce ne serait pas une règle permanente pour toute l'équipe.",
+      "explanation": "The speaker says clearly that the extra day is neither permanent nor for everyone."
+     },
+     {
+      "prompt": "Why isn’t it enough to count who was there?",
+      "options": [
+       "It doesn’t show whether people got answers and could concentrate",
+       "Nobody can count the people in an office",
+       "The speaker doesn’t want to judge the trial"
+      ],
+      "answer": 0,
+      "model": "si les nouveaux collègues ont obtenu des réponses à temps et s'il leur est resté du temps pour se concentrer.",
+      "explanation": "Being in the office was only the means. These two questions check the purpose."
+     },
+     {
+      "prompt": "What would lead to a new schedule?",
+      "options": [
+       "Any exception put in writing",
+       "Any colleague who likes the arrangement",
+       "Support that wasn’t good enough"
+      ],
+      "answer": 2,
+      "model": "Si l'accompagnement se révélait insuffisant, il faudrait revoir le planning.",
+      "explanation": "The speaker names one practical reason for change: not enough support."
+     }
+    ],
+    "voice": "Iapetus"
+   },
+   {
+    "id": "concentration-shared-time",
+    "text": "Collaborer demande du temps en commun. Cela dit, l'analyse et la rédaction exigent parfois de longs moments de concentration, tandis que les réunions peuvent être regroupées sur des jours fixés d'un commun accord. Nous pourrions mettre à l'essai deux jours communs au bureau et un troisième selon les besoins de l'équipe. Toute exception devrait être justifiée par la nature de la tâche. Nous ferions le bilan au bout de trois mois. Je suis prêt à envisager une autre solution.",
+    "questions": [
+     {
+      "prompt": "Is the speaker against spending time together?",
+      "options": [
+       "Yes, all meetings should disappear",
+       "No, the speaker says teamwork needs it",
+       "Yes, only concentration matters"
+      ],
+      "answer": 1,
+      "model": "Collaborer demande du temps en commun.",
+      "explanation": "Cela dit, “that said”, adds the other need. The proposal makes room for both."
+     },
+     {
+      "prompt": "What can justify an exception?",
+      "options": [
+       "Being friends with the manager",
+       "A rule that is never discussed",
+       "The kind of task"
+      ],
+      "answer": 2,
+      "model": "justifiée par la nature de la tâche.",
+      "explanation": "The exception depends on the work to be done, not on the person."
+     },
+     {
+      "prompt": "How final is the proposal?",
+      "options": [
+       "It is a trial, with a review after three months and room for other ideas",
+       "It is a permanent decision",
+       "It has already been tried and it worked"
+      ],
+      "answer": 0,
+      "model": "Nous ferions le bilan au bout de trois mois. Je suis prêt à envisager une autre solution.",
+      "explanation": "The conditional, nous ferions, and the last sentence show that everything is still open."
+     }
+    ],
+    "voice": "Iapetus"
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Negotiate an exception and a review",
+  "goal": "Ask whether the exceptions are fair, or find out what would lead to a change in the agreement.",
+  "supportMode": "intent_first",
+  "selectionGuide": "Choose the purpose of your question, then formulate it yourself. A prepared question frame and audio model are optional. Your selection drives the recorded reply; the app does not interpret your voice.",
+  "sourceGuide": "Hear the unit’s familiar message as background. In this exchange, use a question to clarify or challenge the speaker’s arrangement or reasoning. This reuses prepared material.",
+  "questionTitle": "2 · Ask, clarify or challenge",
+  "replyTitle": "3 · Hear the partner’s reply",
+  "questionGuide": "Choose an intention. Ask in your own words before opening a frame if you can. Valid paraphrases are welcome; the app records your practice without grading speech meaning.",
+  "questionRecordingPrompt": "Record a question that achieves the selected intention. You may use your own formulation.",
+  "questionReview": "I replayed my question and checked that it achieved the selected intention clearly.",
+  "questions": [
+   [
+    "fairness",
+    "Ces exceptions ne seraient-elles pas injustes pour les autres ?",
+    "Wouldn’t these exceptions be unfair to the others?"
+   ],
+   [
+    "review",
+    "Dans quel cas faudrait-il revoir l'accord ?",
+    "In what case should we revise the agreement?"
+   ]
+  ],
+  "replies": {
+   "fairness": "Je suggère que chaque nouveau collègue convienne d'un troisième jour avec son tuteur pendant le premier mois. Ce ne serait pas une règle permanente pour toute l'équipe. Les motifs des exceptions devraient être mis par écrit et réexaminés régulièrement.",
+   "review": "Si l'accompagnement se révélait insuffisant, il faudrait revoir le planning, même si la majorité était satisfaite. La productivité ne se mesure pas uniquement à la présence au bureau."
+  },
+  "branches": {
+   "fairness": {
+    "id": "fairness",
+    "question": [
+     "Ces exceptions ne seraient-elles pas injustes pour les autres ?",
+     "Wouldn’t these exceptions be unfair to the others?"
+    ],
+    "reply": "Je suggère que chaque nouveau collègue convienne d'un troisième jour avec son tuteur pendant le premier mois. Ce ne serait pas une règle permanente pour toute l'équipe. Les motifs des exceptions devraient être mis par écrit et réexaminés régulièrement.",
+    "detailQuestion": "What limits the exception?",
+    "options": [
+     "It goes to friends of the manager, for good",
+     "It removes all the shared days",
+     "It is for new colleagues, for a month, with reasons in writing"
+    ],
+    "answer": 2,
+    "detailModel": "Je suggère que chaque nouveau collègue convienne d'un troisième jour avec son tuteur pendant le premier mois. Ce ne serait pas une règle permanente pour toute l'équipe. Les motifs des exceptions devraient être mis par écrit et réexaminés régulièrement.",
+    "responseGoal": "Answer the question of fairness and keep in mind that the extra day is temporary. Suggest a clear condition; don’t accept or refuse every exception.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   },
+   "review": {
+    "id": "review",
+    "question": [
+     "Dans quel cas faudrait-il revoir l'accord ?",
+     "In what case should we revise the agreement?"
+    ],
+    "reply": "Si l'accompagnement se révélait insuffisant, il faudrait revoir le planning, même si la majorité était satisfaite. La productivité ne se mesure pas uniquement à la présence au bureau.",
+    "detailQuestion": "What could lead to a change, even if most people were happy?",
+    "options": [
+     "Not enough support for new colleagues",
+     "One person who likes the schedule",
+     "A promise that nobody will need help"
+    ],
+    "answer": 0,
+    "detailModel": "Si l'accompagnement se révélait insuffisant, il faudrait revoir le planning, même si la majorité était satisfaite. La productivité ne se mesure pas uniquement à la présence au bureau.",
+    "responseGoal": "Recognise what most people prefer, then explain why a lack of support could still be a reason to change.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   }
+  }
+ },
+ "preparation": {
+  "B2-workplace.writing": {
+   "range": [
+    140,
+    300
+   ],
+   "lines": [
+    {
+     "id": "needs",
+     "goal": "Balance teamwork and concentration",
+     "text": "Collaborer demande du temps en commun. Cependant, l'analyse et la rédaction exigent parfois de longs moments de concentration, tandis que les réunions peuvent être regroupées sur des jours fixés d'un commun accord. Nous proposons donc un essai de deux mois : deux jours communs au bureau et un troisième selon les besoins de l'équipe.",
+     "why": "Both needs are named and linked to a trial. A simple list of office days wouldn’t explain the compromise."
+    },
+    {
+     "id": "fairness",
+     "goal": "Explain a temporary exception and its limits",
+     "text": "Deux jours communs suffiraient pour la plupart des réunions, mais les nouveaux collègues pourraient avoir besoin d'un accompagnement plus soutenu pendant le premier mois. Je suggère que chacun d'eux fixe ce troisième jour avec son tuteur. Pour le reste de l'équipe, il dépendrait uniquement des besoins et ne deviendrait pas une règle permanente. Je comprends vos inquiétudes au sujet des exceptions : leurs motifs devraient être mis par écrit et réexaminés régulièrement.",
+     "why": "New colleagues and their mentors have a particular need for a short time. Written reasons and regular checks stop the exception from looking like favouritism."
+    },
+    {
+     "id": "review",
+     "goal": "Say how the trial will be judged and what would change it",
+     "text": "Nous ferions le bilan au bout de deux mois. Il ne suffirait pas de compter les présents. Il faudrait demander si les nouveaux collègues ont obtenu des réponses à temps, si les réunions ont permis de prendre des décisions et s'il leur est resté du temps pour se concentrer. Si l'accompagnement se révélait insuffisant, il faudrait revoir le planning, même si la majorité était satisfaite.",
+     "why": "The review looks at answers, decisions and time to concentrate, not only at who was there. A lack of support can lead to a change even when most people like the schedule."
+    }
+   ],
+   "id": "B2-workplace.writing",
+   "model": "Collaborer demande du temps en commun. Cependant, l'analyse et la rédaction exigent parfois de longs moments de concentration, tandis que les réunions peuvent être regroupées sur des jours fixés d'un commun accord. Nous proposons donc un essai de deux mois : deux jours communs au bureau et un troisième selon les besoins de l'équipe.\n\nDeux jours communs suffiraient pour la plupart des réunions, mais les nouveaux collègues pourraient avoir besoin d'un accompagnement plus soutenu pendant le premier mois. Je suggère que chacun d'eux fixe ce troisième jour avec son tuteur. Pour le reste de l'équipe, il dépendrait uniquement des besoins et ne deviendrait pas une règle permanente. Je comprends vos inquiétudes au sujet des exceptions : leurs motifs devraient être mis par écrit et réexaminés régulièrement.\n\nNous ferions le bilan au bout de deux mois. Il ne suffirait pas de compter les présents. Il faudrait demander si les nouveaux collègues ont obtenu des réponses à temps, si les réunions ont permis de prendre des décisions et s'il leur est resté du temps pour se concentrer. Si l'accompagnement se révélait insuffisant, il faudrait revoir le planning, même si la majorité était satisfaite.",
+   "guidance": "Plan a clear position, the evidence that supports it and a credible objection. Attempt your own outline before opening the model. Check that the conclusion follows from the reasons and preserves a real limitation; another well-supported position can be valid. Length guidance is not a CEFR pass mark."
+  }
+ },
+ "pattern": {
+  "explanation": "Devrait and pourrions are conditionals: they suggest without imposing. Ne… pas uniquement means “not only”: being in the office counts, but it isn’t the only measure. Se mesurer à means “to be measured by”.",
+  "phraseNumbers": [
+   0,
+   2,
+   4
+  ]
+ }
+}

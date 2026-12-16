@@ -1,6 +1,7 @@
 /* Guided checking questions reuse prepared A1 language, not held-out assessment sources. */
 (()=>{
 'use strict';
+if(window.WordamiCourseContent){const U=Object.fromEntries(WordamiCourseContent.units.filter(u=>u.interaction).map(u=>[u.id,u.interaction]));window.WordamiInteractionPracticeContent=Object.freeze({version:1,language:LANG.code,units:U});return;}
 if(!['lt','es'].includes(LANG.code))return; // written for these two courses only
 const lt=LANG.code==='lt';
 const units={

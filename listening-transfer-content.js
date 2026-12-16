@@ -2,6 +2,7 @@
    These are controlled listening tasks, not a calibrated level examination. */
 (()=>{
 'use strict';
+if(window.WordamiCourseContent){const U=Object.fromEntries(WordamiCourseContent.units.filter(u=>u.listening).map(u=>[u.id,u.listening]));window.WordamiListeningTransferContent=Object.freeze({version:1,language:LANG.code,skill:'listening',scope:'controlled_listening_transfer_of_prepared_language',units:U});return;}
 if(!['lt','es'].includes(LANG.code))return; // written for these two courses only
 const lt=LANG.code==='lt',q=(prompt,answers,model)=>({prompt,answers,model});
 const units={

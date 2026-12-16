@@ -2,6 +2,7 @@
    These short checks do not establish a CEFR level or independent productive ability. */
 (()=>{
 'use strict';
+if(window.WordamiCourseContent){const U=Object.fromEntries(WordamiCourseContent.units.filter(u=>u.transfer).map(u=>[u.id,u.transfer]));window.WordamiTransferContent=Object.freeze({version:1,language:LANG.code,skill:'reading',scope:'controlled_transfer_of_prepared_language',units:U});return;}
 if(!['lt','es'].includes(LANG.code))return; // written for these two courses only
 const lt=LANG.code==='lt';
 const q=(prompt,answers,model)=>({prompt,answers,model});

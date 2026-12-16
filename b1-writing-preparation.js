@@ -1,5 +1,5 @@
 /* B1 project-specific models: connected accounts, reasons and useful next steps. */
-(()=>{'use strict';
+(()=>{'use strict';if(window.WordamiCourseContent)return;
 const api=window.WordamiWritingPreparation,course=window.WordamiSkillsContent;if(!api||!course)return;
 const lt=LANG.code==='lt',line=(id,goal,text,why)=>({id,goal,text,why});
 const narrative=course.units.find(u=>u.id==='B1').reading.split(/\n\s*\n/u);

@@ -2,15 +2,15 @@
 (()=>{
 'use strict';
 const core=window.WordamiActivities,ui=window.WordamiPracticeUI;
-if(!core||!ui||!['lt','es'].includes(LANG.code))return;
-const lt=LANG.code==='lt';
+if(!core||!ui||!['lt','es','fr'].includes(LANG.code))return;
+const lt=LANG.code==='lt',fr=LANG.code==='fr';
 const authored=text=>ITEMS.find(i=>(i.lt0||i.lt)===text);
-const nameCard=authored(lt?'Mano vardas Tomas':'Me llamo Tomás');
-const origins=(lt?['Aš esu iš Lietuvos','Aš esu iš Anglijos']:['Soy de Estados Unidos','Soy de México']).map(authored);
+const nameCard=authored(lt?'Mano vardas Tomas':fr?'Je m\'appelle Thomas':'Me llamo Tomás');
+const origins=(lt?['Aš esu iš Lietuvos','Aš esu iš Anglijos']:fr?['Je viens des États-Unis','Je viens de Londres']:['Soy de Estados Unidos','Soy de México']).map(authored);
 // Fail closed if a future course edit removes any source card.
 if(!nameCard||origins.some(i=>!i))return;
 const name=nameCard.en.replace(/^My name is\s+/i,'').replace(/[.!]$/,'');
-const labels=origins.map(i=>i.en.replace(/^I am from\s+/i,'').replace(/[.!]$/,''));
+const labels=origins.map(i=>i.en.replace(/^I(?: am|['’]m) from\s+/i,'').replace(/[.!]$/,''));
 if(!name||labels[0]===labels[1])return;
 const id='a1.introductions',speechId='a1.introductions-speaking',version=1;
 const phrases=[nameCard,...origins].map(i=>i.lt);
@@ -36,7 +36,7 @@ function draw(){const token=++generation;heard=false;playing=false;ui.show('Meet
  if(step<=1){dialog.append(n('p',step===0?'Read this guest’s introduction. What is their name?':'Where is this guest from?'));const profile=n('div',null,'a1-panel');profile.lang=LANG.code;profile.append(n('div',nameCard.lt),n('div',origins[target].lt));dialog.append(profile);if(step===0)input(task,text=>norm(text)===norm(name),'The guest’s name');else choices(target,task);showHint(task,step===0?nameCard.en:origins[target].en);}
  else if(step<=3){dialog.append(n('p','Another guest introduces themselves. Listen: where are they from?'));const play=b('Play introduction',async()=>{if(playing)return;playing=true;play.disabled=true;ui.status('Playing…');try{await ui.listen(origins[target].lt);if(token!==generation||!dialog.open)return;heard=true;core.record(state.attemptId,task,{type:'audio_complete'});dialog.querySelectorAll('[data-intro-choice]').forEach(e=>e.disabled=false);ui.status('Recording finished. Choose where this guest is from.');}catch(e){if(e.message!=='cancelled')ui.status('The recording could not play. Check your sound or connection and try again.');}finally{playing=false;if(play.isConnected)play.disabled=false;}});dialog.append(play);choices(target,task);showHint(task,origins[target].lt+' — '+origins[target].en);}
  else if(step===4){dialog.append(n('p','Now introduce yourself. Write a sentence saying your name in '+LANG.en+'. You can use your own name or a practice name; it is not saved with your result.'));input(task,text=>{
-  const prefix=lt?/^(?:Mano\s+vardas|Aš\s+esu)\s+(.+?)[.!]?$/iu:/^(?:Me\s+llamo|Mi\s+nombre\s+es|Soy)\s+(.+?)[.!]?$/iu;
+  const prefix=lt?/^(?:Mano\s+vardas|Aš\s+esu)\s+(.+?)[.!]?$/iu:fr?/^(?:(?:bonjour|bonsoir|salut|coucou)[\s,!.]+)?(?:(?:moi,?\s+)?je\s+m['’]appelle|(?:moi,?\s+)?c['’]est|mon\s+(?:pré)?nom\s+est|je\s+suis)\s+(.+?)\s?[.!]?$/iu:/^(?:Me\s+llamo|Mi\s+nombre\s+es|Soy)\s+(.+?)[.!]?$/iu;
   const match=text.trim().normalize('NFC').match(prefix);return !!match&&match[1].length<=70&&/^[\p{L}\p{M}]+(?:[ '\u2019-][\p{L}\p{M}]+)*$/u.test(match[1]);
  },'Your name introduction');showHint(task,nameCard.lt+' — '+nameCard.en);}
  else{dialog.append(n('p','For this practice guest, say that you are from '+labels[target]+'. Use the phrase you learned.'));input(task,text=>judgeAll(text,answersFor(origins[target]),origins[target].en).ok,'Your origin introduction');showHint(task,origins[target].lt);}

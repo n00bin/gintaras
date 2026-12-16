@@ -22,14 +22,14 @@ def main():
     report=[]
     with sync_playwright() as p:
         browser=p.chromium.launch(channel='chrome',headless=True,args=['--use-fake-device-for-media-stream','--use-fake-ui-for-media-stream'])
-        for lang in ['lt','es']:
+        for lang in ['lt','es','fr']:
             context=browser.new_context(viewport={'width':390,'height':844})
             page=context.new_page();errors=[]
             page.on('pageerror',lambda e:errors.append(str(e)))
             page.goto(url+f'?preview=1&lang={lang}#a1-practice')
             page.wait_for_function('window.WordamiTopicCatalogue')
             page.locator('#splash').wait_for(state='detached')
-            expected=TOPICS+(['calendar','descriptions','rooms'] if lang=='lt' else [])
+            expected=TOPICS+['calendar','descriptions','rooms']
             assert [t['topic'] for t in page.evaluate('WordamiTopicCatalogue')]==expected
             definitions=page.evaluate("WordamiTopicCatalogue.map(t=>WordamiActivities.definition(t.id))")
             assert len(definitions)==len(expected)

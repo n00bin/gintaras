@@ -1,0 +1,347 @@
+{
+ "id": "A1-capstone",
+ "band": "A1",
+ "skills": {
+  "id": "A1-capstone",
+  "band": "A1",
+  "capstone": true,
+  "theme": "Two useful messages",
+  "focus": "Apply the band’s learned language across two prepared contexts.",
+  "sourceUnits": [
+   "A1-shopping",
+   "A1-travel"
+  ],
+  "reading": "En la tienda compro dos manzanas y pan. Las manzanas cuestan treinta pesos. Voy a pagar con tarjeta. Gracias, ¡hasta luego!\n\nLa parada está junto al parque. Siga derecho y dé vuelta a la derecha. El autobús a la terminal llega a las diez. Compre el boleto en el autobús.",
+  "readingGuide": "First written source: At the shop I buy two apples and bread. The apples cost three euros / thirty pesos. I will pay by card. Thank you, goodbye!\n\nSecond written source: The stop is beside the park. Go straight and turn right. The bus to the terminal arrives at ten. Buy the ticket on the bus.",
+  "listen": "¡Buenos días! Quisiera tres manzanas. ¿Cuánto cuestan? ¿Cuarenta pesos? Está bien. Voy a pagar en efectivo. ¡Gracias!\n\nLa parada está junto a la tienda. Siga derecho y después dé vuelta a la izquierda. El autobús a la terminal llega a las once. Puede comprar un boleto en el autobús.",
+  "translation": "First spoken source: The customer asks for three apples, confirms a price of four euros / forty pesos, and pays in cash.\n\nSecond spoken source: This stop is beside the shop. Go straight, then turn left. The terminal bus arrives at eleven. A ticket can be bought on the bus.",
+  "readingQuestions": [
+   [
+    "First written source: How many apples are bought?",
+    [
+     "Two",
+     "Three",
+     "Four"
+    ],
+    0
+   ],
+   [
+    "Second written source: What is beside the stop?",
+    [
+     "The park",
+     "The shop",
+     "The library"
+    ],
+    0
+   ],
+   [
+    "Second written source: When does the bus arrive?",
+    [
+     "Eleven",
+     "Nine",
+     "Ten"
+    ],
+    2
+   ]
+  ],
+  "questions": [
+   [
+    "First spoken source: How many apples are requested?",
+    [
+     "Two",
+     "Three",
+     "Four"
+    ],
+    1
+   ],
+   [
+    "Second spoken source: Which turn is given in the recording?",
+    [
+     "Right",
+     "Left",
+     "No turn"
+    ],
+    1
+   ],
+   [
+    "Second spoken source: What time is mentioned?",
+    [
+     "Ten",
+     "Twelve",
+     "Eleven"
+    ],
+    2
+   ]
+  ],
+  "notes": [
+   "The reading has two paragraphs. The recording contains the first situation followed by the second, with a short pause.",
+   "These are prepared sources combined for a new purpose. Keep source details separate; this is not an unseen proficiency examination."
+  ],
+  "production": [
+   "Write two short messages: one about the purchase and one about reaching the stop. Keep the two requests separate.",
+   [
+    "Give the useful purchase details.",
+    "Give the useful travel details.",
+    "Close politely or request a useful detail."
+   ]
+  ],
+  "turns": [
+   [
+    "¡Buenos días! ¿Qué desea?",
+    "Hello! What would you like?",
+    "Request an item and give a quantity."
+   ],
+   [
+    "¿Adónde quiere ir?",
+    "Where would you like to go?",
+    "State a simple destination."
+   ],
+   [
+    "¿Cuántos boletos quiere?",
+    "How many tickets would you like?",
+    "Request a quantity and close politely."
+   ]
+  ],
+  "strategies": [
+   [
+    "tienda",
+    "shop"
+   ],
+   [
+    "parada",
+    "bus stop"
+   ],
+   [
+    "Escribe la hora, por favor. ¡Gracias!",
+    "Please write the time. Thank you!"
+   ]
+  ],
+  "mediation": "Explain the two cases to the specified reader. Preserve the differences between the written and spoken versions, and between the two situations. Do not invent a shared person, date, budget or decision.",
+  "project": {
+   "title": "Two useful messages · written response",
+   "audience": "A friend buying something and finding a bus stop",
+   "brief": "Write two short messages: one about the purchase and one about reaching the stop. Keep the two requests separate.",
+   "goals": [
+    "Give the useful purchase details.",
+    "Give the useful travel details.",
+    "Close politely or request a useful detail."
+   ],
+   "range": [
+    20,
+    65
+   ]
+  },
+  "sourceGuides": [
+   "Please write the time. Thank you!"
+  ],
+  "writing": {
+   "lesson": [
+    "Revisit the language and source guides from both preceding cases.",
+    "Give one useful detail at a time. A polite request can close a brief practical message.",
+    "Plan for the stated reader. Use the worked model to study purpose, then supply your own response rather than copying it."
+   ],
+   "phrases": [
+    [
+     "tienda",
+     "shop"
+    ],
+    [
+     "manzanas",
+     "apples"
+    ],
+    [
+     "dos manzanas",
+     "two apples"
+    ],
+    [
+     "treinta pesos",
+     "three euros / thirty pesos"
+    ],
+    [
+     "parada",
+     "bus stop"
+    ],
+    [
+     "terminal",
+     "station / bus terminal"
+    ],
+    [
+     "Siga derecho.",
+     "Go straight."
+    ],
+    [
+     "Escribe la hora, por favor. ¡Gracias!",
+     "Please write the time. Thank you!"
+    ]
+   ],
+   "sources": [
+    [
+     "A useful synthesis pattern",
+     "Escribe la hora, por favor. ¡Gracias!"
+    ]
+   ],
+   "focus": "Write two short messages: one about the purchase and one about reaching the stop. Keep the two requests separate."
+  }
+ },
+ "vocabulary": [
+  {
+   "text": "tienda",
+   "meaning": "shop"
+  },
+  {
+   "text": "manzanas",
+   "meaning": "apples"
+  },
+  {
+   "text": "dos",
+   "meaning": "two"
+  },
+  {
+   "text": "treinta",
+   "meaning": "thirty"
+  },
+  {
+   "text": "parada",
+   "meaning": "bus stop"
+  },
+  {
+   "text": "autobús",
+   "meaning": "bus"
+  },
+  {
+   "text": "derecho",
+   "meaning": "straight ahead"
+  },
+  {
+   "text": "derecha",
+   "meaning": "right (direction)"
+  }
+ ],
+ "support": [
+  {
+   "text": "bien",
+   "meaning": "well / okay, in está bien",
+   "context": "Está bien."
+  },
+  {
+   "text": "compro",
+   "meaning": "I buy / am buying",
+   "context": "En la tienda compro dos manzanas y pan."
+  },
+  {
+   "text": "desea",
+   "meaning": "you would like / want, polite usted",
+   "context": "¿Qué desea?"
+  },
+  {
+   "text": "días",
+   "meaning": "days, in the greeting buenos días",
+   "context": "¡Buenos días!"
+  },
+  {
+   "text": "está",
+   "meaning": "is, in está bien: that is okay",
+   "context": "Está bien."
+  },
+  {
+   "text": "o",
+   "meaning": "or",
+   "context": "¿Va a pagar con tarjeta o en efectivo?"
+  },
+  {
+   "text": "tres",
+   "meaning": "three",
+   "context": "Quisiera tres manzanas."
+  },
+  {
+   "text": "y",
+   "meaning": "and",
+   "context": "Siga derecho y dé vuelta a la derecha."
+  },
+  {
+   "text": "al",
+   "meaning": "a + el: to / by the, in junto al parque",
+   "context": "La parada está junto al parque."
+  },
+  {
+   "text": "boletos",
+   "meaning": "tickets",
+   "context": "¿Cuántos boletos quiere?"
+  },
+  {
+   "text": "comprar",
+   "meaning": "buy",
+   "context": "Puede comprar un boleto en el autobús."
+  },
+  {
+   "text": "después",
+   "meaning": "then / afterwards",
+   "context": "Siga derecho y después dé vuelta a la izquierda."
+  },
+  {
+   "text": "ir",
+   "meaning": "go",
+   "context": "¿Adónde quiere ir?"
+  },
+  {
+   "text": "junto",
+   "meaning": "part of junto a: next to",
+   "context": "La parada está junto al parque."
+  },
+  {
+   "text": "parque",
+   "meaning": "park",
+   "context": "La parada está junto al parque."
+  },
+  {
+   "text": "quiere",
+   "meaning": "you want, polite usted",
+   "context": "¿Adónde quiere ir?"
+  },
+  {
+   "text": "Escribe la hora, por favor. ¡Gracias!",
+   "meaning": "Please write the time. Thank you!",
+   "context": "Escribe la hora, por favor. ¡Gracias!",
+   "source": "synthesis-pattern"
+  }
+ ],
+ "preparation": {
+  "A1-capstone.writing": {
+   "id": "A1-capstone.writing",
+   "range": [
+    20,
+    65
+   ],
+   "lines": [
+    {
+     "id": "first-case",
+     "goal": "Give the useful purchase details.",
+     "text": "Dos manzanas. Quisiera pan. Gracias, ¡hasta luego!",
+     "why": "The first case keeps its own details and qualifications. These model details come from the prepared unit."
+    },
+    {
+     "id": "second-case",
+     "goal": "Give the useful travel details.",
+     "text": "La parada está junto a la tienda. Siga derecho. Dé vuelta a la derecha. El autobús llega a las once.",
+     "why": "The second case is presented separately, so its people, conditions and decisions do not silently replace those of the first."
+    },
+    {
+     "id": "purpose",
+     "goal": "Close politely or request a useful detail.",
+     "text": "Escribe la hora, por favor. ¡Gracias!",
+     "why": "Give one useful detail at a time. A polite request can close a brief practical message."
+    }
+   ],
+   "model": "Dos manzanas. Quisiera pan. Gracias, ¡hasta luego!\n\nLa parada está junto a la tienda. Siga derecho. Dé vuelta a la derecha. El autobús llega a las once.\n\nEscribe la hora, por favor. ¡Gracias!",
+   "guidance": "Study how the two cases remain separate and how the final sentence serves the reader. Plan, draft and revise your own response. The suggested length is practice guidance, not a CEFR threshold."
+  }
+ },
+ "pattern": {
+  "explanation": "Give one useful detail at a time. A polite request can close a brief practical message.",
+  "phraseNumbers": [
+   0,
+   4,
+   7
+  ]
+ }
+}

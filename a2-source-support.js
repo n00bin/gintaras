@@ -1,6 +1,6 @@
 /* Contextual A2 forms, taught before their sources are checked. A1 records stay unchanged. */
 (()=>{
-'use strict';
+'use strict';if(window.WordamiCourseContent)return;
 const base=window.WordamiSourceSupport,course=window.WordamiSkillsContent,design=window.WordamiLearningDesign,vocabulary=window.WordamiVocabularyContent;
 if(!base||!course||!design||!vocabulary)return;
 const rows=LANG.code==='lt'?{

@@ -1,5 +1,5 @@
 /* Prepared A2-C2 recorded exchanges. Each intention has its own reply and response goal. */
-(()=>{'use strict';
+(()=>{'use strict';if(window.WordamiCourseContent)return;
 const bank=window.WordamiInteractionPracticeContent,course=window.WordamiSkillsContent;if(!bank||!course)return;
 const lt=LANG.code==='lt',choose=pair=>pair[lt?0:1],units={};
 const question=(id,index)=>course.units.find(u=>u.id===id).turns[index].slice(0,2);

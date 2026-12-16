@@ -1,0 +1,973 @@
+{
+ "id": "C1-academic",
+ "band": "C1",
+ "skills": {
+  "id": "C1-academic",
+  "band": "C1",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "C1-academic",
+   "title": "Evaluate competing explanations",
+   "focus": "Interpret the limits of a study, compare explanations and adapt the findings for readers who are not specialists.",
+   "phrases": [
+    [
+     "Les données sont compatibles avec plusieurs explications.",
+     "The data are compatible with several explanations."
+    ],
+    [
+     "La composition de l'échantillon limite la portée des conclusions.",
+     "The make-up of the sample limits how far the conclusions apply."
+    ],
+    [
+     "On ne peut pas non plus exclure un biais de sélection.",
+     "Selection bias can’t be ruled out either."
+    ],
+    [
+     "Cette différence n'est pas nécessairement due au programme.",
+     "This difference is not necessarily due to the programme."
+    ],
+    [
+     "Il faudrait un groupe témoin comparable.",
+     "A comparable control group would be needed."
+    ],
+    [
+     "Il importe de préciser ce que l'étude ne permet pas de savoir.",
+     "It is important to state what the study can’t tell us."
+    ],
+    [
+     "La recommandation pratique doit rester conditionnelle.",
+     "The practical recommendation must remain conditional."
+    ],
+    [
+     "D'autres données pourraient modifier cette évaluation.",
+     "Other data could change this assessment."
+    ]
+   ],
+   "lesson": [
+    "Distinguish three things: an improvement that was observed, an explanation of its cause and a recommendation about what to do next.",
+    "Ask whether people chose to take part, and what a fair comparison would need.",
+    "For a listener who isn’t a specialist, simplify the terms but keep the uncertainty that affects the decision."
+   ],
+   "model": "Le rapport d'une université présente un nouveau programme de tutorat. À la fin du semestre, les étudiants qui s'y étaient inscrits avaient rendu leurs travaux dans les délais plus souvent que les autres. Le résumé y voit un signe de l'efficacité du programme. L'explication est plausible, mais la comparaison décrite ne suffit pas à l'établir. En effet, chacun était libre de s'inscrire ou non, et les habitudes de travail antérieures n'ont pas été comparées. On ne peut donc pas exclure que le programme ait surtout attiré des étudiants déjà plus motivés. Pour autant, ce risque de biais ne prouve pas que le tutorat n'ait rien changé. Il signale une incertitude qui reste entière. Une évaluation plus rigoureuse supposerait de comparer des groupes dont la situation de départ soit semblable et d'observer l'évolution de leurs résultats. Quant à la décision pratique, elle ne se réduit pas à un choix entre généraliser le programme et y mettre fin. On pourrait en maintenir une version limitée, le temps d'améliorer l'évaluation, tout en faisant état des limites de l'étude. Cette recommandation reconnaît un bénéfice possible sans le présenter comme un effet établi.",
+   "meaning": "A university report (invented for this exercise) presents a new tutoring programme. At the end of the semester, the students who had enrolled had handed in their work on time more often than the others. The summary sees this as a sign that the programme is effective. That is plausible, but the comparison isn’t enough to establish it: students chose whether to enrol, and their earlier work habits were not compared, so the programme may mainly have attracted students who were already more motivated. This risk of bias doesn’t prove that the tutoring changed nothing; it points to an open question. A more rigorous evaluation would compare groups with a similar starting point and follow their results over time. The choice is not simply between extending the programme to everyone and ending it. A limited version could continue while the evaluation is improved and the limits of the study are made clear. That recognises a possible benefit without presenting it as an established effect.",
+   "questions": [
+    [
+     "What is the main uncertainty in the report?",
+     [
+      "Whether the enrolled students did hand in work on time more often",
+      "Whether earlier motivation explains part of the difference",
+      "Whether students were free to choose"
+     ],
+     1
+    ],
+    [
+     "What does the risk of selection bias show?",
+     [
+      "That the programme failed",
+      "That no comparison could ever be useful",
+      "That the cause of the difference is still uncertain"
+     ],
+     2
+    ],
+    [
+     "Which recommendation matches the text?",
+     [
+      "Keep a limited version while improving the evaluation",
+      "Extend the programme to everyone straight away",
+      "End the programme, since the results are worthless"
+     ],
+     0
+    ]
+   ],
+   "rubric": [
+    "Keep the observation, the explanation and the recommendation apart.",
+    "Explain the main limit in words everyone can understand.",
+    "Give a conditional decision and say what evidence is needed next."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "Je voudrais corriger deux interprétations opposées de notre rapport. Certains collègues affirment que le programme a déjà fait ses preuves. D'autres soutiennent que, la participation étant libre, les résultats n'ont aucune valeur. Ces deux conclusions sont excessives. Nous avons bien observé une différence entre les groupes, mais nous n'en comprenons pas encore suffisamment l'origine. Au prochain semestre, nous proposons de recueillir des informations sur les habitudes de travail antérieures et de prévoir une comparaison avec des étudiants au profil semblable. Il faudrait aussi interroger ceux qui souhaitaient participer, mais qui n'étaient pas disponibles aux horaires proposés. Leur témoignage aiderait à distinguer le manque d'intérêt des obstacles pratiques. D'ici là, je recommanderais de poursuivre le programme, mais de parler publiquement d'un résultat prometteur, et non d'un effet démontré. Cette distinction n'est pas qu'une subtilité universitaire : elle engage notre responsabilité lorsqu'il s'agit de justifier l'attribution de moyens supplémentaires.",
+  "translation": "The speaker corrects two opposite readings of the report: that the programme has already proved itself, and that voluntary participation makes the results worthless. A difference was observed, but its origin isn’t well understood yet. Next semester, the team proposes collecting information on earlier work habits and planning a comparison with students of a similar profile. It should also talk to people who wanted to take part but weren’t free at the times offered, to tell lack of interest from practical obstacles. Until then, the speaker would continue the programme but speak of “a promising result”, not “a demonstrated effect”, because the choice of words matters when extra resources have to be justified.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "Why does the speaker want to talk to people who couldn’t attend?",
+    [
+     "To show that they weren’t interested",
+     "To tell practical obstacles from lack of interest",
+     "To leave them out of the next comparison"
+    ],
+    1
+   ],
+   [
+    "Which wording does the speaker recommend for now?",
+    [
+     "A promising result",
+     "A demonstrated effect",
+     "A result with no value"
+    ],
+    0
+   ],
+   [
+    "Why does the choice of words matter in practice?",
+    [
+     "It makes further data unnecessary",
+     "It guarantees that the programme works",
+     "It affects how honestly extra resources can be justified"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "Quelle conclusion ces résultats permettent-ils de tirer ?",
+    "What conclusion do these results allow us to draw?",
+    "State what was observed and say how far the interpretation can go."
+   ],
+   [
+    "Ce risque de biais n'oblige-t-il pas à mettre fin au programme ?",
+    "Doesn’t this risk of bias mean that the programme has to end?",
+    "Explain that a cause still unknown is not the same as proof that nothing worked."
+   ],
+   [
+    "Expliquez la recommandation aux élus étudiants, sans jargon.",
+    "Explain the recommendation to the student representatives, without jargon.",
+    "Use simpler words, but keep the uncertainty and the next step."
+   ]
+  ],
+  "strategies": [
+   [
+    "Les données sont compatibles avec plusieurs explications.",
+    "The data are compatible with several explanations."
+   ],
+   [
+    "Il faudrait un groupe témoin comparable.",
+    "A comparable control group would be needed."
+   ],
+   [
+    "D'autres données pourraient modifier cette évaluation.",
+    "Other data could change this assessment."
+   ]
+  ],
+  "production": [
+   "Present a careful evaluation of this invented programme to a university committee.",
+   [
+    "Keep the findings apart from the competing explanations.",
+    "Say exactly what a better comparison would clarify.",
+    "Make a practical recommendation that includes a condition."
+   ]
+  ],
+  "mediation": "Explain to a student representative how the programme can be promising even though no one has shown that it caused the improvement.",
+  "project": {
+   "title": "An evidence briefing",
+   "audience": "A university committee",
+   "brief": "Write a briefing for a decision, bringing together the report and the spoken update on the method.",
+   "goals": [
+    "Keep the observation, the explanation and the recommendation apart.",
+    "Explain the main limit in words everyone can understand.",
+    "Give a conditional decision and say what evidence is needed next."
+   ],
+   "range": [
+    250,
+    370
+   ]
+  },
+  "language": "fr"
+ },
+ "vocabulary": [
+  {
+   "text": "échantillon",
+   "meaning": "sample: the people studied"
+  },
+  {
+   "text": "biais",
+   "meaning": "bias; the plural looks the same"
+  },
+  {
+   "text": "tutorat",
+   "meaning": "tutoring: regular help from a tutor or an older student"
+  },
+  {
+   "text": "habitudes",
+   "meaning": "habits"
+  },
+  {
+   "text": "comparaison",
+   "meaning": "comparison; spelled with ai in French"
+  },
+  {
+   "text": "efficacité",
+   "meaning": "effectiveness"
+  },
+  {
+   "text": "moyens",
+   "meaning": "resources: money, staff, equipment; always plural in this sense"
+  },
+  {
+   "text": "obstacles",
+   "meaning": "obstacles, things that get in the way"
+  }
+ ],
+ "support": [
+  {
+   "text": "rapport",
+   "meaning": "report",
+   "context": "Le rapport d'une université présente un nouveau programme de tutorat.",
+   "source": "reading"
+  },
+  {
+   "text": "s'y étaient inscrits",
+   "meaning": "had enrolled in it; y stands for au programme, and the tense places this before the end of the semester",
+   "context": "À la fin du semestre, les étudiants qui s'y étaient inscrits avaient rendu leurs travaux dans les délais plus souvent que les autres.",
+   "source": "reading"
+  },
+  {
+   "text": "avaient rendu leurs travaux",
+   "meaning": "had handed in their work; rendre un travail is what students do with an essay",
+   "context": "À la fin du semestre, les étudiants qui s'y étaient inscrits avaient rendu leurs travaux dans les délais plus souvent que les autres.",
+   "source": "reading"
+  },
+  {
+   "text": "dans les délais",
+   "meaning": "on time, within the time allowed; un délai is a time limit, not a “delay”",
+   "context": "À la fin du semestre, les étudiants qui s'y étaient inscrits avaient rendu leurs travaux dans les délais plus souvent que les autres.",
+   "source": "reading"
+  },
+  {
+   "text": "le résumé",
+   "meaning": "the summary",
+   "context": "Le résumé y voit un signe de l'efficacité du programme.",
+   "source": "reading"
+  },
+  {
+   "text": "y voit un signe de",
+   "meaning": "sees it as a sign of; y stands for dans ce résultat",
+   "context": "Le résumé y voit un signe de l'efficacité du programme.",
+   "source": "reading"
+  },
+  {
+   "text": "ne suffit pas à l'établir",
+   "meaning": "isn’t enough to establish it; l' stands for l'explication",
+   "context": "L'explication est plausible, mais la comparaison décrite ne suffit pas à l'établir.",
+   "source": "reading"
+  },
+  {
+   "text": "en effet",
+   "meaning": "indeed, you see: it introduces the reason for what has just been said. “In fact”, to contradict, is en fait",
+   "context": "En effet, chacun était libre de s'inscrire ou non, et les habitudes de travail antérieures n'ont pas été comparées.",
+   "source": "reading"
+  },
+  {
+   "text": "antérieures",
+   "meaning": "earlier, previous; agrees with habitudes",
+   "context": "En effet, chacun était libre de s'inscrire ou non, et les habitudes de travail antérieures n'ont pas été comparées.",
+   "source": "reading"
+  },
+  {
+   "text": "exclure que",
+   "meaning": "rule out that; on ne peut pas exclure que takes the subjunctive",
+   "context": "On ne peut donc pas exclure que le programme ait surtout attiré des étudiants déjà plus motivés.",
+   "source": "reading"
+  },
+  {
+   "text": "ait surtout attiré",
+   "meaning": "mainly attracted; past subjunctive of attirer",
+   "context": "On ne peut donc pas exclure que le programme ait surtout attiré des étudiants déjà plus motivés.",
+   "source": "reading"
+  },
+  {
+   "text": "pour autant",
+   "meaning": "for all that, even so; nearly always used with a negative",
+   "context": "Pour autant, ce risque de biais ne prouve pas que le tutorat n'ait rien changé.",
+   "source": "reading"
+  },
+  {
+   "text": "n'ait rien changé",
+   "meaning": "changed nothing; past subjunctive after ne prouve pas que",
+   "context": "Pour autant, ce risque de biais ne prouve pas que le tutorat n'ait rien changé.",
+   "source": "reading"
+  },
+  {
+   "text": "reste entière",
+   "meaning": "remains completely open; entière agrees with incertitude",
+   "context": "Il signale une incertitude qui reste entière.",
+   "source": "reading"
+  },
+  {
+   "text": "supposerait de",
+   "meaning": "would mean, would require; supposer de + infinitive",
+   "context": "Une évaluation plus rigoureuse supposerait de comparer des groupes dont la situation de départ soit semblable et d'observer l'évolution de leurs résultats.",
+   "source": "reading"
+  },
+  {
+   "text": "dont la situation de départ soit semblable",
+   "meaning": "whose starting point is similar; the subjunctive soit describes groups you are looking for, not groups you already have",
+   "context": "Une évaluation plus rigoureuse supposerait de comparer des groupes dont la situation de départ soit semblable et d'observer l'évolution de leurs résultats.",
+   "source": "reading"
+  },
+  {
+   "text": "quant à",
+   "meaning": "as for",
+   "context": "Quant à la décision pratique, elle ne se réduit pas à un choix entre généraliser le programme et y mettre fin.",
+   "source": "reading"
+  },
+  {
+   "text": "ne se réduit pas à",
+   "meaning": "isn’t limited to, can’t be boiled down to",
+   "context": "Quant à la décision pratique, elle ne se réduit pas à un choix entre généraliser le programme et y mettre fin.",
+   "source": "reading"
+  },
+  {
+   "text": "généraliser",
+   "meaning": "here, to extend to everyone",
+   "context": "Quant à la décision pratique, elle ne se réduit pas à un choix entre généraliser le programme et y mettre fin.",
+   "source": "reading"
+  },
+  {
+   "text": "y mettre fin",
+   "meaning": "to put an end to it; mettre fin à quelque chose, so y",
+   "context": "Quant à la décision pratique, elle ne se réduit pas à un choix entre généraliser le programme et y mettre fin.",
+   "source": "reading"
+  },
+  {
+   "text": "en maintenir une version limitée",
+   "meaning": "keep a limited version of it; en stands for du programme",
+   "context": "On pourrait en maintenir une version limitée, le temps d'améliorer l'évaluation, tout en faisant état des limites de l'étude.",
+   "source": "reading"
+  },
+  {
+   "text": "le temps d'améliorer",
+   "meaning": "for as long as it takes to improve; le temps de + infinitive",
+   "context": "On pourrait en maintenir une version limitée, le temps d'améliorer l'évaluation, tout en faisant état des limites de l'étude.",
+   "source": "reading"
+  },
+  {
+   "text": "faisant état des",
+   "meaning": "mentioning, making known; faire état de is formal",
+   "context": "On pourrait en maintenir une version limitée, le temps d'améliorer l'évaluation, tout en faisant état des limites de l'étude.",
+   "source": "reading"
+  },
+  {
+   "text": "bénéfice",
+   "meaning": "here, a benefit; in business, un bénéfice is a profit",
+   "context": "Cette recommandation reconnaît un bénéfice possible sans le présenter comme un effet établi.",
+   "source": "reading"
+  },
+  {
+   "text": "a déjà fait ses preuves",
+   "meaning": "has already proved itself",
+   "context": "Certains collègues affirment que le programme a déjà fait ses preuves.",
+   "source": "listen"
+  },
+  {
+   "text": "soutiennent",
+   "meaning": "maintain, argue",
+   "context": "D'autres soutiennent que, la participation étant libre, les résultats n'ont aucune valeur.",
+   "source": "listen"
+  },
+  {
+   "text": "la participation étant libre",
+   "meaning": "since participation is voluntary; a formal way to give a reason, with the present participle étant",
+   "context": "D'autres soutiennent que, la participation étant libre, les résultats n'ont aucune valeur.",
+   "source": "listen"
+  },
+  {
+   "text": "excessives",
+   "meaning": "excessive, going too far; agrees with conclusions",
+   "context": "Ces deux conclusions sont excessives.",
+   "source": "listen"
+  },
+  {
+   "text": "bien",
+   "meaning": "here, indeed: it confirms that a difference was observed",
+   "context": "Nous avons bien observé une différence entre les groupes, mais nous n'en comprenons pas encore suffisamment l'origine.",
+   "source": "listen"
+  },
+  {
+   "text": "nous n'en comprenons pas",
+   "meaning": "we don’t understand its…; en stands for de cette différence, and goes with l'origine",
+   "context": "Nous avons bien observé une différence entre les groupes, mais nous n'en comprenons pas encore suffisamment l'origine.",
+   "source": "listen"
+  },
+  {
+   "text": "recueillir",
+   "meaning": "to collect, to gather (information)",
+   "context": "Au prochain semestre, nous proposons de recueillir des informations sur les habitudes de travail antérieures et de prévoir une comparaison avec des étudiants au profil semblable.",
+   "source": "listen"
+  },
+  {
+   "text": "prévoir",
+   "meaning": "to plan",
+   "context": "Au prochain semestre, nous proposons de recueillir des informations sur les habitudes de travail antérieures et de prévoir une comparaison avec des étudiants au profil semblable.",
+   "source": "listen"
+  },
+  {
+   "text": "au profil semblable",
+   "meaning": "with a similar profile; à introduces a characteristic, as in un homme aux yeux bleus",
+   "context": "Au prochain semestre, nous proposons de recueillir des informations sur les habitudes de travail antérieures et de prévoir une comparaison avec des étudiants au profil semblable.",
+   "source": "listen"
+  },
+  {
+   "text": "interroger",
+   "meaning": "to question, to interview",
+   "context": "Il faudrait aussi interroger ceux qui souhaitaient participer, mais qui n'étaient pas disponibles aux horaires proposés.",
+   "source": "listen"
+  },
+  {
+   "text": "témoignage",
+   "meaning": "account: what someone says about their own experience",
+   "context": "Leur témoignage aiderait à distinguer le manque d'intérêt des obstacles pratiques.",
+   "source": "listen"
+  },
+  {
+   "text": "d'ici là",
+   "meaning": "until then",
+   "context": "D'ici là, je recommanderais de poursuivre le programme, mais de parler publiquement d'un résultat prometteur, et non d'un effet démontré.",
+   "source": "listen"
+  },
+  {
+   "text": "prometteur",
+   "meaning": "promising; feminine prometteuse",
+   "context": "D'ici là, je recommanderais de poursuivre le programme, mais de parler publiquement d'un résultat prometteur, et non d'un effet démontré.",
+   "source": "listen"
+  },
+  {
+   "text": "n'est pas qu'une",
+   "meaning": "is not only a; pas cancels the “only” of ne… que",
+   "context": "Cette distinction n'est pas qu'une subtilité universitaire : elle engage notre responsabilité lorsqu'il s'agit de justifier l'attribution de moyens supplémentaires.",
+   "source": "listen"
+  },
+  {
+   "text": "universitaire",
+   "meaning": "here, academic; un universitaire is an academic",
+   "context": "Cette distinction n'est pas qu'une subtilité universitaire : elle engage notre responsabilité lorsqu'il s'agit de justifier l'attribution de moyens supplémentaires.",
+   "source": "listen"
+  },
+  {
+   "text": "elle engage notre responsabilité",
+   "meaning": "it makes us answerable, our responsibility is at stake",
+   "context": "Cette distinction n'est pas qu'une subtilité universitaire : elle engage notre responsabilité lorsqu'il s'agit de justifier l'attribution de moyens supplémentaires.",
+   "source": "listen"
+  },
+  {
+   "text": "l'attribution",
+   "meaning": "the allocation, the granting",
+   "context": "Cette distinction n'est pas qu'une subtilité universitaire : elle engage notre responsabilité lorsqu'il s'agit de justifier l'attribution de moyens supplémentaires.",
+   "source": "listen"
+  },
+  {
+   "text": "tirer",
+   "meaning": "to draw, in tirer une conclusion",
+   "context": "Quelle conclusion ces résultats permettent-ils de tirer ?",
+   "source": "partner"
+  },
+  {
+   "text": "n'oblige-t-il pas à",
+   "meaning": "doesn’t it oblige us to; the t is only there to keep two vowels apart",
+   "context": "Ce risque de biais n'oblige-t-il pas à mettre fin au programme ?",
+   "source": "partner"
+  },
+  {
+   "text": "élus étudiants",
+   "meaning": "student representatives, elected to the university’s councils; un élu is anyone who has been elected",
+   "context": "Expliquez la recommandation aux élus étudiants, sans jargon.",
+   "source": "partner"
+  },
+  {
+   "text": "un groupe témoin",
+   "meaning": "a control group; here témoin means “for comparison”",
+   "context": "Il faudrait un groupe témoin comparable.",
+   "source": "strategy"
+  },
+  {
+   "text": "pourraient",
+   "meaning": "could, might; conditional of pouvoir",
+   "context": "D'autres données pourraient modifier cette évaluation.",
+   "source": "strategy"
+  },
+  {
+   "text": "la portée",
+   "meaning": "the scope, how far something applies",
+   "context": "La composition de l'échantillon limite la portée des conclusions.",
+   "source": "phrase"
+  },
+  {
+   "text": "non plus",
+   "meaning": "either, in a negative sentence",
+   "context": "On ne peut pas non plus exclure un biais de sélection.",
+   "source": "phrase"
+  },
+  {
+   "text": "due au",
+   "meaning": "due to the, caused by the; due agrees with différence, and the masculine is dû",
+   "context": "Cette différence n'est pas nécessairement due au programme.",
+   "source": "phrase"
+  },
+  {
+   "text": "il importe de",
+   "meaning": "it is important to; a formal opening",
+   "context": "Il importe de préciser ce que l'étude ne permet pas de savoir.",
+   "source": "phrase"
+  }
+ ],
+ "transfer": {
+  "title": "Interpret another research briefing",
+  "documentKind": "A note on method with a conditional recommendation",
+  "variants": [
+   {
+    "id": "selection-does-not-settle-effect",
+    "text": "Nous avons bien observé une différence entre les groupes, mais nous n'en comprenons pas encore suffisamment l'origine. Chacun était libre de s'inscrire ou non au programme de tutorat, et les habitudes de travail antérieures n'ont pas été comparées. On ne peut donc pas exclure que le programme ait surtout attiré des étudiants déjà plus motivés. Pour autant, ce risque de biais ne prouve pas que le tutorat n'ait rien changé. Une évaluation plus rigoureuse supposerait de comparer des groupes dont la situation de départ soit semblable et d'observer l'évolution de leurs résultats. On pourrait maintenir une version limitée du programme, le temps d'améliorer l'évaluation, tout en faisant état des limites de l'étude.",
+    "questions": [
+     {
+      "prompt": "What is still unresolved?",
+      "options": [
+       "Whether there was a difference between the groups",
+       "Whether the programme caused the difference",
+       "Whether students could choose to enrol"
+      ],
+      "answer": 1,
+      "model": "nous n'en comprenons pas encore suffisamment l'origine.",
+      "explanation": "The difference was observed. « En » and « l'origine » refer to where it comes from, and that isn’t understood yet."
+     },
+     {
+      "prompt": "Why compare groups that start from a similar situation?",
+      "options": [
+       "To see whether earlier habits or motivation explain part of the difference",
+       "To avoid having to measure students’ results",
+       "To make sure that everyone enrols"
+      ],
+      "answer": 0,
+      "model": "les habitudes de travail antérieures n'ont pas été comparées.",
+      "explanation": "The comparison is meant to fill exactly the gap the note describes: what the students were like before."
+     },
+     {
+      "prompt": "Which practical position matches the note?",
+      "options": [
+       "Extend the programme, since it has been proved effective",
+       "Stop the programme, since it has been proved useless",
+       "Keep a limited version, improve the evaluation and be open about its limits"
+      ],
+      "answer": 2,
+      "model": "On pourrait maintenir une version limitée du programme, le temps d'améliorer l'évaluation",
+      "explanation": "You can make a practical decision without claiming that either conclusion has been proved."
+     }
+    ]
+   },
+   {
+    "id": "nonattendance-not-disinterest",
+    "text": "Au prochain semestre, nous proposons de recueillir des informations sur les habitudes de travail antérieures. Il faudrait aussi interroger ceux qui souhaitaient participer, mais qui n'étaient pas disponibles aux horaires proposés. Leur témoignage aiderait à distinguer le manque d'intérêt des obstacles pratiques. D'ici là, je recommanderais de poursuivre le programme, mais de parler publiquement d'un résultat prometteur, et non d'un effet démontré. Cette distinction n'est pas qu'une subtilité universitaire : elle engage notre responsabilité lorsqu'il s'agit de justifier l'attribution de moyens supplémentaires.",
+    "questions": [
+     {
+      "prompt": "Why talk to some of the people who didn’t take part?",
+      "options": [
+       "Because their absence shows a lack of interest",
+       "Because they should be left out of later comparisons",
+       "Because practical obstacles may have kept them away"
+      ],
+      "answer": 2,
+      "model": "distinguer le manque d'intérêt des obstacles pratiques.",
+      "explanation": "These people wanted to take part but weren’t free at the times offered, so absence doesn’t always mean lack of interest."
+     },
+     {
+      "prompt": "What does the writer suggest saying in public for now?",
+      "options": [
+       "The result is promising, but no effect has been demonstrated",
+       "The programme has been shown not to work",
+       "The programme has helped every student"
+      ],
+      "answer": 0,
+      "model": "un résultat prometteur, et non d'un effet démontré.",
+      "explanation": "« Et non » sets the two wordings against each other: the first is recommended, the second ruled out."
+     },
+     {
+      "prompt": "Why is this more than an academic point?",
+      "options": [
+       "It means that no more money can be spent",
+       "It affects how responsibly extra resources are justified",
+       "It makes another evaluation unnecessary"
+      ],
+      "answer": 1,
+      "model": "elle engage notre responsabilité lorsqu'il s'agit de justifier l'attribution de moyens supplémentaires.",
+      "explanation": "« N'est pas qu'une subtilité » means “is not just a fine point”: the words you choose are used to justify a real decision."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Follow another spoken update on method",
+  "documentKind": "A researcher says how far a result can be trusted",
+  "variants": [
+   {
+    "id": "promising-not-proved",
+    "text": "Je voudrais corriger deux interprétations opposées de notre rapport. Certains collègues affirment que le programme a déjà fait ses preuves. D'autres soutiennent que, la participation étant libre, les résultats n'ont aucune valeur. Ces deux conclusions sont excessives. Nous avons bien observé une différence entre les groupes, mais nous n'en comprenons pas encore suffisamment l'origine. Pour l'instant, je recommanderais de poursuivre le programme, mais de parler publiquement d'un résultat prometteur, et non d'un effet démontré. D'autres données pourraient modifier cette évaluation. La recommandation pratique doit rester conditionnelle.",
+    "questions": [
+     {
+      "prompt": "Which two interpretations does the speaker reject?",
+      "options": [
+       "That the programme is proved, and that the results are worthless",
+       "That a difference was observed, and that its origin is unclear",
+       "That the programme should continue, and that it should be described with care"
+      ],
+      "answer": 0,
+      "model": "Ces deux conclusions sont excessives.",
+      "explanation": "« Ces deux conclusions » are the two opposite claims just reported. The other options give what the speaker accepts."
+     },
+     {
+      "prompt": "Which wording keeps the speaker’s judgement?",
+      "options": [
+       "A demonstrated effect that new data can’t change",
+       "A promising result that still needs explaining",
+       "A result too weak to inform any decision"
+      ],
+      "answer": 1,
+      "model": "un résultat prometteur, et non d'un effet démontré.",
+      "explanation": "« Prometteur » recognises the value of the result, and « non d'un effet démontré » says what hasn’t been established."
+     },
+     {
+      "prompt": "What kind of recommendation does the speaker make?",
+      "options": [
+       "Extend the programme for good, with no review",
+       "End it at once, because it has failed",
+       "Continue, knowing that new data could change the assessment"
+      ],
+      "answer": 2,
+      "model": "D'autres données pourraient modifier cette évaluation.",
+      "explanation": "The recommendation is conditional: it lets you act now without claiming to know the final answer."
+     }
+    ],
+    "voice": "Achernar"
+   },
+   {
+    "id": "baseline-and-access",
+    "text": "Au prochain semestre, nous proposons de recueillir des informations sur les habitudes de travail antérieures et de prévoir une comparaison avec des étudiants au profil semblable. Il faudrait aussi interroger ceux qui souhaitaient participer, mais qui n'étaient pas disponibles aux horaires proposés. Leur témoignage aiderait à distinguer le manque d'intérêt des obstacles pratiques. Il est plausible que le programme explique la différence observée, mais la comparaison dont nous disposons ne suffit pas à l'établir. Il importe de préciser ce que l'étude ne permet pas de savoir.",
+    "questions": [
+     {
+      "prompt": "What would the comparison with similar students help to find out?",
+      "options": [
+       "Whether everyone who stayed away lacked interest",
+       "Whether the timetable suits the tutors",
+       "Whether earlier habits explain part of the difference"
+      ],
+      "answer": 2,
+      "model": "une comparaison avec des étudiants au profil semblable.",
+      "explanation": "Information about earlier habits helps to test another explanation. It doesn’t prove that the programme works."
+     },
+     {
+      "prompt": "Why talk to people who weren’t free at the times offered?",
+      "options": [
+       "To tell practical obstacles from lack of interest",
+       "To replace the figures with opinions",
+       "To confirm that nobody wanted to come"
+      ],
+      "answer": 0,
+      "model": "distinguer le manque d'intérêt des obstacles pratiques.",
+      "explanation": "This is about what stops people taking part. It is a different question from what caused the difference in results."
+     },
+     {
+      "prompt": "Which conclusion would go too far, according to the speaker?",
+      "options": [
+       "Some questions are still open",
+       "The programme is already known to be the cause",
+       "The evaluation should be improved"
+      ],
+      "answer": 1,
+      "model": "la comparaison dont nous disposons ne suffit pas à l'établir.",
+      "explanation": "That the programme made the difference is « plausible », possible and reasonable, but the comparison isn’t enough to establish it."
+     }
+    ],
+    "voice": "Iapetus"
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Discuss a careful research recommendation",
+  "goal": "Ask what the results allow us to conclude, or ask whether a limit means that the programme must end.",
+  "supportMode": "intent_first",
+  "selectionGuide": "Choose the purpose of your question, then formulate it yourself. A prepared question frame and audio model are optional. Your selection drives the recorded reply; the app does not interpret your voice.",
+  "sourceGuide": "Hear the unit’s familiar message as background. In this exchange, use a question to clarify or challenge the speaker’s reasoning. This reuses prepared material.",
+  "questionTitle": "2 · Ask, clarify or challenge",
+  "replyTitle": "3 · Hear the partner’s reply",
+  "questionGuide": "Choose an intention. Ask in your own words before opening a frame if you can. Valid paraphrases are welcome; the app records your practice without grading speech meaning.",
+  "questionRecordingPrompt": "Record a question that achieves the selected intention. You may use your own formulation.",
+  "questionReview": "I replayed my question and checked that it achieved the selected intention clearly.",
+  "questions": [
+   [
+    "warrant",
+    "Quelle conclusion ces résultats permettent-ils de tirer ?",
+    "What conclusion do these results allow us to draw?"
+   ],
+   [
+    "cancel",
+    "Ce risque de biais n'oblige-t-il pas à mettre fin au programme ?",
+    "Doesn’t this risk of bias mean that the programme has to end?"
+   ]
+  ],
+  "replies": {
+   "warrant": "Nous avons bien observé une différence entre les groupes, mais nous n'en comprenons pas encore suffisamment l'origine. Cette différence n'est pas nécessairement due au programme.",
+   "cancel": "Non, car un risque de biais ne prouve pas que le tutorat n'ait rien changé. On pourrait maintenir une version limitée du programme, le temps d'améliorer l'évaluation, tout en faisant état des limites de l'étude."
+  },
+  "branches": {
+   "warrant": {
+    "id": "warrant",
+    "question": [
+     "Quelle conclusion ces résultats permettent-ils de tirer ?",
+     "What conclusion do these results allow us to draw?"
+    ],
+    "reply": "Nous avons bien observé une différence entre les groupes, mais nous n'en comprenons pas encore suffisamment l'origine. Cette différence n'est pas nécessairement due au programme.",
+    "detailQuestion": "What do the results allow us to say?",
+    "options": [
+     "There is a difference, but we don’t know what caused it",
+     "The programme had no effect",
+     "The programme helped every student who enrolled"
+    ],
+    "answer": 0,
+    "detailModel": "Nous avons bien observé une différence entre les groupes, mais nous n'en comprenons pas encore suffisamment l'origine. Cette différence n'est pas nécessairement due au programme.",
+    "responseGoal": "Explain the observation and its limit in simple words, then say which comparison would make the recommendation easier to defend.",
+    "responseContext": "Use the reply you actually heard. When you respond, keep its conditions and its limits.",
+    "responseReview": "I replayed my response and checked that it answered this reply without making its claims stronger or weaker."
+   },
+   "cancel": {
+    "id": "cancel",
+    "question": [
+     "Ce risque de biais n'oblige-t-il pas à mettre fin au programme ?",
+     "Doesn’t this risk of bias mean that the programme has to end?"
+    ],
+    "reply": "Non, car un risque de biais ne prouve pas que le tutorat n'ait rien changé. On pourrait maintenir une version limitée du programme, le temps d'améliorer l'évaluation, tout en faisant état des limites de l'étude.",
+    "detailQuestion": "What does the reply say could be done?",
+    "options": [
+     "Extend the programme to everyone as a proven success",
+     "Keep a limited version, improve the evaluation and state the study’s limits",
+     "End the programme as a proven failure"
+    ],
+    "answer": 1,
+    "detailModel": "Non, car un risque de biais ne prouve pas que le tutorat n'ait rien changé. On pourrait maintenir une version limitée du programme, le temps d'améliorer l'évaluation, tout en faisant état des limites de l'étude.",
+    "responseGoal": "Say why the programme needn’t end, without claiming that it has been proved effective. Give a conditional decision and the evidence needed next.",
+    "responseContext": "Use the reply you actually heard. When you respond, keep its conditions and its limits.",
+    "responseReview": "I replayed my response and checked that it answered this reply without making its claims stronger or weaker."
+   }
+  }
+ },
+ "extended": {
+  "id": "C1-academic",
+  "band": "C1",
+  "title": "Two explanations for an apparent improvement",
+  "genre": "analytical case study",
+  "fictional": true,
+  "purpose": "Brief a study committee on the two explanations, the limits of the comparison and a provisional decision.",
+  "strategy": "Keep the competing explanations apart, and notice what each kind of evidence can show.",
+  "sections": [
+   {
+    "id": "part-1",
+    "title": "The question behind the result",
+    "lines": [
+     [
+      "Une équipe universitaire cherchait à savoir si l'extension des horaires de la bibliothèque aidait les étudiants à participer plus régulièrement à des groupes de travail autonomes.",
+      "A university team wanted to find out whether extending the library’s opening hours helped students take part more regularly in independent study groups."
+     ],
+     [
+      "À la fin du semestre, la fréquentation des groupes du soir avait augmenté, mais Hélène, l'autrice du rapport, s'est refusée à présenter d'emblée cette hausse comme un effet des nouveaux horaires.",
+      "By the end of the semester, attendance at the evening groups had risen, but Hélène, the author of the report, refused to present this rise straight away as an effect of the new opening hours."
+     ],
+     [
+      "Au cours du même semestre, en effet, les modalités de remise des devoirs avaient changé : certains travaux devaient désormais être discutés entre étudiants avant d'être envoyés à l'enseignant.",
+      "This was because, during the same semester, the arrangements for handing in assignments had changed: some work now had to be discussed among students before being sent to the lecturer."
+     ],
+     [
+      "Il fallait donc distinguer deux choses : des horaires qui facilitaient la participation, et une nouvelle exigence qui incitait davantage à participer.",
+      "Two things therefore had to be kept apart: opening hours that made it easier to take part, and a new requirement that gave students more reason to do so."
+     ]
+    ],
+    "guide": "Separate easier access from a stronger reason to attend."
+   },
+   {
+    "id": "part-2",
+    "title": "What the comparisons could show",
+    "lines": [
+     [
+      "L'équipe a comparé des étudiants de différentes filières, mais elle a vite reconnu que ce qui les séparait ne se résumait pas à la possibilité d'utiliser la bibliothèque.",
+      "The team compared students from different degree courses, but soon recognised that what separated them went beyond whether they could use the library."
+     ],
+     [
+      "Dans l'une, davantage d'étudiants avaient un emploi le soir ; dans une autre, les travaux de groupe obligatoires étaient plus nombreux ; quant aux frais de transport, ils variaient eux aussi d'une filière à l'autre.",
+      "In one, more students had evening jobs; in another, there was more compulsory group work; as for travel costs, they too varied from one course to another."
+     ],
+     [
+      "Comparer des moyennes permettait de décrire un écart, non de déterminer ce qui, dans cet écart, tenait aux horaires et ce qui relevait d'autres facteurs.",
+      "Comparing averages made it possible to describe a gap, but not to determine how much of that gap was due to the opening hours and how much to other factors."
+     ],
+     [
+      "Plutôt que de chercher un chiffre commode qui aurait clos le débat, Hélène a proposé de consigner les explications concurrentes et de préciser quelles observations supplémentaires permettraient de les départager.",
+      "Rather than look for a convenient figure that would have closed the debate, Hélène suggested putting the competing explanations on record and specifying which further observations would make it possible to decide between them."
+     ]
+    ],
+    "guide": "A comparison can describe a difference without showing what caused it."
+   },
+   {
+    "id": "part-3",
+    "title": "The interviews that complicated the average",
+    "lines": [
+     [
+      "Lors des entretiens, plusieurs personnes ont déclaré pouvoir enfin profiter de la bibliothèque, alors même que le nombre total de leurs visites n'avait guère changé au cours du semestre.",
+      "In the interviews, several people said that they could finally make use of the library, even though the total number of their visits had hardly changed during the semester."
+     ],
+     [
+      "Auparavant, elles devaient se contenter de longues séances, à des heures peu pratiques ; désormais, elles pouvaient choisir des réunions plus courtes, compatibles avec leur emploi et leur vie de famille.",
+      "Before, they had had to make do with long sessions at inconvenient times; now they could choose shorter meetings that fitted in with their jobs and family life."
+     ],
+     [
+      "D'autres ont reconnu venir surtout parce que la discussion en groupe faisait désormais partie du devoir : sans cette exigence, les nouveaux horaires n'auraient rien changé à leurs habitudes.",
+      "Others admitted that they came mainly because group discussion was now part of the assignment: without that requirement, the new opening hours would have changed nothing about their habits."
+     ],
+     [
+      "Ces témoignages ne remplaçaient pas les données chiffrées, mais ils montraient qu'un même indicateur pouvait masquer des expériences et des mécanismes différents.",
+      "These accounts did not replace the figures, but they showed that a single indicator could hide different experiences and different mechanisms."
+     ]
+    ],
+    "guide": "A total that hardly moves can hide a real change in people’s experience."
+   },
+   {
+    "id": "part-4",
+    "title": "A recommendation within the evidence",
+    "lines": [
+     [
+      "Dans sa recommandation finale, le rapport proposait de maintenir une partie des ouvertures en soirée le semestre suivant et de recueillir systématiquement des informations sur l'accès, les devoirs et les raisons de participer.",
+      "In its final recommendation, the report proposed keeping some of the evening opening hours the following semester and systematically collecting information on access, assignments and reasons for taking part."
+     ],
+     [
+      "Il ne promettait pas que les horaires, à eux seuls, amélioreraient les résultats des étudiants, mais il ne concluait pas non plus que les changements observés étaient sans valeur.",
+      "It did not promise that the opening hours alone would improve students’ results, but nor did it conclude that the changes observed were worthless."
+     ],
+     [
+      "La décision répondait à un besoin concret et bien visible ; sa révision dépendrait de questions définies à l'avance, et non d'un simple taux de satisfaction.",
+      "The decision met a practical and clearly visible need; its review would depend on questions defined in advance, not on a mere satisfaction rate."
+     ],
+     [
+      "Pour Hélène, une conclusion prudente n'avait rien d'un aveu d'échec : elle permettait d'agir sans faire mine d'en savoir plus que ce que les données disponibles permettaient d'établir.",
+      "For Hélène, a cautious conclusion was by no means an admission of failure: it made it possible to act without pretending to know more than the available data could establish."
+     ]
+    ],
+    "guide": "A provisional decision can be useful without promising a cause and an effect."
+   }
+  ],
+  "noteExample": {
+   "quote": "Une équipe universitaire cherchait à savoir si l'extension des horaires de la bibliothèque aidait les étudiants à participer plus régulièrement à des groupes de travail autonomes.",
+   "note": "Question : l'extension des horaires favorise-t-elle une participation plus régulière ?",
+   "meaning": "The research question: do longer opening hours encourage more regular participation?"
+  },
+  "questions": [
+   {
+    "prompt": "Which two explanations have to be kept separate?",
+    "options": [
+     "Students were better informed, and the groups were better run",
+     "Access became easier, and a new requirement gave more reason to attend",
+     "Averages went up, and the interviews confirmed them"
+    ],
+    "answer": 1,
+    "sections": [
+     0,
+     2
+    ],
+    "explanation": "Longer hours made it easier to come; the new rule on assignments pushed students to come. Both could raise attendance, in different ways."
+   },
+   {
+    "prompt": "Why can’t the comparison show how much the opening hours contributed?",
+    "options": [
+     "The team compared students from only one course",
+     "The students refused to give their travel costs",
+     "The courses also differed in jobs, group work and travel costs"
+    ],
+    "answer": 2,
+    "sections": [
+     0,
+     1
+    ],
+    "explanation": "The averages describe a gap, but several things differed at once, and the rules on assignments had changed during the same semester."
+   },
+   {
+    "prompt": "Why can the change matter even if the number of visits hardly moved?",
+    "options": [
+     "People could now come at times, and for lengths of time, that suited them",
+     "Interviews are always more reliable than figures",
+     "A stable average proves that the hours improved students’ results"
+    ],
+    "answer": 0,
+    "sections": [
+     2
+    ],
+    "explanation": "The interviews show a better fit with people’s lives that the total number of visits hides. They add to the figures; they don’t replace them."
+   },
+   {
+    "prompt": "Which recommendation stays within the evidence?",
+    "options": [
+     "Promise better results thanks to the new opening hours",
+     "Keep some evening hours for now and collect evidence to tell the explanations apart",
+     "Stop collecting data, since a decision has been made"
+    ],
+    "answer": 1,
+    "sections": [
+     0,
+     3
+    ],
+    "explanation": "The report lets the university act on a visible need, but ties the review to questions defined in advance."
+   }
+  ],
+  "noteTeaching": [
+   "Choose your notes for the reader’s purpose. Don’t copy every sentence.",
+   "For each part, keep one useful point in French and a short exact quotation from the text that supports it.",
+   "Use the notes to draft the briefing. Keep facts, interpretations and the proposed next step apart."
+  ],
+  "goals": [
+   "Keep the two mechanisms separate.",
+   "Explain what the comparison can show and what the interviews can show.",
+   "Recommend a provisional step and say what evidence the review will need."
+  ],
+  "practiceRange": [
+   180,
+   270
+  ]
+ },
+ "preparation": {
+  "C1-academic.writing": {
+   "range": [
+    190,
+    390
+   ],
+   "lines": [
+    {
+     "id": "observation",
+     "goal": "Separate the difference reported from its explanation",
+     "text": "Notre rapport présente le nouveau programme de tutorat mis en place par l'université. À la fin du semestre, les étudiants qui s'y étaient inscrits avaient rendu leurs travaux dans les délais plus souvent que les autres. Le résumé y voit un signe de l'efficacité du programme. L'explication est plausible, mais la comparaison décrite ne suffit pas à l'établir. En effet, chacun était libre de s'inscrire ou non, et les habitudes de travail antérieures n'ont pas été comparées.",
+     "why": "The report observes a difference, and its summary interprets it. The free choice to enrol and the missing information about earlier habits explain why the comparison can’t settle the cause."
+    },
+    {
+     "id": "limits",
+     "goal": "Explain what this limit shows and what it doesn’t show",
+     "text": "On ne peut donc pas exclure que le programme ait surtout attiré des étudiants déjà plus motivés. Pour autant, ce risque de biais ne prouve pas que le tutorat n'ait rien changé. Il signale une incertitude qui reste entière. Certains collègues affirment que le programme a déjà fait ses preuves. D'autres soutiennent que, la participation étant libre, les résultats n'ont aucune valeur. Ces deux conclusions sont excessives. Nous avons bien observé une différence entre les groupes, mais nous n'en comprenons pas encore suffisamment l'origine.",
+     "why": "Two opposite exaggerations are corrected: this comparison proves neither that the programme works nor that it is worthless. The open question is stated plainly."
+    },
+    {
+     "id": "decision",
+     "goal": "Link the decision and the next evaluation to the evidence still needed",
+     "text": "Au prochain semestre, nous proposons de recueillir des informations sur les habitudes de travail antérieures et de prévoir une comparaison avec des étudiants au profil semblable. Il faudrait aussi interroger ceux qui souhaitaient participer, mais qui n'étaient pas disponibles aux horaires proposés. Leur témoignage aiderait à distinguer le manque d'intérêt des obstacles pratiques. D'ici là, je recommanderais de poursuivre le programme, mais de parler publiquement d'un résultat prometteur, et non d'un effet démontré. Cette distinction n'est pas qu'une subtilité universitaire : elle engage notre responsabilité lorsqu'il s'agit de justifier l'attribution de moyens supplémentaires.",
+     "why": "The briefing recommends continuing, together with a better comparison and attention to the people who weren’t free. What is said in public stays in proportion to the evidence, and so does the request for resources."
+    }
+   ],
+   "id": "C1-academic.writing",
+   "model": "Notre rapport présente le nouveau programme de tutorat mis en place par l'université. À la fin du semestre, les étudiants qui s'y étaient inscrits avaient rendu leurs travaux dans les délais plus souvent que les autres. Le résumé y voit un signe de l'efficacité du programme. L'explication est plausible, mais la comparaison décrite ne suffit pas à l'établir. En effet, chacun était libre de s'inscrire ou non, et les habitudes de travail antérieures n'ont pas été comparées.\n\nOn ne peut donc pas exclure que le programme ait surtout attiré des étudiants déjà plus motivés. Pour autant, ce risque de biais ne prouve pas que le tutorat n'ait rien changé. Il signale une incertitude qui reste entière. Certains collègues affirment que le programme a déjà fait ses preuves. D'autres soutiennent que, la participation étant libre, les résultats n'ont aucune valeur. Ces deux conclusions sont excessives. Nous avons bien observé une différence entre les groupes, mais nous n'en comprenons pas encore suffisamment l'origine.\n\nAu prochain semestre, nous proposons de recueillir des informations sur les habitudes de travail antérieures et de prévoir une comparaison avec des étudiants au profil semblable. Il faudrait aussi interroger ceux qui souhaitaient participer, mais qui n'étaient pas disponibles aux horaires proposés. Leur témoignage aiderait à distinguer le manque d'intérêt des obstacles pratiques. D'ici là, je recommanderais de poursuivre le programme, mais de parler publiquement d'un résultat prometteur, et non d'un effet démontré. Cette distinction n'est pas qu'une subtilité universitaire : elle engage notre responsabilité lorsqu'il s'agit de justifier l'attribution de moyens supplémentaires.",
+   "guidance": "Choose an organisation that serves this reader. Say which source holds which position, keep what was observed apart from what you infer, and show how the uncertainty affects the decision. Write from an outline before you look at the model; other well-supported interpretations can be just as good. The suggested length is practice guidance, not a test of level."
+  }
+ },
+ "pattern": {
+  "explanation": "Compatibles avec leaves room for several explanations. N'est pas nécessairement due à rejects an automatic link without claiming the opposite. Keep the order pas nécessairement, “not necessarily”: nécessairement pas would mean “necessarily not”. The conditional pourraient presents a change of assessment as possible, not certain.",
+  "phraseNumbers": [
+   0,
+   3,
+   7
+  ]
+ }
+}

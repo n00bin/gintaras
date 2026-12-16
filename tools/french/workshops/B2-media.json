@@ -1,0 +1,854 @@
+{
+ "id": "B2-media",
+ "band": "B2",
+ "skills": {
+  "id": "B2-media",
+  "band": "B2",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "B2-media",
+   "title": "Read a report critically",
+   "focus": "See the difference between a link and a cause, and explain a correction fairly.",
+   "phrases": [
+    [
+     "Le titre simplifie la conclusion de l'étude.",
+     "The headline simplifies the conclusion of the study."
+    ],
+    [
+     "Cela montre un lien, pas une cause.",
+     "This shows a link, not a cause."
+    ],
+    [
+     "Seuls des volontaires ont répondu à l'enquête.",
+     "Only volunteers answered the survey."
+    ],
+    [
+     "D'autres explications sont possibles.",
+     "Other explanations are possible."
+    ],
+    [
+     "Il faudrait consulter la source d'origine.",
+     "Someone should check the original source."
+    ],
+    [
+     "Cette affirmation va au-delà des données présentées.",
+     "This claim goes beyond the data presented."
+    ],
+    [
+     "Le résultat peut malgré tout être utile.",
+     "The result can be useful all the same."
+    ],
+    [
+     "Le rectificatif devrait être clairement visible.",
+     "The published correction should be clearly visible."
+    ]
+   ],
+   "lesson": [
+    "A link shows that two things vary together. On its own, it doesn’t show that one causes the other.",
+    "A survey of volunteers can still tell you something useful, but it may not represent everyone.",
+    "A fair correction keeps what the data really show. It doesn’t replace one exaggeration with the opposite one."
+   ],
+   "model": "« Marcher rend plus heureux » : c'est le titre d'un article publié par un site d'information fictif. L'article présente une enquête à laquelle chacun pouvait répondre : les personnes qui marchaient le plus souvent se disaient plus satisfaites de leur vie. L'enquête ne prouve cependant pas que cette différence soit due à la marche. Il se peut que les personnes qui se sentent déjà bien sortent davantage, ou que d'autres facteurs influencent à la fois la marche et le bien-être. De plus, les participants ont eux-mêmes choisi de répondre : ils ne représentent pas forcément toute la population. L'enquête n'est pas inutile pour autant. Elle peut ouvrir la voie à une étude plus précise et indiquer quelles questions il faudrait poser. L'article devrait toutefois distinguer le lien observé d'une explication causale. Un titre plus exact présenterait le résultat de l'enquête sans laisser croire qu'on en connaît déjà la cause.",
+   "meaning": "“Walking makes you happier” is the headline of an article published by a fictional news site. It is about a survey that anyone could answer: the people who went walking most often were also the ones who said they were more satisfied with their lives. But the survey doesn’t prove that the difference is due to walking. People who already feel good may go out more, or other factors may influence both walking and well-being. Also, the participants chose to answer, so they don’t necessarily represent the whole population. That doesn’t make the survey useless. It can open the way to a more precise study and show which questions should be asked. Still, the article should not confuse the link that was observed with an explanation of its cause. A more accurate headline would give the survey’s result without letting people think that the cause is already known.",
+   "questions": [
+    [
+     "What does the survey really show?",
+     [
+      "A link, in the answers of the people who took part",
+      "That walking makes everyone happy",
+      "That no other explanation is possible"
+     ],
+     0
+    ],
+    [
+     "Why does it matter that people chose to answer?",
+     [
+      "Their answers must be false",
+      "They may not represent everyone",
+      "It proves that walking has no effect"
+     ],
+     1
+    ],
+    [
+     "Which correction is faithful to the survey?",
+     [
+      "Walking has no effect on well-being",
+      "Surveys should no longer be published",
+      "In this survey, those who walked most said they were more satisfied"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Say which claim isn’t supported.",
+    "State what the data really show.",
+    "Explain the correction and one concrete step to avoid the same mistake."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "La rédaction a modifié le titre de l'article sur la marche. La nouvelle version précise bien qu'il s'agit d'une enquête, et non d'un effet démontré. Nous avons ajouté un paragraphe pour expliquer pourquoi la première formulation allait trop loin. Certains lecteurs proposaient de supprimer l'article, mais nous avons décidé de le conserver, accompagné d'un rectificatif bien visible. On peut ainsi comprendre à la fois l'erreur d'origine et la façon dont elle a été corrigée. Désormais, avant de publier une affirmation causale, nous devrons vérifier sur quelles données elle s'appuie. Cela ne nous mettra pas à l'abri de toute erreur, mais c'est une mesure concrète pour réduire le risque de refaire la même.",
+  "translation": "The editors have changed the headline of the article about walking. The new version makes it clear that this is a survey, not a proven effect. They added a paragraph explaining why the first wording went too far. Some readers suggested deleting the article, but the editors decided to keep it, with a clearly visible correction, so that people can understand both the original mistake and how it was put right. From now on, before publishing a claim about a cause, they will have to check what data it is based on. This won’t protect them from every mistake, but it is a concrete way to reduce the risk of making the same one again.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "What did the editors decide to do?",
+    [
+     "Delete the article",
+     "Keep the article, with a visible correction",
+     "Keep the first headline as it was"
+    ],
+    1
+   ],
+   [
+    "Why did they add a paragraph?",
+    [
+     "To explain why the first wording went too far",
+     "To show that the first headline was right",
+     "To blame the readers"
+    ],
+    0
+   ],
+   [
+    "What will the new check do?",
+    [
+     "Rule out every mistake",
+     "Prove that walking has an effect",
+     "Make the same mistake less likely"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "Qu'est-ce que cette enquête a montré, au juste ?",
+    "What did this survey show, exactly?",
+    "State the link without turning it into a cause."
+   ],
+   [
+    "Cela veut-il dire que l'article n'a aucune valeur ?",
+    "Does that mean the article is worthless?",
+    "Correct the exaggeration and say what the survey is still good for."
+   ],
+   [
+    "Comment devrions-nous publier le rectificatif ?",
+    "How should we publish the correction?",
+    "Suggest an open correction and one step to avoid the same mistake."
+   ]
+  ],
+  "strategies": [
+   [
+    "Le titre simplifie la conclusion de l'étude.",
+    "The headline simplifies the conclusion of the study."
+   ],
+   [
+    "Il faudrait consulter la source d'origine.",
+    "Someone should check the original source."
+   ],
+   [
+    "Le rectificatif devrait être clairement visible.",
+    "The published correction should be clearly visible."
+   ]
+  ],
+  "production": [
+   "Explain why a report is misleading and suggest a fair correction.",
+   [
+    "Separate the result from the claim about its cause.",
+    "Mention an important limit.",
+    "Keep the useful information and recommend a correction."
+   ]
+  ],
+  "mediation": "Explain to a reader why the first headline was misleading, and why the editors kept the article once it was corrected.",
+  "project": {
+   "title": "An open correction",
+   "audience": "Readers of a fictional news site",
+   "brief": "Write a correction that explains an exaggeration without claiming the opposite.",
+   "goals": [
+    "Say which claim isn’t supported.",
+    "State what the data really show.",
+    "Explain the correction and one concrete step to avoid the same mistake."
+   ],
+   "range": [
+    180,
+    270
+   ]
+  },
+  "language": "fr"
+ },
+ "vocabulary": [
+  {
+   "text": "titre",
+   "meaning": "headline"
+  },
+  {
+   "text": "enquête",
+   "meaning": "survey"
+  },
+  {
+   "text": "lien",
+   "meaning": "link"
+  },
+  {
+   "text": "données",
+   "meaning": "data"
+  },
+  {
+   "text": "volontaires",
+   "meaning": "volunteers (who chose to answer)"
+  },
+  {
+   "text": "bien-être",
+   "meaning": "well-being"
+  },
+  {
+   "text": "rédaction",
+   "meaning": "editorial staff, newsroom"
+  },
+  {
+   "text": "rectificatif",
+   "meaning": "correction (published by a newspaper or a site)"
+  }
+ ],
+ "support": [
+  {
+   "text": "rend plus heureux",
+   "meaning": "makes people happier",
+   "context": "« Marcher rend plus heureux » : c'est le titre d'un article publié par un site d'information fictif.",
+   "source": "reading"
+  },
+  {
+   "text": "un site d'information fictif",
+   "meaning": "a fictional news site",
+   "context": "« Marcher rend plus heureux » : c'est le titre d'un article publié par un site d'information fictif.",
+   "source": "reading"
+  },
+  {
+   "text": "à laquelle chacun pouvait répondre",
+   "meaning": "which anyone could answer",
+   "context": "L'article présente une enquête à laquelle chacun pouvait répondre : les personnes qui marchaient le plus souvent se disaient plus satisfaites de leur vie.",
+   "source": "reading"
+  },
+  {
+   "text": "se disaient plus satisfaites de leur vie",
+   "meaning": "said they were more satisfied with their lives",
+   "context": "L'article présente une enquête à laquelle chacun pouvait répondre : les personnes qui marchaient le plus souvent se disaient plus satisfaites de leur vie.",
+   "source": "reading"
+  },
+  {
+   "text": "soit due à",
+   "meaning": "is due to; the subjunctive follows ne prouve pas que",
+   "context": "L'enquête ne prouve cependant pas que cette différence soit due à la marche.",
+   "source": "reading"
+  },
+  {
+   "text": "il se peut que",
+   "meaning": "it may be that; the subjunctive follows",
+   "context": "Il se peut que les personnes qui se sentent déjà bien sortent davantage, ou que d'autres facteurs influencent à la fois la marche et le bien-être.",
+   "source": "reading"
+  },
+  {
+   "text": "sortent davantage",
+   "meaning": "go out more",
+   "context": "Il se peut que les personnes qui se sentent déjà bien sortent davantage, ou que d'autres facteurs influencent à la fois la marche et le bien-être.",
+   "source": "reading"
+  },
+  {
+   "text": "d'autres facteurs influencent à la fois",
+   "meaning": "other factors influence both",
+   "context": "Il se peut que les personnes qui se sentent déjà bien sortent davantage, ou que d'autres facteurs influencent à la fois la marche et le bien-être.",
+   "source": "reading"
+  },
+  {
+   "text": "ont eux-mêmes choisi de répondre",
+   "meaning": "chose for themselves to answer",
+   "context": "De plus, les participants ont eux-mêmes choisi de répondre : ils ne représentent pas forcément toute la population.",
+   "source": "reading"
+  },
+  {
+   "text": "ne représentent pas forcément",
+   "meaning": "don’t necessarily represent",
+   "context": "De plus, les participants ont eux-mêmes choisi de répondre : ils ne représentent pas forcément toute la population.",
+   "source": "reading"
+  },
+  {
+   "text": "n'est pas inutile pour autant",
+   "meaning": "isn’t useless for all that",
+   "context": "L'enquête n'est pas inutile pour autant.",
+   "source": "reading"
+  },
+  {
+   "text": "ouvrir la voie à",
+   "meaning": "to open the way to",
+   "context": "Elle peut ouvrir la voie à une étude plus précise et indiquer quelles questions il faudrait poser.",
+   "source": "reading"
+  },
+  {
+   "text": "distinguer le lien observé d'une explication causale",
+   "meaning": "to distinguish the link that was observed from an explanation of its cause",
+   "context": "L'article devrait toutefois distinguer le lien observé d'une explication causale.",
+   "source": "reading"
+  },
+  {
+   "text": "sans laisser croire qu'on en connaît déjà la cause",
+   "meaning": "without letting people think that its cause is already known",
+   "context": "Un titre plus exact présenterait le résultat de l'enquête sans laisser croire qu'on en connaît déjà la cause.",
+   "source": "reading"
+  },
+  {
+   "text": "précise bien",
+   "meaning": "makes it quite clear",
+   "context": "La nouvelle version précise bien qu'il s'agit d'une enquête, et non d'un effet démontré.",
+   "source": "listen"
+  },
+  {
+   "text": "et non d'un effet démontré",
+   "meaning": "and not a proven effect",
+   "context": "La nouvelle version précise bien qu'il s'agit d'une enquête, et non d'un effet démontré.",
+   "source": "listen"
+  },
+  {
+   "text": "la première formulation allait trop loin",
+   "meaning": "the first wording went too far",
+   "context": "Nous avons ajouté un paragraphe pour expliquer pourquoi la première formulation allait trop loin.",
+   "source": "listen"
+  },
+  {
+   "text": "proposaient de supprimer",
+   "meaning": "were suggesting that it should be deleted",
+   "context": "Certains lecteurs proposaient de supprimer l'article, mais nous avons décidé de le conserver, accompagné d'un rectificatif bien visible.",
+   "source": "listen"
+  },
+  {
+   "text": "de le conserver, accompagné d'un rectificatif",
+   "meaning": "to keep it, along with a correction",
+   "context": "Certains lecteurs proposaient de supprimer l'article, mais nous avons décidé de le conserver, accompagné d'un rectificatif bien visible.",
+   "source": "listen"
+  },
+  {
+   "text": "la façon dont elle a été corrigée",
+   "meaning": "the way it was corrected",
+   "context": "On peut ainsi comprendre à la fois l'erreur d'origine et la façon dont elle a été corrigée.",
+   "source": "listen"
+  },
+  {
+   "text": "désormais",
+   "meaning": "from now on",
+   "context": "Désormais, avant de publier une affirmation causale, nous devrons vérifier sur quelles données elle s'appuie.",
+   "source": "listen"
+  },
+  {
+   "text": "une affirmation causale",
+   "meaning": "a claim that one thing causes another",
+   "context": "Désormais, avant de publier une affirmation causale, nous devrons vérifier sur quelles données elle s'appuie.",
+   "source": "listen"
+  },
+  {
+   "text": "sur quelles données elle s'appuie",
+   "meaning": "what data it is based on",
+   "context": "Désormais, avant de publier une affirmation causale, nous devrons vérifier sur quelles données elle s'appuie.",
+   "source": "listen"
+  },
+  {
+   "text": "ne nous mettra pas à l'abri de",
+   "meaning": "will not protect us from",
+   "context": "Cela ne nous mettra pas à l'abri de toute erreur, mais c'est une mesure concrète pour réduire le risque de refaire la même.",
+   "source": "listen"
+  },
+  {
+   "text": "réduire le risque de refaire la même",
+   "meaning": "to reduce the risk of making the same one again",
+   "context": "Cela ne nous mettra pas à l'abri de toute erreur, mais c'est une mesure concrète pour réduire le risque de refaire la même.",
+   "source": "listen"
+  },
+  {
+   "text": "au juste",
+   "meaning": "exactly (in a question)",
+   "context": "Qu'est-ce que cette enquête a montré, au juste ?",
+   "source": "partner"
+  },
+  {
+   "text": "cela veut-il dire que",
+   "meaning": "does that mean that",
+   "context": "Cela veut-il dire que l'article n'a aucune valeur ?",
+   "source": "partner"
+  },
+  {
+   "text": "n'a aucune valeur",
+   "meaning": "has no value at all",
+   "context": "Cela veut-il dire que l'article n'a aucune valeur ?",
+   "source": "partner"
+  },
+  {
+   "text": "devrions-nous",
+   "meaning": "should we",
+   "context": "Comment devrions-nous publier le rectificatif ?",
+   "source": "partner"
+  },
+  {
+   "text": "source d'origine",
+   "meaning": "original source",
+   "context": "Il faudrait consulter la source d'origine.",
+   "source": "strategy"
+  }
+ ],
+ "transfer": {
+  "title": "Judge another explanation in the news",
+  "documentKind": "An editor’s note that separates facts from interpretation",
+  "variants": [
+   {
+    "id": "association-not-worthless",
+    "text": "Seuls des volontaires ont répondu à l'enquête. Les personnes qui marchaient le plus souvent se disaient plus satisfaites de leur vie. Cela montre un lien, pas une cause. Il se peut que les personnes qui se sentent déjà bien sortent davantage, ou que d'autres facteurs influencent à la fois la marche et le bien-être. L'enquête n'est pas inutile pour autant. Elle peut ouvrir la voie à une étude plus précise et indiquer quelles questions il faudrait poser. Un titre plus exact présenterait le résultat de l'enquête sans laisser croire qu'on en connaît déjà la cause. Il faudrait consulter la source d'origine.",
+    "questions": [
+     {
+      "prompt": "What can we conclude from the survey?",
+      "options": [
+       "There is a link, but the cause isn’t known",
+       "Walking has no effect on well-being",
+       "Walking is enough to make everyone happy"
+      ],
+      "answer": 0,
+      "model": "Cela montre un lien, pas une cause.",
+      "explanation": "A cause that isn’t proven may still exist. The survey simply doesn’t settle the question."
+     },
+     {
+      "prompt": "Why are people who already feel good mentioned?",
+      "options": [
+       "To prove that the participants lied",
+       "To show that the link could work the other way round",
+       "To show that everyone took part"
+      ],
+      "answer": 1,
+      "model": "Il se peut que les personnes qui se sentent déjà bien sortent davantage",
+      "explanation": "Il se peut que introduces a possibility, not a fact. Feeling good might come first, and walking second."
+     },
+     {
+      "prompt": "What is the survey still good for?",
+      "options": [
+       "Announcing that the cause has been found",
+       "Nothing at all",
+       "Preparing a more precise study"
+      ],
+      "answer": 2,
+      "model": "Elle peut ouvrir la voie à une étude plus précise",
+      "explanation": "Pas inutile pour autant: the limit doesn’t take away all its value."
+     }
+    ]
+   },
+   {
+    "id": "visible-correction-retained",
+    "text": "La rédaction a modifié le titre de l'article sur la marche. Certains lecteurs proposaient de supprimer l'article, mais nous avons décidé de le conserver, accompagné d'un rectificatif bien visible. On peut ainsi comprendre à la fois l'erreur d'origine et la façon dont elle a été corrigée. La nouvelle version précise bien qu'il s'agit d'une enquête, et non d'un effet démontré. Désormais, avant de publier une affirmation causale, nous devrons vérifier sur quelles données elle s'appuie. Cela ne nous mettra pas à l'abri de toute erreur.",
+    "questions": [
+     {
+      "prompt": "What was actually done, and not just suggested?",
+      "options": [
+       "The article was deleted",
+       "The article was kept, with a visible correction",
+       "The first headline was confirmed"
+      ],
+      "answer": 1,
+      "model": "nous avons décidé de le conserver, accompagné d'un rectificatif bien visible.",
+      "explanation": "Deleting the article was the idea of some readers: proposaient. The editors decided otherwise: nous avons décidé."
+     },
+     {
+      "prompt": "Why should the correction be easy to see?",
+      "options": [
+       "So that people understand the mistake and how it was put right",
+       "So that nobody notices the change",
+       "So that people still believe the first headline"
+      ],
+      "answer": 0,
+      "model": "On peut ainsi comprendre à la fois l'erreur d'origine et la façon dont elle a été corrigée.",
+      "explanation": "À la fois… et… gives both things readers can now understand."
+     },
+     {
+      "prompt": "How far does the editors’ promise go?",
+      "options": [
+       "They promise never to make a mistake again",
+       "They will stop writing about surveys",
+       "They will check the data, but mistakes are still possible"
+      ],
+      "answer": 2,
+      "model": "Cela ne nous mettra pas à l'abri de toute erreur.",
+      "explanation": "The check is a real step, but the editors admit that it can’t stop every mistake."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Follow another spoken explanation from the newsroom",
+  "documentKind": "A spoken account of a survey or a correction",
+  "variants": [
+   {
+    "id": "correction-not-deletion",
+    "text": "Certains lecteurs proposaient de supprimer l'article. Nous avons pourtant décidé de le conserver, accompagné d'un rectificatif bien visible. La nouvelle version précise bien qu'il s'agit d'une enquête, et non d'un effet démontré. L'enquête n'est pas inutile pour autant. Elle peut ouvrir la voie à une étude plus précise. Désormais, avant de publier une affirmation causale, nous devrons vérifier sur quelles données elle s'appuie. Cela ne nous mettra pas à l'abri de toute erreur.",
+    "questions": [
+     {
+      "prompt": "What did the editors decide?",
+      "options": [
+       "To keep the article, with a visible correction",
+       "To delete it, as some readers suggested",
+       "To leave the claim as it was"
+      ],
+      "answer": 0,
+      "model": "le conserver, accompagné d'un rectificatif bien visible.",
+      "explanation": "Pourtant, “and yet”, separates what some readers suggested from what the editors decided."
+     },
+     {
+      "prompt": "What does the new version avoid saying?",
+      "options": [
+       "That people answered a survey",
+       "That the effect has been proved",
+       "That the survey can be useful"
+      ],
+      "answer": 1,
+      "model": "et non d'un effet démontré.",
+      "explanation": "The new version makes a smaller claim, but it doesn’t say that the survey is useless."
+     },
+     {
+      "prompt": "What limit does the speaker admit?",
+      "options": [
+       "The data will no longer be checked",
+       "All headlines will have to disappear",
+       "The new check won’t prevent every mistake"
+      ],
+      "answer": 2,
+      "model": "Cela ne nous mettra pas à l'abri de toute erreur.",
+      "explanation": "Pas à l'abri de toute erreur means “not safe from every mistake”. A check isn’t a guarantee."
+     }
+    ],
+    "voice": "Achernar"
+   },
+   {
+    "id": "two-explanations-survey",
+    "text": "Les personnes qui marchaient le plus souvent se disaient plus satisfaites de leur vie. L'enquête ne prouve cependant pas que cette différence soit due à la marche. Il se peut que les personnes qui se sentent déjà bien sortent davantage, ou que d'autres facteurs influencent à la fois la marche et le bien-être. De plus, les participants ont eux-mêmes choisi de répondre. L'enquête n'est pas inutile pour autant. L'article devrait toutefois distinguer le lien observé d'une explication causale. Il faudrait consulter la source d'origine.",
+    "questions": [
+     {
+      "prompt": "What did the survey find?",
+      "options": [
+       "People who walked most said they were more satisfied",
+       "Walking is the only cause of happiness",
+       "People were asked to walk more"
+      ],
+      "answer": 0,
+      "model": "Les personnes qui marchaient le plus souvent se disaient plus satisfaites de leur vie.",
+      "explanation": "Se disaient means “said they were”: this is what people reported about themselves."
+     },
+     {
+      "prompt": "Why does the speaker mention other factors?",
+      "options": [
+       "To accuse the participants of lying",
+       "To prove that walking is useless",
+       "To show that walking may not be the explanation"
+      ],
+      "answer": 2,
+      "model": "que d'autres facteurs influencent à la fois la marche et le bien-être.",
+      "explanation": "Another explanation is possible, so the headline can’t be sure. That doesn’t prove the other explanation either."
+     },
+     {
+      "prompt": "Which summary is fair to the survey?",
+      "options": [
+       "It proves that the headline is right",
+       "It doesn’t give the cause, but it isn’t useless",
+       "It should be forgotten"
+      ],
+      "answer": 1,
+      "model": "L'enquête n'est pas inutile pour autant.",
+      "explanation": "Pour autant, “for all that”, keeps the limit and the value together."
+     }
+    ],
+    "voice": "Iapetus"
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Check the data and the correction",
+  "goal": "Ask what a survey really shows, or discuss how to publish a correction.",
+  "supportMode": "intent_first",
+  "selectionGuide": "Choose the purpose of your question, then formulate it yourself. A prepared question frame and audio model are optional. Your selection drives the recorded reply; the app does not interpret your voice.",
+  "sourceGuide": "Hear the unit’s familiar message as background. In this exchange, use a question to clarify or challenge the speaker’s arrangement or reasoning. This reuses prepared material.",
+  "questionTitle": "2 · Ask, clarify or challenge",
+  "replyTitle": "3 · Hear the partner’s reply",
+  "questionGuide": "Choose an intention. Ask in your own words before opening a frame if you can. Valid paraphrases are welcome; the app records your practice without grading speech meaning.",
+  "questionRecordingPrompt": "Record a question that achieves the selected intention. You may use your own formulation.",
+  "questionReview": "I replayed my question and checked that it achieved the selected intention clearly.",
+  "questions": [
+   [
+    "evidence",
+    "Qu'est-ce que cette enquête a montré, au juste ?",
+    "What did this survey show, exactly?"
+   ],
+   [
+    "correction",
+    "Comment devrions-nous publier le rectificatif ?",
+    "How should we publish the correction?"
+   ]
+  ],
+  "replies": {
+   "evidence": "Cela montre un lien, pas une cause. D'autres explications sont possibles. Seuls des volontaires ont répondu à l'enquête.",
+   "correction": "Le rectificatif devrait être clairement visible. Désormais, avant de publier une affirmation causale, nous devrons vérifier sur quelles données elle s'appuie."
+  },
+  "branches": {
+   "evidence": {
+    "id": "evidence",
+    "question": [
+     "Qu'est-ce que cette enquête a montré, au juste ?",
+     "What did this survey show, exactly?"
+    ],
+    "reply": "Cela montre un lien, pas une cause. D'autres explications sont possibles. Seuls des volontaires ont répondu à l'enquête.",
+    "detailQuestion": "What does the survey support?",
+    "options": [
+     "An effect that has been proved for everyone",
+     "A link that could have other explanations",
+     "The idea that no link exists"
+    ],
+    "answer": 1,
+    "detailModel": "Cela montre un lien, pas une cause. D'autres explications sont possibles. Seuls des volontaires ont répondu à l'enquête.",
+    "responseGoal": "Put the result in your own words and explain one limit, without saying that the survey is useless.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   },
+   "correction": {
+    "id": "correction",
+    "question": [
+     "Comment devrions-nous publier le rectificatif ?",
+     "How should we publish the correction?"
+    ],
+    "reply": "Le rectificatif devrait être clairement visible. Désormais, avant de publier une affirmation causale, nous devrons vérifier sur quelles données elle s'appuie.",
+    "detailQuestion": "What does your partner suggest?",
+    "options": [
+     "A visible correction, and a check of the data in future",
+     "A quiet change, and a promise to make no more mistakes",
+     "A new headline that claims the opposite"
+    ],
+    "answer": 0,
+    "detailModel": "Le rectificatif devrait être clairement visible. Désormais, avant de publier une affirmation causale, nous devrons vérifier sur quelles données elle s'appuie.",
+    "responseGoal": "Suggest wording for an open correction and one practical check. Admit that the check won’t stop every mistake.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   }
+  }
+ },
+ "extended": {
+  "id": "B2-media",
+  "band": "B2",
+  "title": "The headline and the missing comparison",
+  "genre": "report and discussion",
+  "fictional": true,
+  "purpose": "Tell an editor what the figures really show and how to correct the message sent to readers.",
+  "strategy": "Keep three things apart: the figure, what it is compared with, and what is said about its cause.",
+  "sections": [
+   {
+    "id": "part-1",
+    "title": "A striking figure",
+    "lines": [
+     [
+      "Un quotidien régional a annoncé que la fréquentation de la médiathèque avait augmenté d'un tiers depuis l'ouverture d'une nouvelle salle de lecture, et son titre présentait cette hausse comme un succès incontestable.",
+      "A regional daily paper announced that visits to the library had gone up by a third since a new reading room opened, and its headline presented this increase as an undeniable success."
+     ],
+     [
+      "L'article citait la directrice, qui se félicitait de pouvoir offrir davantage de places aux étudiants et aux télétravailleurs qui ne veulent pas rester chez eux.",
+      "The article quoted the director, who was delighted to be able to offer more seats to students and to remote workers who don’t want to stay at home."
+     ],
+     [
+      "La nouvelle salle était bel et bien pleine, mais une lectrice du journal, Solène, a remarqué que rien n'indiquait à quelle période les chiffres actuels étaient comparés.",
+      "The new room really was full, but one of the paper’s readers, Solène, noticed that nothing said which period the current figures were being compared with."
+     ],
+     [
+      "Elle ne cherchait pas à nier les progrès : elle voulait savoir si ce chiffre permettait d'attribuer la hausse à la nouvelle salle.",
+      "She wasn’t trying to deny the progress: she wanted to know whether this figure was enough to put the increase down to the new room."
+     ]
+    ],
+    "guide": "A figure can be correct without proving what the headline says about its cause."
+   },
+   {
+    "id": "part-2",
+    "title": "A comparison that changes everything",
+    "lines": [
+     [
+      "Interrogée à ce sujet, la médiathèque a communiqué ses chiffres du mois et confirmé que, l'année précédente, le bâtiment était resté en travaux pendant deux semaines à la même période.",
+      "When asked about this, the library shared its figures for the month and confirmed that, the year before, building work had gone on for two weeks at the same time of year."
+     ],
+     [
+      "On comparait donc le nouveau chiffre à celui d'un mois où le public n'avait pas eu accès à tous les services habituels.",
+      "So the new figure was being compared with that of a month when the public hadn’t had access to all the usual services."
+     ],
+     [
+      "De plus, la médiathèque ouvrait désormais plus longtemps le samedi, et un lycée voisin avait provisoirement fermé son CDI, la salle où les élèves lisent et font leurs recherches.",
+      "What’s more, the library was now open longer on Saturdays, and a nearby secondary school had temporarily closed its CDI, the room where pupils read and do research."
+     ],
+     [
+      "Ces circonstances ne rendaient pas la nouvelle salle inutile, mais elles empêchaient de lui attribuer toute la hausse avec certitude.",
+      "These circumstances didn’t make the new room pointless, but they made it impossible to be sure that the whole increase was due to it."
+     ]
+    ],
+    "guide": "A fair comparison needs similar opening hours and similar access in both periods."
+   },
+   {
+    "id": "part-3",
+    "title": "Two useful points of view",
+    "lines": [
+     [
+      "La directrice a répondu que son équipe voyait chaque jour plus de monde étudier sur place et recevait des retours positifs ; selon elle, on ne pouvait pas juger le projet sur de simples questions de statistiques.",
+      "The director replied that her team saw more people studying there every day and received positive feedback; in her view, the project couldn’t be judged on mere questions of statistics."
+     ],
+     [
+      "Solène a reconnu que cette expérience comptait, mais elle a rappelé que les commentaires viennent le plus souvent de ceux qui utilisent déjà le service.",
+      "Solène agreed that this experience mattered, but she pointed out that comments usually come from people who already use the service."
+     ],
+     [
+      "Les personnes qui ne peuvent pas se déplacer, ou qui travaillent aux heures d'ouverture, restent presque absentes de ce récit, alors que leurs besoins comptent aussi.",
+      "People who can’t get there, or who work during opening hours, are almost missing from this story, even though their needs matter too."
+     ],
+     [
+      "Toutes deux pouvaient avoir raison, mais sur des points différents : l'expérience révélait un besoin, tandis que la comparaison, trop fragile, ne disait pas grand-chose des causes de la hausse.",
+      "Both of them could be right, but on different points: experience showed a need, while the comparison was too weak to say much about the causes of the increase."
+     ]
+    ],
+    "guide": "People’s good experiences are real, even when the figures don’t prove the cause."
+   },
+   {
+    "id": "part-4",
+    "title": "A correction that reaches its readers",
+    "lines": [
+     [
+      "Le journal a ensuite ajouté l'information sur les travaux et changé son titre, mais la première version avait déjà été largement partagée sur les réseaux sociaux.",
+      "The paper then added the information about the building work and changed its headline, but the first version had already been widely shared on social media."
+     ],
+     [
+      "Au lieu de se contenter de corriger discrètement son site, la rédaction a décidé de publier aussi un rectificatif sur les comptes où elle avait annoncé la nouvelle.",
+      "Instead of just quietly correcting its website, the newsroom decided to publish a correction on the accounts where it had announced the news as well."
+     ],
+     [
+      "Pour le prochain bilan, il a été proposé de comparer des semaines semblables, de tenir compte des horaires d'ouverture et d'interroger aussi ceux qui fréquentent peu la médiathèque.",
+      "For the next review, it was suggested that similar weeks should be compared, that opening hours should be taken into account, and that people who rarely go to the library should be asked too."
+     ],
+     [
+      "La conclusion la plus juste était plus prudente, mais aussi plus utile : la salle servait beaucoup, et son effet réel restait à mesurer avec de meilleures données.",
+      "The fairest conclusion was more cautious, but also more useful: the room was being used a lot, and its real effect still had to be measured with better data."
+     ]
+    ],
+    "guide": "A correction should reach the people who saw the first version."
+   }
+  ],
+  "noteExample": {
+   "quote": "Un quotidien régional a annoncé que la fréquentation de la médiathèque avait augmenté d'un tiers depuis l'ouverture d'une nouvelle salle de lecture, et son titre présentait cette hausse comme un succès incontestable.",
+   "note": "Titre : une hausse d'un tiers, présentée comme un succès incontestable.",
+   "meaning": "Headline: an increase of a third, presented as an undeniable success."
+  },
+  "questions": [
+   {
+    "prompt": "What does the text question about the first headline?",
+    "options": [
+     "Whether anyone used the new room",
+     "Whether the new room explains the whole increase",
+     "Whether the director really spoke to the paper"
+    ],
+    "answer": 1,
+    "sections": [
+     0,
+     1
+    ],
+    "explanation": "Nobody says that the figure is wrong, and the room really is full. What isn’t proved is that the room alone explains the increase."
+   },
+   {
+    "prompt": "Why do the building work and the longer Saturday opening matter?",
+    "options": [
+     "They show that the room is pointless",
+     "They cancel each other out",
+     "They made the two periods hard to compare"
+    ],
+    "answer": 2,
+    "sections": [
+     1,
+     3
+    ],
+    "explanation": "The year before, part of the service was closed for two weeks; now the library opens longer. People simply had more chances to visit."
+   },
+   {
+    "prompt": "How can the director and Solène both be right?",
+    "options": [
+     "Experience shows a need, but the comparison doesn’t show the cause",
+     "They are saying exactly the same thing",
+     "Only the figures can be useful"
+    ],
+    "answer": 0,
+    "sections": [
+     1,
+     2
+    ],
+    "explanation": "Whether the room meets a need and whether it caused the increase are two different questions."
+   },
+   {
+    "prompt": "Why publish a correction on the paper’s social media accounts too?",
+    "options": [
+     "To avoid talking about the building work",
+     "To reach the people who saw the first version there",
+     "To delete the positive comments"
+    ],
+    "answer": 1,
+    "sections": [
+     0,
+     3
+    ],
+    "explanation": "The first version had been widely shared. A change on the website alone could go unnoticed by those readers."
+   }
+  ],
+  "noteTeaching": [
+   "Choose notes that suit your reader and your purpose. Don’t copy every sentence.",
+   "For each part, note one useful point in French and a short, exact quotation that supports it.",
+   "Use your notes to write the brief. Keep facts, interpretations and the next step apart."
+  ],
+  "goals": [
+   "Separate the figure from what is said about its cause.",
+   "Present the useful points on both sides.",
+   "Recommend a correction and a fairer comparison next time."
+  ],
+  "practiceRange": [
+   150,
+   220
+  ]
+ },
+ "preparation": {
+  "B2-media.writing": {
+   "range": [
+    130,
+    290
+   ],
+   "lines": [
+    {
+     "id": "claim",
+     "goal": "Say what was exaggerated and what has been corrected",
+     "text": "La rédaction a modifié le titre de l'article sur la marche. La nouvelle version précise bien qu'il s'agit d'une enquête, et non d'un effet démontré. Nous avons ajouté un paragraphe pour expliquer pourquoi la première formulation allait trop loin.",
+     "why": "The note says what changed and why. It doesn’t change the headline in silence, and it doesn’t claim that walking has no effect."
+    },
+    {
+     "id": "evidence",
+     "goal": "Explain what the survey shows and what is still possible",
+     "text": "Les personnes qui marchaient le plus souvent se disaient plus satisfaites de leur vie, mais l'enquête ne prouve pas que cette différence soit due à la marche. Il se peut que les personnes qui se sentent déjà bien sortent davantage, ou que d'autres facteurs influencent à la fois la marche et le bien-être. De plus, les participants ont eux-mêmes choisi de répondre : ils ne représentent pas forcément toute la population. L'enquête n'est pas inutile pour autant. Elle peut ouvrir la voie à une étude plus précise et indiquer quelles questions il faudrait poser.",
+     "why": "The survey shows a link and raises new questions. Other explanations and the choice of participants limit the claim without making the survey worthless."
+    },
+    {
+     "id": "safeguard",
+     "goal": "Describe a visible correction and a concrete check",
+     "text": "Certains lecteurs proposaient de supprimer l'article, mais nous avons décidé de le conserver, accompagné d'un rectificatif bien visible. On peut ainsi comprendre à la fois l'erreur d'origine et la façon dont elle a été corrigée. Désormais, avant de publier une affirmation causale, nous devrons vérifier sur quelles données elle s'appuie. Cela ne nous mettra pas à l'abri de toute erreur, mais c'est une mesure concrète pour réduire le risque de refaire la même.",
+     "why": "Readers can still see the mistake and understand it. Checking the data is a practical step, not a promise that there will be no more mistakes."
+    }
+   ],
+   "id": "B2-media.writing",
+   "model": "La rédaction a modifié le titre de l'article sur la marche. La nouvelle version précise bien qu'il s'agit d'une enquête, et non d'un effet démontré. Nous avons ajouté un paragraphe pour expliquer pourquoi la première formulation allait trop loin.\n\nLes personnes qui marchaient le plus souvent se disaient plus satisfaites de leur vie, mais l'enquête ne prouve pas que cette différence soit due à la marche. Il se peut que les personnes qui se sentent déjà bien sortent davantage, ou que d'autres facteurs influencent à la fois la marche et le bien-être. De plus, les participants ont eux-mêmes choisi de répondre : ils ne représentent pas forcément toute la population. L'enquête n'est pas inutile pour autant. Elle peut ouvrir la voie à une étude plus précise et indiquer quelles questions il faudrait poser.\n\nCertains lecteurs proposaient de supprimer l'article, mais nous avons décidé de le conserver, accompagné d'un rectificatif bien visible. On peut ainsi comprendre à la fois l'erreur d'origine et la façon dont elle a été corrigée. Désormais, avant de publier une affirmation causale, nous devrons vérifier sur quelles données elle s'appuie. Cela ne nous mettra pas à l'abri de toute erreur, mais c'est une mesure concrète pour réduire le risque de refaire la même.",
+   "guidance": "Plan a clear position, the evidence that supports it and a credible objection. Attempt your own outline before opening the model. Check that the conclusion follows from the reasons and preserves a real limitation; another well-supported position can be valid. Length guidance is not a CEFR pass mark."
+  }
+ },
+ "pattern": {
+  "explanation": "Cela montre un lien, pas une cause corrects an idea with a simple contrast: X, pas Y. Seuls at the start means “only”, and agrees with volontaires; no ne is needed. Malgré tout keeps something useful in spite of a limit: “all the same”.",
+  "phraseNumbers": [
+   1,
+   2,
+   6
+  ]
+ }
+}

@@ -1,0 +1,594 @@
+{
+ "id": "B1-appointments",
+ "band": "B1",
+ "skills": {
+  "id": "B1-appointments",
+  "band": "B1",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "B1-appointments",
+   "title": "Solve an access problem",
+   "focus": "Explain a practical service problem, follow instructions and check what remains unresolved.",
+   "phrases": [
+    [
+     "Quisiera explicar lo que pasó.",
+     "I would like to explain what happened."
+    ],
+    [
+     "Hice la cita la semana pasada.",
+     "I made the appointment last week."
+    ],
+    [
+     "No recibí la confirmación.",
+     "I did not receive confirmation."
+    ],
+    [
+     "¿Habrá algún error?",
+     "Could there have been a mistake?"
+    ],
+    [
+     "Tengo una copia del mensaje.",
+     "I have a copy of the message."
+    ],
+    [
+     "¿Qué debería hacer ahora?",
+     "What should I do next?"
+    ],
+    [
+     "¿Entendí bien?",
+     "Have I understood correctly?"
+    ],
+    [
+     "Por favor, envíeme la información por escrito.",
+     "Please send the information in writing."
+    ]
+   ],
+   "lesson": [
+    "A useful explanation separates what you did, what response you expected and what actually happened.",
+    "Distinguish evidence of a request from evidence that a booking was confirmed.",
+    "Repeat the practical next step in your own words to check understanding."
+   ],
+   "model": "La semana pasada llené un formulario de registro por internet, pero no recibí la confirmación. Pensé que la cita ya estaba hecha y el lunes fui al centro de atención. La empleada no encontró mi nombre en la lista. Le mostré el mensaje que había guardado. Resultó que solo era un aviso de que habían recibido la solicitud, no una confirmación de la cita. Me ofreció un espacio el miércoles y prometió enviar la confirmación. Esta vez pedí que el mensaje incluyera la hora, la dirección y los documentos necesarios.",
+   "meaning": "The writer submitted an online request and mistook its receipt for an appointment confirmation. At the centre on Monday, their name was absent. The saved message established only receipt. An employee offered Wednesday. The writer requested written confirmation with time, address and required documents.",
+   "questions": [
+    [
+     "What did the saved message establish?",
+     [
+      "Receipt of a request",
+      "A guaranteed appointment",
+      "A completed service"
+     ],
+     0
+    ],
+    [
+     "What new day was offered?",
+     [
+      "Monday",
+      "Wednesday",
+      "Friday"
+     ],
+     1
+    ],
+    [
+     "Why request further details in writing?",
+     [
+      "To cancel the request",
+      "To avoid speaking to staff",
+      "To clarify the practical arrangements"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Describe what you submitted and received.",
+    "Identify the unresolved point without accusing anyone.",
+    "Request a specific written next step."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "Revisamos su solicitud. La recibimos el viernes, pero faltaba el teléfono y no pudimos comunicarnos. Envíenos hoy su número por correo electrónico, por favor. Podemos ofrecerle una cita el jueves a las dos. Ese horario todavía no es definitivo: tiene que recibir una confirmación aparte. Si no puede venir el jueves, indique qué días tiene disponibles. No necesita llenar otra vez la solicitud.",
+  "translation": "The request arrived Friday but lacked a phone number. The listener should email it today. Thursday at two is offered provisionally and needs separate confirmation. If unavailable, state alternative days. There is no need to submit the entire request again.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "What prevented contact?",
+    [
+     "An incorrect address",
+     "A missing phone number",
+     "A closed office"
+    ],
+    1
+   ],
+   [
+    "What is the status of Thursday at two?",
+    [
+     "A provisional offer awaiting confirmation",
+     "A cancelled appointment",
+     "A completed visit"
+    ],
+    0
+   ],
+   [
+    "What is unnecessary?",
+    [
+     "Sending a phone number",
+     "Suggesting available days",
+     "Submitting the whole request again"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "¿Qué mensaje recibió al enviar la solicitud?",
+    "What message did you receive after submitting the request?",
+    "Explain what you received without assuming it confirmed a booking."
+   ],
+   [
+    "¿Podría confirmar sus datos?",
+    "Could you clarify your details?",
+    "Supply invented contact details or explain what needs correcting."
+   ],
+   [
+    "¿Qué hará si no llega la confirmación?",
+    "What will you do if confirmation does not arrive?",
+    "State a reasonable follow-up and check the next step."
+   ]
+  ],
+  "strategies": [
+   [
+    "Quisiera explicar lo que pasó.",
+    "I would like to explain what happened."
+   ],
+   [
+    "Tengo una copia del mensaje.",
+    "I have a copy of the message."
+   ],
+   [
+    "Por favor, envíeme la información por escrito.",
+    "Please send the information in writing."
+   ]
+  ],
+  "production": [
+   "Explain a fictional booking problem and the steps needed to resolve it.",
+   [
+    "Distinguish the request from its confirmation.",
+    "Support the explanation with a relevant detail.",
+    "Check what still needs to happen."
+   ]
+  ],
+  "mediation": "Explain to a family member why neither an acknowledgement nor a provisional time should be treated as a final booking.",
+  "project": {
+   "title": "Clarify an unresolved request",
+   "audience": "A service centre",
+   "brief": "Write a clear follow-up about an invented booking problem.",
+   "goals": [
+    "Describe what you submitted and received.",
+    "Identify the unresolved point without accusing anyone.",
+    "Request a specific written next step."
+   ],
+   "range": [
+    120,
+    190
+   ]
+  },
+  "language": "es"
+ },
+ "vocabulary": [
+  {
+   "text": "solicitud",
+   "meaning": "request"
+  },
+  {
+   "text": "confirmación",
+   "meaning": "confirmation"
+  },
+  {
+   "text": "error",
+   "meaning": "mistake"
+  },
+  {
+   "text": "copia",
+   "meaning": "copy"
+  },
+  {
+   "text": "datos",
+   "meaning": "details / data"
+  },
+  {
+   "text": "faltaba",
+   "meaning": "was missing"
+  },
+  {
+   "text": "jueves",
+   "meaning": "Thursday"
+  },
+  {
+   "text": "por escrito",
+   "meaning": "in writing"
+  }
+ ],
+ "support": [
+  {
+   "text": "La semana pasada llené un formulario de registro por internet, pero no recibí la confirmación.",
+   "meaning": "Last week I filled in a registration form online, but I did not receive confirmation.",
+   "context": "La semana pasada llené un formulario de registro por internet, pero no recibí la confirmación.",
+   "source": "reading"
+  },
+  {
+   "text": "Pensé que la cita ya estaba hecha y el lunes fui al centro de atención.",
+   "meaning": "I thought the appointment had already been made, and on Monday I went to the service centre.",
+   "context": "Pensé que la cita ya estaba hecha y el lunes fui al centro de atención.",
+   "source": "reading"
+  },
+  {
+   "text": "La empleada no encontró mi nombre en la lista.",
+   "meaning": "The employee could not find my name on the list.",
+   "context": "La empleada no encontró mi nombre en la lista.",
+   "source": "reading"
+  },
+  {
+   "text": "Le mostré el mensaje que había guardado.",
+   "meaning": "I showed her the message I had saved.",
+   "context": "Le mostré el mensaje que había guardado.",
+   "source": "reading"
+  },
+  {
+   "text": "Resultó que solo era un aviso de que habían recibido la solicitud, no una confirmación de la cita.",
+   "meaning": "It turned out to be only a notice that they had received the request, not confirmation of the appointment.",
+   "context": "Resultó que solo era un aviso de que habían recibido la solicitud, no una confirmación de la cita.",
+   "source": "reading"
+  },
+  {
+   "text": "Me ofreció un espacio el miércoles y prometió enviar la confirmación.",
+   "meaning": "She offered me an available time on Wednesday and promised to send confirmation.",
+   "context": "Me ofreció un espacio el miércoles y prometió enviar la confirmación.",
+   "source": "reading"
+  },
+  {
+   "text": "Esta vez pedí que el mensaje incluyera la hora, la dirección y los documentos necesarios.",
+   "meaning": "This time I asked for the message to include the time, address and necessary documents.",
+   "context": "Esta vez pedí que el mensaje incluyera la hora, la dirección y los documentos necesarios.",
+   "source": "reading"
+  },
+  {
+   "text": "Revisamos su solicitud.",
+   "meaning": "We reviewed your request.",
+   "context": "Revisamos su solicitud.",
+   "source": "listen"
+  },
+  {
+   "text": "La recibimos el viernes, pero faltaba el teléfono y no pudimos comunicarnos.",
+   "meaning": "We received it on Friday, but the phone number was missing and we could not get in touch.",
+   "context": "La recibimos el viernes, pero faltaba el teléfono y no pudimos comunicarnos.",
+   "source": "listen"
+  },
+  {
+   "text": "Envíenos hoy su número por correo electrónico, por favor.",
+   "meaning": "Please send us your number by email today.",
+   "context": "Envíenos hoy su número por correo electrónico, por favor.",
+   "source": "listen"
+  },
+  {
+   "text": "Podemos ofrecerle una cita el jueves a las dos.",
+   "meaning": "We can offer you an appointment on Thursday at two.",
+   "context": "Podemos ofrecerle una cita el jueves a las dos.",
+   "source": "listen"
+  },
+  {
+   "text": "Ese horario todavía no es definitivo: tiene que recibir una confirmación aparte.",
+   "meaning": "That time is not final yet: you need to receive separate confirmation.",
+   "context": "Ese horario todavía no es definitivo: tiene que recibir una confirmación aparte.",
+   "source": "listen"
+  },
+  {
+   "text": "Si no puede venir el jueves, indique qué días tiene disponibles.",
+   "meaning": "If you cannot come on Thursday, indicate which days you have available.",
+   "context": "Si no puede venir el jueves, indique qué días tiene disponibles.",
+   "source": "listen"
+  },
+  {
+   "text": "No necesita llenar otra vez la solicitud.",
+   "meaning": "You do not need to fill in the request again.",
+   "context": "No necesita llenar otra vez la solicitud.",
+   "source": "listen"
+  },
+  {
+   "text": "¿Qué mensaje recibió al enviar la solicitud?",
+   "meaning": "What message did you receive after submitting the request?",
+   "context": "¿Qué mensaje recibió al enviar la solicitud?",
+   "source": "partner"
+  },
+  {
+   "text": "¿Podría confirmar sus datos?",
+   "meaning": "Could you clarify your details?",
+   "context": "¿Podría confirmar sus datos?",
+   "source": "partner"
+  },
+  {
+   "text": "¿Qué hará si no llega la confirmación?",
+   "meaning": "What will you do if confirmation does not arrive?",
+   "context": "¿Qué hará si no llega la confirmación?",
+   "source": "partner"
+  }
+ ],
+ "transfer": {
+  "title": "Read the status of another appointment",
+  "documentKind": "A service message distinguishing an offer from confirmation",
+  "variants": [
+   {
+    "id": "offer-friday-three",
+    "text": "Revisamos su solicitud. La recibimos el viernes, pero faltaba el teléfono y no pudimos comunicarnos. Envíenos hoy su número por correo electrónico, por favor. Podemos ofrecerle una cita el viernes a las tres. Ese horario todavía no es definitivo: tiene que recibir una confirmación aparte. No necesita llenar otra vez la solicitud.",
+    "questions": [
+     {
+      "prompt": "Why was contact not possible?",
+      "options": [
+       "The request was never received",
+       "The phone number was missing",
+       "The appointment was already cancelled"
+      ],
+      "answer": 1,
+      "model": "faltaba el teléfono y no pudimos comunicarnos.",
+      "explanation": "A missing contact detail is different from a missing request."
+     },
+     {
+      "prompt": "What is the status of Friday at three?",
+      "options": [
+       "It is an offer awaiting separate confirmation",
+       "It is the date the request was submitted",
+       "It is definitively assigned already"
+      ],
+      "answer": 0,
+      "model": "Podemos ofrecerle una cita el viernes a las tres. Ese horario todavía no es definitivo",
+      "explanation": "The offer remains provisional despite naming a specific day and time."
+     },
+     {
+      "prompt": "What should the recipient do now?",
+      "options": [
+       "Submit the whole request again",
+       "Wait without correcting the contact detail",
+       "Email the number today; the whole form need not be repeated"
+      ],
+      "answer": 2,
+      "model": "Envíenos hoy su número por correo electrónico, por favor.",
+      "explanation": "The required action targets the missing detail; the final sentence explicitly excludes repeating the whole request."
+     }
+    ]
+   },
+   {
+    "id": "confirmed-wednesday-two",
+    "text": "Su cita ya está hecha el miércoles a las dos. Por favor, llegue diez minutos antes y traiga los documentos. Si ese horario no le viene bien, escríbanos. No necesita llenar otra vez la solicitud. Es una confirmación de la cita, no solo un aviso de que recibimos la solicitud.",
+    "questions": [
+     {
+      "prompt": "Which status does this message explicitly establish?",
+      "options": [
+       "Only receipt of a request",
+       "An unspecified possible slot",
+       "An assigned Wednesday appointment"
+      ],
+      "answer": 2,
+      "model": "Es una confirmación de la cita",
+      "explanation": "Unlike a receipt-only notice, this text explicitly calls itself confirmation."
+     },
+     {
+      "prompt": "What is requested before attending?",
+      "options": [
+       "Arrive ten minutes early with documents",
+       "Arrive ten minutes late without documents",
+       "Submit an entirely new request first"
+      ],
+      "answer": 0,
+      "model": "Por favor, llegue diez minutos antes y traiga los documentos.",
+      "explanation": "The arrival instruction contains both a timing detail and something to bring."
+     },
+     {
+      "prompt": "What if the assigned time is unsuitable?",
+      "options": [
+       "Assume the booking moves itself to Friday",
+       "Write to the office",
+       "Treat the request as never received"
+      ],
+      "answer": 1,
+      "model": "Si ese horario no le viene bien, escríbanos.",
+      "explanation": "Confirmation does not prevent a change request; the office specifies how to make contact."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Understand another spoken booking status",
+  "documentKind": "A service office gives a status update and next action",
+  "variants": [
+   {
+    "id": "thursday-three-provisional",
+    "text": "Revisamos su solicitud. Envíenos hoy su número por correo electrónico, por favor. Podemos ofrecerle una cita el jueves a las tres. Ese horario todavía no es definitivo: tiene que recibir una confirmación aparte. Si no puede venir el jueves, indique qué días tiene disponibles. No necesita llenar otra vez la solicitud.",
+    "questions": [
+     {
+      "prompt": "Which time is offered in this recording?",
+      "options": [
+       "Thursday at two",
+       "Thursday at three",
+       "Friday at ten"
+      ],
+      "answer": 1,
+      "model": "el jueves a las tres.",
+      "explanation": "This recording changes the hour; use the spoken offer rather than the prepared source’s time."
+     },
+     {
+      "prompt": "What makes the proposed time final?",
+      "options": [
+       "Receiving separate confirmation",
+       "Merely hearing a possible time",
+       "Submitting the same form again"
+      ],
+      "answer": 0,
+      "model": "tiene que recibir una confirmación aparte.",
+      "explanation": "A specific offer still needs the stated confirmation step."
+     },
+     {
+      "prompt": "What should someone unavailable on Thursday do?",
+      "options": [
+       "Assume the office cancelled every option",
+       "Repeat the whole request without explanation",
+       "State which days they can attend"
+      ],
+      "answer": 2,
+      "model": "indique qué días tiene disponibles.",
+      "explanation": "The office requests practical alternatives; it explicitly says the full request need not be repeated."
+     }
+    ]
+   },
+   {
+    "id": "confirmed-friday-two",
+    "text": "Su cita ya está hecha el viernes a las dos. Es una confirmación de la cita. Por favor, llegue diez minutos antes y traiga los documentos. Si ese horario no le viene bien, escríbanos. Podemos ofrecerle un espacio el miércoles, pero debe confirmar el nuevo horario.",
+    "questions": [
+     {
+      "prompt": "Which appointment is actually confirmed?",
+      "options": [
+       "Wednesday at an unspecified time",
+       "Every offered alternative",
+       "Friday at two"
+      ],
+      "answer": 2,
+      "model": "Su cita ya está hecha el viernes a las dos.",
+      "explanation": "The first date is confirmed; the later alternative has a separate confirmation requirement."
+     },
+     {
+      "prompt": "Is the Wednesday alternative automatically assigned?",
+      "options": [
+       "No, the new time needs confirmation",
+       "Yes, every alternative is a second confirmed booking",
+       "No, because Wednesday was explicitly refused"
+      ],
+      "answer": 0,
+      "model": "pero debe confirmar el nuevo horario.",
+      "explanation": "An offered alternative is neither an automatic assignment nor an explicit refusal."
+     },
+     {
+      "prompt": "What should the visitor bring and when should they arrive?",
+      "options": [
+       "No documents, ten minutes late",
+       "Documents, ten minutes early",
+       "A new full registration form after the appointment"
+      ],
+      "answer": 1,
+      "model": "llegue diez minutos antes y traiga los documentos.",
+      "explanation": "The instruction preserves both the document and timing requirements."
+     }
+    ]
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Check status and the next action",
+  "goal": "Distinguish a provisional offer from a confirmed booking, then ask what to do.",
+  "supportMode": "intent_first",
+  "selectionGuide": "Choose the purpose of your question, then formulate it yourself. A prepared question frame and audio model are optional. Your selection drives the recorded reply; the app does not interpret your voice.",
+  "sourceGuide": "Hear the unit’s familiar message as background. In this exchange, use a question to clarify or challenge the speaker’s arrangement or reasoning. This reuses prepared material.",
+  "questionTitle": "2 · Ask, clarify or challenge",
+  "replyTitle": "3 · Hear the partner’s reply",
+  "questionGuide": "Choose an intention. Ask in your own words before opening a frame if you can. Valid paraphrases are welcome; the app records your practice without grading speech meaning.",
+  "questionRecordingPrompt": "Record a question that achieves the selected intention. You may use your own formulation.",
+  "questionReview": "I replayed my question and checked that it achieved the selected intention clearly.",
+  "questions": [
+   [
+    "status",
+    "¿Entendí bien?",
+    "Check whether the offered appointment is confirmed"
+   ],
+   [
+    "next",
+    "¿Qué debería hacer ahora?",
+    "Ask for the next practical step"
+   ]
+  ],
+  "replies": {
+   "status": "Podemos ofrecerle una cita el jueves a las dos. Ese horario todavía no es definitivo: tiene que recibir una confirmación aparte.",
+   "next": "Envíenos hoy su número por correo electrónico, por favor. No necesita llenar otra vez la solicitud."
+  },
+  "branches": {
+   "status": {
+    "id": "status",
+    "question": [
+     "¿Entendí bien?",
+     "Check whether the offered appointment is confirmed"
+    ],
+    "reply": "Podemos ofrecerle una cita el jueves a las dos. Ese horario todavía no es definitivo: tiene que recibir una confirmación aparte.",
+    "detailQuestion": "What is the offer’s status?",
+    "options": [
+     "Already final because a time was named",
+     "Still provisional until separate confirmation",
+     "A rejected request that must be repeated entirely"
+    ],
+    "answer": 1,
+    "detailModel": "Podemos ofrecerle una cita el jueves a las dos. Ese horario todavía no es definitivo: tiene que recibir una confirmación aparte.",
+    "responseGoal": "Restate the provisional status and ask for the written confirmation or next step without accusing anyone.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   },
+   "next": {
+    "id": "next",
+    "question": [
+     "¿Qué debería hacer ahora?",
+     "Ask for the next practical step"
+    ],
+    "reply": "Envíenos hoy su número por correo electrónico, por favor. No necesita llenar otra vez la solicitud.",
+    "detailQuestion": "What action does the partner request?",
+    "options": [
+     "Complete every part of the form again",
+     "Attend without waiting for any confirmation",
+     "Email the number today without repeating the whole request"
+    ],
+    "answer": 2,
+    "detailModel": "Envíenos hoy su número por correo electrónico, por favor. No necesita llenar otra vez la solicitud.",
+    "responseGoal": "Confirm the targeted correction and ask how you will receive confirmation. Keep the missing contact detail separate from the appointment status.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   }
+  }
+ },
+ "preparation": {
+  "B1-appointments.writing": {
+   "range": [
+    65,
+    180
+   ],
+   "lines": [
+    {
+     "id": "history",
+     "goal": "Distinguish the request from confirmation",
+     "text": "La semana pasada llené un formulario de registro por internet, pero no recibí la confirmación. Tengo una copia del mensaje. Solo era un aviso de que habían recibido la solicitud, no una confirmación de la cita.",
+     "why": "The history reports what was submitted and received. A receipt does not establish that an appointment was assigned."
+    },
+    {
+     "id": "unresolved",
+     "goal": "Identify what remains unresolved",
+     "text": "Tengo una copia del mensaje: «Podemos ofrecerle una cita el jueves a las dos». ¿Entendí bien? Ese horario todavía no es definitivo.",
+     "why": "The offer and its qualification are repeated for checking. The reader can see that this is a question about status, not an accusation."
+    },
+    {
+     "id": "next",
+     "goal": "Request a specific written follow-up",
+     "text": "¿Qué debería hacer ahora? Por favor, envíeme la información por escrito. Por favor, envíeme la hora, la dirección y los documentos necesarios.",
+     "why": "The next step is written information with the details needed to attend. The requested details are not treated as if they have already arrived."
+    }
+   ],
+   "id": "B1-appointments.writing",
+   "model": "La semana pasada llené un formulario de registro por internet, pero no recibí la confirmación. Tengo una copia del mensaje. Solo era un aviso de que habían recibido la solicitud, no una confirmación de la cita.\n\nTengo una copia del mensaje: «Podemos ofrecerle una cita el jueves a las dos». ¿Entendí bien? Ese horario todavía no es definitivo.\n\n¿Qué debería hacer ahora? Por favor, envíeme la información por escrito. Por favor, envíeme la hora, la dirección y los documentos necesarios.",
+   "guidance": "Use the model to inspect how events, reasons and consequences connect. Then close it and plan your own account in keywords. Keep confirmed facts separate from assumptions. The length range is practice guidance, not a CEFR threshold."
+  }
+ },
+ "pattern": {
+  "explanation": "Hice la cita reports the earlier action; no recibí reports what did not arrive. ¿Habrá algún error? raises a possibility here. ¿Entendí bien? checks understanding.",
+  "phraseNumbers": [
+   1,
+   2,
+   3
+  ]
+ }
+}

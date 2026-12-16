@@ -1,5 +1,5 @@
 /* Explicit source-expression teaching. Full expressions are not word/lemma counts. */
-(()=>{'use strict';
+(()=>{'use strict';if(window.WordamiCourseContent)return;
 const base=window.WordamiSourceSupport,course=window.WordamiSkillsContent,vocab=window.WordamiVocabularyContent;
 if(!base||!course||!vocab)return;
 const authored={

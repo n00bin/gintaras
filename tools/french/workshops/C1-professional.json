@@ -1,0 +1,800 @@
+{
+ "id": "C1-professional",
+ "band": "C1",
+ "skills": {
+  "id": "C1-professional",
+  "band": "C1",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "C1-professional",
+   "title": "Clarify a professional commitment",
+   "focus": "Distinguish an estimate from a commitment and communicate uncertainty without losing accountability.",
+   "phrases": [
+    [
+     "Une date provisoire n'est pas un engagement ferme.",
+     "A provisional date is not a firm commitment."
+    ],
+    [
+     "La condition posée dans le courriel est restée en suspens.",
+     "The condition set in the email was left unresolved."
+    ],
+    [
+     "Il faut concilier les deux lectures de cet échange.",
+     "The two readings of this exchange need to be reconciled."
+    ],
+    [
+     "Je ne voudrais pas attribuer à mon collègue une promesse qu'il n'a pas faite.",
+     "I wouldn’t want to attribute to my colleague a promise he didn’t make."
+    ],
+    [
+     "Il nous faut néanmoins lever l'ambiguïté.",
+     "Nevertheless, we need to clear up the ambiguity."
+    ],
+    [
+     "Merci de préciser de quoi dépend cette échéance.",
+     "Please specify what this deadline depends on."
+    ],
+    [
+     "La responsabilité de la prochaine étape doit être clairement établie.",
+     "Responsibility for the next step must be clearly established."
+    ],
+    [
+     "Le calendrier actualisé sera transmis par écrit.",
+     "The updated schedule will be sent in writing."
+    ]
+   ],
+   "lesson": [
+    "An estimate that depends on a condition (sous réserve de…, si…) is different from a firm commitment.",
+    "Don’t invent someone’s intention when you explain an ambiguous exchange. Report what was actually said or written.",
+    "A diplomatic clarification still needs a person responsible, a next action and a time for the next update."
+   ],
+   "model": "L'équipe d'un bureau d'études fictif écrit à son client : « Nous pensons remettre le rapport vendredi, sous réserve de recevoir le cahier des charges définitif au plus tard mercredi. » Dans le compte rendu de la réunion suivante, il ne reste que ceci : « Le rapport sera prêt vendredi. » Le client y a vu un engagement ferme. L'équipe soutient qu'elle avait donné une estimation assortie d'une condition, et non une promesse. Il serait hâtif d'en conclure que quelqu'un a voulu tromper l'autre partie. Mais invoquer la bonne foi ne suffit pas non plus à dissiper le malentendu. Il faut établir quelle condition avait été posée, si elle a été remplie et qui doit confirmer la date. La médiatrice propose de corriger le compte rendu pour qu'il indique que la date est provisoire et qu'elle dépend du cahier des charges. Une autre phrase devrait préciser qui préviendra le client si l'arrivée tardive du cahier des charges modifie le calendrier.",
+   "meaning": "A fictional engineering firm’s team tells its client by email that it expects to deliver the report on Friday, provided it receives the final specifications by Wednesday at the latest. The notes of the next meeting keep only “The report will be ready on Friday”, and the client took this as a firm commitment. The team maintains that it gave an estimate with a condition attached, not a promise. It would be hasty to conclude that anyone meant to mislead the other side, but pleading good faith isn’t enough to clear up the misunderstanding either. It must be established what the condition was, whether it was met and who has to confirm the date. The mediator proposes correcting the notes and stating who will tell the client if late specifications change the schedule.",
+   "questions": [
+    [
+     "What was lost in the meeting notes?",
+     [
+      "The condition attached to the Friday estimate",
+      "The day planned for the report",
+      "The name of the client"
+     ],
+     0
+    ],
+    [
+     "What can be concluded about intentions?",
+     [
+      "The team hid the condition on purpose",
+      "It is too early to conclude that anyone meant to mislead the other side",
+      "The client pretended to misunderstand"
+     ],
+     1
+    ],
+    [
+     "What should the corrected notes make clear?",
+     [
+      "That the report will be late",
+      "That the client was wrong to rely on the notes",
+      "That the date is provisional and depends on the specifications"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Explain how the two versions differ without inventing intentions.",
+    "Distinguish confirmed facts, uncertainty and commitments.",
+    "Name a person responsible for the next step and a time for the next update."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "Le cahier des charges définitif n'est toujours pas validé ; aujourd'hui, nous ne pouvons donc pas confirmer avec certitude la date de vendredi. Cela ne signifie pas pour autant que le rapport sera forcément en retard ; cela signifie que la condition de départ n'est pas encore remplie. Je propose d'éclaircir les points en suspens d'ici demain midi, et je m'en charge. Ensuite, la responsable de l'équipe enverra un calendrier actualisé, qui distinguera ce qui est confirmé de ce qui dépend encore d'autres décisions. Une vague promesse de faire au mieux n'aiderait pas le client. Il a besoin de savoir ce que nous pouvons faire dès maintenant, ce que nous ignorons encore et quand il recevra la prochaine mise à jour.",
+  "translation": "The final specifications still haven’t been approved, so today the speaker cannot confirm Friday with certainty. That doesn’t mean the report will necessarily be late; it means the original condition hasn’t been met yet. The speaker offers to clarify the unresolved points by noon tomorrow and takes charge of it. The team leader will then send an updated schedule separating what is confirmed from what still depends on other decisions. A vague promise to do their best wouldn’t help the client, who needs to know what can be done now, what is still unknown and when the next update will come.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "Does the speaker say the report will be late?",
+    [
+     "Yes, the delay is now certain",
+     "No, the original condition simply hasn’t been met yet",
+     "No, Friday is guaranteed"
+    ],
+    1
+   ],
+   [
+    "Who will clarify the unresolved points?",
+    [
+     "The speaker",
+     "The client",
+     "The team leader"
+    ],
+    0
+   ],
+   [
+    "What happens once the points have been clarified?",
+    [
+     "The first meeting notes are sent out again unchanged",
+     "The client draws up a new schedule",
+     "The team leader sends a schedule separating confirmed items from those that still depend on decisions"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "L'équipe a-t-elle promis de remettre le rapport vendredi ?",
+    "Did the team promise to deliver the report on Friday?",
+    "Distinguish the conditional estimate from the shortened note."
+   ],
+   [
+    "Comment expliqueriez-vous la situation sans mettre en cause le client ?",
+    "How would you explain the situation without blaming the client?",
+    "Acknowledge that the client’s reading is understandable, then bring back the missing condition."
+   ],
+   [
+    "Que doit-il se passer maintenant, concrètement ?",
+    "What has to happen now, in practical terms?",
+    "Say who is responsible, what happens next and when the next update will come."
+   ]
+  ],
+  "strategies": [
+   [
+    "Une date provisoire n'est pas un engagement ferme.",
+    "A provisional date is not a firm commitment."
+   ],
+   [
+    "Il nous faut néanmoins lever l'ambiguïté.",
+    "Nevertheless, we need to clear up the ambiguity."
+   ],
+   [
+    "Le calendrier actualisé sera transmis par écrit.",
+    "The updated schedule will be sent in writing."
+   ]
+  ],
+  "production": [
+   "Brief both sides on an ambiguous professional commitment.",
+   [
+    "Report the original wording accurately.",
+    "Keep the uncertainty without suggesting that a delay is inevitable.",
+    "Make the responsibility and the next update concrete."
+   ]
+  ],
+  "mediation": "Bring together the email, the shortened meeting note and the spoken update for a decision-maker who has seen only the note.",
+  "project": {
+   "title": "A professional clarification",
+   "audience": "A client and a project team",
+   "brief": "Write a tactful message clarifying the fictional Friday estimate and what happens next.",
+   "goals": [
+    "Explain how the two versions differ without inventing intentions.",
+    "Distinguish confirmed facts, uncertainty and commitments.",
+    "Name a person responsible for the next step and a time for the next update."
+   ],
+   "range": [
+    250,
+    380
+   ]
+  },
+  "language": "fr"
+ },
+ "vocabulary": [
+  {
+   "text": "engagement",
+   "meaning": "commitment"
+  },
+  {
+   "text": "échéance",
+   "meaning": "deadline, due date"
+  },
+  {
+   "text": "cahier des charges",
+   "meaning": "specifications: the document that sets out what the client needs"
+  },
+  {
+   "text": "compte rendu",
+   "meaning": "notes, minutes (of a meeting)"
+  },
+  {
+   "text": "malentendu",
+   "meaning": "misunderstanding"
+  },
+  {
+   "text": "provisoire",
+   "meaning": "provisional, not final"
+  },
+  {
+   "text": "éclaircir",
+   "meaning": "to clarify, to clear up"
+  },
+  {
+   "text": "calendrier",
+   "meaning": "schedule, timetable; also calendar"
+  }
+ ],
+ "support": [
+  {
+   "text": "bureau d'études",
+   "meaning": "engineering or design firm, or a company’s design department",
+   "context": "L'équipe d'un bureau d'études fictif écrit à son client : « Nous pensons remettre le rapport vendredi, sous réserve de recevoir le cahier des charges définitif au plus tard mercredi. »",
+   "source": "reading"
+  },
+  {
+   "text": "nous pensons remettre",
+   "meaning": "we expect to deliver; penser + infinitive gives a plan or expectation, not a promise",
+   "context": "L'équipe d'un bureau d'études fictif écrit à son client : « Nous pensons remettre le rapport vendredi, sous réserve de recevoir le cahier des charges définitif au plus tard mercredi. »",
+   "source": "reading"
+  },
+  {
+   "text": "le rapport",
+   "meaning": "the report",
+   "context": "L'équipe d'un bureau d'études fictif écrit à son client : « Nous pensons remettre le rapport vendredi, sous réserve de recevoir le cahier des charges définitif au plus tard mercredi. »",
+   "source": "reading"
+  },
+  {
+   "text": "sous réserve de",
+   "meaning": "subject to, provided that; followed here by an infinitive",
+   "context": "L'équipe d'un bureau d'études fictif écrit à son client : « Nous pensons remettre le rapport vendredi, sous réserve de recevoir le cahier des charges définitif au plus tard mercredi. »",
+   "source": "reading"
+  },
+  {
+   "text": "définitif",
+   "meaning": "final",
+   "context": "L'équipe d'un bureau d'études fictif écrit à son client : « Nous pensons remettre le rapport vendredi, sous réserve de recevoir le cahier des charges définitif au plus tard mercredi. »",
+   "source": "reading"
+  },
+  {
+   "text": "au plus tard",
+   "meaning": "at the latest",
+   "context": "L'équipe d'un bureau d'études fictif écrit à son client : « Nous pensons remettre le rapport vendredi, sous réserve de recevoir le cahier des charges définitif au plus tard mercredi. »",
+   "source": "reading"
+  },
+  {
+   "text": "il ne reste que ceci",
+   "meaning": "all that is left is this; ne … que means “only”",
+   "context": "Dans le compte rendu de la réunion suivante, il ne reste que ceci : « Le rapport sera prêt vendredi. »",
+   "source": "reading"
+  },
+  {
+   "text": "y a vu",
+   "meaning": "saw in it, took it as; y stands for the sentence in the notes",
+   "context": "Le client y a vu un engagement ferme.",
+   "source": "reading"
+  },
+  {
+   "text": "ferme",
+   "meaning": "firm, definite",
+   "context": "Le client y a vu un engagement ferme.",
+   "source": "reading"
+  },
+  {
+   "text": "soutient qu'elle",
+   "meaning": "maintains that it (the team); from soutenir que, with qu' before a vowel",
+   "context": "L'équipe soutient qu'elle avait donné une estimation assortie d'une condition, et non une promesse.",
+   "source": "reading"
+  },
+  {
+   "text": "assortie d'une condition",
+   "meaning": "with a condition attached",
+   "context": "L'équipe soutient qu'elle avait donné une estimation assortie d'une condition, et non une promesse.",
+   "source": "reading"
+  },
+  {
+   "text": "hâtif",
+   "meaning": "hasty, too quick",
+   "context": "Il serait hâtif d'en conclure que quelqu'un a voulu tromper l'autre partie.",
+   "source": "reading"
+  },
+  {
+   "text": "tromper",
+   "meaning": "to mislead, to deceive",
+   "context": "Il serait hâtif d'en conclure que quelqu'un a voulu tromper l'autre partie.",
+   "source": "reading"
+  },
+  {
+   "text": "invoquer la bonne foi",
+   "meaning": "to plead good faith",
+   "context": "Mais invoquer la bonne foi ne suffit pas non plus à dissiper le malentendu.",
+   "source": "reading"
+  },
+  {
+   "text": "ne suffit pas non plus",
+   "meaning": "isn’t enough either; non plus is “either” in a negative sentence",
+   "context": "Mais invoquer la bonne foi ne suffit pas non plus à dissiper le malentendu.",
+   "source": "reading"
+  },
+  {
+   "text": "dissiper",
+   "meaning": "to clear up (a misunderstanding, a doubt)",
+   "context": "Mais invoquer la bonne foi ne suffit pas non plus à dissiper le malentendu.",
+   "source": "reading"
+  },
+  {
+   "text": "établir",
+   "meaning": "to establish, to find out for certain",
+   "context": "Il faut établir quelle condition avait été posée, si elle a été remplie et qui doit confirmer la date.",
+   "source": "reading"
+  },
+  {
+   "text": "remplie",
+   "meaning": "met, fulfilled (of a condition); from remplir, “to fill”",
+   "context": "Il faut établir quelle condition avait été posée, si elle a été remplie et qui doit confirmer la date.",
+   "source": "reading"
+  },
+  {
+   "text": "la médiatrice",
+   "meaning": "the mediator (a woman); a man would be le médiateur",
+   "context": "La médiatrice propose de corriger le compte rendu pour qu'il indique que la date est provisoire et qu'elle dépend du cahier des charges.",
+   "source": "reading"
+  },
+  {
+   "text": "préviendra",
+   "meaning": "will tell, will let know; from prévenir",
+   "context": "Une autre phrase devrait préciser qui préviendra le client si l'arrivée tardive du cahier des charges modifie le calendrier.",
+   "source": "reading"
+  },
+  {
+   "text": "l'arrivée tardive",
+   "meaning": "the late arrival",
+   "context": "Une autre phrase devrait préciser qui préviendra le client si l'arrivée tardive du cahier des charges modifie le calendrier.",
+   "source": "reading"
+  },
+  {
+   "text": "toujours pas",
+   "meaning": "still not",
+   "context": "Le cahier des charges définitif n'est toujours pas validé ; aujourd'hui, nous ne pouvons donc pas confirmer avec certitude la date de vendredi.",
+   "source": "listen"
+  },
+  {
+   "text": "validé",
+   "meaning": "approved, signed off",
+   "context": "Le cahier des charges définitif n'est toujours pas validé ; aujourd'hui, nous ne pouvons donc pas confirmer avec certitude la date de vendredi.",
+   "source": "listen"
+  },
+  {
+   "text": "avec certitude",
+   "meaning": "with certainty",
+   "context": "Le cahier des charges définitif n'est toujours pas validé ; aujourd'hui, nous ne pouvons donc pas confirmer avec certitude la date de vendredi.",
+   "source": "listen"
+  },
+  {
+   "text": "pour autant",
+   "meaning": "for all that; after a negative, it stops the listener from drawing the wrong conclusion",
+   "context": "Cela ne signifie pas pour autant que le rapport sera forcément en retard ; cela signifie que la condition de départ n'est pas encore remplie.",
+   "source": "listen"
+  },
+  {
+   "text": "forcément",
+   "meaning": "necessarily, inevitably",
+   "context": "Cela ne signifie pas pour autant que le rapport sera forcément en retard ; cela signifie que la condition de départ n'est pas encore remplie.",
+   "source": "listen"
+  },
+  {
+   "text": "en retard",
+   "meaning": "late; a delay is un retard, while un délai is the time allowed",
+   "context": "Cela ne signifie pas pour autant que le rapport sera forcément en retard ; cela signifie que la condition de départ n'est pas encore remplie.",
+   "source": "listen"
+  },
+  {
+   "text": "la condition de départ",
+   "meaning": "the original condition",
+   "context": "Cela ne signifie pas pour autant que le rapport sera forcément en retard ; cela signifie que la condition de départ n'est pas encore remplie.",
+   "source": "listen"
+  },
+  {
+   "text": "en suspens",
+   "meaning": "unresolved, still open",
+   "context": "Je propose d'éclaircir les points en suspens d'ici demain midi, et je m'en charge.",
+   "source": "listen"
+  },
+  {
+   "text": "d'ici demain midi",
+   "meaning": "by noon tomorrow",
+   "context": "Je propose d'éclaircir les points en suspens d'ici demain midi, et je m'en charge.",
+   "source": "listen"
+  },
+  {
+   "text": "je m'en charge",
+   "meaning": "I’ll take care of it; en stands for the task just mentioned",
+   "context": "Je propose d'éclaircir les points en suspens d'ici demain midi, et je m'en charge.",
+   "source": "listen"
+  },
+  {
+   "text": "la responsable de l'équipe",
+   "meaning": "the team leader (a woman)",
+   "context": "Ensuite, la responsable de l'équipe enverra un calendrier actualisé, qui distinguera ce qui est confirmé de ce qui dépend encore d'autres décisions.",
+   "source": "listen"
+  },
+  {
+   "text": "actualisé",
+   "meaning": "updated; actuel means “current”, not “actual”",
+   "context": "Ensuite, la responsable de l'équipe enverra un calendrier actualisé, qui distinguera ce qui est confirmé de ce qui dépend encore d'autres décisions.",
+   "source": "listen"
+  },
+  {
+   "text": "distinguera",
+   "meaning": "will distinguish; distinguer une chose d'une autre is “to distinguish one thing from another”",
+   "context": "Ensuite, la responsable de l'équipe enverra un calendrier actualisé, qui distinguera ce qui est confirmé de ce qui dépend encore d'autres décisions.",
+   "source": "listen"
+  },
+  {
+   "text": "faire au mieux",
+   "meaning": "to do one’s best, to do what one can",
+   "context": "Une vague promesse de faire au mieux n'aiderait pas le client.",
+   "source": "listen"
+  },
+  {
+   "text": "dès maintenant",
+   "meaning": "right now, starting now",
+   "context": "Il a besoin de savoir ce que nous pouvons faire dès maintenant, ce que nous ignorons encore et quand il recevra la prochaine mise à jour.",
+   "source": "listen"
+  },
+  {
+   "text": "nous ignorons",
+   "meaning": "we don’t know; ignorer usually means “not to know”, rather than “to ignore”",
+   "context": "Il a besoin de savoir ce que nous pouvons faire dès maintenant, ce que nous ignorons encore et quand il recevra la prochaine mise à jour.",
+   "source": "listen"
+  },
+  {
+   "text": "la prochaine mise à jour",
+   "meaning": "the next update",
+   "context": "Il a besoin de savoir ce que nous pouvons faire dès maintenant, ce que nous ignorons encore et quand il recevra la prochaine mise à jour.",
+   "source": "listen"
+  },
+  {
+   "text": "mettre en cause",
+   "meaning": "to blame, to call into question",
+   "context": "Comment expliqueriez-vous la situation sans mettre en cause le client ?",
+   "source": "partner"
+  },
+  {
+   "text": "concrètement",
+   "meaning": "in practical terms",
+   "context": "Que doit-il se passer maintenant, concrètement ?",
+   "source": "partner"
+  },
+  {
+   "text": "posée",
+   "meaning": "set, laid down (of a condition); from poser",
+   "context": "La condition posée dans le courriel est restée en suspens.",
+   "source": "phrase"
+  },
+  {
+   "text": "courriel",
+   "meaning": "email, the formal word; in everyday speech people say un mail",
+   "context": "La condition posée dans le courriel est restée en suspens.",
+   "source": "phrase"
+  },
+  {
+   "text": "concilier",
+   "meaning": "to reconcile, to make compatible",
+   "context": "Il faut concilier les deux lectures de cet échange.",
+   "source": "phrase"
+  },
+  {
+   "text": "lectures",
+   "meaning": "readings, interpretations; a lecture is un cours or une conférence",
+   "context": "Il faut concilier les deux lectures de cet échange.",
+   "source": "phrase"
+  },
+  {
+   "text": "attribuer à",
+   "meaning": "to attribute to, to say that something comes from someone",
+   "context": "Je ne voudrais pas attribuer à mon collègue une promesse qu'il n'a pas faite.",
+   "source": "phrase"
+  },
+  {
+   "text": "il nous faut",
+   "meaning": "we need to; more formal than nous devons",
+   "context": "Il nous faut néanmoins lever l'ambiguïté.",
+   "source": "strategy"
+  },
+  {
+   "text": "néanmoins",
+   "meaning": "nevertheless",
+   "context": "Il nous faut néanmoins lever l'ambiguïté.",
+   "source": "strategy"
+  },
+  {
+   "text": "lever l'ambiguïté",
+   "meaning": "to clear up the ambiguity; lever is literally “to lift”",
+   "context": "Il nous faut néanmoins lever l'ambiguïté.",
+   "source": "strategy"
+  },
+  {
+   "text": "merci de préciser",
+   "meaning": "please specify, a polite instruction in professional messages",
+   "context": "Merci de préciser de quoi dépend cette échéance.",
+   "source": "phrase"
+  },
+  {
+   "text": "étape",
+   "meaning": "step, stage",
+   "context": "La responsabilité de la prochaine étape doit être clairement établie.",
+   "source": "phrase"
+  },
+  {
+   "text": "transmis",
+   "meaning": "sent, passed on; from transmettre",
+   "context": "Le calendrier actualisé sera transmis par écrit.",
+   "source": "strategy"
+  }
+ ],
+ "transfer": {
+  "title": "Interpret another professional clarification",
+  "documentKind": "A project message about conditions, commitments and updates",
+  "variants": [
+   {
+    "id": "conditional-friday-not-promise",
+    "text": "L'équipe avait écrit à son client : « Nous pensons remettre le rapport vendredi, sous réserve de recevoir le cahier des charges définitif au plus tard mercredi. » Dans le compte rendu de la réunion suivante, il ne reste que ceci : « Le rapport sera prêt vendredi. » Le client y a vu un engagement ferme. La condition posée dans le courriel est restée en suspens. Il serait hâtif d'en conclure que quelqu'un a voulu tromper l'autre partie. Mais invoquer la bonne foi ne suffit pas non plus à dissiper le malentendu. Il faut établir quelle condition avait été posée, si elle a été remplie et qui doit confirmer la date.",
+    "questions": [
+     {
+      "prompt": "What changed between the email and the meeting notes?",
+      "options": [
+       "Friday was replaced by another day",
+       "The condition attached to the estimate disappeared",
+       "The specifications were described as final"
+      ],
+      "answer": 1,
+      "model": "il ne reste que ceci : « Le rapport sera prêt vendredi. »",
+      "explanation": "The day is the same, but without sous réserve de the sentence sounds like a firm commitment."
+     },
+     {
+      "prompt": "What judgement about intentions is justified?",
+      "options": [
+       "The team deliberately misled the client",
+       "The client deliberately ignored the condition",
+       "It is too early to conclude that anyone meant to mislead"
+      ],
+      "answer": 2,
+      "model": "Il serait hâtif d'en conclure que quelqu'un a voulu tromper l'autre partie.",
+      "explanation": "A misunderstanding doesn’t prove an intention. Hâtif warns against concluding too quickly."
+     },
+     {
+      "prompt": "What does a useful clarification need to establish?",
+      "options": [
+       "The condition, whether it was met and who has to confirm the date",
+       "Who should apologise to the client first",
+       "How the report could be finished before Wednesday"
+      ],
+      "answer": 0,
+      "model": "quelle condition avait été posée, si elle a été remplie et qui doit confirmer la date.",
+      "explanation": "The aim is to bring back what the date depended on and to name the person who decides next."
+     }
+    ]
+   },
+   {
+    "id": "noon-details-update",
+    "text": "Le cahier des charges définitif n'est toujours pas validé ; aujourd'hui, nous ne pouvons donc pas confirmer avec certitude la date de vendredi. Cela ne signifie pas pour autant que le rapport sera forcément en retard ; cela signifie que la condition de départ n'est pas encore remplie. Je propose d'éclaircir les points en suspens d'ici demain midi, et je m'en charge. Le calendrier actualisé sera ensuite transmis par écrit. Une vague promesse de faire au mieux n'aiderait pas le client. Il a besoin de savoir ce que nous pouvons faire dès maintenant, ce que nous ignorons encore et quand il recevra la prochaine mise à jour.",
+    "questions": [
+     {
+      "prompt": "What can be concluded about Friday?",
+      "options": [
+       "It can’t be confirmed yet, but a delay isn’t inevitable",
+       "It is now a firm commitment",
+       "It has been cancelled"
+      ],
+      "answer": 0,
+      "model": "Cela ne signifie pas pour autant que le rapport sera forcément en retard",
+      "explanation": "Not being able to confirm a date and announcing a delay are two different things. Pour autant marks the limit."
+     },
+     {
+      "prompt": "Who is responsible for the immediate task?",
+      "options": [
+       "The client, who must approve the specifications tomorrow",
+       "The speaker, who will clarify the unresolved points by noon tomorrow",
+       "The whole team, with no one in particular in charge"
+      ],
+      "answer": 1,
+      "model": "Je propose d'éclaircir les points en suspens d'ici demain midi, et je m'en charge.",
+      "explanation": "Je m'en charge is a personal commitment: “I’ll take care of it”. D'ici demain midi gives the time limit."
+     },
+     {
+      "prompt": "What kind of communication does the speaker want?",
+      "options": [
+       "A general assurance that everyone will do their best",
+       "A message only once everything has been settled",
+       "A written update that says what can be done, what is still unknown and when the next update will come"
+      ],
+      "answer": 2,
+      "model": "ce que nous pouvons faire dès maintenant, ce que nous ignorons encore et quand il recevra la prochaine mise à jour.",
+      "explanation": "A useful update shows separately what is being done, what is still unknown and when the next update will come."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Follow another spoken project clarification",
+  "documentKind": "A professional update separating an estimate from a promise",
+  "variants": [
+   {
+    "id": "condition-not-met-noon",
+    "text": "Le cahier des charges définitif n'est toujours pas validé ; aujourd'hui, nous ne pouvons donc pas confirmer avec certitude la date de vendredi. Cela ne signifie pas pour autant que le rapport sera forcément en retard ; cela signifie que la condition de départ n'est pas encore remplie. Je propose d'éclaircir les points en suspens d'ici demain midi, et je m'en charge. Ensuite, la responsable de l'équipe enverra un calendrier actualisé, qui distinguera ce qui est confirmé de ce qui dépend encore d'autres décisions. La responsabilité de la prochaine étape doit être clairement établie.",
+    "questions": [
+     {
+      "prompt": "What exactly is the position on Friday?",
+      "options": [
+       "It is confirmed without conditions",
+       "It can’t be confirmed with certainty yet, but a delay isn’t inevitable",
+       "The client has refused that date"
+      ],
+      "answer": 1,
+      "model": "nous ne pouvons donc pas confirmer avec certitude la date de vendredi.",
+      "explanation": "The specifications haven’t been approved, so the date can’t be confirmed. That doesn’t prove there will be a delay."
+     },
+     {
+      "prompt": "What is the next task, and who will do it?",
+      "options": [
+       "The speaker will clarify the unresolved points by noon tomorrow",
+       "The client will approve the report by Friday",
+       "The team leader will write the specifications today"
+      ],
+      "answer": 0,
+      "model": "Je propose d'éclaircir les points en suspens d'ici demain midi, et je m'en charge.",
+      "explanation": "This comes first. The team leader’s updated schedule comes afterwards: ensuite."
+     },
+     {
+      "prompt": "What must the updated schedule distinguish?",
+      "options": [
+       "Finished tasks and cancelled tasks",
+       "The client’s work and the team’s work",
+       "What is confirmed and what still depends on other decisions"
+      ],
+      "answer": 2,
+      "model": "ce qui est confirmé de ce qui dépend encore d'autres décisions.",
+      "explanation": "Distinguer … de separates two levels of certainty, so that not everything sounds settled."
+     }
+    ],
+    "voice": "Achernar"
+   },
+   {
+    "id": "restore-record-not-blame",
+    "text": "Une date provisoire n'est pas un engagement ferme. La condition posée dans le courriel est restée en suspens. Il faut concilier les deux lectures de cet échange. Je ne voudrais pas attribuer à mon collègue une promesse qu'il n'a pas faite. Il nous faut néanmoins lever l'ambiguïté. La médiatrice propose de corriger le compte rendu pour qu'il indique que la date est provisoire et qu'elle dépend du cahier des charges. Une autre phrase devrait préciser qui préviendra le client si l'arrivée tardive du cahier des charges modifie le calendrier.",
+    "questions": [
+     {
+      "prompt": "What does the speaker want to avoid?",
+      "options": [
+       "Attributing to a colleague a promise he didn’t make",
+       "Mentioning the condition in the email",
+       "Saying who will contact the client"
+      ],
+      "answer": 0,
+      "model": "Je ne voudrais pas attribuer à mon collègue une promesse qu'il n'a pas faite.",
+      "explanation": "The speaker is careful about the colleague, but néanmoins shows that the ambiguity still has to be cleared up."
+     },
+     {
+      "prompt": "What must the corrected meeting notes say?",
+      "options": [
+       "That the date can no longer change",
+       "That the date is provisional and depends on the specifications",
+       "That the client misunderstood the email"
+      ],
+      "answer": 1,
+      "model": "la date est provisoire et qu'elle dépend du cahier des charges.",
+      "explanation": "The missing condition affects the client’s decisions, so it can’t be left out as a minor detail."
+     },
+     {
+      "prompt": "What else should be stated?",
+      "options": [
+       "Who wrote the first version of the notes",
+       "Who will pay if the report is late",
+       "Who will tell the client if late specifications change the schedule"
+      ],
+      "answer": 2,
+      "model": "qui préviendra le client si l'arrivée tardive du cahier des charges modifie le calendrier.",
+      "explanation": "Naming the person who will tell the client makes the next step concrete."
+     }
+    ],
+    "voice": "Iapetus"
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Clarify a conditional estimate",
+  "goal": "Check whether a promise was really made, or ask who has to do what next.",
+  "supportMode": "intent_first",
+  "selectionGuide": "Choose the purpose of your question, then formulate it yourself. A prepared question frame and audio model are optional. Your selection drives the recorded reply; the app does not interpret your voice.",
+  "sourceGuide": "Hear the unit’s familiar message as background. In this exchange, use a question to clarify or challenge the speaker’s arrangement or reasoning. This reuses prepared material.",
+  "questionTitle": "2 · Ask, clarify or challenge",
+  "replyTitle": "3 · Hear the partner’s reply",
+  "questionGuide": "Choose an intention. Ask in your own words before opening a frame if you can. Valid paraphrases are welcome; the app records your practice without grading speech meaning.",
+  "questionRecordingPrompt": "Record a question that achieves the selected intention. You may use your own formulation.",
+  "questionReview": "I replayed my question and checked that it achieved the selected intention clearly.",
+  "questions": [
+   [
+    "promise",
+    "L'équipe a-t-elle promis de remettre le rapport vendredi ?",
+    "Did the team promise to deliver the report on Friday?"
+   ],
+   [
+    "next",
+    "Que doit-il se passer maintenant, concrètement ?",
+    "What has to happen now, in practical terms?"
+   ]
+  ],
+  "replies": {
+   "promise": "Une date provisoire n'est pas un engagement ferme. La condition posée dans le courriel est restée en suspens. Cela ne signifie pas pour autant que le rapport sera forcément en retard.",
+   "next": "Je propose d'éclaircir les points en suspens d'ici demain midi, et je m'en charge. Ensuite, la responsable de l'équipe enverra un calendrier actualisé."
+  },
+  "branches": {
+   "promise": {
+    "id": "promise",
+    "question": [
+     "L'équipe a-t-elle promis de remettre le rapport vendredi ?",
+     "Did the team promise to deliver the report on Friday?"
+    ],
+    "reply": "Une date provisoire n'est pas un engagement ferme. La condition posée dans le courriel est restée en suspens. Cela ne signifie pas pour autant que le rapport sera forcément en retard.",
+    "detailQuestion": "Which distinction does your partner make?",
+    "options": [
+     "An unconfirmed date doesn’t mean a delay is inevitable",
+     "A provisional date is as binding as a firm one",
+     "An unresolved condition means that Friday is cancelled"
+    ],
+    "answer": 0,
+    "detailModel": "Une date provisoire n'est pas un engagement ferme. La condition posée dans le courriel est restée en suspens. Cela ne signifie pas pour autant que le rapport sera forcément en retard.",
+    "responseGoal": "Explain the conditional estimate tactfully. Show that the client’s reading is understandable, and don’t invent anyone’s intentions.",
+    "responseContext": "Use the reply you actually heard. When you respond, keep its conditions and its limits.",
+    "responseReview": "I replayed my response and checked that it answered this reply without making its claims stronger or weaker."
+   },
+   "next": {
+    "id": "next",
+    "question": [
+     "Que doit-il se passer maintenant, concrètement ?",
+     "What has to happen now, in practical terms?"
+    ],
+    "reply": "Je propose d'éclaircir les points en suspens d'ici demain midi, et je m'en charge. Ensuite, la responsable de l'équipe enverra un calendrier actualisé.",
+    "detailQuestion": "Who does what next?",
+    "options": [
+     "The client approves the schedule, then the speaker sends it",
+     "Your partner clarifies the unresolved points by noon tomorrow, then the team leader sends an updated schedule",
+     "The team leader clarifies the unresolved points, then your partner sends the report"
+    ],
+    "answer": 1,
+    "detailModel": "Je propose d'éclaircir les points en suspens d'ici demain midi, et je m'en charge. Ensuite, la responsable de l'équipe enverra un calendrier actualisé.",
+    "responseGoal": "Sum up who is responsible now and what will be sent next. Keep commitments separate from what is still undecided.",
+    "responseContext": "Use the reply you actually heard. When you respond, keep its conditions and its limits.",
+    "responseReview": "I replayed my response and checked that it answered this reply without making its claims stronger or weaker."
+   }
+  }
+ },
+ "preparation": {
+  "C1-professional.writing": {
+   "range": [
+    170,
+    390
+   ],
+   "lines": [
+    {
+     "id": "difference",
+     "goal": "Explain the two versions without inventing intentions",
+     "text": "Dans son courriel, l'équipe écrivait : « Nous pensons remettre le rapport vendredi, sous réserve de recevoir le cahier des charges définitif au plus tard mercredi. » Dans le compte rendu de la réunion suivante, il ne reste que ceci : « Le rapport sera prêt vendredi. » Le client y a vu un engagement ferme. L'équipe soutient qu'elle avait donné une estimation assortie d'une condition, et non une promesse. Il serait hâtif d'en conclure que quelqu'un a voulu tromper l'autre partie. Mais invoquer la bonne foi ne suffit pas non plus à dissiper le malentendu.",
+     "why": "The condition in the email and the shortened note explain the misunderstanding. The model doesn’t claim that either side deliberately misled the other."
+    },
+    {
+     "id": "status",
+     "goal": "Distinguish uncertainty from an inevitable delay",
+     "text": "Le cahier des charges définitif n'est toujours pas validé ; aujourd'hui, on ne peut donc pas confirmer avec certitude la date de vendredi. Cela ne signifie pas pour autant que le rapport sera forcément en retard ; cela signifie que la condition de départ n'est pas encore remplie. Une date provisoire n'est pas un engagement ferme.",
+     "why": "The specifications haven’t been approved yet, so Friday can’t be confirmed with certainty. That doesn’t prove that the report will be late."
+    },
+    {
+     "id": "responsibility",
+     "goal": "Name the next action, the person responsible and the next update",
+     "text": "Je propose d'éclaircir les points en suspens d'ici demain midi, et je m'en charge. Ensuite, la responsable de l'équipe enverra, demain en fin de journée, un calendrier actualisé, qui distinguera ce qui est confirmé de ce qui dépend encore d'autres décisions. Il précisera aussi ce qui peut être fait dès maintenant, ce que l'on ignore encore et quand le client recevra la prochaine mise à jour. Je propose aussi de corriger le compte rendu pour qu'il indique que la date est provisoire et qu'elle dépend du cahier des charges. Si l'arrivée tardive du cahier des charges modifie le calendrier, la responsable de l'équipe préviendra le client. D'ici là, la date de vendredi reste provisoire.",
+     "why": "A person, a time limit and an updated schedule replace a vague promise to do one’s best. The last sentence keeps Friday provisional: d'ici là means “until then”."
+    }
+   ],
+   "id": "C1-professional.writing",
+   "model": "Dans son courriel, l'équipe écrivait : « Nous pensons remettre le rapport vendredi, sous réserve de recevoir le cahier des charges définitif au plus tard mercredi. » Dans le compte rendu de la réunion suivante, il ne reste que ceci : « Le rapport sera prêt vendredi. » Le client y a vu un engagement ferme. L'équipe soutient qu'elle avait donné une estimation assortie d'une condition, et non une promesse. Il serait hâtif d'en conclure que quelqu'un a voulu tromper l'autre partie. Mais invoquer la bonne foi ne suffit pas non plus à dissiper le malentendu.\n\nLe cahier des charges définitif n'est toujours pas validé ; aujourd'hui, on ne peut donc pas confirmer avec certitude la date de vendredi. Cela ne signifie pas pour autant que le rapport sera forcément en retard ; cela signifie que la condition de départ n'est pas encore remplie. Une date provisoire n'est pas un engagement ferme.\n\nJe propose d'éclaircir les points en suspens d'ici demain midi, et je m'en charge. Ensuite, la responsable de l'équipe enverra, demain en fin de journée, un calendrier actualisé, qui distinguera ce qui est confirmé de ce qui dépend encore d'autres décisions. Il précisera aussi ce qui peut être fait dès maintenant, ce que l'on ignore encore et quand le client recevra la prochaine mise à jour. Je propose aussi de corriger le compte rendu pour qu'il indique que la date est provisoire et qu'elle dépend du cahier des charges. Si l'arrivée tardive du cahier des charges modifie le calendrier, la responsable de l'équipe préviendra le client. D'ici là, la date de vendredi reste provisoire.",
+   "guidance": "Choose an organisation that serves this reader. Say which source holds which position, keep what was observed apart from what you infer, and show how the uncertainty affects the decision. Write from an outline before you look at the model; other well-supported interpretations can be just as good. The suggested length is practice guidance, not a test of level."
+  }
+ },
+ "pattern": {
+  "explanation": "Provisoire and ferme separate an estimate from a commitment. Je ne voudrais pas, in the conditional, is a tactful “I wouldn’t want to”; attribuer une promesse à quelqu'un means attributing a promise to someone. Néanmoins then keeps the need to act: il nous faut + infinitive is a formal way to say “we need to”.",
+  "phraseNumbers": [
+   0,
+   3,
+   4
+  ]
+ }
+}

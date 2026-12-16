@@ -36,7 +36,8 @@ const lessons={
   line('bus','Give a useful bus detail',lt?'Autobusas atvažiuoja vienuoliktą.':'El autobús llega a las once.','The arrival time adds a practical transport detail; a learned ticket instruction is another valid choice.')
  ]}
 };
-for(const [id,lesson] of Object.entries(lessons)){
+if(window.WordamiCourseContent){for(const id of Object.keys(lessons))delete lessons[id];for(const u of WordamiCourseContent.units)Object.assign(lessons,u.preparation);}
+else for(const [id,lesson] of Object.entries(lessons)){
  lesson.id=id;lesson.model=lesson.lines.map(l=>l.text).join(' ');
  lesson.guidance='Use the information your reader needs. A short, complete message is fine; the suggested length is practice guidance, not a CEFR requirement.';
 }

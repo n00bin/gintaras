@@ -1,6 +1,6 @@
 /* A2 adds connected reasons, alternatives, conditions and responsibilities to familiar messages. */
 (()=>{
-'use strict';
+'use strict';if(window.WordamiCourseContent)return;
 const api=window.WordamiWritingPreparation;if(!api)return;
 const lt=LANG.code==='lt',line=(id,goal,text,why)=>({id,goal,text,why});
 const lessons={

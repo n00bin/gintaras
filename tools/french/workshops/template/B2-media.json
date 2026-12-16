@@ -1,0 +1,776 @@
+{
+ "id": "B2-media",
+ "band": "B2",
+ "skills": {
+  "id": "B2-media",
+  "band": "B2",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "B2-media",
+   "title": "Read a report critically",
+   "focus": "Distinguish a reported association from a causal claim and communicate a correction fairly.",
+   "phrases": [
+    [
+     "El titular simplifica la conclusión del estudio.",
+     "The headline simplifies the study’s conclusion."
+    ],
+    [
+     "Esto muestra una relación, no una causa.",
+     "This shows an association, not a cause."
+    ],
+    [
+     "En la encuesta solo participaron voluntarios.",
+     "Only volunteers took part in the survey."
+    ],
+    [
+     "También son posibles otras explicaciones.",
+     "Other explanations are possible."
+    ],
+    [
+     "Habría que consultar la fuente original.",
+     "The original source should be checked."
+    ],
+    [
+     "Esta afirmación va más allá de los datos presentados.",
+     "This claim goes beyond the data presented."
+    ],
+    [
+     "Aun así, el resultado puede ser útil.",
+     "Nevertheless, the result may be useful."
+    ],
+    [
+     "La corrección debería ser claramente visible.",
+     "The correction should be clearly visible."
+    ]
+   ],
+   "lesson": [
+    "An association describes how things vary together; it does not by itself establish what caused what.",
+    "A limited sample can still provide useful information, but may not represent everyone.",
+    "A fair correction preserves what the evidence supports instead of reversing an overstatement into an opposite certainty."
+   ],
+   "model": "El titular de un portal de noticias ficticio anuncia: «Caminar hace más feliz a la gente». El artículo describe una encuesta voluntaria: quienes caminaban más a menudo valoraban mejor su bienestar. Sin embargo, la encuesta no mostró que caminar causara esa diferencia. Quizá las personas que ya se sienten mejor salen más de casa, o quizá otros factores influyen en ambas cosas. Además, los participantes decidieron por su cuenta responder. Eso no vuelve inútil la encuesta. Puede sugerir una investigación más precisa e indicar qué preguntas conviene formular. Aun así, el artículo debería distinguir la relación observada de una explicación causal. Un titular más exacto comunicaría el resultado de la encuesta sin fingir que ya existe una explicación definitiva.",
+   "meaning": "A fictional headline claims walking causes happiness, but its voluntary survey shows only an association between walking frequency and reported wellbeing. Reverse causation and other factors remain possible; volunteers may be unrepresentative. The survey can still suggest further questions. A fair headline should report the association without claiming established causation.",
+   "questions": [
+    [
+     "What does the survey directly establish?",
+     [
+      "An association in volunteers’ responses",
+      "A universal cause of happiness",
+      "The absence of any other explanation"
+     ],
+     0
+    ],
+    [
+     "Why does self-selection matter?",
+     [
+      "It makes every answer false",
+      "The sample may not represent everyone",
+      "It proves walking has no effect"
+     ],
+     1
+    ],
+    [
+     "Which correction preserves the evidence?",
+     [
+      "Walking never affects wellbeing",
+      "All surveys must be removed",
+      "Survey respondents who walk more report better wellbeing"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Identify the unsupported claim.",
+    "State what the evidence actually supports.",
+    "Explain the correction and one concrete editorial safeguard."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "La redacción cambió el titular sobre las caminatas. La nueva versión deja claro que hablamos de una encuesta, no de un efecto demostrado. Añadimos una explicación de por qué la formulación anterior era demasiado fuerte. Algunos lectores propusieron eliminar el artículo, pero decidimos conservarlo con una corrección visible. Así se puede entender tanto el error original como su rectificación. En adelante, antes de publicar una afirmación causal, tendremos que comprobar qué tipo de datos la respalda. Eso no garantizará que nunca cometamos errores, pero ofrece una medida concreta para reducir la posibilidad de repetirlos.",
+  "translation": "Editors revised the headline, explained the overstatement and retained the article with a visible correction rather than deleting it. They will check the type of evidence behind future causal claims. This reduces risk but does not guarantee error-free reporting.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "What did the editors decide?",
+    [
+     "Delete all evidence of the error",
+     "Retain the article with a visible correction",
+     "Keep the original headline unchanged"
+    ],
+    1
+   ],
+   [
+    "Why explain the old wording?",
+    [
+     "To make the error and correction understandable",
+     "To claim the original headline was precise",
+     "To blame all readers"
+    ],
+    0
+   ],
+   [
+    "What does the new checking procedure promise?",
+    [
+     "Perfect accuracy forever",
+     "Proof of a causal effect",
+     "A concrete reduction in a recurring risk"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "¿Qué mostró realmente esta encuesta?",
+    "What did this survey actually show?",
+    "State the association without turning it into a cause."
+   ],
+   [
+    "¿Significa eso que todo el artículo carece de valor?",
+    "Does that mean the whole article is worthless?",
+    "Correct the overstatement while explaining a legitimate use."
+   ],
+   [
+    "¿Cómo deberíamos publicar la corrección?",
+    "How should we publish the correction?",
+    "Propose a transparent correction and a preventive step."
+   ]
+  ],
+  "strategies": [
+   [
+    "El titular simplifica la conclusión del estudio.",
+    "The headline simplifies the study’s conclusion."
+   ],
+   [
+    "Habría que consultar la fuente original.",
+    "The original source should be checked."
+   ],
+   [
+    "La corrección debería ser claramente visible.",
+    "The correction should be clearly visible."
+   ]
+  ],
+  "production": [
+   "Explain a misleading report and propose a fair correction.",
+   [
+    "Separate the reported finding from the causal claim.",
+    "Acknowledge a meaningful limitation.",
+    "Preserve useful information while recommending a correction."
+   ]
+  ],
+  "mediation": "Explain to a reader both why the original headline was misleading and why the editors kept the corrected article.",
+  "project": {
+   "title": "A transparent correction",
+   "audience": "Readers of a fictional news site",
+   "brief": "Write a correction note that explains an overstatement without inventing the opposite conclusion.",
+   "goals": [
+    "Identify the unsupported claim.",
+    "State what the evidence actually supports.",
+    "Explain the correction and one concrete editorial safeguard."
+   ],
+   "range": [
+    180,
+    270
+   ]
+  },
+  "language": "es"
+ },
+ "vocabulary": [
+  {
+   "text": "titular",
+   "meaning": "headline"
+  },
+  {
+   "text": "encuesta",
+   "meaning": "survey"
+  },
+  {
+   "text": "voluntaria",
+   "meaning": "voluntary"
+  },
+  {
+   "text": "relación",
+   "meaning": "association"
+  },
+  {
+   "text": "causa",
+   "meaning": "cause"
+  },
+  {
+   "text": "corrección",
+   "meaning": "correction"
+  },
+  {
+   "text": "fuente",
+   "meaning": "source"
+  },
+  {
+   "text": "explicaciones",
+   "meaning": "explanations"
+  }
+ ],
+ "support": [
+  {
+   "text": "El titular de un portal de noticias ficticio anuncia: «Caminar hace más feliz a la gente».",
+   "meaning": "A fictional news portal headline announces that walking makes people happier.",
+   "context": "El titular de un portal de noticias ficticio anuncia: «Caminar hace más feliz a la gente».",
+   "source": "reading"
+  },
+  {
+   "text": "El artículo describe una encuesta voluntaria: quienes caminaban más a menudo valoraban mejor su bienestar.",
+   "meaning": "The article describes a voluntary survey: those who walked more often rated their wellbeing more highly.",
+   "context": "El artículo describe una encuesta voluntaria: quienes caminaban más a menudo valoraban mejor su bienestar.",
+   "source": "reading"
+  },
+  {
+   "text": "Sin embargo, la encuesta no mostró que caminar causara esa diferencia.",
+   "meaning": "However, the survey did not show that walking caused that difference.",
+   "context": "Sin embargo, la encuesta no mostró que caminar causara esa diferencia.",
+   "source": "reading"
+  },
+  {
+   "text": "Quizá las personas que ya se sienten mejor salen más de casa, o quizá otros factores influyen en ambas cosas.",
+   "meaning": "Perhaps people who already feel better go out more, or other factors affect both things.",
+   "context": "Quizá las personas que ya se sienten mejor salen más de casa, o quizá otros factores influyen en ambas cosas.",
+   "source": "reading"
+  },
+  {
+   "text": "Además, los participantes decidieron por su cuenta responder.",
+   "meaning": "Moreover, the participants chose for themselves to respond.",
+   "context": "Además, los participantes decidieron por su cuenta responder.",
+   "source": "reading"
+  },
+  {
+   "text": "Eso no vuelve inútil la encuesta.",
+   "meaning": "That does not make the survey useless.",
+   "context": "Eso no vuelve inútil la encuesta.",
+   "source": "reading"
+  },
+  {
+   "text": "Puede sugerir una investigación más precisa e indicar qué preguntas conviene formular.",
+   "meaning": "It can suggest a more precise investigation and indicate which questions should be asked.",
+   "context": "Puede sugerir una investigación más precisa e indicar qué preguntas conviene formular.",
+   "source": "reading"
+  },
+  {
+   "text": "Aun así, el artículo debería distinguir la relación observada de una explicación causal.",
+   "meaning": "Even so, the article should distinguish the observed relationship from a causal explanation.",
+   "context": "Aun así, el artículo debería distinguir la relación observada de una explicación causal.",
+   "source": "reading"
+  },
+  {
+   "text": "Un titular más exacto comunicaría el resultado de la encuesta sin fingir que ya existe una explicación definitiva.",
+   "meaning": "A more accurate headline would communicate the survey result without pretending there is already a definitive explanation.",
+   "context": "Un titular más exacto comunicaría el resultado de la encuesta sin fingir que ya existe una explicación definitiva.",
+   "source": "reading"
+  },
+  {
+   "text": "La redacción cambió el titular sobre las caminatas.",
+   "meaning": "The editorial team changed the headline about walking.",
+   "context": "La redacción cambió el titular sobre las caminatas.",
+   "source": "listen"
+  },
+  {
+   "text": "La nueva versión deja claro que hablamos de una encuesta, no de un efecto demostrado.",
+   "meaning": "The new version makes clear that we are talking about a survey, not a demonstrated effect.",
+   "context": "La nueva versión deja claro que hablamos de una encuesta, no de un efecto demostrado.",
+   "source": "listen"
+  },
+  {
+   "text": "Añadimos una explicación de por qué la formulación anterior era demasiado fuerte.",
+   "meaning": "We added an explanation of why the earlier wording was too strong.",
+   "context": "Añadimos una explicación de por qué la formulación anterior era demasiado fuerte.",
+   "source": "listen"
+  },
+  {
+   "text": "Algunos lectores propusieron eliminar el artículo, pero decidimos conservarlo con una corrección visible.",
+   "meaning": "Some readers proposed deleting the article, but we decided to keep it with a visible correction.",
+   "context": "Algunos lectores propusieron eliminar el artículo, pero decidimos conservarlo con una corrección visible.",
+   "source": "listen"
+  },
+  {
+   "text": "Así se puede entender tanto el error original como su rectificación.",
+   "meaning": "This makes both the original error and its correction understandable.",
+   "context": "Así se puede entender tanto el error original como su rectificación.",
+   "source": "listen"
+  },
+  {
+   "text": "En adelante, antes de publicar una afirmación causal, tendremos que comprobar qué tipo de datos la respalda.",
+   "meaning": "In future, before publishing a causal claim, we will have to check what kind of evidence supports it.",
+   "context": "En adelante, antes de publicar una afirmación causal, tendremos que comprobar qué tipo de datos la respalda.",
+   "source": "listen"
+  },
+  {
+   "text": "Eso no garantizará que nunca cometamos errores, pero ofrece una medida concreta para reducir la posibilidad de repetirlos.",
+   "meaning": "That will not guarantee we never make mistakes, but it offers a concrete measure to reduce the chance of repeating them.",
+   "context": "Eso no garantizará que nunca cometamos errores, pero ofrece una medida concreta para reducir la posibilidad de repetirlos.",
+   "source": "listen"
+  },
+  {
+   "text": "¿Significa eso que todo el artículo carece de valor?",
+   "meaning": "Does that mean the whole article is worthless?",
+   "context": "¿Significa eso que todo el artículo carece de valor?",
+   "source": "partner"
+  }
+ ],
+ "transfer": {
+  "title": "Evaluate another news explanation",
+  "documentKind": "An editor’s note distinguishing evidence and inference",
+  "variants": [
+   {
+    "id": "association-not-worthless",
+    "text": "En la encuesta solo participaron voluntarios. Quienes caminaban más a menudo valoraban mejor su bienestar. Esto muestra una relación, no una causa. Quizá las personas que ya se sienten mejor salen más de casa, o quizá otros factores influyen en ambas cosas. Eso no vuelve inútil la encuesta. Puede sugerir una investigación más precisa e indicar qué preguntas conviene formular. Un titular más exacto comunicaría el resultado de la encuesta sin fingir que ya existe una explicación definitiva. Habría que consultar la fuente original.",
+    "questions": [
+     {
+      "prompt": "What conclusion does the evidence support?",
+      "options": [
+       "An observed relationship, with causal explanation unresolved",
+       "Proof that walking never affects wellbeing",
+       "Proof that walking alone causes happiness for everyone"
+      ],
+      "answer": 0,
+      "model": "Esto muestra una relación, no una causa.",
+      "explanation": "Failure to establish causation does not establish its opposite."
+     },
+     {
+      "prompt": "Why mention people who already feel better?",
+      "options": [
+       "To prove no participant answered honestly",
+       "To identify a possible alternative direction of explanation",
+       "To establish that the sample included everyone"
+      ],
+      "answer": 1,
+      "model": "Quizá las personas que ya se sienten mejor salen más de casa",
+      "explanation": "The possibility tests the causal interpretation; it is not presented as a proved replacement explanation."
+     },
+     {
+      "prompt": "What use remains legitimate?",
+      "options": [
+       "A headline claiming the final cause has been found",
+       "Discarding every possible research question",
+       "Using the finding to guide a more precise study"
+      ],
+      "answer": 2,
+      "model": "Puede sugerir una investigación más precisa",
+      "explanation": "The limitation narrows the claim without making the survey worthless."
+     }
+    ]
+   },
+   {
+    "id": "visible-correction-retained",
+    "text": "La redacción cambió el titular sobre las caminatas. Algunos lectores propusieron eliminar el artículo, pero decidimos conservarlo con una corrección visible. Así se puede entender tanto el error original como su rectificación. La nueva versión deja claro que hablamos de una encuesta, no de un efecto demostrado. En adelante, antes de publicar una afirmación causal, tendremos que comprobar qué tipo de datos la respalda. Eso no garantizará que nunca cometamos errores.",
+    "questions": [
+     {
+      "prompt": "Which action was taken rather than merely proposed?",
+      "options": [
+       "The article was deleted entirely",
+       "The article was retained with a visible correction",
+       "The original headline was declared proved"
+      ],
+      "answer": 1,
+      "model": "decidimos conservarlo con una corrección visible.",
+      "explanation": "Readers’ proposed deletion and the editors’ actual decision must remain distinct."
+     },
+     {
+      "prompt": "Why keep the correction visible?",
+      "options": [
+       "So readers can understand both the original error and its repair",
+       "So readers cannot see that any change occurred",
+       "To imply the original causal claim remains established"
+      ],
+      "answer": 0,
+      "model": "Así se puede entender tanto el error original como su rectificación.",
+      "explanation": "The stated purpose is transparency about the change."
+     },
+     {
+      "prompt": "How strong is the preventive commitment?",
+      "options": [
+       "It guarantees error-free reporting",
+       "It promises never to discuss surveys",
+       "It requires checking evidence type without guaranteeing no further errors"
+      ],
+      "answer": 2,
+      "model": "Eso no garantizará que nunca cometamos errores.",
+      "explanation": "A concrete safeguard is not a guarantee of perfection."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Follow another spoken editorial explanation",
+  "documentKind": "A spoken account of evidence and correction",
+  "variants": [
+   {
+    "id": "correction-not-deletion",
+    "text": "Algunos lectores propusieron eliminar el artículo. Sin embargo, decidimos conservarlo con una corrección visible. La nueva versión deja claro que hablamos de una encuesta, no de un efecto demostrado. Eso no vuelve inútil la encuesta. Puede sugerir una investigación más precisa. En adelante, antes de publicar una afirmación causal, tendremos que comprobar qué tipo de datos la respalda. Eso no garantizará que nunca cometamos errores.",
+    "questions": [
+     {
+      "prompt": "What did the editors actually decide?",
+      "options": [
+       "Keep the article with a visible correction",
+       "Delete it as some readers proposed",
+       "Keep the causal claim unchanged"
+      ],
+      "answer": 0,
+      "model": "conservarlo con una corrección visible.",
+      "explanation": "A reader suggestion and an editorial decision are not interchangeable."
+     },
+     {
+      "prompt": "What does the correction avoid claiming?",
+      "options": [
+       "That a survey can suggest research",
+       "That the survey proved the effect",
+       "That the headline was changed"
+      ],
+      "answer": 1,
+      "model": "no de un efecto demostrado.",
+      "explanation": "The correction narrows the evidential claim without declaring the survey useless."
+     },
+     {
+      "prompt": "What limit remains on the future safeguard?",
+      "options": [
+       "No evidence will ever be checked again",
+       "All future headlines must be removed",
+       "Checking evidence does not guarantee that no errors will recur"
+      ],
+      "answer": 2,
+      "model": "Eso no garantizará que nunca cometamos errores.",
+      "explanation": "A prevention measure and a guarantee are different levels of commitment."
+     }
+    ],
+    "voice": "Achernar"
+   },
+   {
+    "id": "two-explanations-survey",
+    "text": "Quienes caminaban más a menudo valoraban mejor su bienestar. Sin embargo, la encuesta no mostró que caminar causara esa diferencia. Quizá las personas que ya se sienten mejor salen más de casa, o quizá otros factores influyen en ambas cosas. Además, los participantes decidieron por su cuenta responder. Eso no vuelve inútil la encuesta. Aun así, el artículo debería distinguir la relación observada de una explicación causal. Habría que consultar la fuente original.",
+    "questions": [
+     {
+      "prompt": "Which relationship is observed?",
+      "options": [
+       "Frequent walkers reported better wellbeing",
+       "Walking was proved the sole cause of happiness",
+       "People were randomly assigned to walk"
+      ],
+      "answer": 0,
+      "model": "Quienes caminaban más a menudo valoraban mejor su bienestar.",
+      "explanation": "The observation is an association in self-reported data."
+     },
+     {
+      "prompt": "Why are other factors mentioned?",
+      "options": [
+       "To establish that the survey is fraudulent",
+       "To show the causal interpretation is not the only possible explanation",
+       "To prove that walking cannot matter"
+      ],
+      "answer": 1,
+      "model": "o quizá otros factores influyen en ambas cosas.",
+      "explanation": "A possible alternative explanation limits certainty without proving its own truth."
+     },
+     {
+      "prompt": "Which summary preserves both the limit and remaining value?",
+      "options": [
+       "The survey proves the headline in full",
+       "No further investigation could use it",
+       "It does not settle cause but can inform further questions"
+      ],
+      "answer": 2,
+      "model": "Eso no vuelve inútil la encuesta.",
+      "explanation": "Rejecting an overstatement does not justify treating all evidence as worthless."
+     }
+    ],
+    "voice": "Iapetus"
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Clarify evidence and a correction",
+  "goal": "Ask what a study supports or negotiate a transparent correction.",
+  "supportMode": "intent_first",
+  "selectionGuide": "Choose the purpose of your question, then formulate it yourself. A prepared question frame and audio model are optional. Your selection drives the recorded reply; the app does not interpret your voice.",
+  "sourceGuide": "Hear the unit’s familiar message as background. In this exchange, use a question to clarify or challenge the speaker’s arrangement or reasoning. This reuses prepared material.",
+  "questionTitle": "2 · Ask, clarify or challenge",
+  "replyTitle": "3 · Hear the partner’s reply",
+  "questionGuide": "Choose an intention. Ask in your own words before opening a frame if you can. Valid paraphrases are welcome; the app records your practice without grading speech meaning.",
+  "questionRecordingPrompt": "Record a question that achieves the selected intention. You may use your own formulation.",
+  "questionReview": "I replayed my question and checked that it achieved the selected intention clearly.",
+  "questions": [
+   [
+    "evidence",
+    "¿Qué mostró realmente esta encuesta?",
+    "What did this survey actually show?"
+   ],
+   [
+    "correction",
+    "¿Cómo deberíamos publicar la corrección?",
+    "How should we publish the correction?"
+   ]
+  ],
+  "replies": {
+   "evidence": "Esto muestra una relación, no una causa. También son posibles otras explicaciones. En la encuesta solo participaron voluntarios.",
+   "correction": "La corrección debería ser claramente visible. En adelante, antes de publicar una afirmación causal, tendremos que comprobar qué tipo de datos la respalda."
+  },
+  "branches": {
+   "evidence": {
+    "id": "evidence",
+    "question": [
+     "¿Qué mostró realmente esta encuesta?",
+     "What did this survey actually show?"
+    ],
+    "reply": "Esto muestra una relación, no una causa. También son posibles otras explicaciones. En la encuesta solo participaron voluntarios.",
+    "detailQuestion": "What claim is supported?",
+    "options": [
+     "A universal causal effect",
+     "An association with unresolved alternative explanations",
+     "Proof that the observed association cannot exist"
+    ],
+    "answer": 1,
+    "detailModel": "Esto muestra una relación, no una causa. También son posibles otras explicaciones. En la encuesta solo participaron voluntarios.",
+    "responseGoal": "Reformulate the result accurately and explain one limitation without declaring the survey worthless.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   },
+   "correction": {
+    "id": "correction",
+    "question": [
+     "¿Cómo deberíamos publicar la corrección?",
+     "How should we publish the correction?"
+    ],
+    "reply": "La corrección debería ser claramente visible. En adelante, antes de publicar una afirmación causal, tendremos que comprobar qué tipo de datos la respalda.",
+    "detailQuestion": "What response is proposed?",
+    "options": [
+     "Keep the correction visible and check the evidence behind future causal claims",
+     "Hide the original change and guarantee no future errors",
+     "Replace one unsupported causal claim with its opposite"
+    ],
+    "answer": 0,
+    "detailModel": "La corrección debería ser claramente visible. En adelante, antes de publicar una afirmación causal, tendremos que comprobar qué tipo de datos la respalda.",
+    "responseGoal": "Offer wording for a transparent correction and a practical safeguard, acknowledging that the safeguard is not an error-free guarantee.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   }
+  }
+ },
+ "extended": {
+  "id": "B2-media",
+  "band": "B2",
+  "title": "The headline and the missing comparison",
+  "genre": "reported argument",
+  "fictional": true,
+  "purpose": "Brief an editor on what the evidence supports and how to correct the public message.",
+  "strategy": "Separate a reported number, its comparison and the causal claim.",
+  "sections": [
+   {
+    "id": "part-1",
+    "title": "A striking number",
+    "lines": [
+     [
+      "Un periódico local informó que las visitas a la biblioteca habían aumentado una tercera parte después de abrir una nueva sala de lectura, y el titular presentó el cambio como un éxito indiscutible.",
+      "A local newspaper reported a one-third increase in library visits after a new reading room opened, and its headline presented this as an unquestionable success."
+     ],
+     [
+      "La nota citaba a la directora, que celebraba poder ofrecer más lugares para estudiantes y para personas que trabajaban fuera de casa.",
+      "The report quoted the director welcoming more places for students and people working away from home."
+     ],
+     [
+      "La nueva sala sí estaba llena, pero una lectora llamada Rosa notó que no se explicaba con qué periodo se comparaban las visitas actuales.",
+      "The new room really was full, but reader Rosa noticed that the comparison period for the current visits was not explained."
+     ],
+     [
+      "Su intención no era negar la mejora, sino entender si ese número permitía atribuir el aumento específicamente a la nueva sala.",
+      "She did not want to deny improvement, but to understand whether the number allowed the increase to be attributed specifically to the new room."
+     ]
+    ],
+    "guide": "A true count does not automatically support the headline’s causal claim."
+   },
+   {
+    "id": "part-2",
+    "title": "A comparison that changed the story",
+    "lines": [
+     [
+      "Cuando le pidieron una aclaración, la biblioteca compartió los datos del mes y confirmó que el año anterior el edificio había estado en reparación durante dos semanas del mismo periodo.",
+      "Asked for clarification, the library shared monthly data and confirmed that the building had been under repair for two weeks of the corresponding period the year before."
+     ],
+     [
+      "Así, el número nuevo se comparaba con un mes en el que el público no había podido usar todos los servicios habituales.",
+      "The new number was thus compared with a month when the public could not use all the usual services."
+     ],
+     [
+      "Además, ese año la biblioteca abría más horas los sábados y una escuela cercana había cerrado temporalmente su propio espacio de lectura.",
+      "The library also opened longer on Saturdays that year, and a nearby school had temporarily closed its reading space."
+     ],
+     [
+      "Estas circunstancias no demostraban que la sala nueva fuera innecesaria, pero sí impedían atribuirle con confianza todo el crecimiento.",
+      "These circumstances did not show that the new room was unnecessary, but prevented confidently attributing all the growth to it."
+     ]
+    ],
+    "guide": "A fair comparison needs comparable access and opening hours."
+   },
+   {
+    "id": "part-3",
+    "title": "Two useful objections",
+    "lines": [
+     [
+      "La directora respondió que el personal veía a más personas estudiando todos los días y recibía comentarios positivos, por lo que no había que valorar el proyecto sólo por los problemas estadísticos.",
+      "The director replied that staff saw more people studying daily and received positive feedback, so statistical problems alone should not determine the project’s value."
+     ],
+     [
+      "Rosa estuvo de acuerdo en que la experiencia importaba, pero recordó que los comentarios suelen venir de quienes ya usan el servicio.",
+      "Rosa agreed that experience mattered, but noted that comments usually came from people already using the service."
+     ],
+     [
+      "Quienes no pueden llegar o tienen horarios incompatibles pueden quedar prácticamente fuera de ese relato, aunque sus necesidades también sean relevantes.",
+      "People unable to get there or with incompatible schedules can remain almost outside that account, although their needs also matter."
+     ],
+     [
+      "Las dos partes podían tener razón sobre cosas distintas: la experiencia mostraba una necesidad y la comparación débil limitaba una afirmación concreta sobre sus causas.",
+      "Both sides could be right about different things: experience showed a need, while the weak comparison limited a particular causal claim."
+     ]
+    ],
+    "guide": "Positive experiences and weak causal evidence can coexist."
+   },
+   {
+    "id": "part-4",
+    "title": "A correction with a purpose",
+    "lines": [
+     [
+      "El periódico añadió después la información sobre las reparaciones y cambió el titular, pero la publicación original ya se había compartido mucho en redes sociales.",
+      "The newspaper later added the repair information and changed its headline, but the original post had already been widely shared on social media."
+     ],
+     [
+      "La redacción decidió publicar la corrección en las mismas cuentas, en lugar de modificar en silencio solamente el texto de su página.",
+      "The editors decided to publish the correction on the same accounts rather than silently modifying only the website text."
+     ],
+     [
+      "Para la siguiente evaluación se propuso comparar semanas parecidas, tomar en cuenta los horarios y preguntar también a quienes no eran visitantes frecuentes.",
+      "The next evaluation would compare similar weeks, account for opening hours and also ask people who were not frequent visitors."
+     ],
+     [
+      "La conclusión más precisa era más prudente, pero también más útil: la sala se estaba usando y su efecto específico todavía requería mejores datos.",
+      "The more precise conclusion was more cautious but useful: the room was being used, while its specific effect still required better data."
+     ]
+    ],
+    "guide": "A correction should reach the audience that saw the original claim."
+   }
+  ],
+  "noteExample": {
+   "quote": "Un periódico local informó que las visitas a la biblioteca habían aumentado una tercera parte después de abrir una nueva sala de lectura, y el titular presentó el cambio como un éxito indiscutible.",
+   "note": "Titular: un aumento de una tercera parte presentado como éxito indiscutible.",
+   "meaning": "The headline frames the one-third increase as unquestionable success."
+  },
+  "questions": [
+   {
+    "prompt": "What does the text challenge about the first headline?",
+    "options": [
+     "Whether anybody used the room",
+     "Whether the increase can be attributed to the new room alone",
+     "Whether the director spoke at all"
+    ],
+    "answer": 1,
+    "sections": [
+     0,
+     1
+    ],
+    "explanation": "The count and visible use can be real while the causal explanation remains weak."
+   },
+   {
+    "prompt": "Why do repairs and longer hours matter together?",
+    "options": [
+     "They prove the room has no value",
+     "They cancel out automatically",
+     "They change the opportunity to visit in the compared periods"
+    ],
+    "answer": 2,
+    "sections": [
+     1,
+     3
+    ],
+    "explanation": "A comparison of totals needs comparable access and exposure time."
+   },
+   {
+    "prompt": "How can both the director and the reader have a useful point?",
+    "options": [
+     "Experience supports demand, while the comparison does not isolate a cause",
+     "Their statements mean exactly the same thing",
+     "Only numerical evidence can ever be useful"
+    ],
+    "answer": 0,
+    "sections": [
+     1,
+     2
+    ],
+    "explanation": "A practical need and a weak causal claim are different issues."
+   },
+   {
+    "prompt": "Why publish the correction on the original social accounts?",
+    "options": [
+     "To avoid explaining the repairs",
+     "To reach people who received the earlier claim",
+     "To erase all positive comments"
+    ],
+    "answer": 1,
+    "sections": [
+     0,
+     3
+    ],
+    "explanation": "Changing the website alone may miss the audience reached by the original post."
+   }
+  ],
+  "noteTeaching": [
+   "Choose notes for the reader’s purpose; do not copy every sentence.",
+   "For each part, keep a useful point in the target language and a short exact source quotation that supports it.",
+   "Use the notes to draft the brief. Distinguish facts, interpretations and the proposed next step."
+  ],
+  "goals": [
+   "Distinguish the count from the causal interpretation.",
+   "Represent the useful points on both sides.",
+   "Recommend a correction and a fairer next comparison."
+  ],
+  "practiceRange": [
+   150,
+   220
+  ]
+ },
+ "preparation": {
+  "B2-media.writing": {
+   "range": [
+    130,
+    290
+   ],
+   "lines": [
+    {
+     "id": "claim",
+     "goal": "Identify the overstatement and the correction",
+     "text": "La redacción cambió el titular sobre las caminatas. La nueva versión deja claro que hablamos de una encuesta, no de un efecto demostrado. Añadimos una explicación de por qué la formulación anterior era demasiado fuerte.",
+     "why": "The note identifies what changed and why. It does not silently replace a headline or imply the survey established the opposite causal conclusion."
+    },
+    {
+     "id": "evidence",
+     "goal": "Explain what the evidence supports and what remains possible",
+     "text": "Sin embargo, la encuesta no mostró que caminar causara esa diferencia. Quizá las personas que ya se sienten mejor salen más de casa, o quizá otros factores influyen en ambas cosas. Además, los participantes decidieron por su cuenta responder. Eso no vuelve inútil la encuesta. Puede sugerir una investigación más precisa e indicar qué preguntas conviene formular. Aun así, el artículo debería distinguir la relación observada de una explicación causal.",
+     "why": "The evidence allows an association and further questions. Alternative explanations and volunteer selection limit the claim without making the survey worthless."
+    },
+    {
+     "id": "safeguard",
+     "goal": "Describe a visible correction and a concrete preventive step",
+     "text": "Algunos lectores propusieron eliminar el artículo, pero decidimos conservarlo con una corrección visible. Así se puede entender tanto el error original como su rectificación. En adelante, antes de publicar una afirmación causal, tendremos que comprobar qué tipo de datos la respalda. Eso no garantizará que nunca cometamos errores, pero ofrece una medida concreta para reducir la posibilidad de repetirlos.",
+     "why": "The retained correction lets readers understand the original error. Checking evidence type is a practical safeguard, not a promise that errors will never happen again."
+    }
+   ],
+   "id": "B2-media.writing",
+   "model": "La redacción cambió el titular sobre las caminatas. La nueva versión deja claro que hablamos de una encuesta, no de un efecto demostrado. Añadimos una explicación de por qué la formulación anterior era demasiado fuerte.\n\nSin embargo, la encuesta no mostró que caminar causara esa diferencia. Quizá las personas que ya se sienten mejor salen más de casa, o quizá otros factores influyen en ambas cosas. Además, los participantes decidieron por su cuenta responder. Eso no vuelve inútil la encuesta. Puede sugerir una investigación más precisa e indicar qué preguntas conviene formular. Aun así, el artículo debería distinguir la relación observada de una explicación causal.\n\nAlgunos lectores propusieron eliminar el artículo, pero decidimos conservarlo con una corrección visible. Así se puede entender tanto el error original como su rectificación. En adelante, antes de publicar una afirmación causal, tendremos que comprobar qué tipo de datos la respalda. Eso no garantizará que nunca cometamos errores, pero ofrece una medida concreta para reducir la posibilidad de repetirlos.",
+   "guidance": "Plan a clear position, the evidence that supports it and a credible objection. Attempt your own outline before opening the model. Check that the conclusion follows from the reasons and preserves a real limitation; another well-supported position can be valid. Length guidance is not a CEFR pass mark."
+  }
+ },
+ "pattern": {
+  "explanation": "Relación and causa distinguish association from causation. Solo restricts the participant group. Aun así retains a useful point despite a limitation.",
+  "phraseNumbers": [
+   1,
+   2,
+   6
+  ]
+ }
+}

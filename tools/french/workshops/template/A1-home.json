@@ -1,0 +1,515 @@
+{
+ "id": "A1-home",
+ "band": "A1",
+ "skills": {
+  "id": "A1-home",
+  "band": "A1",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "A1-home",
+   "title": "Welcome someone to your home",
+   "focus": "Understand simple room descriptions and give a visitor useful information.",
+   "phrases": [
+    [
+     "Mi casa es pequeña.",
+     "My home is small."
+    ],
+    [
+     "Aquí está la cocina.",
+     "Here is the kitchen."
+    ],
+    [
+     "El cuarto es luminoso.",
+     "The room is bright."
+    ],
+    [
+     "El baño está aquí.",
+     "The bathroom is here."
+    ],
+    [
+     "Pasa, por favor.",
+     "Please come in."
+    ],
+    [
+     "Siéntate aquí.",
+     "Sit here."
+    ],
+    [
+     "¿Quieres un té?",
+     "Would you like tea?"
+    ],
+    [
+     "La llave está sobre la mesa.",
+     "The key is on the table."
+    ]
+   ],
+   "lesson": [
+    "Use a short sentence to locate each room or object.",
+    "Use es for a quality and está for a location: mi casa es pequeña, el baño está aquí. Adjectives agree with the noun.",
+    "For a visitor, useful information is more important than listing every object in the home."
+   ],
+   "model": "¡Hola! Pasa, por favor. Mi casa es pequeña, pero luminosa. Aquí está la cocina. El baño está junto a la cocina. La llave está sobre la mesa. ¿Quieres un té?",
+   "meaning": "The host welcomes a visitor to a small, bright home. The bathroom is beside the kitchen. The key is on the table, and the host offers tea.",
+   "questions": [
+    [
+     "Where is the bathroom?",
+     [
+      "Beside the kitchen",
+      "Outside the building",
+      "Beside the bedroom"
+     ],
+     0
+    ],
+    [
+     "Where is the key?",
+     [
+      "On the chair",
+      "On the table",
+      "In a bag"
+     ],
+     1
+    ],
+    [
+     "What drink is offered?",
+     [
+      "Coffee",
+      "Water",
+      "Tea"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Welcome the visitor.",
+    "Describe where to find a room or object.",
+    "Give one useful instruction or offer."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "¡Hola! Mi departamento está en el segundo piso. Pasa. Este cuarto es grande y la cocina es pequeña. Tu llave está sobre la silla. ¿Quieres agua?",
+  "translation": "The flat is on the second floor. The room is large and the kitchen small. The visitor’s key is on the chair, and the host offers water.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "Which floor is mentioned?",
+    [
+     "The first",
+     "The second",
+     "The third"
+    ],
+    1
+   ],
+   [
+    "Where is this key?",
+    [
+     "On the chair",
+     "On the table",
+     "By the door"
+    ],
+    0
+   ],
+   [
+    "How is the kitchen described?",
+    [
+     "Large",
+     "Dark",
+     "Small"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "¿Dónde está la cocina?",
+    "Where is the kitchen?",
+    "Tell your visitor where the kitchen is."
+   ],
+   [
+    "¿Dónde puedo dejar mi bolsa?",
+    "Where can I put my bag?",
+    "Suggest a simple place for the bag."
+   ],
+   [
+    "¿Me puedes dar agua?",
+    "Could I have water?",
+    "Respond politely to the visitor’s request."
+   ]
+  ],
+  "strategies": [
+   [
+    "Mi casa es pequeña.",
+    "My home is small."
+   ],
+   [
+    "Pasa, por favor.",
+    "Please come in."
+   ],
+   [
+    "La llave está sobre la mesa.",
+    "The key is on the table."
+   ]
+  ],
+  "production": [
+   "Welcome a visitor and describe a real or invented home.",
+   [
+    "Describe one room.",
+    "Locate a useful object.",
+    "Make a simple offer to the visitor."
+   ]
+  ],
+  "mediation": "Leave a voice note telling the visitor where to find the key in each of the two homes. Do not mix up the table and chair.",
+  "project": {
+   "title": "A note for a visitor",
+   "audience": "A friend arriving at your home",
+   "brief": "Write a useful arrival note for a real or invented home.",
+   "goals": [
+    "Welcome the visitor.",
+    "Describe where to find a room or object.",
+    "Give one useful instruction or offer."
+   ],
+   "range": [
+    30,
+    70
+   ]
+  },
+  "language": "es"
+ },
+ "vocabulary": [
+  {
+   "text": "casa",
+   "meaning": "home"
+  },
+  {
+   "text": "cocina",
+   "meaning": "kitchen"
+  },
+  {
+   "text": "cuarto",
+   "meaning": "room"
+  },
+  {
+   "text": "baño",
+   "meaning": "bathroom"
+  },
+  {
+   "text": "llave",
+   "meaning": "key"
+  },
+  {
+   "text": "mesa",
+   "meaning": "table"
+  },
+  {
+   "text": "silla",
+   "meaning": "chair"
+  },
+  {
+   "text": "agua",
+   "meaning": "water"
+  }
+ ],
+ "support": [
+  {
+   "text": "bolsa",
+   "meaning": "bag",
+   "context": "¿Dónde puedo dejar mi bolsa?"
+  },
+  {
+   "text": "dar",
+   "meaning": "give",
+   "context": "¿Me puedes dar agua?"
+  },
+  {
+   "text": "dejar",
+   "meaning": "leave / put, in the question about the bag",
+   "context": "¿Dónde puedo dejar mi bolsa?"
+  },
+  {
+   "text": "departamento",
+   "meaning": "apartment, common in Mexico",
+   "context": "Mi departamento está en el segundo piso."
+  },
+  {
+   "text": "dónde",
+   "meaning": "where",
+   "context": "¿Dónde está la cocina?"
+  },
+  {
+   "text": "este",
+   "meaning": "this, masculine singular",
+   "context": "Este cuarto es grande y la cocina es pequeña."
+  },
+  {
+   "text": "grande",
+   "meaning": "big / large",
+   "context": "Este cuarto es grande y la cocina es pequeña."
+  },
+  {
+   "text": "junto",
+   "meaning": "part of junto a: next to",
+   "context": "El baño está junto a la cocina."
+  },
+  {
+   "text": "luminosa",
+   "meaning": "bright, feminine singular with casa",
+   "context": "Mi casa es pequeña, pero luminosa."
+  },
+  {
+   "text": "pero",
+   "meaning": "but",
+   "context": "Mi casa es pequeña, pero luminosa."
+  },
+  {
+   "text": "piso",
+   "meaning": "floor / storey",
+   "context": "Mi departamento está en el segundo piso."
+  },
+  {
+   "text": "puedes",
+   "meaning": "you can, informal tú",
+   "context": "¿Me puedes dar agua?"
+  },
+  {
+   "text": "puedo",
+   "meaning": "I can",
+   "context": "¿Dónde puedo dejar mi bolsa?"
+  },
+  {
+   "text": "segundo",
+   "meaning": "second, with piso",
+   "context": "Mi departamento está en el segundo piso."
+  },
+  {
+   "text": "tu",
+   "meaning": "your, informal singular; no accent in the possessive",
+   "context": "Tu llave está sobre la silla."
+  },
+  {
+   "text": "y",
+   "meaning": "and",
+   "context": "Este cuarto es grande y la cocina es pequeña."
+  }
+ ],
+ "transfer": {
+  "title": "Read a different visitor note",
+  "documentKind": "A note for someone visiting a home",
+  "variants": [
+   {
+    "id": "bright-chair-water",
+    "text": "¡Hola! El cuarto es luminoso. La llave está sobre la silla. ¿Quieres agua?",
+    "questions": [
+     {
+      "prompt": "How is the room described?",
+      "answers": [
+       "bright",
+       "light",
+       "luminoso",
+       "el cuarto es luminoso"
+      ],
+      "model": "El cuarto es luminoso."
+     },
+     {
+      "prompt": "Where is the key?",
+      "answers": [
+       "chair",
+       "on the chair",
+       "sobre la silla",
+       "la silla",
+       "silla"
+      ],
+      "model": "Sobre la silla."
+     },
+     {
+      "prompt": "What drink is offered?",
+      "answers": [
+       "water",
+       "agua"
+      ],
+      "model": "Agua."
+     }
+    ]
+   },
+   {
+    "id": "large-table-tea",
+    "text": "¡Hola! Este cuarto es grande. La llave está sobre la mesa. ¿Quieres un té?",
+    "questions": [
+     {
+      "prompt": "How is the room described?",
+      "answers": [
+       "big",
+       "large",
+       "grande",
+       "este cuarto es grande"
+      ],
+      "model": "Este cuarto es grande."
+     },
+     {
+      "prompt": "Where is the key?",
+      "answers": [
+       "table",
+       "on the table",
+       "sobre la mesa",
+       "la mesa",
+       "mesa"
+      ],
+      "model": "Sobre la mesa."
+     },
+     {
+      "prompt": "What drink is offered?",
+      "answers": [
+       "tea",
+       "té",
+       "un té"
+      ],
+      "model": "Un té."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Understand another welcome message",
+  "documentKind": "A host describes the room, key location and offered drink",
+  "variants": [
+   {
+    "id": "spoken-1",
+    "text": "¡Hola! Pasa, por favor. Este cuarto es grande. La llave está sobre la silla. ¿Quieres un té?",
+    "questions": [
+     {
+      "prompt": "How is the room described?",
+      "answers": [
+       "big",
+       "large",
+       "grande"
+      ],
+      "model": "Este cuarto es grande."
+     },
+     {
+      "prompt": "Where is the key?",
+      "answers": [
+       "chair",
+       "on the chair",
+       "sobre la silla",
+       "silla"
+      ],
+      "model": "Sobre la silla."
+     },
+     {
+      "prompt": "What drink is offered?",
+      "answers": [
+       "tea",
+       "té",
+       "un té"
+      ],
+      "model": "Un té."
+     }
+    ]
+   },
+   {
+    "id": "spoken-2",
+    "text": "¡Hola! Pasa, por favor. El cuarto es luminoso. La llave está sobre la mesa. ¿Quieres agua?",
+    "questions": [
+     {
+      "prompt": "How is the room described?",
+      "answers": [
+       "bright",
+       "light",
+       "luminoso"
+      ],
+      "model": "El cuarto es luminoso."
+     },
+     {
+      "prompt": "Where is the key?",
+      "answers": [
+       "table",
+       "on the table",
+       "sobre la mesa",
+       "mesa"
+      ],
+      "model": "Sobre la mesa."
+     },
+     {
+      "prompt": "What drink is offered?",
+      "answers": [
+       "water",
+       "agua"
+      ],
+      "model": "Agua."
+     }
+    ]
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Check where the key is",
+  "goal": "Ask a short question to check a location, then respond to the clarified location.",
+  "questions": [
+   [
+    "confirm",
+    "¿Sobre la silla?",
+    "On the chair?"
+   ],
+   [
+    "correct",
+    "¿Sobre la mesa?",
+    "On the table?"
+   ]
+  ],
+  "replies": {
+   "confirm": "Sobre la silla.",
+   "correct": "Sobre la silla. ¿Quieres agua?"
+  },
+  "detailQuestion": "Where did your partner say the key is?",
+  "options": [
+   "On the table",
+   "On the chair",
+   "In the kitchen"
+  ],
+  "answer": 1,
+  "detailModel": "Sobre la silla.",
+  "responseGoal": "Restate where the key is, rather than repeating the alternative you first asked about."
+ },
+ "preparation": {
+  "A1-home.writing": {
+   "range": [
+    8,
+    35
+   ],
+   "lines": [
+    {
+     "id": "welcome",
+     "goal": "Welcome the visitor",
+     "text": "Pasa, por favor.",
+     "why": "This tells the visitor they can come in."
+    },
+    {
+     "id": "key",
+     "goal": "Locate a useful object",
+     "text": "La llave está sobre la silla.",
+     "why": "This tells the visitor where to find the key."
+    },
+    {
+     "id": "offer",
+     "goal": "Make a simple offer",
+     "text": "¿Quieres un té?",
+     "why": "This offers a drink; an appropriate useful instruction could also meet this goal."
+    }
+   ],
+   "id": "A1-home.writing",
+   "model": "Pasa, por favor. La llave está sobre la silla. ¿Quieres un té?",
+   "guidance": "Use the information your reader needs. A short, complete message is fine; the suggested length is practice guidance, not a CEFR requirement."
+  }
+ },
+ "pattern": {
+  "explanation": "Mi casa es pequeña describes a quality with agreement. Aquí está la cocina gives a location. La llave está sobre la mesa locates the key.",
+  "phraseNumbers": [
+   0,
+   1,
+   7
+  ]
+ }
+}

@@ -1,0 +1,791 @@
+{
+ "id": "B1-community",
+ "band": "B1",
+ "skills": {
+  "id": "B1-community",
+  "band": "B1",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "B1-community",
+   "title": "Organise a neighbourhood event",
+   "focus": "Follow suggestions and their limits, explain a choice and share out practical tasks.",
+   "phrases": [
+    [
+     "Je propose d'organiser une réunion de quartier.",
+     "I suggest organising a neighbourhood meeting."
+    ],
+    [
+     "L'événement aurait lieu samedi.",
+     "The event would take place on Saturday."
+    ],
+    [
+     "Il faut tenir compte de la météo.",
+     "We have to take the weather into account."
+    ],
+    [
+     "La salle peut accueillir trente personnes.",
+     "The room can hold thirty people."
+    ],
+    [
+     "Dehors, il y aurait plus de place.",
+     "Outside, there would be more space."
+    ],
+    [
+     "Nous pourrions demander l'aide de bénévoles.",
+     "We could ask volunteers for help."
+    ],
+    [
+     "Qui pourrait s'occuper des chaises ?",
+     "Who could take care of the chairs?"
+    ],
+    [
+     "Nous publierons le programme définitif vendredi.",
+     "We will publish the final programme on Friday."
+    ]
+   ],
+   "lesson": [
+    "A suggestion isn’t a decision. The conditional (l'événement aurait lieu samedi) suggests; the future (nous publierons) announces.",
+    "Don’t just list the possibilities. Say why a problem changes your choice: le parc est grand, mais il pourrait pleuvoir.",
+    "A good plan says who does what and how people will hear about changes. Use s'occuper de for a task: Qui s'occupe des chaises ?"
+   ],
+   "model": "Notre association de quartier veut organiser un échange de livres samedi après-midi. Au départ, nous avions pensé nous retrouver au parc, parce qu'il y aurait plus de place pour les familles. Cependant, des voisins nous ont rappelé qu'il pourrait pleuvoir. Dans la salle de la bibliothèque, nous serions à l'abri, mais elle ne peut accueillir que trente personnes. Nous proposons donc que les gens s'inscrivent à l'avance. S'il y a plus de trente inscrits, nous ferons deux groupes. Deux bénévoles ont déjà proposé d'apporter des chaises. Nous cherchons encore quelqu'un pour préparer l'annonce. Nous publierons le programme définitif vendredi.",
+   "meaning": "A neighbourhood association wants to organise a book swap on Saturday afternoon. The first idea was the park, with more space for families, but it might rain. The library room is dry but can only hold thirty people, so people should sign up in advance. With more than thirty names, there will be two groups. Two volunteers have offered to bring chairs, but nobody is preparing the announcement yet. The final programme will be published on Friday.",
+   "questions": [
+    [
+     "Why did the association think of the park first?",
+     [
+      "There would be more space for families",
+      "It would be dry if it rained",
+      "It was close to the library"
+     ],
+     0
+    ],
+    [
+     "Which task still needs somebody?",
+     [
+      "Bringing the chairs",
+      "Preparing the announcement",
+      "Opening the library"
+     ],
+     1
+    ],
+    [
+     "When will there be two groups?",
+     [
+      "If it rains on Saturday",
+      "If the chairs don’t arrive",
+      "If more than thirty people sign up"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Give the place and the times.",
+    "Explain how to sign up, or how the groups work.",
+    "Say clearly what people need to do."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "Salut, j'ai des nouvelles de l'échange de livres. Quarante personnes se sont inscrites, donc on va faire deux groupes dans la salle. Le premier commence à quatorze heures et le deuxième à seize heures. On n'ira pas au parc, même s'il fait beau, parce qu'on a déjà envoyé l'adresse de la bibliothèque. Est-ce que tu peux préparer aujourd'hui une annonce claire avec les deux horaires, s'il te plaît ? Les bénévoles s'occupent des chaises, et moi, j'accueille le premier groupe.",
+  "translation": "Forty people have signed up for the book swap, so there will be two groups in the room: the first at 2 pm and the second at 4 pm. Even if the weather is nice, they won’t go to the park, because the library’s address has already been sent. The listener is asked to prepare a clear announcement today, with both times. The volunteers are taking care of the chairs, and the speaker will welcome the first group.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "What has been decided now?",
+    [
+     "The event is moving to the park",
+     "There will be two groups in the library room",
+     "The event is cancelled"
+    ],
+    1
+   ],
+   [
+    "Why won’t they go to the park, even in nice weather?",
+    [
+     "The address of the library has already been sent",
+     "The park is closed on Saturdays",
+     "The volunteers can’t carry the chairs that far"
+    ],
+    0
+   ],
+   [
+    "What should the listener do today?",
+    [
+     "Find forty chairs",
+     "Welcome the first group",
+     "Prepare an announcement with both times"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "Quel lieu conviendrait le mieux à l'événement ?",
+    "Which place would suit the event best?",
+    "Recommend a place and give a practical reason."
+   ],
+   [
+    "Et que ferons-nous s'il y a trop de participants ?",
+    "And what will we do if there are too many people?",
+    "Suggest a plan that would work."
+   ],
+   [
+    "De quelle tâche pourriez-vous vous occuper ?",
+    "Which task could you take care of?",
+    "Offer to do one thing, and say by when."
+   ]
+  ],
+  "strategies": [
+   [
+    "Je propose d'organiser une réunion de quartier.",
+    "I suggest organising a neighbourhood meeting."
+   ],
+   [
+    "Dehors, il y aurait plus de place.",
+    "Outside, there would be more space."
+   ],
+   [
+    "Nous publierons le programme définitif vendredi.",
+    "We will publish the final programme on Friday."
+   ]
+  ],
+  "production": [
+   "Present a plan for an event and explain how you will deal with a practical problem.",
+   [
+    "Say what the event is for.",
+    "Give a reason for one of your choices.",
+    "Give someone a task, and say how people will hear about changes."
+   ]
+  ],
+  "mediation": "Explain to a volunteer what was only an idea in the reading and what is decided in the recording: the place, the two groups and the times.",
+  "project": {
+   "title": "Announce an event",
+   "audience": "People who want to take part",
+   "brief": "Write a practical announcement. Use the final plan for the book swap, or invent your own event.",
+   "goals": [
+    "Give the place and the times.",
+    "Explain how to sign up, or how the groups work.",
+    "Say clearly what people need to do."
+   ],
+   "range": [
+    120,
+    190
+   ]
+  },
+  "language": "fr"
+ },
+ "vocabulary": [
+  {
+   "text": "quartier",
+   "meaning": "neighbourhood / part of a town"
+  },
+  {
+   "text": "événement",
+   "meaning": "event"
+  },
+  {
+   "text": "bénévoles",
+   "meaning": "volunteers, people who help without being paid"
+  },
+  {
+   "text": "salle",
+   "meaning": "room / hall"
+  },
+  {
+   "text": "chaises",
+   "meaning": "chairs"
+  },
+  {
+   "text": "annonce",
+   "meaning": "announcement / notice"
+  },
+  {
+   "text": "groupes",
+   "meaning": "groups"
+  },
+  {
+   "text": "vendredi",
+   "meaning": "Friday; on its own, it can mean “on Friday”"
+  }
+ ],
+ "support": [
+  {
+   "text": "Notre association de quartier veut organiser un échange de livres samedi après-midi.",
+   "meaning": "Our neighbourhood association wants to organise a book swap on Saturday afternoon.",
+   "context": "Notre association de quartier veut organiser un échange de livres samedi après-midi.",
+   "source": "reading"
+  },
+  {
+   "text": "Au départ, nous avions pensé nous retrouver au parc, parce qu'il y aurait plus de place pour les familles.",
+   "meaning": "At first, we had thought of meeting in the park, because there would be more space for families. Place means “room, space” here, not “place”.",
+   "context": "Au départ, nous avions pensé nous retrouver au parc, parce qu'il y aurait plus de place pour les familles.",
+   "source": "reading"
+  },
+  {
+   "text": "Cependant, des voisins nous ont rappelé qu'il pourrait pleuvoir.",
+   "meaning": "However, some neighbours reminded us that it might rain.",
+   "context": "Cependant, des voisins nous ont rappelé qu'il pourrait pleuvoir.",
+   "source": "reading"
+  },
+  {
+   "text": "Dans la salle de la bibliothèque, nous serions à l'abri, mais elle ne peut accueillir que trente personnes.",
+   "meaning": "In the library room, we would be sheltered, but it can only hold thirty people. Ne… que means “only”; accueillir is usually “to welcome”.",
+   "context": "Dans la salle de la bibliothèque, nous serions à l'abri, mais elle ne peut accueillir que trente personnes.",
+   "source": "reading"
+  },
+  {
+   "text": "Nous proposons donc que les gens s'inscrivent à l'avance.",
+   "meaning": "So we suggest that people sign up in advance. After proposer que, s'inscrivent is in the subjunctive, which looks the same here.",
+   "context": "Nous proposons donc que les gens s'inscrivent à l'avance.",
+   "source": "reading"
+  },
+  {
+   "text": "S'il y a plus de trente inscrits, nous ferons deux groupes.",
+   "meaning": "If there are more than thirty people on the list, we will make two groups. Les inscrits are the people who have signed up.",
+   "context": "S'il y a plus de trente inscrits, nous ferons deux groupes.",
+   "source": "reading"
+  },
+  {
+   "text": "Deux bénévoles ont déjà proposé d'apporter des chaises.",
+   "meaning": "Two volunteers have already offered to bring chairs.",
+   "context": "Deux bénévoles ont déjà proposé d'apporter des chaises.",
+   "source": "reading"
+  },
+  {
+   "text": "Nous cherchons encore quelqu'un pour préparer l'annonce.",
+   "meaning": "We are still looking for someone to prepare the announcement.",
+   "context": "Nous cherchons encore quelqu'un pour préparer l'annonce.",
+   "source": "reading"
+  },
+  {
+   "text": "Salut, j'ai des nouvelles de l'échange de livres.",
+   "meaning": "Hi, I have news about the book swap.",
+   "context": "Salut, j'ai des nouvelles de l'échange de livres.",
+   "source": "listen"
+  },
+  {
+   "text": "Quarante personnes se sont inscrites, donc on va faire deux groupes dans la salle.",
+   "meaning": "Forty people have signed up, so we’re going to make two groups in the room. Inscrites ends in -es to agree with personnes, a feminine word even for men.",
+   "context": "Quarante personnes se sont inscrites, donc on va faire deux groupes dans la salle.",
+   "source": "listen"
+  },
+  {
+   "text": "Le premier commence à quatorze heures et le deuxième à seize heures.",
+   "meaning": "The first one starts at 2 pm and the second at 4 pm.",
+   "context": "Le premier commence à quatorze heures et le deuxième à seize heures.",
+   "source": "listen"
+  },
+  {
+   "text": "On n'ira pas au parc, même s'il fait beau, parce qu'on a déjà envoyé l'adresse de la bibliothèque.",
+   "meaning": "We won’t go to the park, even if the weather is nice, because we have already sent the address of the library.",
+   "context": "On n'ira pas au parc, même s'il fait beau, parce qu'on a déjà envoyé l'adresse de la bibliothèque.",
+   "source": "listen"
+  },
+  {
+   "text": "Est-ce que tu peux préparer aujourd'hui une annonce claire avec les deux horaires, s'il te plaît ?",
+   "meaning": "Can you prepare a clear announcement with the two times today, please?",
+   "context": "Est-ce que tu peux préparer aujourd'hui une annonce claire avec les deux horaires, s'il te plaît ?",
+   "source": "listen"
+  },
+  {
+   "text": "Les bénévoles s'occupent des chaises, et moi, j'accueille le premier groupe.",
+   "meaning": "The volunteers are taking care of the chairs, and I’m welcoming the first group. Moi adds weight: “as for me”.",
+   "context": "Les bénévoles s'occupent des chaises, et moi, j'accueille le premier groupe.",
+   "source": "listen"
+  },
+  {
+   "text": "Quel lieu conviendrait le mieux à l'événement ?",
+   "meaning": "Which place would suit the event best?",
+   "context": "Quel lieu conviendrait le mieux à l'événement ?",
+   "source": "partner"
+  },
+  {
+   "text": "Et que ferons-nous s'il y a trop de participants ?",
+   "meaning": "And what will we do if there are too many people?",
+   "context": "Et que ferons-nous s'il y a trop de participants ?",
+   "source": "partner"
+  },
+  {
+   "text": "De quelle tâche pourriez-vous vous occuper ?",
+   "meaning": "Which task could you take care of? The first vous is “you”; the second belongs to s'occuper de.",
+   "context": "De quelle tâche pourriez-vous vous occuper ?",
+   "source": "partner"
+  }
+ ],
+ "transfer": {
+  "title": "Read another plan for an event",
+  "documentKind": "News about an event: places, times and tasks",
+  "variants": [
+   {
+    "id": "thirty-one-group",
+    "text": "Notre association de quartier organise un échange de livres samedi après-midi. Trente personnes se sont inscrites. La salle de la bibliothèque peut accueillir trente personnes, donc il y aura un seul groupe. L'événement commence à seize heures. Nous n'irons pas au parc, même s'il fait beau, parce que nous avons déjà envoyé l'adresse de la bibliothèque. Les bénévoles s'occupent des chaises.",
+    "questions": [
+     {
+      "prompt": "Why is there only one group this time?",
+      "options": [
+       "Everyone who signed up fits in the room",
+       "Only a few people signed up",
+       "The room is free for one hour only"
+      ],
+      "answer": 0,
+      "model": "Trente personnes se sont inscrites. La salle de la bibliothèque peut accueillir trente personnes, donc il y aura un seul groupe.",
+      "explanation": "Thirty people and thirty places: donc gives the result. In the recording, forty people had signed up."
+     },
+     {
+      "prompt": "What will happen if the weather is nice?",
+      "options": [
+       "Everyone will go to the park",
+       "Nothing will change, because the library’s address has been sent",
+       "The volunteers will choose the place"
+      ],
+      "answer": 1,
+      "model": "Nous n'irons pas au parc, même s'il fait beau, parce que nous avons déjà envoyé l'adresse de la bibliothèque.",
+      "explanation": "Même si means “even if”: nice weather doesn’t change the plan."
+     },
+     {
+      "prompt": "What do we learn about the time and the chairs?",
+      "options": [
+       "It starts at 2 pm, and people bring their own chairs",
+       "It starts at 4 pm, and nobody is taking care of the chairs",
+       "It starts at 4 pm, and the volunteers are taking care of the chairs"
+      ],
+      "answer": 2,
+      "model": "L'événement commence à seize heures.",
+      "explanation": "Seize heures is 4 pm. The last sentence says who is taking care of the chairs: les bénévoles."
+     }
+    ]
+   },
+   {
+    "id": "proposal-still-open",
+    "text": "Au départ, nous avions pensé nous retrouver au parc, parce qu'il y aurait plus de place pour les familles. Cependant, des voisins nous ont rappelé qu'il pourrait pleuvoir. Dans la salle de la bibliothèque, nous serions à l'abri, mais elle ne peut accueillir que trente personnes. Nous cherchons encore quelqu'un pour s'occuper des chaises. Nous pourrions demander l'aide de bénévoles. Nous publierons le programme définitif vendredi.",
+    "questions": [
+     {
+      "prompt": "What are the good and bad sides of the library room?",
+      "options": [
+       "It’s big, but it isn’t dry",
+       "It’s dry, but it’s small",
+       "It’s dry, but it’s far away"
+      ],
+      "answer": 1,
+      "model": "nous serions à l'abri, mais elle ne peut accueillir que trente personnes.",
+      "explanation": "À l'abri means “sheltered”. Ne… que gives the limit: only thirty people."
+     },
+     {
+      "prompt": "Who is taking care of the chairs?",
+      "options": [
+       "Two volunteers",
+       "The library",
+       "Nobody yet"
+      ],
+      "answer": 2,
+      "model": "Nous cherchons encore quelqu'un pour s'occuper des chaises.",
+      "explanation": "Nous cherchons encore means “we’re still looking for”. Asking volunteers is only an idea: nous pourrions."
+     },
+     {
+      "prompt": "When will people know the final plan?",
+      "options": [
+       "On Friday",
+       "On Saturday",
+       "They know it already"
+      ],
+      "answer": 0,
+      "model": "Nous publierons le programme définitif vendredi.",
+      "explanation": "Nous publierons is in the future, so for now these are still ideas."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Understand more news about an event",
+  "documentKind": "An organiser explains the new times, the place and the tasks",
+  "variants": [
+   {
+    "id": "two-sessions-three-four",
+    "text": "Salut, j'ai des nouvelles de l'échange de livres. Quarante personnes se sont inscrites, donc on va faire deux groupes dans la salle. Le premier commence à quinze heures et le deuxième à seize heures. On n'ira pas au parc, même s'il fait beau, parce qu'on a déjà envoyé l'adresse de la bibliothèque. Est-ce que tu peux préparer aujourd'hui une annonce claire avec les deux horaires, s'il te plaît ?",
+    "questions": [
+     {
+      "prompt": "When does the first group start this time?",
+      "options": [
+       "At 2 pm",
+       "At 3 pm",
+       "At 4 pm"
+      ],
+      "answer": 1,
+      "model": "Le premier commence à quinze heures",
+      "explanation": "Quinze heures is 3 pm. The second group still starts at 4 pm."
+     },
+     {
+      "prompt": "Why will they stay at the library if the weather is nice?",
+      "options": [
+       "The address has already been sent",
+       "People don’t like the park",
+       "It’s certain to rain"
+      ],
+      "answer": 0,
+      "model": "on a déjà envoyé l'adresse de la bibliothèque.",
+      "explanation": "Parce que gives the reason: people already have the address. The speaker doesn’t say that it will rain."
+     },
+     {
+      "prompt": "What does the speaker ask for?",
+      "options": [
+       "Chairs for both groups by Saturday",
+       "A phone call to the first group tomorrow",
+       "An announcement with both times today"
+      ],
+      "answer": 2,
+      "model": "préparer aujourd'hui une annonce claire avec les deux horaires",
+      "explanation": "Listen for three details: what (une annonce), when (aujourd'hui) and what must be in it (les deux horaires)."
+     }
+    ]
+   },
+   {
+    "id": "single-session-four",
+    "text": "Salut ! Trente personnes se sont inscrites à l'échange de livres, et la salle peut accueillir trente personnes : il y aura donc un seul groupe. L'événement commence à seize heures. On n'ira pas au parc, même s'il fait beau. On a déjà envoyé l'adresse de la bibliothèque. Est-ce que tu peux préparer une annonce claire aujourd'hui, s'il te plaît ? Les bénévoles s'occupent des chaises, et moi, j'accueille le groupe.",
+    "questions": [
+     {
+      "prompt": "Is there enough room for everyone?",
+      "options": [
+       "No, ten people can’t come in",
+       "Yes, there are thirty people and thirty places",
+       "The speaker doesn’t know yet"
+      ],
+      "answer": 1,
+      "model": "Trente personnes se sont inscrites à l'échange de livres, et la salle peut accueillir trente personnes",
+      "explanation": "Both numbers are thirty, so one group is enough. In the first recording, there were forty people."
+     },
+     {
+      "prompt": "What won’t change, even if the weather is nice?",
+      "options": [
+       "The event will be at the library",
+       "The event will start in the park",
+       "The speaker will choose the place on Saturday"
+      ],
+      "answer": 0,
+      "model": "On n'ira pas au parc, même s'il fait beau. On a déjà envoyé l'adresse de la bibliothèque.",
+      "explanation": "Même s'il fait beau means “even if the weather is nice”. The place is already decided."
+     },
+     {
+      "prompt": "Who does what?",
+      "options": [
+       "The listener welcomes people, and the speaker brings the chairs",
+       "The volunteers prepare the announcement, and the listener brings the chairs",
+       "The listener prepares the announcement, the volunteers see to the chairs and the speaker welcomes people"
+      ],
+      "answer": 2,
+      "model": "Les bénévoles s'occupent des chaises, et moi, j'accueille le groupe.",
+      "explanation": "The question with tu gives the listener a task: préparer une annonce. The last sentence gives the other two."
+     }
+    ]
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Sort out a problem with the event",
+  "goal": "Ask about the place or about the number of people, then say how you would let everyone know.",
+  "supportMode": "intent_first",
+  "selectionGuide": "Choose the purpose of your question, then formulate it yourself. A prepared question frame and audio model are optional. Your selection drives the recorded reply; the app does not interpret your voice.",
+  "sourceGuide": "Hear the unit’s familiar message as background. In this exchange, use a question to clarify or challenge the speaker’s arrangement or reasoning. This reuses prepared material.",
+  "questionTitle": "2 · Ask, clarify or challenge",
+  "replyTitle": "3 · Hear the partner’s reply",
+  "questionGuide": "Choose an intention. Ask in your own words before opening a frame if you can. Valid paraphrases are welcome; the app records your practice without grading speech meaning.",
+  "questionRecordingPrompt": "Record a question that achieves the selected intention. You may use your own formulation.",
+  "questionReview": "I replayed my question and checked that it achieved the selected intention clearly.",
+  "questions": [
+   [
+    "venue",
+    "Quel lieu conviendrait le mieux à l'événement ?",
+    "Which place would suit the event best?"
+   ],
+   [
+    "capacity",
+    "Et que ferons-nous s'il y a trop de participants ?",
+    "And what will we do if there are too many people?"
+   ]
+  ],
+  "replies": {
+   "venue": "La bibliothèque. On n'ira pas au parc, même s'il fait beau, parce qu'on a déjà envoyé l'adresse.",
+   "capacity": "Quarante personnes se sont inscrites, donc on va faire deux groupes dans la salle. Le premier commence à quatorze heures et le deuxième à seize heures."
+  },
+  "branches": {
+   "venue": {
+    "id": "venue",
+    "question": [
+     "Quel lieu conviendrait le mieux à l'événement ?",
+     "Which place would suit the event best?"
+    ],
+    "reply": "La bibliothèque. On n'ira pas au parc, même s'il fait beau, parce qu'on a déjà envoyé l'adresse.",
+    "detailQuestion": "Why will the event stay at the library?",
+    "options": [
+     "People already have the address, so nice weather changes nothing",
+     "The speaker is sure that it will rain",
+     "The park is too small for the event"
+    ],
+    "answer": 0,
+    "detailModel": "La bibliothèque. On n'ira pas au parc, même s'il fait beau, parce qu'on a déjà envoyé l'adresse.",
+    "responseGoal": "Show that you understood that the place is decided. Then say what you would write in the announcement, so that nobody goes to the park.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   },
+   "capacity": {
+    "id": "capacity",
+    "question": [
+     "Et que ferons-nous s'il y a trop de participants ?",
+     "And what will we do if there are too many people?"
+    ],
+    "reply": "Quarante personnes se sont inscrites, donc on va faire deux groupes dans la salle. Le premier commence à quatorze heures et le deuxième à seize heures.",
+    "detailQuestion": "What is the plan for forty people?",
+    "options": [
+     "Ten of them can’t come",
+     "Two groups, at 2 pm and 4 pm",
+     "One group of forty in the room"
+    ],
+    "answer": 1,
+    "detailModel": "Quarante personnes se sont inscrites, donc on va faire deux groupes dans la salle. Le premier commence à quatorze heures et le deuxième à seize heures.",
+    "responseGoal": "Repeat the plan for the two groups. Then offer to do one thing, such as preparing the announcement or welcoming a group, and say by when.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   }
+  }
+ },
+ "extended": {
+  "id": "B1-community",
+  "band": "B1",
+  "title": "The Saturday that changed our plan",
+  "genre": "narrative",
+  "fictional": true,
+  "purpose": "Tell a new volunteer what happened and how to prepare next time.",
+  "strategy": "Follow the events, the reasons and the changes through the four parts.",
+  "sections": [
+   {
+    "id": "part-1",
+    "title": "A plan on paper",
+    "lines": [
+     [
+      "C'était la première fois que j'aidais à organiser une foire aux livres dans mon quartier, et je voulais un plan très clair.",
+      "It was the first time I had helped to organise a book fair in my neighbourhood, and I wanted a very clear plan."
+     ],
+     [
+      "Avec Inès, nous avions décidé d'installer les tables dans la cour de la maison de quartier le samedi ; les bénévoles arriveraient à neuf heures, avant le public.",
+      "Inès and I had decided to set up the tables in the courtyard of the community centre on the Saturday; the volunteers would arrive at nine, before the public."
+     ],
+     [
+      "La responsable d'un club de lecture avait promis de venir avec son groupe, un voisin nous donnait des livres qu'il ne lisait plus, et moi, je devais écrire une courte annonce.",
+      "The head of a reading group had promised to come with her members, a neighbour was giving us books he no longer read, and I had to write a short announcement."
+     ],
+     [
+      "Tout le monde semblait savoir quoi faire, mais le vendredi soir, j'ai remarqué que l'annonce donnait seulement le lieu et l'heure.",
+      "Everyone seemed to know what to do, but on the Friday evening, I noticed that the announcement gave only the place and the time."
+     ],
+     [
+      "Elle n'expliquait pas s'il fallait acheter les livres, si on pouvait les échanger ou si on pouvait simplement venir discuter.",
+      "It didn’t explain whether people had to buy the books, whether they could swap them or whether they could simply come for a chat."
+     ]
+    ],
+    "guide": "An announcement should say what the event is for, not just when and where it is."
+   },
+   {
+    "id": "part-2",
+    "title": "Rain and a locked door",
+    "lines": [
+     [
+      "Le samedi matin, il pleuvait beaucoup, et Inès a proposé d'installer la foire dans la grande salle, de l'autre côté du bâtiment.",
+      "On the Saturday morning, it was raining hard, and Inès suggested setting up the fair in the main hall, on the other side of the building."
+     ],
+     [
+      "La salle était libre, mais la personne qui avait la clé ne pouvait pas arriver avant neuf heures et demie.",
+      "The hall was free, but the person who had the key couldn’t get there before half past nine."
+     ],
+     [
+      "Un bénévole voulait tout annuler, parce qu'il avait peur que les gens se fâchent devant une porte fermée.",
+      "One volunteer wanted to cancel everything, because he was afraid that people would get angry in front of a locked door."
+     ],
+     [
+      "Je lui ai demandé d'appeler d'abord la responsable du club de lecture, et j'ai attendu les premiers visiteurs à l'entrée de la cour.",
+      "I asked him to call the head of the reading group first, and I waited for the first visitors at the entrance to the courtyard."
+     ],
+     [
+      "Je leur ai expliqué le changement, et je leur ai dit que nous commencerions une demi-heure plus tard, mais que la foire aurait bien lieu.",
+      "I explained the change to them, and I told them that we would start half an hour later, but that the fair would definitely take place."
+     ]
+    ],
+    "guide": "They could explain the delay. There was no need to cancel."
+   },
+   {
+    "id": "part-3",
+    "title": "A different kind of help",
+    "lines": [
+     [
+      "En attendant la clé, nous avons vu qu'il y avait des marches à l'entrée principale et qu'il serait difficile de passer avec une poussette.",
+      "While we were waiting for the key, we saw that there were steps at the main entrance and that it would be difficult to get through with a pushchair."
+     ],
+     [
+      "Un voisin connaissait une autre entrée, sans marches, mais il fallait faire le tour du bâtiment, et aucun panneau n'indiquait le chemin.",
+      "A neighbour knew another entrance, without steps, but you had to go round the building, and there was no sign showing the way."
+     ],
+     [
+      "Au lieu de commencer par les cartons de livres, deux personnes ont préparé de grands panneaux, et une autre est restée à l'entrée de la cour.",
+      "Instead of starting with the boxes of books, two people made big signs, and another stayed at the entrance to the courtyard."
+     ],
+     [
+      "Le club de lecture, prévenu par téléphone, est arrivé un peu plus tard et n'a donc pas attendu longtemps sous la pluie ; les gens qui étaient déjà là ont aidé à installer les tables.",
+      "The reading group, warned by phone, arrived a little later and so didn’t wait long in the rain; the people who were already there helped to set up the tables."
+     ],
+     [
+      "Ce jour-là, j'ai compris que la tâche la plus importante n'est pas toujours celle qu'on a écrite en premier sur sa liste.",
+      "That day, I understood that the most important task isn’t always the one you wrote first on your list."
+     ]
+    ],
+    "guide": "Helping people to get in mattered more than starting with the boxes."
+   },
+   {
+    "id": "part-4",
+    "title": "What we wrote afterwards",
+    "lines": [
+     [
+      "À la fin, nous avons compté les livres : il y avait eu moins d'échanges que prévu, même si beaucoup de gens étaient venus.",
+      "At the end, we counted the books: there had been fewer swaps than planned, even though a lot of people had come."
+     ],
+     [
+      "Cependant, plusieurs personnes nous ont dit qu'elles avaient parlé à leurs voisins pour la première fois, et le club de lecture a demandé une autre foire pour le mois suivant.",
+      "However, several people told us that they had talked to their neighbours for the first time, and the reading group asked for another fair the following month."
+     ],
+     [
+      "C'est pourquoi notre compte rendu donne le nombre de livres, mais aussi les besoins et les remarques des participants.",
+      "That’s why our report gives the number of books, but also what the visitors needed and what they said."
+     ],
+     [
+      "La prochaine fois, nous nous occuperons à l'avance de la clé et de l'entrée sans marches, et nous expliquerons ce qui se passera s'il pleut encore.",
+      "Next time, we will see to the key and the entrance without steps in advance, and we will explain what will happen if it rains again."
+     ],
+     [
+      "J'aime toujours les plans clairs, mais je sais maintenant qu'un bon plan laisse aussi de la place pour écouter et pour changer.",
+      "I still like clear plans, but now I know that a good plan also leaves room for listening and for changing."
+     ]
+    ],
+    "guide": "They didn’t judge the day by the number of books alone."
+   }
+  ],
+  "noteExample": {
+   "quote": "C'était la première fois que j'aidais à organiser une foire aux livres dans mon quartier, et je voulais un plan très clair.",
+   "note": "Première foire → besoin d'un plan clair.",
+   "meaning": "First book fair: the narrator wants a clear plan."
+  },
+  "questions": [
+   {
+    "prompt": "Why wasn’t it enough to move the fair into the hall?",
+    "options": [
+     "The door was locked, and some people needed another way in",
+     "Nobody had brought any books",
+     "The hall was already being used by the reading group"
+    ],
+    "answer": 0,
+    "sections": [
+     1,
+     2
+    ],
+    "explanation": "Part 2 explains the missing key. Part 3 adds the steps at the main entrance and the other entrance without signs."
+   },
+   {
+    "prompt": "How did the narrator’s idea of useful work change?",
+    "options": [
+     "You must always do the first task on your list first",
+     "Helping people can matter more than following the list",
+     "It’s better to work without a plan"
+    ],
+    "answer": 1,
+    "sections": [
+     0,
+     2
+    ],
+    "explanation": "In part 1, the narrator wants a very clear plan. In part 3, making signs and showing people the way comes before the boxes of books."
+   },
+   {
+    "prompt": "Why didn’t the organisers look only at the number of books?",
+    "options": [
+     "They had forgotten to count them",
+     "There had been more swaps than planned",
+     "Neighbours had met, and people wanted another fair"
+    ],
+    "answer": 2,
+    "sections": [
+     0,
+     3
+    ],
+    "explanation": "Part 1 describes an event about books. Part 4 shows what else it gave people: they talked to their neighbours and asked for more."
+   },
+   {
+    "prompt": "What should the next team do, according to the whole story?",
+    "options": [
+     "Make a clear plan, see to the key and the entrance, and say what happens if it rains",
+     "Cancel the fair as soon as there is a problem",
+     "Write an announcement with just the place and the time"
+    ],
+    "answer": 0,
+    "sections": [
+     1,
+     2,
+     3
+    ],
+    "explanation": "The last part keeps the plan and adds what they learned from the rain, the locked door and the steps."
+   }
+  ],
+  "noteTeaching": [
+   "Choose notes that will help your reader. Don’t copy every sentence.",
+   "For each part, write one useful point in French and a short quotation, copied exactly, that supports it.",
+   "Use your notes to write your message. Keep the facts, your opinion and the next step separate."
+  ],
+  "goals": [
+   "Explain what happened in order, with the reasons for two changes.",
+   "Use details from different parts to explain why the day was a success, or not.",
+   "Give the volunteer one practical thing to do next time."
+  ],
+  "practiceRange": [
+   110,
+   170
+  ]
+ },
+ "preparation": {
+  "B1-community.writing": {
+   "range": [
+    65,
+    180
+   ],
+   "lines": [
+    {
+     "id": "arrangement",
+     "goal": "Give the place and both times",
+     "text": "Notre association de quartier organise un échange de livres samedi après-midi, dans la salle de la bibliothèque. Quarante personnes se sont déjà inscrites, donc il y aura deux groupes. Le premier commence à quatorze heures et le deuxième à seize heures.",
+     "why": "The announcement starts with what people need first: what, when and where. Donc explains why there are two groups."
+    },
+    {
+     "id": "location",
+     "goal": "Make sure nobody goes to the wrong place",
+     "text": "Nous n'irons pas au parc, même s'il fait beau : tout se passera à la bibliothèque. La salle ne peut accueillir que trente personnes, alors venez à l'heure de votre groupe.",
+     "why": "Some people may have heard about the park. This part rules it out, then gives the limit of the room and the reason to come on time."
+    },
+    {
+     "id": "action",
+     "goal": "Say what people need to do",
+     "text": "Il reste des places. Inscrivez-vous à l'avance à l'accueil de la bibliothèque et apportez les livres que vous voulez échanger. Les bénévoles s'occupent des chaises. Nous publierons le programme définitif vendredi.",
+     "why": "Inscrivez-vous and apportez are clear instructions. The volunteers’ task is there to inform people, so nobody brings a chair."
+    }
+   ],
+   "id": "B1-community.writing",
+   "model": "Notre association de quartier organise un échange de livres samedi après-midi, dans la salle de la bibliothèque. Quarante personnes se sont déjà inscrites, donc il y aura deux groupes. Le premier commence à quatorze heures et le deuxième à seize heures.\n\nNous n'irons pas au parc, même s'il fait beau : tout se passera à la bibliothèque. La salle ne peut accueillir que trente personnes, alors venez à l'heure de votre groupe.\n\nIl reste des places. Inscrivez-vous à l'avance à l'accueil de la bibliothèque et apportez les livres que vous voulez échanger. Les bénévoles s'occupent des chaises. Nous publierons le programme définitif vendredi.",
+   "guidance": "Use the model to inspect how events, reasons and consequences connect. Then close it and plan your own account in keywords. Keep confirmed facts separate from assumptions. The length range is practice guidance, not a CEFR threshold."
+  }
+ },
+ "pattern": {
+  "explanation": "Aurait lieu and il y aurait are in the conditional, with -rait at the end: they describe an idea, “would”. Nous publierons is in the future, with -rons at the end: it announces something that will happen. Listen for the r: il y avait means “there was”, and nous publions means “we publish”. An idea isn’t a decision yet.",
+  "phraseNumbers": [
+   1,
+   4,
+   7
+  ]
+ }
+}

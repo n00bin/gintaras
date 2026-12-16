@@ -1,6 +1,6 @@
 /* A2 controlled reading: changed plans, conditions and confirmation in prepared language. */
 (()=>{
-'use strict';
+'use strict';if(window.WordamiCourseContent)return;
 const bank=window.WordamiTransferContent;if(!bank)return;
 const lt=LANG.code==='lt';
 const q=(prompt,options,answer,model,explanation)=>({prompt,options,answer,model,explanation});

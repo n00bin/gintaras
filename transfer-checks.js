@@ -17,7 +17,7 @@ function save(){try{if(conflict||localStorage.getItem(key)!==lastRaw){conflict=t
 function change(update){const previous=JSON.stringify(data);update();if(save())return true;data=JSON.parse(previous);return false;}
 const unitState=id=>data.units[id]||{attempts:[],seen:[]};
 const current=id=>{const u=unitState(id);return u.attempts.find(a=>a.id===u.current&&a.signature===signature(id));};
-const fold=t=>String(t).normalize('NFD').replace(/\p{M}/gu,'').toLocaleLowerCase().replace(/[!?¡¿“”"']/g,'').replace(/[.,]/g,(c,index,s)=>/\d/.test(s[index-1]||'')&&/\d/.test(s[index+1]||'')?c:'').replace(/\s+/g,' ').trim();
+const fold=t=>String(t).normalize('NFD').replace(/\p{M}/gu,'').toLocaleLowerCase().replace(/[!?¡¿“”"'’]/g,'').replace(/[.,]/g,(c,index,s)=>/\d/.test(s[index-1]||'')&&/\d/.test(s[index+1]||'')?c:'').replace(/\s+/g,' ').trim();
 function stopPlayback(){playGeneration++;if(cancelPlayback)cancelPlayback();if(player)player.pause();player=null;playing=false;}
 if(listening){ui.registerMediaStop(()=>{stopPlayback();if(!location.hash.startsWith('#'+routeName+'-'))heardAttempt=null;});window.addEventListener('pagehide',()=>{stopPlayback();heardAttempt=null;});dialog.addEventListener('close',()=>{stopPlayback();heardAttempt=null;});}
 function playRecording(id,variant,attempt){

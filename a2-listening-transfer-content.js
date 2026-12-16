@@ -1,6 +1,6 @@
 /* Separate A2 spoken messages. Sources and keys stay hidden until check feedback. */
 (()=>{
-'use strict';
+'use strict';if(window.WordamiCourseContent)return;
 const bank=window.WordamiListeningTransferContent;if(!bank)return;
 const lt=LANG.code==='lt',q=(prompt,options,answer,model,explanation)=>({prompt,options,answer,model,explanation});
 const units={

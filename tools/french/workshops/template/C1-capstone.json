@@ -1,0 +1,507 @@
+{
+ "id": "C1-capstone",
+ "band": "C1",
+ "skills": {
+  "id": "C1-capstone",
+  "band": "C1",
+  "capstone": true,
+  "theme": "Keep evidence and commitments distinct",
+  "focus": "Apply the band’s learned language across two prepared contexts.",
+  "sourceUnits": [
+   "C1-academic",
+   "C1-professional"
+  ],
+  "reading": "El informe de una universidad ficticia describe un nuevo programa de asesoría estudiantil. Al terminar el semestre, quienes participaron entregaron sus trabajos puntualmente con mayor frecuencia que quienes no participaron. El resumen presenta la diferencia como indicio de la eficacia del programa. La explicación es posible, pero la comparación descrita no basta para establecerla. Los estudiantes decidieron si inscribirse y no se compararon sus hábitos de trabajo anteriores. Por tanto, no puede descartarse que el programa atrajera a personas que ya estaban más motivadas. A su vez, ese problema de selección tampoco demuestra que la asesoría no haya cambiado nada. Señala una incertidumbre que sigue abierta. Una evaluación más precisa necesitaría comparar grupos con condiciones iniciales semejantes y observar cómo evolucionan sus resultados. La decisión práctica tampoco tiene por qué reducirse a ampliar o cancelar. Se podría mantener una versión limitada mientras se mejora la evaluación y se comunican sus límites. Esa recomendación reconoce un beneficio posible sin presentarlo como un efecto ya establecido de forma definitiva.\n\nEn el correo de un equipo ficticio se lee: «Esperamos entregar el informe el viernes si recibimos la especificación definitiva antes del miércoles». En las notas de la reunión quedó después solo «El informe estará el viernes». El cliente interpretó esa frase como un plazo confirmado. El equipo sostiene que dio una estimación condicional, no una promesa incondicional. Sería inexacto decidir de inmediato que alguien intentó engañar a la otra parte. Pero una intención de buena fe tampoco basta para resolver el malentendido. Hay que reconstruir qué condición se mencionó, si se cumplió y quién debe confirmar una fecha nueva. La persona que media propone corregir el acta para que muestre la fecha provisional y su dependencia de la especificación. Otra frase debería indicar quién avisará al cliente si esa dependencia modifica el calendario.",
+  "readingGuide": "First written source: A fictional university reports that voluntary programme participants submit work on time more often. This is compatible with an effect, but participants’ prior habits were not compared and selection by motivation remains possible. That limitation does not prove ineffectiveness. Better comparison groups and change over time are needed. A limited continuation with improved evaluation is a conditional alternative to immediate expansion or cancellation.\n\nSecond written source: An email estimated Friday delivery if final specifications arrived by Wednesday. Meeting notes dropped the condition, and the client understood a confirmed deadline. The source does not establish deliberate deception. Clarification should reconstruct the condition, whether it occurred, who confirms a date and who notifies the client of changes.",
+  "listen": "Quisiera corregir dos interpretaciones opuestas de nuestro informe. Algunos colegas afirman que el programa ya demostró su eficacia. Otros sostienen que la participación voluntaria vuelve irrelevantes todos los resultados. Ambas conclusiones son excesivas. Observamos una diferencia entre grupos, pero todavía no entendemos suficientemente su origen. El próximo semestre proponemos recoger información sobre los hábitos anteriores y prever una comparación con estudiantes en condiciones semejantes. También deberíamos hablar con quienes querían participar pero no podían asistir en el horario disponible. Su experiencia ayudaría a distinguir la falta de interés de las barreras prácticas. Mientras tanto, recomendaría continuar el programa, pero hablar públicamente de un resultado prometedor, no de un efecto demostrado. La distinción no es solo académica: afecta a la responsabilidad con que justificamos destinar más recursos.\n\nLa especificación definitiva todavía no está confirmada, así que hoy no podemos confirmar con fiabilidad la fecha del viernes. Eso no significa que el informe vaya a retrasarse necesariamente; significa que aún no se cumple la condición de la estimación original. Propongo aclarar los detalles pendientes antes de mañana al mediodía. Yo me encargo de esa tarea. Después, el responsable del equipo enviará un calendario actualizado y distinguirá las partes confirmadas de las que dependen de otras decisiones. Al cliente no le serviría recibir solo una promesa vaga de hacer lo posible. Necesita saber qué podemos hacer ahora, qué no sabemos todavía y cuándo recibirá la siguiente información.",
+  "translation": "First spoken source: The speaker rejects both proven efficacy and total meaninglessness. Next term should measure prior habits, use comparable students and consult interested people prevented by scheduling. Until then, continue conditionally and say “promising result”, not “proven effect”, especially when justifying resources.\n\nSecond spoken source: Final specifications are unconfirmed, so Friday cannot yet be reliably confirmed; delay is not established as inevitable. The speaker will clarify details by tomorrow noon. The team lead will then send an updated schedule distinguishing confirmed and conditional elements, with a concrete next-information point rather than a vague promise.",
+  "readingQuestions": [
+   [
+    "First written source: Which uncertainty is central?",
+    [
+     "Whether prior motivation explains some of the difference",
+     "Whether the university exists in the exercise",
+     "Whether punctuality was mentioned"
+    ],
+    0
+   ],
+   [
+    "Second written source: What was lost from the meeting notes?",
+    [
+     "The condition on the Friday estimate",
+     "The name of the report",
+     "A confirmed payment"
+    ],
+    0
+   ],
+   [
+    "Second written source: What should an effective clarification include?",
+    [
+     "Only a general reassurance",
+     "An accusation without evidence",
+     "The condition, next responsibility and confirmation process"
+    ],
+    2
+   ]
+  ],
+  "questions": [
+   [
+    "First spoken source: Why consult people unable to attend?",
+    [
+     "To prove they lacked interest",
+     "To distinguish interest from practical barriers",
+     "To exclude them from future analysis"
+    ],
+    1
+   ],
+   [
+    "Second spoken source: Does the speaker say delay is inevitable?",
+    [
+     "Yes, it is certain",
+     "No, the original condition is still unresolved",
+     "No, Friday is guaranteed"
+    ],
+    1
+   ],
+   [
+    "Second spoken source: What happens after clarification?",
+    [
+     "The old incomplete notes become final automatically",
+     "All communication stops",
+     "The team lead supplies an updated, qualified schedule"
+    ],
+    2
+   ]
+  ],
+  "notes": [
+   "The reading has two paragraphs. The recording contains the first situation followed by the second, with a short pause.",
+   "These are prepared sources combined for a new purpose. Keep source details separate; this is not an unseen proficiency examination."
+  ],
+  "production": [
+   "Synthesize the academic and professional cases for a reader who needs a reliable briefing. Distinguish evidence, interpretation, conditional commitments and points that still need agreement.",
+   [
+    "Represent each source’s evidential or contractual limits accurately.",
+    "Distinguish a supported conclusion from an unresolved condition.",
+    "Organise a clear briefing for the specified reader."
+   ]
+  ],
+  "turns": [
+   [
+    "¿Qué conclusión permiten sostener estos resultados?",
+    "What conclusion is warranted?",
+    "State the observed result and bound the interpretation."
+   ],
+   [
+    "¿El equipo prometió entregar el informe el viernes?",
+    "Did the team promise Friday delivery?",
+    "Distinguish the qualified estimate from the shortened note."
+   ],
+   [
+    "¿Qué tiene que pasar ahora, concretamente?",
+    "What specifically must happen next?",
+    "Name responsibility, the next action and an information deadline."
+   ]
+  ],
+  "strategies": [
+   [
+    "Los datos son compatibles con varias explicaciones.",
+    "The data are compatible with several explanations."
+   ],
+   [
+    "Una fecha provisional no es una promesa incondicional.",
+    "A provisional date is not an unconditional promise."
+   ],
+   [
+    "Ambas fuentes exigen distinguir lo que está fundamentado de lo que aún debe comprobarse o acordarse.",
+    "Both sources require us to distinguish what is justified from what still needs to be checked or agreed."
+   ]
+  ],
+  "mediation": "Explain the two cases to the specified reader. Preserve the differences between the written and spoken versions, and between the two situations. Do not invent a shared person, date, budget or decision.",
+  "project": {
+   "title": "Keep evidence and commitments distinct · written response",
+   "audience": "A decision-maker reading a briefing about two separate discussions",
+   "brief": "Synthesize the academic and professional cases for a reader who needs a reliable briefing. Distinguish evidence, interpretation, conditional commitments and points that still need agreement.",
+   "goals": [
+    "Represent each source’s evidential or contractual limits accurately.",
+    "Distinguish a supported conclusion from an unresolved condition.",
+    "Organise a clear briefing for the specified reader."
+   ],
+   "range": [
+    280,
+    520
+   ]
+  },
+  "sourceGuides": [
+   "Both sources require us to distinguish what is justified from what still needs to be checked or agreed."
+  ],
+  "writing": {
+   "lesson": [
+    "Revisit the language and source guides from both preceding cases.",
+    "The contrast identifies a shared reasoning problem without pretending that the two sources concern the same decision. Preserve what is known and what remains contingent.",
+    "Plan for the stated reader. Use the worked model to study purpose, then supply your own response rather than copying it."
+   ],
+   "phrases": [
+    [
+     "Los datos son compatibles con varias explicaciones.",
+     "The data are compatible with several explanations."
+    ],
+    [
+     "La composición de la muestra limita la generalización.",
+     "The sample’s composition limits generalisation."
+    ],
+    [
+     "Tampoco puede descartarse un efecto de selección.",
+     "A selection effect cannot be ruled out either."
+    ],
+    [
+     "Esta diferencia no es necesariamente un efecto del programa.",
+     "This difference is not necessarily an effect of the programme."
+    ],
+    [
+     "Una fecha provisional no es una promesa incondicional.",
+     "A provisional date is not an unconditional promise."
+    ],
+    [
+     "La condición del correo quedó sin aclarar.",
+     "The condition in the email remained unresolved."
+    ],
+    [
+     "Hay que conciliar lo que entendieron ambas partes.",
+     "Both parties’ understanding needs to be reconciled."
+    ],
+    [
+     "Ambas fuentes exigen distinguir lo que está fundamentado de lo que aún debe comprobarse o acordarse.",
+     "Both sources require us to distinguish what is justified from what still needs to be checked or agreed."
+    ]
+   ],
+   "sources": [
+    [
+     "A useful synthesis pattern",
+     "Ambas fuentes exigen distinguir lo que está fundamentado de lo que aún debe comprobarse o acordarse."
+    ]
+   ],
+   "focus": "Synthesize the academic and professional cases for a reader who needs a reliable briefing. Distinguish evidence, interpretation, conditional commitments and points that still need agreement."
+  }
+ },
+ "vocabulary": [
+  {
+   "text": "muestra",
+   "meaning": "sample"
+  },
+  {
+   "text": "selección",
+   "meaning": "selection"
+  },
+  {
+   "text": "hábitos",
+   "meaning": "habits"
+  },
+  {
+   "text": "motivadas",
+   "meaning": "motivated (feminine plural)"
+  },
+  {
+   "text": "promesa",
+   "meaning": "promise"
+  },
+  {
+   "text": "condición",
+   "meaning": "condition"
+  },
+  {
+   "text": "plazo",
+   "meaning": "deadline"
+  },
+  {
+   "text": "especificación",
+   "meaning": "specification"
+  }
+ ],
+ "support": [
+  {
+   "text": "El informe de una universidad ficticia describe un nuevo programa de asesoría estudiantil.",
+   "meaning": "A fictional university report describes a new student advising programme.",
+   "context": "El informe de una universidad ficticia describe un nuevo programa de asesoría estudiantil.",
+   "source": "reading"
+  },
+  {
+   "text": "Al terminar el semestre, quienes participaron entregaron sus trabajos puntualmente con mayor frecuencia que quienes no participaron.",
+   "meaning": "At semester end, participants submitted work punctually more often than non-participants.",
+   "context": "Al terminar el semestre, quienes participaron entregaron sus trabajos puntualmente con mayor frecuencia que quienes no participaron.",
+   "source": "reading"
+  },
+  {
+   "text": "El resumen presenta la diferencia como indicio de la eficacia del programa.",
+   "meaning": "The summary presents the difference as an indication of the programme’s effectiveness.",
+   "context": "El resumen presenta la diferencia como indicio de la eficacia del programa.",
+   "source": "reading"
+  },
+  {
+   "text": "La explicación es posible, pero la comparación descrita no basta para establecerla.",
+   "meaning": "The explanation is possible, but the described comparison is insufficient to establish it.",
+   "context": "La explicación es posible, pero la comparación descrita no basta para establecerla.",
+   "source": "reading"
+  },
+  {
+   "text": "Los estudiantes decidieron si inscribirse y no se compararon sus hábitos de trabajo anteriores.",
+   "meaning": "Students decided whether to enrol, and their previous work habits were not compared.",
+   "context": "Los estudiantes decidieron si inscribirse y no se compararon sus hábitos de trabajo anteriores.",
+   "source": "reading"
+  },
+  {
+   "text": "Por tanto, no puede descartarse que el programa atrajera a personas que ya estaban más motivadas.",
+   "meaning": "Therefore it cannot be ruled out that the programme attracted people who were already more motivated.",
+   "context": "Por tanto, no puede descartarse que el programa atrajera a personas que ya estaban más motivadas.",
+   "source": "reading"
+  },
+  {
+   "text": "A su vez, ese problema de selección tampoco demuestra que la asesoría no haya cambiado nada.",
+   "meaning": "In turn, that selection problem does not prove the advising changed nothing.",
+   "context": "A su vez, ese problema de selección tampoco demuestra que la asesoría no haya cambiado nada.",
+   "source": "reading"
+  },
+  {
+   "text": "Señala una incertidumbre que sigue abierta.",
+   "meaning": "It identifies an uncertainty that remains open.",
+   "context": "Señala una incertidumbre que sigue abierta.",
+   "source": "reading"
+  },
+  {
+   "text": "Una evaluación más precisa necesitaría comparar grupos con condiciones iniciales semejantes y observar cómo evolucionan sus resultados.",
+   "meaning": "A more precise evaluation would compare groups with similar initial conditions and observe how their results evolve.",
+   "context": "Una evaluación más precisa necesitaría comparar grupos con condiciones iniciales semejantes y observar cómo evolucionan sus resultados.",
+   "source": "reading"
+  },
+  {
+   "text": "La decisión práctica tampoco tiene por qué reducirse a ampliar o cancelar.",
+   "meaning": "The practical decision need not reduce to expansion or cancellation.",
+   "context": "La decisión práctica tampoco tiene por qué reducirse a ampliar o cancelar.",
+   "source": "reading"
+  },
+  {
+   "text": "Se podría mantener una versión limitada mientras se mejora la evaluación y se comunican sus límites.",
+   "meaning": "A limited version could continue while evaluation improves and its limits are communicated.",
+   "context": "Se podría mantener una versión limitada mientras se mejora la evaluación y se comunican sus límites.",
+   "source": "reading"
+  },
+  {
+   "text": "Esa recomendación reconoce un beneficio posible sin presentarlo como un efecto ya establecido de forma definitiva.",
+   "meaning": "That recommendation recognises a possible benefit without presenting it as an already definitively established effect.",
+   "context": "Esa recomendación reconoce un beneficio posible sin presentarlo como un efecto ya establecido de forma definitiva.",
+   "source": "reading"
+  },
+  {
+   "text": "Quisiera corregir dos interpretaciones opuestas de nuestro informe.",
+   "meaning": "I would like to correct two opposing interpretations of our report.",
+   "context": "Quisiera corregir dos interpretaciones opuestas de nuestro informe.",
+   "source": "listen"
+  },
+  {
+   "text": "Algunos colegas afirman que el programa ya demostró su eficacia.",
+   "meaning": "Some colleagues claim the programme has already demonstrated its effectiveness.",
+   "context": "Algunos colegas afirman que el programa ya demostró su eficacia.",
+   "source": "listen"
+  },
+  {
+   "text": "Otros sostienen que la participación voluntaria vuelve irrelevantes todos los resultados.",
+   "meaning": "Others maintain voluntary participation makes all the results irrelevant.",
+   "context": "Otros sostienen que la participación voluntaria vuelve irrelevantes todos los resultados.",
+   "source": "listen"
+  },
+  {
+   "text": "Ambas conclusiones son excesivas.",
+   "meaning": "Both conclusions are excessive.",
+   "context": "Ambas conclusiones son excesivas.",
+   "source": "listen"
+  },
+  {
+   "text": "Observamos una diferencia entre grupos, pero todavía no entendemos suficientemente su origen.",
+   "meaning": "We observe a difference between groups but do not yet sufficiently understand its origin.",
+   "context": "Observamos una diferencia entre grupos, pero todavía no entendemos suficientemente su origen.",
+   "source": "listen"
+  },
+  {
+   "text": "El próximo semestre proponemos recoger información sobre los hábitos anteriores y prever una comparación con estudiantes en condiciones semejantes.",
+   "meaning": "Next semester we propose collecting information about previous habits and planning comparison with students in similar circumstances.",
+   "context": "El próximo semestre proponemos recoger información sobre los hábitos anteriores y prever una comparación con estudiantes en condiciones semejantes.",
+   "source": "listen"
+  },
+  {
+   "text": "También deberíamos hablar con quienes querían participar pero no podían asistir en el horario disponible.",
+   "meaning": "We should also speak to those who wanted to participate but could not attend at the available time.",
+   "context": "También deberíamos hablar con quienes querían participar pero no podían asistir en el horario disponible.",
+   "source": "listen"
+  },
+  {
+   "text": "Su experiencia ayudaría a distinguir la falta de interés de las barreras prácticas.",
+   "meaning": "Their experience would help distinguish lack of interest from practical barriers.",
+   "context": "Su experiencia ayudaría a distinguir la falta de interés de las barreras prácticas.",
+   "source": "listen"
+  },
+  {
+   "text": "Mientras tanto, recomendaría continuar el programa, pero hablar públicamente de un resultado prometedor, no de un efecto demostrado.",
+   "meaning": "Meanwhile I would recommend continuing the programme but speaking publicly of a promising result rather than a demonstrated effect.",
+   "context": "Mientras tanto, recomendaría continuar el programa, pero hablar públicamente de un resultado prometedor, no de un efecto demostrado.",
+   "source": "listen"
+  },
+  {
+   "text": "La distinción no es solo académica: afecta a la responsabilidad con que justificamos destinar más recursos.",
+   "meaning": "The distinction is not only academic: it affects how responsibly we justify allocating more resources.",
+   "context": "La distinción no es solo académica: afecta a la responsabilidad con que justificamos destinar más recursos.",
+   "source": "listen"
+  },
+  {
+   "text": "¿Qué conclusión permiten sostener estos resultados?",
+   "meaning": "What conclusion is warranted?",
+   "context": "¿Qué conclusión permiten sostener estos resultados?",
+   "source": "partner"
+  },
+  {
+   "text": "En el correo de un equipo ficticio se lee: «Esperamos entregar el informe el viernes si recibimos la especificación definitiva antes del miércoles».",
+   "meaning": "A fictional team’s email says they expect to deliver the report on Friday if final specifications arrive before Wednesday.",
+   "context": "En el correo de un equipo ficticio se lee: «Esperamos entregar el informe el viernes si recibimos la especificación definitiva antes del miércoles».",
+   "source": "reading"
+  },
+  {
+   "text": "En las notas de la reunión quedó después solo «El informe estará el viernes».",
+   "meaning": "The later meeting notes retain only that the report will be ready on Friday.",
+   "context": "En las notas de la reunión quedó después solo «El informe estará el viernes».",
+   "source": "reading"
+  },
+  {
+   "text": "El cliente interpretó esa frase como un plazo confirmado.",
+   "meaning": "The client understood that phrase as a confirmed deadline.",
+   "context": "El cliente interpretó esa frase como un plazo confirmado.",
+   "source": "reading"
+  },
+  {
+   "text": "El equipo sostiene que dio una estimación condicional, no una promesa incondicional.",
+   "meaning": "The team says it gave a conditional estimate, not an unconditional promise.",
+   "context": "El equipo sostiene que dio una estimación condicional, no una promesa incondicional.",
+   "source": "reading"
+  },
+  {
+   "text": "Sería inexacto decidir de inmediato que alguien intentó engañar a la otra parte.",
+   "meaning": "It would be inaccurate to decide immediately that someone intended to mislead the other side.",
+   "context": "Sería inexacto decidir de inmediato que alguien intentó engañar a la otra parte.",
+   "source": "reading"
+  },
+  {
+   "text": "Pero una intención de buena fe tampoco basta para resolver el malentendido.",
+   "meaning": "But a good-faith intention is also insufficient to resolve the misunderstanding.",
+   "context": "Pero una intención de buena fe tampoco basta para resolver el malentendido.",
+   "source": "reading"
+  },
+  {
+   "text": "Hay que reconstruir qué condición se mencionó, si se cumplió y quién debe confirmar una fecha nueva.",
+   "meaning": "We must reconstruct the stated condition, whether it was met and who must confirm a new date.",
+   "context": "Hay que reconstruir qué condición se mencionó, si se cumplió y quién debe confirmar una fecha nueva.",
+   "source": "reading"
+  },
+  {
+   "text": "La persona que media propone corregir el acta para que muestre la fecha provisional y su dependencia de la especificación.",
+   "meaning": "The mediator proposes correcting the record to show the provisional date and its dependence on the specifications.",
+   "context": "La persona que media propone corregir el acta para que muestre la fecha provisional y su dependencia de la especificación.",
+   "source": "reading"
+  },
+  {
+   "text": "Otra frase debería indicar quién avisará al cliente si esa dependencia modifica el calendario.",
+   "meaning": "Another sentence should state who will notify the client if that dependency changes the schedule.",
+   "context": "Otra frase debería indicar quién avisará al cliente si esa dependencia modifica el calendario.",
+   "source": "reading"
+  },
+  {
+   "text": "La especificación definitiva todavía no está confirmada, así que hoy no podemos confirmar con fiabilidad la fecha del viernes.",
+   "meaning": "The final specification is still unconfirmed, so today we cannot reliably confirm Friday’s date.",
+   "context": "La especificación definitiva todavía no está confirmada, así que hoy no podemos confirmar con fiabilidad la fecha del viernes.",
+   "source": "listen"
+  },
+  {
+   "text": "Eso no significa que el informe vaya a retrasarse necesariamente; significa que aún no se cumple la condición de la estimación original.",
+   "meaning": "That does not mean the report will necessarily be late; it means the condition in the original estimate is not yet met.",
+   "context": "Eso no significa que el informe vaya a retrasarse necesariamente; significa que aún no se cumple la condición de la estimación original.",
+   "source": "listen"
+  },
+  {
+   "text": "Propongo aclarar los detalles pendientes antes de mañana al mediodía.",
+   "meaning": "I propose clarifying pending details before tomorrow noon.",
+   "context": "Propongo aclarar los detalles pendientes antes de mañana al mediodía.",
+   "source": "listen"
+  },
+  {
+   "text": "Yo me encargo de esa tarea.",
+   "meaning": "I will take responsibility for that task.",
+   "context": "Yo me encargo de esa tarea.",
+   "source": "listen"
+  },
+  {
+   "text": "Después, el responsable del equipo enviará un calendario actualizado y distinguirá las partes confirmadas de las que dependen de otras decisiones.",
+   "meaning": "Afterwards the team lead will send an updated schedule distinguishing confirmed parts from those dependent on other decisions.",
+   "context": "Después, el responsable del equipo enviará un calendario actualizado y distinguirá las partes confirmadas de las que dependen de otras decisiones.",
+   "source": "listen"
+  },
+  {
+   "text": "Al cliente no le serviría recibir solo una promesa vaga de hacer lo posible.",
+   "meaning": "It would not help the client to receive only a vague promise to do what is possible.",
+   "context": "Al cliente no le serviría recibir solo una promesa vaga de hacer lo posible.",
+   "source": "listen"
+  },
+  {
+   "text": "Necesita saber qué podemos hacer ahora, qué no sabemos todavía y cuándo recibirá la siguiente información.",
+   "meaning": "They need to know what we can do now, what remains unknown and when they will receive the next information.",
+   "context": "Necesita saber qué podemos hacer ahora, qué no sabemos todavía y cuándo recibirá la siguiente información.",
+   "source": "listen"
+  },
+  {
+   "text": "¿Qué tiene que pasar ahora, concretamente?",
+   "meaning": "What specifically must happen next?",
+   "context": "¿Qué tiene que pasar ahora, concretamente?",
+   "source": "partner"
+  },
+  {
+   "text": "Ambas fuentes exigen distinguir lo que está fundamentado de lo que aún debe comprobarse o acordarse.",
+   "meaning": "Both sources require us to distinguish what is justified from what still needs to be checked or agreed.",
+   "context": "Ambas fuentes exigen distinguir lo que está fundamentado de lo que aún debe comprobarse o acordarse.",
+   "source": "synthesis-pattern"
+  }
+ ],
+ "preparation": {
+  "C1-capstone.writing": {
+   "id": "C1-capstone.writing",
+   "range": [
+    280,
+    520
+   ],
+   "lines": [
+    {
+     "id": "first-case",
+     "goal": "Represent each source’s evidential or contractual limits accurately.",
+     "text": "El informe de una universidad ficticia describe un nuevo programa de asesoría estudiantil. Al terminar el semestre, quienes participaron entregaron sus trabajos puntualmente con mayor frecuencia que quienes no participaron. El resumen presenta la diferencia como indicio de la eficacia del programa. La explicación es posible, pero la comparación descrita no basta para establecerla. Los estudiantes decidieron si inscribirse y no se compararon sus hábitos de trabajo anteriores.\n\nPor tanto, no puede descartarse que el programa atrajera a personas que ya estaban más motivadas. A su vez, ese problema de selección tampoco demuestra que la asesoría no haya cambiado nada. Señala una incertidumbre que sigue abierta. Algunos colegas afirman que el programa ya demostró su eficacia. Otros sostienen que la participación voluntaria vuelve irrelevantes todos los resultados. Ambas conclusiones son excesivas. Observamos una diferencia entre grupos, pero todavía no entendemos suficientemente su origen.\n\nEl próximo semestre proponemos recoger información sobre los hábitos anteriores y prever una comparación con estudiantes en condiciones semejantes. También deberíamos hablar con quienes querían participar pero no podían asistir en el horario disponible. Su experiencia ayudaría a distinguir la falta de interés de las barreras prácticas. Mientras tanto, recomendaría continuar el programa, pero hablar públicamente de un resultado prometedor, no de un efecto demostrado. La distinción no es solo académica: afecta a la responsabilidad con que justificamos destinar más recursos.",
+     "why": "The first case keeps its own details and qualifications. These model details come from the prepared unit."
+    },
+    {
+     "id": "second-case",
+     "goal": "Distinguish a supported conclusion from an unresolved condition.",
+     "text": "En el correo de un equipo ficticio se lee: «Esperamos entregar el informe el viernes si recibimos la especificación definitiva antes del miércoles». En las notas de la reunión quedó después solo «El informe estará el viernes». El cliente interpretó esa frase como un plazo confirmado. El equipo sostiene que dio una estimación condicional, no una promesa incondicional. Sería inexacto decidir de inmediato que alguien intentó engañar a la otra parte. Pero una intención de buena fe tampoco basta para resolver el malentendido.\n\nLa especificación definitiva todavía no está confirmada, así que hoy no podemos confirmar con fiabilidad la fecha del viernes. Eso no significa que el informe vaya a retrasarse necesariamente; significa que aún no se cumple la condición de la estimación original. Una fecha provisional no es una promesa incondicional.\n\nPropongo aclarar los detalles pendientes antes de mañana al mediodía. Yo me encargo de esa tarea. Después, el responsable del equipo enviará un calendario actualizado y distinguirá las partes confirmadas de las que dependen de otras decisiones. Al cliente no le serviría recibir solo una promesa vaga de hacer lo posible. Necesita saber qué podemos hacer ahora, qué no sabemos todavía y cuándo recibirá la siguiente información. Presentaremos el plan actualizado por escrito.",
+     "why": "The second case is presented separately, so its people, conditions and decisions do not silently replace those of the first."
+    },
+    {
+     "id": "purpose",
+     "goal": "Organise a clear briefing for the specified reader.",
+     "text": "Ambas fuentes exigen distinguir lo que está fundamentado de lo que aún debe comprobarse o acordarse.",
+     "why": "The contrast identifies a shared reasoning problem without pretending that the two sources concern the same decision. Preserve what is known and what remains contingent."
+    }
+   ],
+   "model": "El informe de una universidad ficticia describe un nuevo programa de asesoría estudiantil. Al terminar el semestre, quienes participaron entregaron sus trabajos puntualmente con mayor frecuencia que quienes no participaron. El resumen presenta la diferencia como indicio de la eficacia del programa. La explicación es posible, pero la comparación descrita no basta para establecerla. Los estudiantes decidieron si inscribirse y no se compararon sus hábitos de trabajo anteriores.\n\nPor tanto, no puede descartarse que el programa atrajera a personas que ya estaban más motivadas. A su vez, ese problema de selección tampoco demuestra que la asesoría no haya cambiado nada. Señala una incertidumbre que sigue abierta. Algunos colegas afirman que el programa ya demostró su eficacia. Otros sostienen que la participación voluntaria vuelve irrelevantes todos los resultados. Ambas conclusiones son excesivas. Observamos una diferencia entre grupos, pero todavía no entendemos suficientemente su origen.\n\nEl próximo semestre proponemos recoger información sobre los hábitos anteriores y prever una comparación con estudiantes en condiciones semejantes. También deberíamos hablar con quienes querían participar pero no podían asistir en el horario disponible. Su experiencia ayudaría a distinguir la falta de interés de las barreras prácticas. Mientras tanto, recomendaría continuar el programa, pero hablar públicamente de un resultado prometedor, no de un efecto demostrado. La distinción no es solo académica: afecta a la responsabilidad con que justificamos destinar más recursos.\n\nEn el correo de un equipo ficticio se lee: «Esperamos entregar el informe el viernes si recibimos la especificación definitiva antes del miércoles». En las notas de la reunión quedó después solo «El informe estará el viernes». El cliente interpretó esa frase como un plazo confirmado. El equipo sostiene que dio una estimación condicional, no una promesa incondicional. Sería inexacto decidir de inmediato que alguien intentó engañar a la otra parte. Pero una intención de buena fe tampoco basta para resolver el malentendido.\n\nLa especificación definitiva todavía no está confirmada, así que hoy no podemos confirmar con fiabilidad la fecha del viernes. Eso no significa que el informe vaya a retrasarse necesariamente; significa que aún no se cumple la condición de la estimación original. Una fecha provisional no es una promesa incondicional.\n\nPropongo aclarar los detalles pendientes antes de mañana al mediodía. Yo me encargo de esa tarea. Después, el responsable del equipo enviará un calendario actualizado y distinguirá las partes confirmadas de las que dependen de otras decisiones. Al cliente no le serviría recibir solo una promesa vaga de hacer lo posible. Necesita saber qué podemos hacer ahora, qué no sabemos todavía y cuándo recibirá la siguiente información. Presentaremos el plan actualizado por escrito.\n\nAmbas fuentes exigen distinguir lo que está fundamentado de lo que aún debe comprobarse o acordarse.",
+   "guidance": "Study how the two cases remain separate and how the final sentence serves the reader. Plan, draft and revise your own response. The suggested length is practice guidance, not a CEFR threshold."
+  }
+ },
+ "pattern": {
+  "explanation": "The contrast identifies a shared reasoning problem without pretending that the two sources concern the same decision. Preserve what is known and what remains contingent.",
+  "phraseNumbers": [
+   0,
+   4,
+   7
+  ]
+ }
+}

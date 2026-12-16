@@ -1,4 +1,4 @@
-"""Spanish picture-led conversations, played from start to finish for a man and a woman at 320x568 and 390x844: every reply shows
+"""Spanish (or, with --lang=fr, French) picture-led conversations, played from start to finish for a man and a woman at 320x568 and 390x844: every reply shows
 its picture and caption, the partner's message and the box are in view, the Spanish isn't shown before the attempt, the full
 line counts, the first part alone doesn't; every picture decodes. Run: python tools/check_es_pictures.py [cv17 cv18 ...]"""
 import http.server, json, re, sys, threading
@@ -13,20 +13,21 @@ SEED = """([id,g])=>{const now=Date.now(),base=()=>({lvl:3,ok:7,bad:1,ivl:7,due:
  for(const i of ITEMS)S.items[i.id]={...base(),seen:true,intro:true,st:3};save();startConv(id,'text');}"""
 VIEW = """()=>{const F=document.querySelector('#sheet .foot').getBoundingClientRect().top,T=document.querySelector('#stage').parentElement.getBoundingClientRect().top,v=e=>{if(!e)return 0;const r=e.getBoundingClientRect();return r.height<4?0:Math.max(0,Math.min(r.bottom,F)-Math.max(r.top,T))/r.height};
  const cue=[...document.querySelectorAll('#msgs .qc-cue')].pop(),img=cue?.querySelector('img'),cap=cue?.querySelector('.lv-essential');return {img:img?.getAttribute('src')||'',iv:v(img),cap:cap?.innerText||'',cv:v(cap),them:v([...document.querySelectorAll('#msgs .msg.them .bub,#msgs .qc-cue .bub')].pop()),box:v(document.querySelector('#cin')),wide:document.documentElement.scrollWidth>innerWidth+1}}"""
+CODE = 'fr' if '--lang=fr' in sys.argv else 'es'
 def main():
     srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), partial(Quiet, directory=str(ROOT))); threading.Thread(target=srv.serve_forever, daemon=True).start()
-    url = f'http://127.0.0.1:{srv.server_port}/?lang=es'; fails = []; turns = flows = partials = 0; low = []
+    url = f'http://127.0.0.1:{srv.server_port}/?lang={CODE}&preview=1'; fails = []; turns = flows = partials = 0; low = []
     with sync_playwright() as w:
         b = w.chromium.launch(channel='chrome', headless=True)
         for vw, vh in [(320, 568), (390, 844)]:
-            p = b.new_context(service_workers='block', viewport={'width': vw, 'height': vh}).new_page(); errs = []; p.on('pageerror', lambda e: errs.append(str(e)[:160] + ' @ ' + ' '.join(re.findall(r'([\w.-]+(?:\.js|\.html|/\?lang=es):\d+)', e.stack or '')[:3]))); p.goto(url); ready(p); p.evaluate(FOUNDATIONS_SEED)
+            p = b.new_context(service_workers='block', viewport={'width': vw, 'height': vh}).new_page(); errs = []; p.on('pageerror', lambda e: errs.append(str(e)[:160] + ' @ ' + ' '.join(re.findall(r'([\w.-]+(?:\.js|\.html|/\?lang=\w+[^ ]*?):\d+)', e.stack or '')[:3]))); p.goto(url); ready(p); p.evaluate(FOUNDATIONS_SEED)
             ids = p.evaluate("CONVS.filter(c=>c.__dialogueContext).map(c=>c.id)"); ask = [a for a in sys.argv[1:] if a.startswith('cv')]; ids = [i for i in ids if not ask or i in ask]
             if vw == 320:
-                bad = p.evaluate("async()=>{const o=[];for(const f of WordamiSpanishCues.files()){try{const i=new Image();i.src=f;await i.decode();if(i.naturalWidth!==512)o.push(f)}catch(e){o.push(f)}}return o}")
+                bad = p.evaluate("async()=>{const o=[];for(const f of (LANG.code==='fr'?WordamiFrenchCues:WordamiSpanishCues).files()){try{const i=new Image();i.src=f;await i.decode();if(i.naturalWidth!==512)o.push(f)}catch(e){o.push(f)}}return o}")
                 if bad: fails.append(f'pictures {bad[:5]}')
             for cid in ids:
                 for g in (['m', 'f'] if vw == 320 else ['f']):
-                    q = p; p = b.new_context(service_workers='block', viewport={'width': vw, 'height': vh}).new_page(); p.on('pageerror', lambda e: errs.append(str(e)[:160] + ' @ ' + ' '.join(re.findall(r'([\w.-]+(?:\.js|\.html|/\?lang=es):\d+)', e.stack or '')[:3]))); p.goto(url); ready(p); p.evaluate(FOUNDATIONS_SEED); p.evaluate(SEED, [cid, g]); flows += 1; seen = []
+                    q = p; p = b.new_context(service_workers='block', viewport={'width': vw, 'height': vh}).new_page(); p.on('pageerror', lambda e: errs.append(str(e)[:160] + ' @ ' + ' '.join(re.findall(r'([\w.-]+(?:\.js|\.html|/\?lang=\w+[^ ]*?):\d+)', e.stack or '')[:3]))); p.goto(url); ready(p); p.evaluate(FOUNDATIONS_SEED); p.evaluate(SEED, [cid, g]); flows += 1; seen = []
                     while True:
                         try: p.wait_for_function("document.querySelector('#stage .done')||document.querySelector('[data-ch]')||document.querySelector('#cin:not(:disabled)')", timeout=20000)
                         except Exception: fails.append(f"{vw} {g} {cid}: stuck, asked {seen}: " + str(p.evaluate("()=>[!!CV,CV?.i,CV?.lines?.[CV?.i]?.id,document.querySelector('#sheet').hidden,document.body.innerText.slice(0,200)]"))); break
@@ -37,11 +38,11 @@ def main():
                         if not s['img'] or s['iv'] < .9: fails.append(f'{tag}: picture {s["img"]!r} {s["iv"]:.0%} in view')
                         if not s['cap'].strip() or s['cv'] < .95: fails.append(f'{tag}: caption {s["cv"]:.0%} in view')
                         if s['box'] < .95: fails.append(f'{tag}: box {s["box"]:.0%} in view')
-                        # a new scene the learner opens has no message before it, only the scene's name
-                        opens = p.evaluate("()=>{const m=[...document.querySelectorAll('#msgs>*')],d=m.map(e=>e.classList.contains('divider')).lastIndexOf(true);return d>=0&&!m.slice(d).some(e=>e.matches('.msg.them')||e.querySelector('.msg.them,.bub'))}")
+                        # when the learner speaks first (a new scene, or two replies running) there is no message to answer
+                        opens = p.evaluate("CV.lines[CV.i-1]?.kind!=='p'") or p.evaluate("()=>{const m=[...document.querySelectorAll('#msgs>*')],d=m.map(e=>e.classList.contains('divider')).lastIndexOf(true);return d>=0&&!m.slice(d).some(e=>e.matches('.msg.them')||e.querySelector('.msg.them,.bub'))}")
                         if s['them'] < .95 and not opens: (fails.append(f'{tag}: their message {s["them"]:.0%} in view') if s['them'] < .6 else low.append([tag, round(s['them'], 2)]))
                         if s['wide']: fails.append(f'{tag}: wider than the screen')
-                        if l['lt'] in p.locator('#turn').inner_text() or l['lt'] in s['cap']: fails.append(f'{tag}: the Spanish is shown before the attempt')
+                        if l['lt'] in p.locator('#turn').inner_text() or l['lt'] in s['cap']: fails.append(f'{tag}: the line is shown before the attempt')
                         old = p.evaluate('CV.i'); p.locator('#cin').fill(l['lt']); p.locator('#btn-check').click()
                         try: p.wait_for_function('o=>CV.i>o||document.querySelector("#stage .done")', arg=old, timeout=15000)
                         except Exception: fails.append(f'{tag}: the full line does not count'); break

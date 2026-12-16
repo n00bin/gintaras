@@ -1,0 +1,824 @@
+{
+ "id": "C1-academic",
+ "band": "C1",
+ "skills": {
+  "id": "C1-academic",
+  "band": "C1",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "C1-academic",
+   "title": "Evaluate competing explanations",
+   "focus": "Interpret the limits of a study, compare explanations and adapt findings for a non-specialist audience.",
+   "phrases": [
+    [
+     "Los datos son compatibles con varias explicaciones.",
+     "The data are compatible with several explanations."
+    ],
+    [
+     "La composición de la muestra limita la generalización.",
+     "The sample’s composition limits generalisation."
+    ],
+    [
+     "Tampoco puede descartarse un efecto de selección.",
+     "A selection effect cannot be ruled out either."
+    ],
+    [
+     "Esta diferencia no es necesariamente un efecto del programa.",
+     "This difference is not necessarily an effect of the programme."
+    ],
+    [
+     "Haría falta un grupo comparable.",
+     "A comparable group would be needed."
+    ],
+    [
+     "Es importante señalar qué no permite saber el estudio.",
+     "It is important to state what the study does not establish."
+    ],
+    [
+     "La recomendación práctica debe ser condicional.",
+     "The practical recommendation must be conditional."
+    ],
+    [
+     "Otros datos podrían modificar la evaluación.",
+     "Additional data could change the evaluation."
+    ]
+   ],
+   "lesson": [
+    "Distinguish an observed improvement, an explanation of its cause and a recommendation about future action.",
+    "Consider whether people chose to participate and what a suitable comparison would require.",
+    "For a non-specialist listener, simplify terminology while preserving the uncertainty that changes the decision."
+   ],
+   "model": "El informe de una universidad ficticia describe un nuevo programa de asesoría estudiantil. Al terminar el semestre, quienes participaron entregaron sus trabajos puntualmente con mayor frecuencia que quienes no participaron. El resumen presenta la diferencia como indicio de la eficacia del programa. La explicación es posible, pero la comparación descrita no basta para establecerla. Los estudiantes decidieron si inscribirse y no se compararon sus hábitos de trabajo anteriores. Por tanto, no puede descartarse que el programa atrajera a personas que ya estaban más motivadas. A su vez, ese problema de selección tampoco demuestra que la asesoría no haya cambiado nada. Señala una incertidumbre que sigue abierta. Una evaluación más precisa necesitaría comparar grupos con condiciones iniciales semejantes y observar cómo evolucionan sus resultados. La decisión práctica tampoco tiene por qué reducirse a ampliar o cancelar. Se podría mantener una versión limitada mientras se mejora la evaluación y se comunican sus límites. Esa recomendación reconoce un beneficio posible sin presentarlo como un efecto ya establecido de forma definitiva.",
+   "meaning": "A fictional university reports that voluntary programme participants submit work on time more often. This is compatible with an effect, but participants’ prior habits were not compared and selection by motivation remains possible. That limitation does not prove ineffectiveness. Better comparison groups and change over time are needed. A limited continuation with improved evaluation is a conditional alternative to immediate expansion or cancellation.",
+   "questions": [
+    [
+     "Which uncertainty is central?",
+     [
+      "Whether prior motivation explains some of the difference",
+      "Whether the university exists in the exercise",
+      "Whether punctuality was mentioned"
+     ],
+     0
+    ],
+    [
+     "What does the selection limitation establish?",
+     [
+      "That the programme certainly failed",
+      "That the causal interpretation remains uncertain",
+      "That no comparison can ever help"
+     ],
+     1
+    ],
+    [
+     "Which recommendation reflects the text?",
+     [
+      "Expand without further evaluation",
+      "Cancel because all results are worthless",
+      "Continue on a limited basis while improving evaluation"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Separate observation, explanation and recommendation.",
+    "Explain the main limitation in accessible language.",
+    "State a conditional decision and the evidence needed next."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "Quisiera corregir dos interpretaciones opuestas de nuestro informe. Algunos colegas afirman que el programa ya demostró su eficacia. Otros sostienen que la participación voluntaria vuelve irrelevantes todos los resultados. Ambas conclusiones son excesivas. Observamos una diferencia entre grupos, pero todavía no entendemos suficientemente su origen. El próximo semestre proponemos recoger información sobre los hábitos anteriores y prever una comparación con estudiantes en condiciones semejantes. También deberíamos hablar con quienes querían participar pero no podían asistir en el horario disponible. Su experiencia ayudaría a distinguir la falta de interés de las barreras prácticas. Mientras tanto, recomendaría continuar el programa, pero hablar públicamente de un resultado prometedor, no de un efecto demostrado. La distinción no es solo académica: afecta a la responsabilidad con que justificamos destinar más recursos.",
+  "translation": "The speaker rejects both proven efficacy and total meaninglessness. Next term should measure prior habits, use comparable students and consult interested people prevented by scheduling. Until then, continue conditionally and say “promising result”, not “proven effect”, especially when justifying resources.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "Why consult people unable to attend?",
+    [
+     "To prove they lacked interest",
+     "To distinguish interest from practical barriers",
+     "To exclude them from future analysis"
+    ],
+    1
+   ],
+   [
+    "Which wording is recommended now?",
+    [
+     "A promising result",
+     "A proven effect",
+     "An entirely meaningless result"
+    ],
+    0
+   ],
+   [
+    "Why does wording matter practically?",
+    [
+     "It removes the need for data",
+     "It guarantees the programme works",
+     "It affects the justification for allocating resources"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "¿Qué conclusión permiten sostener estos resultados?",
+    "What conclusion is warranted?",
+    "State the observed result and bound the interpretation."
+   ],
+   [
+    "¿El problema de selección no obliga a cancelar el programa?",
+    "Does the selection problem require cancellation?",
+    "Distinguish an unresolved cause from demonstrated lack of benefit."
+   ],
+   [
+    "Explique la recomendación a representantes estudiantiles sin tecnicismos.",
+    "Explain the recommendation to student representatives without technical jargon.",
+    "Adapt the language while preserving the uncertainty and next step."
+   ]
+  ],
+  "strategies": [
+   [
+    "Los datos son compatibles con varias explicaciones.",
+    "The data are compatible with several explanations."
+   ],
+   [
+    "Haría falta un grupo comparable.",
+    "A comparable group would be needed."
+   ],
+   [
+    "Otros datos podrían modificar la evaluación.",
+    "Additional data could change the evaluation."
+   ]
+  ],
+  "production": [
+   "Present a qualified evaluation of the fictional programme for a university committee.",
+   [
+    "Distinguish findings from competing explanations.",
+    "Specify what a better comparison would address.",
+    "Make a practical recommendation with a condition."
+   ]
+  ],
+  "mediation": "Explain to a student representative why the programme can be promising without its causal effect having been demonstrated.",
+  "project": {
+   "title": "An evidence briefing",
+   "audience": "A university committee",
+   "brief": "Write a decision briefing integrating the report and spoken methodological update.",
+   "goals": [
+    "Separate observation, explanation and recommendation.",
+    "Explain the main limitation in accessible language.",
+    "State a conditional decision and the evidence needed next."
+   ],
+   "range": [
+    250,
+    370
+   ]
+  },
+  "language": "es"
+ },
+ "vocabulary": [
+  {
+   "text": "muestra",
+   "meaning": "sample"
+  },
+  {
+   "text": "selección",
+   "meaning": "selection"
+  },
+  {
+   "text": "hábitos",
+   "meaning": "habits"
+  },
+  {
+   "text": "motivadas",
+   "meaning": "motivated (feminine plural)"
+  },
+  {
+   "text": "comparación",
+   "meaning": "comparison"
+  },
+  {
+   "text": "eficacia",
+   "meaning": "effectiveness"
+  },
+  {
+   "text": "recursos",
+   "meaning": "resources"
+  },
+  {
+   "text": "barreras",
+   "meaning": "barriers"
+  }
+ ],
+ "support": [
+  {
+   "text": "El informe de una universidad ficticia describe un nuevo programa de asesoría estudiantil.",
+   "meaning": "A fictional university report describes a new student advising programme.",
+   "context": "El informe de una universidad ficticia describe un nuevo programa de asesoría estudiantil.",
+   "source": "reading"
+  },
+  {
+   "text": "Al terminar el semestre, quienes participaron entregaron sus trabajos puntualmente con mayor frecuencia que quienes no participaron.",
+   "meaning": "At semester end, participants submitted work punctually more often than non-participants.",
+   "context": "Al terminar el semestre, quienes participaron entregaron sus trabajos puntualmente con mayor frecuencia que quienes no participaron.",
+   "source": "reading"
+  },
+  {
+   "text": "El resumen presenta la diferencia como indicio de la eficacia del programa.",
+   "meaning": "The summary presents the difference as an indication of the programme’s effectiveness.",
+   "context": "El resumen presenta la diferencia como indicio de la eficacia del programa.",
+   "source": "reading"
+  },
+  {
+   "text": "La explicación es posible, pero la comparación descrita no basta para establecerla.",
+   "meaning": "The explanation is possible, but the described comparison is insufficient to establish it.",
+   "context": "La explicación es posible, pero la comparación descrita no basta para establecerla.",
+   "source": "reading"
+  },
+  {
+   "text": "Los estudiantes decidieron si inscribirse y no se compararon sus hábitos de trabajo anteriores.",
+   "meaning": "Students decided whether to enrol, and their previous work habits were not compared.",
+   "context": "Los estudiantes decidieron si inscribirse y no se compararon sus hábitos de trabajo anteriores.",
+   "source": "reading"
+  },
+  {
+   "text": "Por tanto, no puede descartarse que el programa atrajera a personas que ya estaban más motivadas.",
+   "meaning": "Therefore it cannot be ruled out that the programme attracted people who were already more motivated.",
+   "context": "Por tanto, no puede descartarse que el programa atrajera a personas que ya estaban más motivadas.",
+   "source": "reading"
+  },
+  {
+   "text": "A su vez, ese problema de selección tampoco demuestra que la asesoría no haya cambiado nada.",
+   "meaning": "In turn, that selection problem does not prove the advising changed nothing.",
+   "context": "A su vez, ese problema de selección tampoco demuestra que la asesoría no haya cambiado nada.",
+   "source": "reading"
+  },
+  {
+   "text": "Señala una incertidumbre que sigue abierta.",
+   "meaning": "It identifies an uncertainty that remains open.",
+   "context": "Señala una incertidumbre que sigue abierta.",
+   "source": "reading"
+  },
+  {
+   "text": "Una evaluación más precisa necesitaría comparar grupos con condiciones iniciales semejantes y observar cómo evolucionan sus resultados.",
+   "meaning": "A more precise evaluation would compare groups with similar initial conditions and observe how their results evolve.",
+   "context": "Una evaluación más precisa necesitaría comparar grupos con condiciones iniciales semejantes y observar cómo evolucionan sus resultados.",
+   "source": "reading"
+  },
+  {
+   "text": "La decisión práctica tampoco tiene por qué reducirse a ampliar o cancelar.",
+   "meaning": "The practical decision need not reduce to expansion or cancellation.",
+   "context": "La decisión práctica tampoco tiene por qué reducirse a ampliar o cancelar.",
+   "source": "reading"
+  },
+  {
+   "text": "Se podría mantener una versión limitada mientras se mejora la evaluación y se comunican sus límites.",
+   "meaning": "A limited version could continue while evaluation improves and its limits are communicated.",
+   "context": "Se podría mantener una versión limitada mientras se mejora la evaluación y se comunican sus límites.",
+   "source": "reading"
+  },
+  {
+   "text": "Esa recomendación reconoce un beneficio posible sin presentarlo como un efecto ya establecido de forma definitiva.",
+   "meaning": "That recommendation recognises a possible benefit without presenting it as an already definitively established effect.",
+   "context": "Esa recomendación reconoce un beneficio posible sin presentarlo como un efecto ya establecido de forma definitiva.",
+   "source": "reading"
+  },
+  {
+   "text": "Quisiera corregir dos interpretaciones opuestas de nuestro informe.",
+   "meaning": "I would like to correct two opposing interpretations of our report.",
+   "context": "Quisiera corregir dos interpretaciones opuestas de nuestro informe.",
+   "source": "listen"
+  },
+  {
+   "text": "Algunos colegas afirman que el programa ya demostró su eficacia.",
+   "meaning": "Some colleagues claim the programme has already demonstrated its effectiveness.",
+   "context": "Algunos colegas afirman que el programa ya demostró su eficacia.",
+   "source": "listen"
+  },
+  {
+   "text": "Otros sostienen que la participación voluntaria vuelve irrelevantes todos los resultados.",
+   "meaning": "Others maintain voluntary participation makes all the results irrelevant.",
+   "context": "Otros sostienen que la participación voluntaria vuelve irrelevantes todos los resultados.",
+   "source": "listen"
+  },
+  {
+   "text": "Ambas conclusiones son excesivas.",
+   "meaning": "Both conclusions are excessive.",
+   "context": "Ambas conclusiones son excesivas.",
+   "source": "listen"
+  },
+  {
+   "text": "Observamos una diferencia entre grupos, pero todavía no entendemos suficientemente su origen.",
+   "meaning": "We observe a difference between groups but do not yet sufficiently understand its origin.",
+   "context": "Observamos una diferencia entre grupos, pero todavía no entendemos suficientemente su origen.",
+   "source": "listen"
+  },
+  {
+   "text": "El próximo semestre proponemos recoger información sobre los hábitos anteriores y prever una comparación con estudiantes en condiciones semejantes.",
+   "meaning": "Next semester we propose collecting information about previous habits and planning comparison with students in similar circumstances.",
+   "context": "El próximo semestre proponemos recoger información sobre los hábitos anteriores y prever una comparación con estudiantes en condiciones semejantes.",
+   "source": "listen"
+  },
+  {
+   "text": "También deberíamos hablar con quienes querían participar pero no podían asistir en el horario disponible.",
+   "meaning": "We should also speak to those who wanted to participate but could not attend at the available time.",
+   "context": "También deberíamos hablar con quienes querían participar pero no podían asistir en el horario disponible.",
+   "source": "listen"
+  },
+  {
+   "text": "Su experiencia ayudaría a distinguir la falta de interés de las barreras prácticas.",
+   "meaning": "Their experience would help distinguish lack of interest from practical barriers.",
+   "context": "Su experiencia ayudaría a distinguir la falta de interés de las barreras prácticas.",
+   "source": "listen"
+  },
+  {
+   "text": "Mientras tanto, recomendaría continuar el programa, pero hablar públicamente de un resultado prometedor, no de un efecto demostrado.",
+   "meaning": "Meanwhile I would recommend continuing the programme but speaking publicly of a promising result rather than a demonstrated effect.",
+   "context": "Mientras tanto, recomendaría continuar el programa, pero hablar públicamente de un resultado prometedor, no de un efecto demostrado.",
+   "source": "listen"
+  },
+  {
+   "text": "La distinción no es solo académica: afecta a la responsabilidad con que justificamos destinar más recursos.",
+   "meaning": "The distinction is not only academic: it affects how responsibly we justify allocating more resources.",
+   "context": "La distinción no es solo académica: afecta a la responsabilidad con que justificamos destinar más recursos.",
+   "source": "listen"
+  },
+  {
+   "text": "¿Qué conclusión permiten sostener estos resultados?",
+   "meaning": "What conclusion is warranted?",
+   "context": "¿Qué conclusión permiten sostener estos resultados?",
+   "source": "partner"
+  },
+  {
+   "text": "¿El problema de selección no obliga a cancelar el programa?",
+   "meaning": "Does the selection problem require cancellation?",
+   "context": "¿El problema de selección no obliga a cancelar el programa?",
+   "source": "partner"
+  },
+  {
+   "text": "Explique la recomendación a representantes estudiantiles sin tecnicismos.",
+   "meaning": "Explain the recommendation to student representatives without technical jargon.",
+   "context": "Explique la recomendación a representantes estudiantiles sin tecnicismos.",
+   "source": "partner"
+  }
+ ],
+ "transfer": {
+  "title": "Interpret another research briefing",
+  "documentKind": "A methodological note with a conditional practical recommendation",
+  "variants": [
+   {
+    "id": "selection-does-not-settle-effect",
+    "text": "Observamos una diferencia entre grupos, pero todavía no entendemos suficientemente su origen. Los estudiantes decidieron si inscribirse y no se compararon sus hábitos de trabajo anteriores. Por tanto, no puede descartarse que el programa atrajera a personas que ya estaban más motivadas. A su vez, ese problema de selección tampoco demuestra que la asesoría no haya cambiado nada. Una evaluación más precisa necesitaría comparar grupos con condiciones iniciales semejantes y observar cómo evolucionan sus resultados. Se podría mantener una versión limitada mientras se mejora la evaluación y se comunican sus límites.",
+    "questions": [
+     {
+      "prompt": "What remains unresolved?",
+      "options": [
+       "Whether a group difference was observed at all",
+       "Whether the programme caused the observed difference",
+       "Whether any student submitted work"
+      ],
+      "answer": 1,
+      "model": "todavía no entendemos suficientemente su origen.",
+      "explanation": "The difference is observed; its causal interpretation is not established."
+     },
+     {
+      "prompt": "Why compare initial conditions?",
+      "options": [
+       "To examine whether pre-existing motivation or habits help explain the difference",
+       "To assume motivation was identical without measuring it",
+       "To replace outcome observation with attendance totals"
+      ],
+      "answer": 0,
+      "model": "no se compararon sus hábitos de trabajo anteriores.",
+      "explanation": "The proposed comparison addresses the specific missing baseline information."
+     },
+     {
+      "prompt": "Which practical position fits the note?",
+      "options": [
+       "Permanent expansion presented as proved efficacy",
+       "Immediate cancellation presented as proved ineffectiveness",
+       "Limited continuation with better evaluation and explicit limits"
+      ],
+      "answer": 2,
+      "model": "Se podría mantener una versión limitada mientras se mejora la evaluación",
+      "explanation": "Neither evidential overstatement is required for a practical conditional decision."
+     }
+    ]
+   },
+   {
+    "id": "nonattendance-not-disinterest",
+    "text": "El próximo semestre proponemos recoger información sobre los hábitos anteriores. También deberíamos hablar con quienes querían participar pero no podían asistir en el horario disponible. Su experiencia ayudaría a distinguir la falta de interés de las barreras prácticas. Mientras tanto, recomendaría continuar el programa, pero hablar públicamente de un resultado prometedor, no de un efecto demostrado. La distinción no es solo académica: afecta a la responsabilidad con que justificamos destinar más recursos.",
+    "questions": [
+     {
+      "prompt": "Why seek the experiences of some non-participants?",
+      "options": [
+       "To establish that non-attendance proves no interest",
+       "To distinguish practical barriers from lack of interest",
+       "To exclude every non-participant from future comparison"
+      ],
+      "answer": 1,
+      "model": "distinguir la falta de interés de las barreras prácticas.",
+      "explanation": "Wanting to participate but being unable to attend makes the two explanations distinguishable."
+     },
+     {
+      "prompt": "Which public wording does the author recommend meanwhile?",
+      "options": [
+       "A promising result, without claiming a demonstrated effect",
+       "A definitive proof that the programme cannot work",
+       "A confirmed effect for every student"
+      ],
+      "answer": 0,
+      "model": "un resultado prometedor, no de un efecto demostrado.",
+      "explanation": "The recommended phrase recognises promise while preserving uncertainty."
+     },
+     {
+      "prompt": "Why does this wording matter beyond academic precision?",
+      "options": [
+       "It determines that no resources can ever be used",
+       "It replaces the need for future evaluation",
+       "It affects how responsibly additional resources are justified"
+      ],
+      "answer": 2,
+      "model": "la responsabilidad con que justificamos destinar más recursos.",
+      "explanation": "The evidential distinction changes the rationale for a practical decision."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Follow another spoken methodological update",
+  "documentKind": "A researcher qualifies a programme result",
+  "variants": [
+   {
+    "id": "promising-not-proved",
+    "text": "Quisiera corregir dos interpretaciones opuestas de nuestro informe. Algunos colegas afirman que el programa ya demostró su eficacia. Otros sostienen que la participación voluntaria vuelve irrelevantes todos los resultados. Ambas conclusiones son excesivas. Observamos una diferencia entre grupos, pero todavía no entendemos suficientemente su origen. Mientras tanto, recomendaría continuar el programa, pero hablar públicamente de un resultado prometedor, no de un efecto demostrado. Otros datos podrían modificar la evaluación. La recomendación práctica debe ser condicional.",
+    "questions": [
+     {
+      "prompt": "Which two interpretations are rejected?",
+      "options": [
+       "A useful observation and a need for comparison",
+       "Proved effectiveness and total meaninglessness",
+       "Limited continuation and careful public wording"
+      ],
+      "answer": 1,
+      "model": "Ambas conclusiones son excesivas.",
+      "explanation": "The preceding opposing claims overstate what the observed difference settles."
+     },
+     {
+      "prompt": "Which wording preserves the speaker’s judgement?",
+      "options": [
+       "A promising result whose explanation still needs investigation",
+       "A demonstrated effect unaffected by future data",
+       "A meaningless result that cannot inform any decision"
+      ],
+      "answer": 0,
+      "model": "un resultado prometedor, no de un efecto demostrado.",
+      "explanation": "The recommended label recognises value without claiming causation is established."
+     },
+     {
+      "prompt": "What is the status of the practical recommendation?",
+      "options": [
+       "Permanent expansion with no review",
+       "Immediate termination based on proven failure",
+       "Conditional continuation that additional evidence could change"
+      ],
+      "answer": 2,
+      "model": "Otros datos podrían modificar la evaluación.",
+      "explanation": "A conditional decision can permit action while preserving evidential limits."
+     }
+    ],
+    "voice": "Achernar"
+   },
+   {
+    "id": "baseline-and-access",
+    "text": "El próximo semestre proponemos recoger información sobre los hábitos anteriores y prever una comparación con estudiantes en condiciones semejantes. También deberíamos hablar con quienes querían participar pero no podían asistir en el horario disponible. Su experiencia ayudaría a distinguir la falta de interés de las barreras prácticas. La explicación es posible, pero la comparación descrita no basta para establecerla. Es importante señalar qué no permite saber el estudio.",
+    "questions": [
+     {
+      "prompt": "What issue does the proposed comparable group address?",
+      "options": [
+       "Whether prior circumstances help explain the observed difference",
+       "Whether every non-participant lacks interest",
+       "Whether the timetable alone proves efficacy"
+      ],
+      "answer": 0,
+      "model": "una comparación con estudiantes en condiciones semejantes.",
+      "explanation": "Baseline information helps test a rival explanation; it does not automatically prove an effect."
+     },
+     {
+      "prompt": "What is the distinct purpose of speaking to people unable to attend?",
+      "options": [
+       "To replace every outcome measure with a preference survey",
+       "To distinguish access constraints from lack of motivation",
+       "To establish that nobody was interested"
+      ],
+      "answer": 1,
+      "model": "distinguir la falta de interés de las barreras prácticas.",
+      "explanation": "This investigates participation barriers, a related but different question from causal comparison."
+     },
+     {
+      "prompt": "Which conclusion remains too strong on the current comparison?",
+      "options": [
+       "There are unanswered questions",
+       "Further evaluation is appropriate",
+       "The programme’s causal explanation is already established"
+      ],
+      "answer": 2,
+      "model": "la comparación descrita no basta para establecerla.",
+      "explanation": "A possible explanation is not an established one."
+     }
+    ],
+    "voice": "Iapetus"
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Discuss a qualified research recommendation",
+  "goal": "Ask what is warranted or challenge whether a limitation requires cancellation.",
+  "supportMode": "intent_first",
+  "selectionGuide": "Choose the purpose of your question, then formulate it yourself. A prepared question frame and audio model are optional. Your selection drives the recorded reply; the app does not interpret your voice.",
+  "sourceGuide": "Hear the unit’s familiar message as background. In this exchange, use a question to clarify or challenge the speaker’s arrangement or reasoning. This reuses prepared material.",
+  "questionTitle": "2 · Ask, clarify or challenge",
+  "replyTitle": "3 · Hear the partner’s reply",
+  "questionGuide": "Choose an intention. Ask in your own words before opening a frame if you can. Valid paraphrases are welcome; the app records your practice without grading speech meaning.",
+  "questionRecordingPrompt": "Record a question that achieves the selected intention. You may use your own formulation.",
+  "questionReview": "I replayed my question and checked that it achieved the selected intention clearly.",
+  "questions": [
+   [
+    "warrant",
+    "¿Qué conclusión permiten sostener estos resultados?",
+    "What conclusion is warranted?"
+   ],
+   [
+    "cancel",
+    "¿El problema de selección no obliga a cancelar el programa?",
+    "Does the selection problem require cancellation?"
+   ]
+  ],
+  "replies": {
+   "warrant": "Observamos una diferencia entre grupos, pero todavía no entendemos suficientemente su origen. Esta diferencia no es necesariamente un efecto del programa.",
+   "cancel": "Ese problema de selección tampoco demuestra que la asesoría no haya cambiado nada. Se podría mantener una versión limitada mientras se mejora la evaluación y se comunican sus límites."
+  },
+  "branches": {
+   "warrant": {
+    "id": "warrant",
+    "question": [
+     "¿Qué conclusión permiten sostener estos resultados?",
+     "What conclusion is warranted?"
+    ],
+    "reply": "Observamos una diferencia entre grupos, pero todavía no entendemos suficientemente su origen. Esta diferencia no es necesariamente un efecto del programa.",
+    "detailQuestion": "What is warranted?",
+    "options": [
+     "An observed difference whose causal origin remains unresolved",
+     "A conclusive finding of no effect",
+     "A definitive causal effect for every participant"
+    ],
+    "answer": 0,
+    "detailModel": "Observamos una diferencia entre grupos, pero todavía no entendemos suficientemente su origen. Esta diferencia no es necesariamente un efecto del programa.",
+    "responseGoal": "Explain the observation and limitation accessibly, then state what comparison would make the recommendation more defensible.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   },
+   "cancel": {
+    "id": "cancel",
+    "question": [
+     "¿El problema de selección no obliga a cancelar el programa?",
+     "Does the selection problem require cancellation?"
+    ],
+    "reply": "Ese problema de selección tampoco demuestra que la asesoría no haya cambiado nada. Se podría mantener una versión limitada mientras se mejora la evaluación y se comunican sus límites.",
+    "detailQuestion": "What practical position does the reply allow?",
+    "options": [
+     "Unconditional expansion labelled proved success",
+     "Limited continuation with improved evaluation and explicit limits",
+     "Automatic cancellation labelled proved failure"
+    ],
+    "answer": 1,
+    "detailModel": "Ese problema de selección tampoco demuestra que la asesoría no haya cambiado nada. Se podría mantener una versión limitada mientras se mejora la evaluación y se comunican sus límites.",
+    "responseGoal": "Answer the cancellation challenge without reversing into a claim of proved efficacy. Give a conditional decision and the evidence needed next.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   }
+  }
+ },
+ "extended": {
+  "id": "C1-academic",
+  "band": "C1",
+  "title": "Two explanations for an apparent improvement",
+  "genre": "analytical case study",
+  "fictional": true,
+  "purpose": "Brief a study committee on two explanations, the limits of the comparison and a provisional decision.",
+  "strategy": "Keep alternative explanations and different evidence types distinct.",
+  "sections": [
+   {
+    "id": "part-1",
+    "title": "The question behind the result",
+    "lines": [
+     [
+      "Un equipo universitario quería averiguar si ampliar el horario de la biblioteca ayudaba a que el alumnado participara con mayor regularidad en grupos de estudio independiente.",
+      "A university team wanted to establish whether extending library hours helped students attend independent study groups more regularly."
+     ],
+     [
+      "Al terminar un semestre aumentó la asistencia a los grupos nocturnos, pero Elena, autora del informe, se negó a presentar de inmediato ese cambio como un efecto del nuevo horario.",
+      "At the end of a semester evening-group attendance rose, but report author Elena refused to immediately present this as an effect of the new schedule."
+     ],
+     [
+      "Durante el mismo semestre había cambiado el procedimiento de entrega de tareas: algunos trabajos tenían que discutirse primero entre estudiantes y después enviarse a la persona docente.",
+      "The assignment submission procedure changed that semester too: some work had to be discussed among students before being sent to a lecturer."
+     ],
+     [
+      "Había que distinguir, por tanto, entre un horario que facilitaba la participación y una nueva exigencia que aumentaba el incentivo para participar en primer lugar.",
+      "It was therefore necessary to distinguish a schedule making participation easier from a new requirement increasing the incentive to participate at all."
+     ]
+    ],
+    "guide": "Separate easier access from a stronger incentive to attend."
+   },
+   {
+    "id": "part-2",
+    "title": "What the comparisons could show",
+    "lines": [
+     [
+      "El equipo comparó estudiantes de distintas carreras, aunque pronto reconoció que las diferencias entre ellas no se reducían a la posibilidad de usar la biblioteca.",
+      "The team compared students on different programmes but soon recognised that differences were not limited to library access."
+     ],
+     [
+      "En una carrera había más personas que trabajaban de noche; en otra, más tareas colectivas obligatorias, y tampoco eran iguales los costos de traslado.",
+      "One programme had more people working evenings, another more compulsory group assignments, and travel costs were unequal too."
+     ],
+     [
+      "Comparar promedios permitía describir una diferencia, pero no identificar qué parte dependía del horario y cuál de esas otras condiciones.",
+      "Comparing averages described a difference but did not identify how much depended on the schedule and how much on other conditions."
+     ],
+     [
+      "En vez de buscar una cifra cómoda que cerrara la discusión, Elena propuso registrar las explicaciones alternativas y precisar qué observaciones adicionales permitirían distinguirlas.",
+      "Rather than seeking a convenient number to end the discussion, Elena proposed recording alternative explanations and specifying additional observations that could distinguish them."
+     ]
+    ],
+    "guide": "A comparison can describe differences without isolating their cause."
+   },
+   {
+    "id": "part-3",
+    "title": "The interview that complicated the average",
+    "lines": [
+     [
+      "En las entrevistas, varias personas dijeron que por fin podían usar la biblioteca, aun cuando su frecuencia total de visitas casi no había cambiado durante el semestre.",
+      "In interviews several people said they could finally use the library, although their total visit frequency had barely changed that semester."
+     ],
+     [
+      "Antes iban menos veces y se quedaban mucho tiempo; ahora podían elegir reuniones más breves, compatibles con el trabajo y las responsabilidades familiares.",
+      "Previously they visited less often and stayed a long time; now they could choose shorter meetings compatible with work and family responsibilities."
+     ],
+     [
+      "Otras reconocieron que asistían principalmente porque la discusión colectiva se había incorporado a la tarea y que, sin esa exigencia, el horario ampliado no habría modificado su conducta.",
+      "Others acknowledged attending mainly because group discussion had become part of the assignment; without that requirement, extended hours would not have changed their behaviour."
+     ],
+     [
+      "Estos relatos no sustituían los datos cuantitativos, pero mostraban que un mismo indicador podía ocultar experiencias distintas y mecanismos diferentes.",
+      "These accounts did not replace quantitative data, but showed that one indicator could conceal different experiences and mechanisms."
+     ]
+    ],
+    "guide": "An unchanged average may conceal a meaningful change in experience."
+   },
+   {
+    "id": "part-4",
+    "title": "A recommendation within the evidence",
+    "lines": [
+     [
+      "La recomendación final proponía mantener algunas horas nocturnas el siguiente semestre y recoger de manera sistemática información sobre acceso, tareas y motivos de participación.",
+      "The final recommendation proposed retaining some evening hours next semester and systematically collecting information about access, assignments and reasons for attending."
+     ],
+     [
+      "No prometía que el horario, por sí solo, mejoraría los resultados del aprendizaje, pero tampoco concluía que los cambios observados carecieran de valor.",
+      "It did not promise that the schedule alone would improve learning outcomes, but neither did it conclude that observed changes had no value."
+     ],
+     [
+      "La decisión respondía a una necesidad práctica visible; su revisión dependería de preguntas definidas de antemano y no únicamente de una medida general de satisfacción.",
+      "The decision addressed a visible practical need; review would depend on questions defined beforehand, not just a general satisfaction measure."
+     ],
+     [
+      "Elena insistió en que una conclusión cautelosa no representaba un fracaso: permitía actuar sin aparentar un conocimiento mayor que el respaldado por el material disponible.",
+      "Elena insisted that a cautious conclusion was not a failure: it allowed action without pretending to know more than the available material supported."
+     ]
+    ],
+    "guide": "A provisional decision can be useful without an unsupported causal promise."
+   }
+  ],
+  "noteExample": {
+   "quote": "Un equipo universitario quería averiguar si ampliar el horario de la biblioteca ayudaba a que el alumnado participara con mayor regularidad en grupos de estudio independiente.",
+   "note": "Pregunta: ¿el horario ampliado facilita una participación más regular?",
+   "meaning": "Research question: whether longer hours support more regular attendance."
+  },
+  "questions": [
+   {
+    "prompt": "Which two explanations need to be kept separate?",
+    "options": [
+     "Student age and the building colour",
+     "Access made easier and an incentive strengthened by new assignments",
+     "Averages and interviews as identical evidence"
+    ],
+    "answer": 1,
+    "sections": [
+     0,
+     2
+    ],
+    "explanation": "The schedule and assignment requirement could act through different mechanisms."
+   },
+   {
+    "prompt": "What limits the comparison between programmes?",
+    "options": [
+     "Programmes differ only in names",
+     "Every student has identical travel costs",
+     "Work, assignments and travel conditions differ as well"
+    ],
+    "answer": 2,
+    "sections": [
+     0,
+     1
+    ],
+    "explanation": "The comparison describes differences without isolating the schedule’s contribution."
+   },
+   {
+    "prompt": "Why can an almost unchanged visit frequency still matter?",
+    "options": [
+     "The pattern and practical accessibility of visits may have improved",
+     "All interviews replace numerical records",
+     "A stable average proves the schedule caused every improvement"
+    ],
+    "answer": 0,
+    "sections": [
+     1,
+     2
+    ],
+    "explanation": "The accounts reveal changes in experience hidden by a broad indicator."
+   },
+   {
+    "prompt": "Which recommendation stays within the evidence?",
+    "options": [
+     "Promise better learning outcomes from the hours alone",
+     "Retain some hours provisionally and collect evidence to distinguish explanations",
+     "Stop collecting evidence because a decision is needed"
+    ],
+    "answer": 1,
+    "sections": [
+     0,
+     3
+    ],
+    "explanation": "Practical action can be provisional and linked to specified review questions."
+   }
+  ],
+  "noteTeaching": [
+   "Choose notes for the reader’s purpose; do not copy every sentence.",
+   "For each part, keep a useful point in the target language and a short exact source quotation that supports it.",
+   "Use the notes to draft the brief. Distinguish facts, interpretations and the proposed next step."
+  ],
+  "goals": [
+   "Keep the two mechanisms separate.",
+   "Explain what the comparison and interviews can each support.",
+   "Recommend a provisional action and specified evidence for review."
+  ],
+  "practiceRange": [
+   180,
+   270
+  ]
+ },
+ "preparation": {
+  "C1-academic.writing": {
+   "range": [
+    190,
+    390
+   ],
+   "lines": [
+    {
+     "id": "observation",
+     "goal": "Separate the reported difference from its explanation",
+     "text": "El informe de una universidad ficticia describe un nuevo programa de asesoría estudiantil. Al terminar el semestre, quienes participaron entregaron sus trabajos puntualmente con mayor frecuencia que quienes no participaron. El resumen presenta la diferencia como indicio de la eficacia del programa. La explicación es posible, pero la comparación descrita no basta para establecerla. Los estudiantes decidieron si inscribirse y no se compararon sus hábitos de trabajo anteriores.",
+     "why": "The observed submission difference and the report’s interpretation are distinguished. Self-selection and missing baseline information explain why the comparison cannot settle causation."
+    },
+    {
+     "id": "limits",
+     "goal": "Explain what the limitation does and does not establish",
+     "text": "Por tanto, no puede descartarse que el programa atrajera a personas que ya estaban más motivadas. A su vez, ese problema de selección tampoco demuestra que la asesoría no haya cambiado nada. Señala una incertidumbre que sigue abierta. Algunos colegas afirman que el programa ya demostró su eficacia. Otros sostienen que la participación voluntaria vuelve irrelevantes todos los resultados. Ambas conclusiones son excesivas. Observamos una diferencia entre grupos, pero todavía no entendemos suficientemente su origen.",
+     "why": "The two opposing overstatements are corrected: the programme is neither proved effective nor proved worthless by this comparison. The unresolved question is made explicit."
+    },
+    {
+     "id": "decision",
+     "goal": "Tie continuation and future evaluation to a concrete evidence need",
+     "text": "El próximo semestre proponemos recoger información sobre los hábitos anteriores y prever una comparación con estudiantes en condiciones semejantes. También deberíamos hablar con quienes querían participar pero no podían asistir en el horario disponible. Su experiencia ayudaría a distinguir la falta de interés de las barreras prácticas. Mientras tanto, recomendaría continuar el programa, pero hablar públicamente de un resultado prometedor, no de un efecto demostrado. La distinción no es solo académica: afecta a la responsabilidad con que justificamos destinar más recursos.",
+     "why": "The briefing recommends continued limited activity alongside better comparison and attention to people unable to attend. Public wording remains proportionate to the evidence and its resource implications."
+    }
+   ],
+   "id": "C1-academic.writing",
+   "model": "El informe de una universidad ficticia describe un nuevo programa de asesoría estudiantil. Al terminar el semestre, quienes participaron entregaron sus trabajos puntualmente con mayor frecuencia que quienes no participaron. El resumen presenta la diferencia como indicio de la eficacia del programa. La explicación es posible, pero la comparación descrita no basta para establecerla. Los estudiantes decidieron si inscribirse y no se compararon sus hábitos de trabajo anteriores.\n\nPor tanto, no puede descartarse que el programa atrajera a personas que ya estaban más motivadas. A su vez, ese problema de selección tampoco demuestra que la asesoría no haya cambiado nada. Señala una incertidumbre que sigue abierta. Algunos colegas afirman que el programa ya demostró su eficacia. Otros sostienen que la participación voluntaria vuelve irrelevantes todos los resultados. Ambas conclusiones son excesivas. Observamos una diferencia entre grupos, pero todavía no entendemos suficientemente su origen.\n\nEl próximo semestre proponemos recoger información sobre los hábitos anteriores y prever una comparación con estudiantes en condiciones semejantes. También deberíamos hablar con quienes querían participar pero no podían asistir en el horario disponible. Su experiencia ayudaría a distinguir la falta de interés de las barreras prácticas. Mientras tanto, recomendaría continuar el programa, pero hablar públicamente de un resultado prometedor, no de un efecto demostrado. La distinción no es solo académica: afecta a la responsabilidad con que justificamos destinar más recursos.",
+   "guidance": "Choose an organisation that serves this reader. Attribute source positions, distinguish what was observed from what you infer and make uncertainty useful to a decision. Draft from an outline before consulting the model; alternative supported interpretations can be valid. Length guidance is not a proficiency threshold."
+  }
+ },
+ "pattern": {
+  "explanation": "Compatibles con permits several explanations; no necesariamente rejects a necessary inference without proving the opposite. Podrían marks a possible change in evaluation.",
+  "phraseNumbers": [
+   0,
+   3,
+   7
+  ]
+ }
+}

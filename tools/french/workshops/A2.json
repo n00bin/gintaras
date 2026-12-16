@@ -1,0 +1,943 @@
+{
+ "id": "A2",
+ "band": "A2",
+ "skills": {
+  "id": "A2",
+  "theme": "Change an everyday plan",
+  "listen": "Salut Emma ! Je t'appelle pour notre rendez-vous. Vendredi, je dois travailler jusqu'à huit heures, alors je ne peux pas être là à sept heures. On peut se voir samedi ? Je propose dix heures, devant le parc. On peut se promener et prendre un thé. S'il pleut, on se retrouve au café à côté du parc. Dis-moi si samedi te convient. Merci !",
+  "translation": "The caller has to work until eight on Friday, so they can’t be there at seven. They suggest Saturday at ten, in front of the park, for a walk and a cup of tea. If it rains, they’ll meet at the café next to the park. They ask Emma to say whether Saturday suits her.",
+  "notes": [
+   "Separate the plan that no longer works from the new one the caller suggests.",
+   "S'il pleut means “if it rains”. It gives a plan in case of rain; it doesn’t say that it is raining."
+  ],
+  "questions": [
+   [
+    "Why does the Friday plan change?",
+    [
+     "The caller is ill",
+     "The caller has to work",
+     "The park is closed"
+    ],
+    1
+   ],
+   [
+    "What new time does the caller suggest?",
+    [
+     "Friday at ten",
+     "Saturday at eight",
+     "Saturday at ten"
+    ],
+    2
+   ],
+   [
+    "What happens if it rains?",
+    [
+     "They meet at the café next to the park",
+     "They cancel everything",
+     "They meet where the caller works"
+    ],
+    0
+   ]
+  ],
+  "extraRead": [
+   "How does the writer describe the outing?",
+   [
+    "She stayed at home all day",
+    "She didn’t enjoy meeting her friend",
+    "It was nice, but then it started to rain"
+   ],
+   2
+  ],
+  "production": [
+   "Describe a real or invented day out, explain a practical problem and suggest a new arrangement.",
+   [
+    "Put the events in a clear order.",
+    "Explain why the original plan changed.",
+    "Suggest a day and a time, and ask whether they suit the other person."
+   ]
+  ],
+  "turns": [
+   [
+    "Pourquoi est-ce que tu ne peux pas venir vendredi ?",
+    "Why can’t you come on Friday?",
+    "Explain a practical reason."
+   ],
+   [
+    "On peut se voir quand ?",
+    "When can we meet?",
+    "Suggest another day and time."
+   ],
+   [
+    "Et on fait quoi s'il pleut ?",
+    "And what do we do if it rains?",
+    "Offer a practical alternative."
+   ]
+  ],
+  "strategies": [
+   [
+    "Je ne peux pas venir parce que je dois travailler.",
+    "I can’t come because I have to work."
+   ],
+   [
+    "On peut se voir samedi ?",
+    "Can we meet on Saturday?"
+   ],
+   [
+    "S'il pleut, on se retrouve dans un café.",
+    "If it rains, we’ll meet in a café."
+   ]
+  ],
+  "mediation": "Leave a short voice message explaining the two changed plans, the one you read and the one you heard. Don’t mix up the writer’s Friday evening with the caller’s Saturday.",
+  "writing": {
+   "id": "A2",
+   "title": "Connect everyday ideas",
+   "range": [
+    60,
+    110
+   ],
+   "focus": "Link familiar events, reasons and plans in short practical texts.",
+   "lesson": [
+    "Use linking words to show how your ideas fit together: d'abord and ensuite for the order, mais for a contrast, parce que for a reason.",
+    "A practical message needs both the problem and a clear next step.",
+    "Use the passé composé for what happened (j'ai retrouvé une amie) and the imparfait for what it was like (c'était sympa)."
+   ],
+   "phrases": [
+    [
+     "Hier, je suis allée en ville.",
+     "Yesterday I went into town. (a woman writing)"
+    ],
+    [
+     "D'abord, je me suis promenée au parc.",
+     "First I went for a walk in the park. (a woman writing)"
+    ],
+    [
+     "Ensuite, j'ai retrouvé une amie.",
+     "Then I met up with a friend."
+    ],
+    [
+     "C'était sympa, mais il a commencé à pleuvoir.",
+     "It was nice, but it started to rain."
+    ],
+    [
+     "Je suis rentrée parce que j'étais fatiguée.",
+     "I went home because I was tired. (a woman writing)"
+    ],
+    [
+     "Demain, je ne peux pas venir.",
+     "I can’t come tomorrow."
+    ],
+    [
+     "On peut se voir vendredi soir ?",
+     "Can we meet on Friday evening?"
+    ],
+    [
+     "Désolée pour ce changement !",
+     "Sorry about this change! (a woman writing)"
+    ]
+   ],
+   "model": "Salut Emma ! Hier, je suis allée en ville. D'abord, je me suis promenée au parc. Ensuite, j'ai retrouvé une amie. C'était sympa, mais il a commencé à pleuvoir. Je suis rentrée parce que j'étais fatiguée.\n\nDemain, je ne peux pas venir parce que je dois travailler. On peut se voir vendredi soir ? À sept heures, c'est parfait pour moi. Dis-moi si ça te convient. Désolée pour ce changement !",
+   "meaning": "The writer describes a day out, explains why she can’t come tomorrow and suggests Friday evening at seven instead. She asks Emma whether that suits her.",
+   "questions": [
+    [
+     "Why does the writer change the plan?",
+     [
+      "She has to work",
+      "She doesn’t like her friend"
+     ],
+     0
+    ],
+    [
+     "What should Emma do?",
+     [
+      "Buy train tickets",
+      "Say whether the new time suits her"
+     ],
+     1
+    ]
+   ],
+   "rubric": [
+    "The reader understands the events or the practical problem.",
+    "Linking words show the order, a contrast or a reason.",
+    "The next step is clear.",
+    "The tone suits the person receiving it."
+   ],
+   "projects": [
+    [
+     "day-out",
+     "Tell a friend about a day out",
+     "A friend",
+     "Describe a recent outing, real or invented.",
+     [
+      "Put the events in order.",
+      "Say what you liked or disliked.",
+      "Explain one reason."
+     ]
+    ],
+    [
+     "change-plan",
+     "Change an arrangement",
+     "A friend or classmate",
+     "You can’t come to a meeting you had agreed on. Send a useful message.",
+     [
+      "Explain why you can’t come.",
+      "Suggest another day or time.",
+      "Ask whether it suits the other person."
+     ]
+    ],
+    [
+     "recommend-place",
+     "Recommend a place you know",
+     "A visitor",
+     "Describe a place you know, or invent a simple one.",
+     [
+      "Say what someone can do there.",
+      "Give a reason to visit.",
+      "Mention a practical detail or a drawback."
+     ]
+    ]
+   ]
+  },
+  "reading": "=writing.model",
+  "readingGuide": "Hi Emma! Yesterday I went into town. First I went for a walk in the park. Then I met up with a friend. It was nice, but it started to rain. I went home because I was tired.\n\nI can’t come tomorrow because I have to work. Can we meet on Friday evening? Seven o’clock is perfect for me. Tell me if that suits you. Sorry about this change!",
+  "sourceGuides": [
+   "The writer went into town yesterday, walked in the park and met a friend. She can’t come tomorrow because of work. She suggests Friday evening at seven and asks Emma whether that suits her.",
+   "The caller works until eight on Friday. They suggest Saturday at ten in front of the park, or the café next to the park if it rains, and ask Emma whether Saturday suits her."
+  ],
+  "readingQuestions": [
+   [
+    "Why does the writer change the plan?",
+    [
+     "She has to work",
+     "She doesn’t like her friend"
+    ],
+    0
+   ],
+   [
+    "What should Emma do?",
+    [
+     "Buy train tickets",
+     "Say whether the new time suits her"
+    ],
+    1
+   ],
+   [
+    "How does the writer describe the outing?",
+    [
+     "She stayed at home all day",
+     "She didn’t enjoy meeting her friend",
+     "It was nice, but then it started to rain"
+    ],
+    2
+   ]
+  ],
+  "language": "fr"
+ },
+ "vocabulary": [
+  {
+   "text": "hier",
+   "meaning": "yesterday"
+  },
+  {
+   "text": "d'abord",
+   "meaning": "first"
+  },
+  {
+   "text": "ensuite",
+   "meaning": "then / next"
+  },
+  {
+   "text": "fatiguée",
+   "meaning": "tired (a woman); a man writes fatigué, and both sound the same"
+  },
+  {
+   "text": "demain",
+   "meaning": "tomorrow"
+  },
+  {
+   "text": "vendredi",
+   "meaning": "Friday"
+  },
+  {
+   "text": "parce que",
+   "meaning": "because"
+  },
+  {
+   "text": "pleuvoir",
+   "meaning": "to rain"
+  }
+ ],
+ "support": [
+  {
+   "text": "salut",
+   "meaning": "hi, to friends",
+   "context": "Salut Emma !"
+  },
+  {
+   "text": "je suis allée",
+   "meaning": "I went; a man writes je suis allé",
+   "context": "Hier, je suis allée en ville."
+  },
+  {
+   "text": "en ville",
+   "meaning": "into town / in town",
+   "context": "Hier, je suis allée en ville."
+  },
+  {
+   "text": "je me suis promenée",
+   "meaning": "I went for a walk; a man writes je me suis promené",
+   "context": "D'abord, je me suis promenée au parc."
+  },
+  {
+   "text": "parc",
+   "meaning": "park",
+   "context": "D'abord, je me suis promenée au parc."
+  },
+  {
+   "text": "j'ai retrouvé",
+   "meaning": "I met up with",
+   "context": "Ensuite, j'ai retrouvé une amie."
+  },
+  {
+   "text": "amie",
+   "meaning": "friend (a woman or girl); for a man or boy, ami",
+   "context": "Ensuite, j'ai retrouvé une amie."
+  },
+  {
+   "text": "c'était",
+   "meaning": "it was, when you say what something was like",
+   "context": "C'était sympa, mais il a commencé à pleuvoir."
+  },
+  {
+   "text": "sympa",
+   "meaning": "nice, in everyday French",
+   "context": "C'était sympa, mais il a commencé à pleuvoir."
+  },
+  {
+   "text": "mais",
+   "meaning": "but",
+   "context": "C'était sympa, mais il a commencé à pleuvoir."
+  },
+  {
+   "text": "il a commencé à",
+   "meaning": "it started to; here il is the “it” of the weather",
+   "context": "C'était sympa, mais il a commencé à pleuvoir."
+  },
+  {
+   "text": "je suis rentrée",
+   "meaning": "I went home; a man writes je suis rentré",
+   "context": "Je suis rentrée parce que j'étais fatiguée."
+  },
+  {
+   "text": "j'étais",
+   "meaning": "I was, when you describe how you felt",
+   "context": "Je suis rentrée parce que j'étais fatiguée."
+  },
+  {
+   "text": "je ne peux pas",
+   "meaning": "I can’t; ne and pas go round the verb",
+   "context": "Demain, je ne peux pas venir."
+  },
+  {
+   "text": "venir",
+   "meaning": "to come",
+   "context": "Demain, je ne peux pas venir."
+  },
+  {
+   "text": "je dois",
+   "meaning": "I have to / I must",
+   "context": "Je ne peux pas venir parce que je dois travailler."
+  },
+  {
+   "text": "travailler",
+   "meaning": "to work",
+   "context": "Je ne peux pas venir parce que je dois travailler."
+  },
+  {
+   "text": "on peut",
+   "meaning": "we can, in everyday French; as a question, “can we…?”",
+   "context": "On peut se voir vendredi soir ?"
+  },
+  {
+   "text": "se voir",
+   "meaning": "to see each other, so “to meet”",
+   "context": "On peut se voir vendredi soir ?"
+  },
+  {
+   "text": "soir",
+   "meaning": "evening",
+   "context": "On peut se voir vendredi soir ?"
+  },
+  {
+   "text": "parfait",
+   "meaning": "perfect",
+   "context": "À sept heures, c'est parfait pour moi."
+  },
+  {
+   "text": "pour moi",
+   "meaning": "for me",
+   "context": "À sept heures, c'est parfait pour moi."
+  },
+  {
+   "text": "dis-moi",
+   "meaning": "tell me, to a friend",
+   "context": "Dis-moi si ça te convient."
+  },
+  {
+   "text": "si",
+   "meaning": "if / whether; before il it becomes s'",
+   "context": "Dis-moi si ça te convient."
+  },
+  {
+   "text": "ça te convient",
+   "meaning": "that suits you, to a friend",
+   "context": "Dis-moi si ça te convient."
+  },
+  {
+   "text": "désolée",
+   "meaning": "sorry (a woman); a man writes désolé",
+   "context": "Désolée pour ce changement !"
+  },
+  {
+   "text": "ce",
+   "meaning": "this, before a masculine word",
+   "context": "Désolée pour ce changement !"
+  },
+  {
+   "text": "changement",
+   "meaning": "change",
+   "context": "Désolée pour ce changement !"
+  },
+  {
+   "text": "je t'appelle",
+   "meaning": "I’m calling you (a friend)",
+   "context": "Je t'appelle pour notre rendez-vous."
+  },
+  {
+   "text": "notre",
+   "meaning": "our",
+   "context": "Je t'appelle pour notre rendez-vous."
+  },
+  {
+   "text": "rendez-vous",
+   "meaning": "a meeting, with a friend or for something official",
+   "context": "Je t'appelle pour notre rendez-vous."
+  },
+  {
+   "text": "jusqu'à",
+   "meaning": "until",
+   "context": "Vendredi, je dois travailler jusqu'à huit heures, alors je ne peux pas être là à sept heures."
+  },
+  {
+   "text": "alors",
+   "meaning": "so",
+   "context": "Vendredi, je dois travailler jusqu'à huit heures, alors je ne peux pas être là à sept heures."
+  },
+  {
+   "text": "être là",
+   "meaning": "to be there",
+   "context": "Vendredi, je dois travailler jusqu'à huit heures, alors je ne peux pas être là à sept heures."
+  },
+  {
+   "text": "samedi",
+   "meaning": "Saturday",
+   "context": "On peut se voir samedi ?"
+  },
+  {
+   "text": "je propose",
+   "meaning": "I suggest",
+   "context": "Je propose dix heures, devant le parc."
+  },
+  {
+   "text": "devant",
+   "meaning": "in front of",
+   "context": "Je propose dix heures, devant le parc."
+  },
+  {
+   "text": "se promener",
+   "meaning": "to go for a walk",
+   "context": "On peut se promener et prendre un thé."
+  },
+  {
+   "text": "prendre",
+   "meaning": "to have, with a drink; it also means “to take”",
+   "context": "On peut se promener et prendre un thé."
+  },
+  {
+   "text": "thé",
+   "meaning": "tea",
+   "context": "On peut se promener et prendre un thé."
+  },
+  {
+   "text": "s'il pleut",
+   "meaning": "if it rains: si + il pleut",
+   "context": "S'il pleut, on se retrouve au café à côté du parc."
+  },
+  {
+   "text": "on se retrouve",
+   "meaning": "we meet / we’ll meet",
+   "context": "S'il pleut, on se retrouve au café à côté du parc."
+  },
+  {
+   "text": "café",
+   "meaning": "café; it also means “coffee”",
+   "context": "S'il pleut, on se retrouve au café à côté du parc."
+  },
+  {
+   "text": "à côté du",
+   "meaning": "next to the: à côté de + le",
+   "context": "S'il pleut, on se retrouve au café à côté du parc."
+  },
+  {
+   "text": "merci",
+   "meaning": "thank you",
+   "context": "Merci !"
+  },
+  {
+   "text": "pourquoi",
+   "meaning": "why",
+   "context": "Pourquoi est-ce que tu ne peux pas venir vendredi ?"
+  },
+  {
+   "text": "est-ce que",
+   "meaning": "words that turn a sentence into a question",
+   "context": "Pourquoi est-ce que tu ne peux pas venir vendredi ?"
+  },
+  {
+   "text": "tu ne peux pas",
+   "meaning": "you can’t, to a friend",
+   "context": "Pourquoi est-ce que tu ne peux pas venir vendredi ?"
+  },
+  {
+   "text": "quand",
+   "meaning": "when",
+   "context": "On peut se voir quand ?"
+  },
+  {
+   "text": "on fait quoi",
+   "meaning": "what do we do; everyday French puts quoi after the verb",
+   "context": "Et on fait quoi s'il pleut ?"
+  },
+  {
+   "text": "dans",
+   "meaning": "in",
+   "context": "S'il pleut, on se retrouve dans un café."
+  }
+ ],
+ "transfer": {
+  "title": "Read a changed arrangement",
+  "documentKind": "A message suggesting another arrangement",
+  "variants": [
+   {
+    "id": "saturday-eight-rain",
+    "text": "Vendredi, je dois travailler jusqu'à huit heures, alors je ne peux pas être là à sept heures. On peut se voir samedi soir à huit heures, devant le parc ? S'il pleut, on se retrouve au café à côté du parc. Dis-moi si ça te convient.",
+    "questions": [
+     {
+      "prompt": "Why is Friday at seven not possible?",
+      "options": [
+       "The writer works until eight",
+       "The park closes at seven",
+       "The friend has already said no"
+      ],
+      "answer": 0,
+      "model": "Vendredi, je dois travailler jusqu'à huit heures, alors je ne peux pas être là à sept heures.",
+      "explanation": "The reason is the writer’s work. The message says nothing about closing times or a reply from the friend."
+     },
+     {
+      "prompt": "What new time does this message suggest?",
+      "options": [
+       "Saturday at ten",
+       "Friday at eight",
+       "Saturday at eight"
+      ],
+      "answer": 2,
+      "model": "On peut se voir samedi soir à huit heures, devant le parc ?",
+      "explanation": "This message says eight in the evening. Ten o’clock was in the message you heard before."
+     },
+     {
+      "prompt": "What changes if it rains?",
+      "options": [
+       "The meeting is cancelled",
+       "They meet at the café next to the park",
+       "The meeting moves back to Friday"
+      ],
+      "answer": 1,
+      "model": "S'il pleut, on se retrouve au café à côté du parc.",
+      "explanation": "Rain changes the meeting place. The day stays the same, and the meeting isn’t cancelled."
+     }
+    ]
+   },
+   {
+    "id": "friday-ten-reply",
+    "text": "Demain, je ne peux pas venir parce que je dois travailler. On peut se voir vendredi à dix heures ? Dis-moi si ça te convient. S'il pleut, on se retrouve dans un café.",
+    "questions": [
+     {
+      "prompt": "Why does the writer want to change the plan?",
+      "options": [
+       "The café has confirmed a booking",
+       "The writer has to work tomorrow",
+       "The friend doesn’t want to meet"
+      ],
+      "answer": 1,
+      "model": "Demain, je ne peux pas venir parce que je dois travailler.",
+      "explanation": "Parce que introduces the reason for not coming tomorrow."
+     },
+     {
+      "prompt": "What should the reader do next?",
+      "options": [
+       "Say whether the new time suits them",
+       "Work until ten",
+       "Choose a café"
+      ],
+      "answer": 0,
+      "model": "Dis-moi si ça te convient.",
+      "explanation": "Dis-moi si… asks the reader to answer: does Friday at ten suit them?"
+     },
+     {
+      "prompt": "What do we know about Friday at ten?",
+      "options": [
+       "Both people have agreed to it",
+       "It is cancelled because of rain",
+       "It is a suggestion, and the writer is waiting for an answer"
+      ],
+      "answer": 2,
+      "model": "On peut se voir vendredi à dix heures ? Dis-moi si ça te convient.",
+      "explanation": "On peut se voir… ? is a question. Nobody has said yes yet."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Understand another spoken plan",
+  "documentKind": "A voice message about an arrangement or a day out",
+  "variants": [
+   {
+    "id": "friday-ten-park",
+    "text": "Salut Emma ! Je t'appelle pour notre rendez-vous. Samedi, je dois travailler jusqu'à huit heures. On peut se voir vendredi ? Je propose dix heures, devant le parc. S'il pleut, on se retrouve au café à côté du parc. Dis-moi si ça te convient. Merci !",
+    "questions": [
+     {
+      "prompt": "What meeting time does the speaker suggest?",
+      "options": [
+       "Eight",
+       "Ten",
+       "Seven"
+      ],
+      "answer": 1,
+      "model": "Je propose dix heures, devant le parc.",
+      "explanation": "Eight is when the speaker finishes work on Saturday. Ten is the time suggested for Friday."
+     },
+     {
+      "prompt": "What happens if it rains?",
+      "options": [
+       "The speaker has to work later",
+       "The meeting is cancelled",
+       "They meet at the café next to the park"
+      ],
+      "answer": 2,
+      "model": "S'il pleut, on se retrouve au café à côté du parc.",
+      "explanation": "Rain changes the place. It doesn’t change the day or the time."
+     },
+     {
+      "prompt": "What does the speaker want Emma to do?",
+      "options": [
+       "Say whether the plan suits her",
+       "Check that the park is open",
+       "Book a table at the café"
+      ],
+      "answer": 0,
+      "model": "Dis-moi si ça te convient.",
+      "explanation": "The speaker asks for an answer. Emma hasn’t agreed yet."
+     }
+    ]
+   },
+   {
+    "id": "outing-tired-home",
+    "text": "Salut ! Hier, je suis allée en ville. D'abord, je me suis promenée au parc. Ensuite, j'ai retrouvé une amie. C'était sympa, mais il a commencé à pleuvoir. Je suis rentrée parce que j'étais fatiguée. On peut se voir samedi ? Je propose sept heures, devant le parc.",
+    "questions": [
+     {
+      "prompt": "What did the speaker do before meeting her friend?",
+      "options": [
+       "She went home",
+       "She went for a walk in the park",
+       "She worked until eight"
+      ],
+      "answer": 1,
+      "model": "D'abord, je me suis promenée au parc. Ensuite, j'ai retrouvé une amie.",
+      "explanation": "D'abord and ensuite give the order of the two events."
+     },
+     {
+      "prompt": "Why did the speaker go home?",
+      "options": [
+       "Her friend cancelled",
+       "The café was closed",
+       "She was tired"
+      ],
+      "answer": 2,
+      "model": "Je suis rentrée parce que j'étais fatiguée.",
+      "explanation": "She mentions the rain, but the reason after parce que is that she was tired."
+     },
+     {
+      "prompt": "What new meeting does the speaker suggest?",
+      "options": [
+       "Saturday at seven",
+       "Friday at ten",
+       "Saturday at eight"
+      ],
+      "answer": 0,
+      "model": "On peut se voir samedi ? Je propose sept heures, devant le parc.",
+      "explanation": "The meeting on Saturday is a new plan. The rest of the message is about yesterday."
+     }
+    ]
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Check a changed arrangement",
+  "goal": "Ask about the new time or about the plan for rain, then give a useful answer.",
+  "supportMode": "frames_first",
+  "selectionGuide": "Choose a question about the arrangement, record it, then answer your partner. Your choice decides which prepared reply you hear; the app doesn’t interpret your voice.",
+  "sourceGuide": "Listen again to the message you already know from this unit. Then use your question to check one detail with the speaker. This is prepared material.",
+  "questionTitle": "2 · Ask your question",
+  "replyTitle": "3 · Hear your partner’s reply",
+  "questionGuide": "Choose the question you want to ask. Each one gets a different useful answer.",
+  "questionRecordingPrompt": "Record your question. You can use your own words.",
+  "questionReview": "I listened to my question and checked that it clearly asks what I wanted to know.",
+  "questions": [
+   [
+    "time",
+    "On peut se voir quand ?",
+    "When can we meet?"
+   ],
+   [
+    "rain",
+    "Et on fait quoi s'il pleut ?",
+    "And what do we do if it rains?"
+   ]
+  ],
+  "replies": {
+   "time": "Je propose samedi à dix heures, devant le parc. Dis-moi si ça te convient.",
+   "rain": "S'il pleut, on se retrouve au café à côté du parc."
+  },
+  "branches": {
+   "time": {
+    "id": "time",
+    "question": [
+     "On peut se voir quand ?",
+     "When can we meet?"
+    ],
+    "reply": "Je propose samedi à dix heures, devant le parc. Dis-moi si ça te convient.",
+    "detailQuestion": "What does your partner suggest?",
+    "options": [
+     "Friday at seven, at the café",
+     "Saturday at ten, in front of the park",
+     "Saturday at eight, in front of the park"
+    ],
+    "answer": 1,
+    "detailModel": "Je propose samedi à dix heures, devant le parc. Dis-moi si ça te convient.",
+    "responseGoal": "Repeat the day and the time, then say whether they suit you or suggest another time.",
+    "responseContext": "Answer the reply you actually heard. Keep any time, condition or responsibility it mentions.",
+    "responseReview": "I listened to my answer and checked that it fits this reply and doesn’t change what was said."
+   },
+   "rain": {
+    "id": "rain",
+    "question": [
+     "Et on fait quoi s'il pleut ?",
+     "And what do we do if it rains?"
+    ],
+    "reply": "S'il pleut, on se retrouve au café à côté du parc.",
+    "detailQuestion": "What does rain change?",
+    "options": [
+     "They meet at the café next to the park",
+     "The meeting is cancelled",
+     "The meeting moves back to Friday"
+    ],
+    "answer": 0,
+    "detailModel": "S'il pleut, on se retrouve au café à côté du parc.",
+    "responseGoal": "Show that you understood the plan for rain. Name the café, and don’t change the day or the time.",
+    "responseContext": "Answer the reply you actually heard. Keep any time, condition or responsibility it mentions.",
+    "responseReview": "I listened to my answer and checked that it fits this reply and doesn’t change what was said."
+   }
+  }
+ },
+ "grammar": {
+  "id": "A2",
+  "title": "Past events, plans, reasons and conditions",
+  "rule": "Use the passé composé for something that happened (j'ai travaillé) and je vais + the basic verb for a plan (je vais travailler). Parce que gives a reason. After si, keep the present: s'il pleut.",
+  "examples": [
+   [
+    "Hier, j'ai travaillé. Demain, je vais travailler.",
+    "Yesterday I worked. Tomorrow I’m going to work.",
+    "J'ai travaillé is over and done; je vais travailler is a plan."
+   ],
+   [
+    "Je ne peux pas venir parce que je dois travailler. On peut se voir vendredi ?",
+    "I can’t come because I have to work. Can we meet on Friday?",
+    "Parce que gives the reason. The question suggests another day."
+   ],
+   [
+    "S'il pleut, on se retrouve dans un café.",
+    "If it rains, we’ll meet in a café.",
+    "Si + il becomes s'il. The sentence gives a condition; it doesn’t say that it is raining."
+   ]
+  ],
+  "tasks": [
+   {
+    "kind": "choice",
+    "prompt": "Choose the plan for tomorrow.",
+    "options": [
+     "Hier, j'ai travaillé.",
+     "Demain, je vais travailler.",
+     "Je ne peux pas travailler."
+    ],
+    "answer": 1,
+    "why": "Je vais + the basic verb gives a plan, and demain means “tomorrow”."
+   },
+   {
+    "kind": "choice",
+    "prompt": "Which words introduce a reason?",
+    "options": [
+     "parce que",
+     "mais",
+     "ou"
+    ],
+    "answer": 0,
+    "why": "Parce que means “because”. Mais means “but”, and ou means “or”."
+   },
+   {
+    "kind": "choice",
+    "prompt": "What does « s'il pleut » tell you?",
+    "options": [
+     "It rained yesterday",
+     "It is certainly raining now",
+     "This is the plan if it rains"
+    ],
+    "answer": 2,
+    "why": "S'il is si + il: “if it…”. It gives a condition."
+   },
+   {
+    "kind": "choice",
+    "prompt": "Which sentence suggests another day?",
+    "options": [
+     "Hier, j'ai travaillé.",
+     "On peut se voir vendredi ?",
+     "Je ne peux pas venir."
+    ],
+    "answer": 1,
+    "why": "On peut se voir… ? means “can we meet…?”, and vendredi is the new day."
+   },
+   {
+    "kind": "typed",
+    "prompt": "Use the example to write “I can’t come because I have to work”.",
+    "accept": [
+     "Je ne peux pas venir parce que je dois travailler."
+    ],
+    "why": "Parce que links the problem to its reason. Ne and pas go round peux."
+   },
+   {
+    "kind": "typed",
+    "prompt": "Use the example to write “If it rains, we’ll meet in a café”.",
+    "accept": [
+     "S'il pleut, on se retrouve dans un café."
+    ],
+    "why": "English says “we’ll meet”; French can keep the present for both parts: s'il pleut, on se retrouve."
+   }
+  ]
+ },
+ "preparation": {
+  "A2.day-out": {
+   "range": [
+    20,
+    70
+   ],
+   "lines": [
+    {
+     "id": "sequence",
+     "goal": "Put the events in order",
+     "text": "Hier, je suis allée en ville. D'abord, je me suis promenée au parc. Ensuite, j'ai retrouvé une amie.",
+     "why": "Hier gives the day; d'abord and ensuite show what came first and next. A man writes je suis allé and je me suis promené."
+    },
+    {
+     "id": "reaction",
+     "goal": "Say what you liked or disliked",
+     "text": "C'était sympa, mais il a commencé à pleuvoir.",
+     "why": "C'était says what it was like. Mais adds what went wrong."
+    },
+    {
+     "id": "reason",
+     "goal": "Explain one reason",
+     "text": "Je suis rentrée parce que j'étais fatiguée.",
+     "why": "Parce que links what you did to the reason for it."
+    }
+   ],
+   "id": "A2.day-out",
+   "model": "Hier, je suis allée en ville. D'abord, je me suis promenée au parc. Ensuite, j'ai retrouvé une amie. C'était sympa, mais il a commencé à pleuvoir. Je suis rentrée parce que j'étais fatiguée.",
+   "guidance": "Connect the useful details: explain a reason, make the change clear and give the reader a next step. The suggested length is practice guidance, not a CEFR requirement."
+  },
+  "A2.change-plan": {
+   "range": [
+    20,
+    70
+   ],
+   "lines": [
+    {
+     "id": "problem",
+     "goal": "Explain why you can’t come",
+     "text": "Vendredi, je ne peux pas venir parce que je dois travailler.",
+     "why": "One sentence gives the day, the problem and the reason."
+    },
+    {
+     "id": "alternative",
+     "goal": "Suggest another arrangement",
+     "text": "On peut se voir samedi à dix heures, devant le parc ?",
+     "why": "A useful suggestion gives a day, a time and a place. It is still a question, so nothing is agreed yet."
+    },
+    {
+     "id": "confirm",
+     "goal": "Ask whether it suits the other person",
+     "text": "Dis-moi si samedi te convient.",
+     "why": "This asks your friend for a clear answer."
+    }
+   ],
+   "id": "A2.change-plan",
+   "model": "Vendredi, je ne peux pas venir parce que je dois travailler. On peut se voir samedi à dix heures, devant le parc ? Dis-moi si samedi te convient.",
+   "guidance": "Connect the useful details: explain a reason, make the change clear and give the reader a next step. The suggested length is practice guidance, not a CEFR requirement."
+  },
+  "A2.recommend-place": {
+   "range": [
+    20,
+    70
+   ],
+   "lines": [
+    {
+     "id": "activity",
+     "goal": "Say what someone can do there",
+     "text": "À côté du parc, il y a un café sympa. On peut prendre un thé et se promener.",
+     "why": "This says where the place is and gives two simple things to do."
+    },
+    {
+     "id": "reason",
+     "goal": "Give a reason to visit",
+     "text": "J'aime ce café parce qu'il est calme.",
+     "why": "Calme means “quiet”. Parce que becomes parce qu' before il."
+    },
+    {
+     "id": "practical",
+     "goal": "Give a practical detail or a drawback",
+     "text": "Mais le samedi soir, il y a beaucoup de monde.",
+     "why": "Il y a beaucoup de monde means “it’s very busy”. Le samedi means “on Saturdays”, every week."
+    }
+   ],
+   "id": "A2.recommend-place",
+   "model": "À côté du parc, il y a un café sympa. On peut prendre un thé et se promener. J'aime ce café parce qu'il est calme. Mais le samedi soir, il y a beaucoup de monde.",
+   "guidance": "Connect the useful details: explain a reason, make the change clear and give the reader a next step. The suggested length is practice guidance, not a CEFR requirement."
+  }
+ },
+ "pattern": {
+  "explanation": "Je me suis promenée, il a commencé and je suis rentrée say what happened: passé composé. C'était sympa and j'étais fatiguée say what things were like: imparfait. Promenée and rentrée take an extra e because the writer is a woman; you can’t hear it. D'abord shows the first event, and parce que gives the reason.",
+  "phraseNumbers": [
+   1,
+   3,
+   4
+  ]
+ }
+}

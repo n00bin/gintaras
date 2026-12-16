@@ -1,0 +1,617 @@
+{
+ "id": "A2-meals",
+ "band": "A2",
+ "skills": {
+  "id": "A2-meals",
+  "band": "A2",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "A2-meals",
+   "title": "Plan a meal for a group",
+   "focus": "Understand preferences, compare a plan with a changed order and make a practical request.",
+   "phrases": [
+    [
+     "No como carne.",
+     "I do not eat meat."
+    ],
+    [
+     "¿Tiene platillos sin carne?",
+     "Do you have dishes without meat?"
+    ],
+    [
+     "Quisiéramos pedir para cuatro personas.",
+     "We would like to order for four people."
+    ],
+    [
+     "La salsa aparte, por favor.",
+     "The sauce separately, please."
+    ],
+    [
+     "¿Cuánto hay que esperar?",
+     "How long is the wait?"
+    ],
+    [
+     "Podemos llegar más tarde.",
+     "We can come later."
+    ],
+    [
+     "Nuestro plan cambió.",
+     "Our plan has changed."
+    ],
+    [
+     "Confirme el pedido, por favor.",
+     "Please confirm the order."
+    ]
+   ],
+   "lesson": [
+    "Mention the number of people separately from individual food preferences.",
+    "A preference and a request for a separate sauce are distinct details. Do not infer ingredients that have not been confirmed.",
+    "When changing an order, state which details stay the same and which change."
+   ],
+   "model": "El sábado quisiéramos pedir cena para cuatro personas. Dos no comen carne y necesitan platillos sin carne. Las otras dos quieren pollo. Sirvan la salsa aparte para todos, por favor. Podemos llegar a las siete. Si hay que esperar más, avísennos por mensaje. Quisiéramos recibir la confirmación del pedido antes de llegar.",
+   "meaning": "The Saturday meal is for four: two meat-free meals and two chicken meals. Sauce should be separate for everyone. Arrival is seven; notify the group by message about a longer wait and confirm before arrival.",
+   "questions": [
+    [
+     "How many meals without meat are requested?",
+     [
+      "Two",
+      "Three",
+      "Four"
+     ],
+     0
+    ],
+    [
+     "How should the sauce be served?",
+     [
+      "Only with chicken",
+      "Separately for everyone",
+      "Mixed into every dish"
+     ],
+     1
+    ],
+    [
+     "What should happen before arrival?",
+     [
+      "Cancel every order",
+      "Change the day",
+      "Confirm the order"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Identify the changed group size or time.",
+    "Explain which meal requests change and which remain.",
+    "Request confirmation."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "Buenos días, cambió nuestro plan para la cena. Vamos a llegar cinco personas, no cuatro, y solo podemos estar a las siete y media. Tres personas necesitan platillos sin carne. Los dos platos de pollo se mantienen. Seguimos queriendo la salsa aparte. ¿Podría confirmar el nuevo número de personas y la hora?",
+  "translation": "The order changes to five people at seven thirty, with three meat-free meals. Two chicken meals and the separate sauce request remain. The caller requests confirmation of the new number and time.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "How many people will now attend?",
+    [
+     "Four",
+     "Five",
+     "Six"
+    ],
+    1
+   ],
+   [
+    "What remains unchanged?",
+    [
+     "Two chicken meals",
+     "The arrival time",
+     "The number of meat-free meals"
+    ],
+    0
+   ],
+   [
+    "What is the new arrival time?",
+    [
+     "Seven",
+     "Eight",
+     "Seven thirty"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "¿Cuántas personas vienen en su grupo?",
+    "How many people are in your group?",
+    "Give the number of people."
+   ],
+   [
+    "¿Tienen alguna preferencia para los platillos?",
+    "Do you have meal preferences?",
+    "Explain a preference and who it concerns."
+   ],
+   [
+    "Hay que esperar media hora. ¿Les parece bien?",
+    "There is a half-hour wait. Does that work?",
+    "Accept the wait or propose an alternative and ask for confirmation."
+   ]
+  ],
+  "strategies": [
+   [
+    "No como carne.",
+    "I do not eat meat."
+   ],
+   [
+    "¿Cuánto hay que esperar?",
+    "How long is the wait?"
+   ],
+   [
+    "Confirme el pedido, por favor.",
+    "Please confirm the order."
+   ]
+  ],
+  "production": [
+   "Explain a group meal order and a change to it.",
+   [
+    "Give the group size.",
+    "Distinguish preferences clearly.",
+    "State a change and ask for confirmation."
+   ]
+  ],
+  "mediation": "Explain the revised order to a friend, preserving the two chicken meals while updating the group size, meat-free meals and time.",
+  "project": {
+   "title": "Update a group order",
+   "audience": "A restaurant",
+   "brief": "Write a practical change to an invented group meal order.",
+   "goals": [
+    "Identify the changed group size or time.",
+    "Explain which meal requests change and which remain.",
+    "Request confirmation."
+   ],
+   "range": [
+    70,
+    120
+   ]
+  },
+  "language": "es"
+ },
+ "vocabulary": [
+  {
+   "text": "carne",
+   "meaning": "meat"
+  },
+  {
+   "text": "platillos",
+   "meaning": "dishes"
+  },
+  {
+   "text": "personas",
+   "meaning": "people"
+  },
+  {
+   "text": "salsa",
+   "meaning": "sauce"
+  },
+  {
+   "text": "aparte",
+   "meaning": "separately"
+  },
+  {
+   "text": "esperar",
+   "meaning": "to wait"
+  },
+  {
+   "text": "pedido",
+   "meaning": "order"
+  },
+  {
+   "text": "siete y media",
+   "meaning": "seven thirty"
+  }
+ ],
+ "support": [
+  {
+   "text": "alguna",
+   "meaning": "any / some, feminine singular",
+   "context": "¿Tienen alguna preferencia para los platillos?"
+  },
+  {
+   "text": "avísennos",
+   "meaning": "let us know, polite plural instruction",
+   "context": "Si hay que esperar más, avísennos por mensaje."
+  },
+  {
+   "text": "cena",
+   "meaning": "dinner",
+   "context": "El sábado quisiéramos pedir cena para cuatro personas."
+  },
+  {
+   "text": "cinco",
+   "meaning": "five",
+   "context": "Vamos a llegar cinco personas, no cuatro, y solo podemos estar a las siete y media."
+  },
+  {
+   "text": "comen",
+   "meaning": "they eat",
+   "context": "Dos no comen carne y necesitan platillos sin carne."
+  },
+  {
+   "text": "cuántas",
+   "meaning": "how many, feminine plural with personas",
+   "context": "¿Cuántas personas vienen en su grupo?"
+  },
+  {
+   "text": "grupo",
+   "meaning": "group",
+   "context": "¿Cuántas personas vienen en su grupo?"
+  },
+  {
+   "text": "les",
+   "meaning": "to / for you, plural, in les parece bien",
+   "context": "¿Les parece bien?"
+  },
+  {
+   "text": "mantienen",
+   "meaning": "part of se mantienen: remain unchanged",
+   "context": "Los dos platos de pollo se mantienen."
+  },
+  {
+   "text": "necesitan",
+   "meaning": "they need",
+   "context": "Dos no comen carne y necesitan platillos sin carne."
+  },
+  {
+   "text": "número",
+   "meaning": "number / count",
+   "context": "¿Podría confirmar el nuevo número de personas y la hora?"
+  },
+  {
+   "text": "otras",
+   "meaning": "the other ones, feminine plural",
+   "context": "Las otras dos quieren pollo."
+  },
+  {
+   "text": "platos",
+   "meaning": "dishes",
+   "context": "Los dos platos de pollo se mantienen."
+  },
+  {
+   "text": "podría",
+   "meaning": "could you, polite usted in the request",
+   "context": "¿Podría confirmar el nuevo número de personas y la hora?"
+  },
+  {
+   "text": "pollo",
+   "meaning": "chicken",
+   "context": "Las otras dos quieren pollo."
+  },
+  {
+   "text": "preferencia",
+   "meaning": "preference",
+   "context": "¿Tienen alguna preferencia para los platillos?"
+  },
+  {
+   "text": "queriendo",
+   "meaning": "wanting; seguimos queriendo means we still want",
+   "context": "Seguimos queriendo la salsa aparte."
+  },
+  {
+   "text": "quieren",
+   "meaning": "they want",
+   "context": "Las otras dos quieren pollo."
+  },
+  {
+   "text": "seguimos",
+   "meaning": "we continue / still do, in seguimos queriendo",
+   "context": "Seguimos queriendo la salsa aparte."
+  },
+  {
+   "text": "sirvan",
+   "meaning": "serve, polite plural instruction",
+   "context": "Sirvan la salsa aparte para todos, por favor."
+  },
+  {
+   "text": "solo",
+   "meaning": "only",
+   "context": "Vamos a llegar cinco personas, no cuatro, y solo podemos estar a las siete y media."
+  },
+  {
+   "text": "tienen",
+   "meaning": "you have, plural ustedes in the question",
+   "context": "¿Tienen alguna preferencia para los platillos?"
+  },
+  {
+   "text": "todos",
+   "meaning": "everyone / all",
+   "context": "Sirvan la salsa aparte para todos, por favor."
+  },
+  {
+   "text": "vamos",
+   "meaning": "we go; vamos a llegar means we are going to arrive",
+   "context": "Vamos a llegar cinco personas, no cuatro, y solo podemos estar a las siete y media."
+  },
+  {
+   "text": "vienen",
+   "meaning": "you are coming, plural ustedes in the question",
+   "context": "¿Cuántas personas vienen en su grupo?"
+  }
+ ],
+ "transfer": {
+  "title": "Read a changed group meal order",
+  "documentKind": "A message to a restaurant about a group order",
+  "variants": [
+   {
+    "id": "five-seven-chicken",
+    "text": "Nuestro plan cambió. Vamos a llegar cinco personas, no cuatro. Podemos llegar a las siete. Tres personas necesitan platillos sin carne. Los dos platos de pollo se mantienen. Seguimos queriendo la salsa aparte. Confirme el pedido, por favor.",
+    "questions": [
+     {
+      "prompt": "How many people will now arrive?",
+      "options": [
+       "Four",
+       "Five",
+       "Three"
+      ],
+      "answer": 1,
+      "model": "Vamos a llegar cinco personas, no cuatro.",
+      "explanation": "The new group size is five; four is the earlier number being replaced."
+     },
+     {
+      "prompt": "Which requests are explicitly kept?",
+      "options": [
+       "Two chicken dishes and sauce separately",
+       "Chicken for everyone with the sauce mixed in",
+       "Only the original group size"
+      ],
+      "answer": 0,
+      "model": "Los dos platos de pollo se mantienen. Seguimos queriendo la salsa aparte.",
+      "explanation": "Se mantienen and seguimos preserve those requests while other details change."
+     },
+     {
+      "prompt": "What does the writer request from the restaurant?",
+      "options": [
+       "Cancel the chicken dishes",
+       "Serve all sauce together",
+       "Confirm the updated order"
+      ],
+      "answer": 2,
+      "model": "Confirme el pedido, por favor.",
+      "explanation": "The message requests confirmation; it does not report that the restaurant has already agreed."
+     }
+    ]
+   },
+   {
+    "id": "four-seven-thirty",
+    "text": "El sábado quisiéramos pedir cena para cuatro personas. Dos no comen carne. Las otras dos quieren pollo. Solo podemos estar a las siete y media. Si hay que esperar más, avísennos por mensaje. Quisiéramos recibir la confirmación del pedido antes de llegar.",
+    "questions": [
+     {
+      "prompt": "Which meal needs are described?",
+      "options": [
+       "All four people want chicken",
+       "Three meat-free dishes and two chicken dishes",
+       "Two people avoid meat and two want chicken"
+      ],
+      "answer": 2,
+      "model": "Dos no comen carne. Las otras dos quieren pollo.",
+      "explanation": "The two groups together make four; this is not the five-person order from another message."
+     },
+     {
+      "prompt": "When can this group arrive?",
+      "options": [
+       "Seven-thirty",
+       "Seven",
+       "Eight-thirty"
+      ],
+      "answer": 0,
+      "model": "Solo podemos estar a las siete y media.",
+      "explanation": "Siete y media means seven-thirty."
+     },
+     {
+      "prompt": "What should happen if the wait is longer?",
+      "options": [
+       "The restaurant must cancel the whole order",
+       "The restaurant should notify the group by message",
+       "The group has already agreed to wait half an hour"
+      ],
+      "answer": 1,
+      "model": "Si hay que esperar más, avísennos por mensaje.",
+      "explanation": "Si states a condition. It does not establish that a longer wait has already been confirmed."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Understand another spoken meal plan",
+  "documentKind": "A group meal update or a message about a wait",
+  "variants": [
+   {
+    "id": "five-eight-update",
+    "text": "Buenos días. Nuestro plan cambió. Vamos a llegar cinco personas, no cuatro. Solo podemos estar a las ocho. Tres personas necesitan platillos sin carne. Los dos platos de pollo se mantienen. Seguimos queriendo la salsa aparte. Confirme el pedido, por favor.",
+    "questions": [
+     {
+      "prompt": "Which group size and arrival time does this update give?",
+      "options": [
+       "Four people at eight",
+       "Five people at seven-thirty",
+       "Five people at eight"
+      ],
+      "answer": 2,
+      "model": "Vamos a llegar cinco personas, no cuatro. Solo podemos estar a las ocho.",
+      "explanation": "The new number is five, and this message says eight rather than seven-thirty."
+     },
+     {
+      "prompt": "Which requests are retained?",
+      "options": [
+       "Two chicken dishes and the sauce separately",
+       "Chicken for all five people",
+       "The original group size and arrival time"
+      ],
+      "answer": 0,
+      "model": "Los dos platos de pollo se mantienen. Seguimos queriendo la salsa aparte.",
+      "explanation": "The chicken dishes and separate sauce remain while other details change."
+     },
+     {
+      "prompt": "What does the speaker want the restaurant to do?",
+      "options": [
+       "Assume no reply is needed",
+       "Confirm the order",
+       "Cancel the whole meal"
+      ],
+      "answer": 1,
+      "model": "Confirme el pedido, por favor.",
+      "explanation": "This asks the restaurant to confirm; it is not a report of a confirmed booking."
+     }
+    ]
+   },
+   {
+    "id": "four-half-hour-wait",
+    "text": "Quisiéramos pedir para cuatro personas. Dos no comen carne. Las otras dos quieren pollo. Hay que esperar media hora. ¿Les parece bien? Podemos llegar más tarde.",
+    "questions": [
+     {
+      "prompt": "Which meal needs are described?",
+      "options": [
+       "Two people avoid meat and two want chicken",
+       "All four people want chicken",
+       "Three people avoid meat and two want chicken"
+      ],
+      "answer": 0,
+      "model": "Dos no comen carne. Las otras dos quieren pollo.",
+      "explanation": "The two groups add up to four people, not five."
+     },
+     {
+      "prompt": "What does the message say about waiting?",
+      "options": [
+       "There will definitely be no wait",
+       "A half-hour wait is expected",
+       "The meal has been cancelled"
+      ],
+      "answer": 1,
+      "model": "Hay que esperar media hora.",
+      "explanation": "Unlike a conditional warning about a possible delay, this says a half-hour wait will be needed."
+     },
+     {
+      "prompt": "Has everyone already accepted the wait?",
+      "options": [
+       "Yes, acceptance is explicitly confirmed",
+       "No, everyone has refused",
+       "No acceptance is stated; the speaker asks whether it works"
+      ],
+      "answer": 2,
+      "model": "¿Les parece bien? Podemos llegar más tarde.",
+      "explanation": "The speaker asks whether the arrangement works and offers arriving later."
+     }
+    ]
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Clarify a changed group order",
+  "goal": "Check the group size or food preferences before responding to the new order.",
+  "supportMode": "frames_first",
+  "selectionGuide": "Choose a question to clarify the arrangement, then record it and respond to the partner. Your selection drives a prepared reply; the app does not interpret your voice.",
+  "sourceGuide": "Hear the unit’s familiar message as background. In this exchange, use a question to clarify or challenge the speaker’s arrangement or reasoning. This reuses prepared material.",
+  "questionTitle": "2 · Ask, clarify or challenge",
+  "replyTitle": "3 · Hear the partner’s reply",
+  "questionGuide": "Choose the question you intend to ask. The two choices lead to different useful clarifications.",
+  "questionRecordingPrompt": "Record a question that achieves the selected intention. You may use your own formulation.",
+  "questionReview": "I replayed my question and checked that it achieved the selected intention clearly.",
+  "questions": [
+   [
+    "group",
+    "¿Cuántas personas vienen en su grupo?",
+    "How many people are in your group?"
+   ],
+   [
+    "preferences",
+    "¿Tienen alguna preferencia para los platillos?",
+    "Do you have meal preferences?"
+   ]
+  ],
+  "replies": {
+   "group": "Vamos a llegar cinco personas, no cuatro, y solo podemos estar a las siete y media.",
+   "preferences": "Tres personas necesitan platillos sin carne. Los dos platos de pollo se mantienen. Seguimos queriendo la salsa aparte."
+  },
+  "branches": {
+   "group": {
+    "id": "group",
+    "question": [
+     "¿Cuántas personas vienen en su grupo?",
+     "How many people are in your group?"
+    ],
+    "reply": "Vamos a llegar cinco personas, no cuatro, y solo podemos estar a las siete y media.",
+    "detailQuestion": "Which changed details does the caller give?",
+    "options": [
+     "Five people at seven-thirty",
+     "Four people at seven",
+     "Five people at eight-thirty"
+    ],
+    "answer": 0,
+    "detailModel": "Vamos a llegar cinco personas, no cuatro, y solo podemos estar a las siete y media.",
+    "responseGoal": "Restate the changed number and time and ask for confirmation, rather than carrying over the original order.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   },
+   "preferences": {
+    "id": "preferences",
+    "question": [
+     "¿Tienen alguna preferencia para los platillos?",
+     "Do you have meal preferences?"
+    ],
+    "reply": "Tres personas necesitan platillos sin carne. Los dos platos de pollo se mantienen. Seguimos queriendo la salsa aparte.",
+    "detailQuestion": "Which request is retained alongside the new meat-free count?",
+    "options": [
+     "Chicken for everyone",
+     "Two chicken dishes and sauce separately",
+     "A cancellation of every dish"
+    ],
+    "answer": 1,
+    "detailModel": "Tres personas necesitan platillos sin carne. Los dos platos de pollo se mantienen. Seguimos queriendo la salsa aparte.",
+    "responseGoal": "Summarise three meat-free dishes, two chicken dishes and separate sauce. Do not invent an allergy or additional requirement.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   }
+  }
+ },
+ "preparation": {
+  "A2-meals.writing": {
+   "range": [
+    25,
+    90
+   ],
+   "lines": [
+    {
+     "id": "change",
+     "goal": "Identify the changed group size and time",
+     "text": "Vamos a llegar cinco personas, no cuatro. Solo podemos estar a las siete y media.",
+     "why": "The changed number and time are explicit; the old number is not silently carried forward."
+    },
+    {
+     "id": "meals",
+     "goal": "Separate changed and unchanged requests",
+     "text": "Tres personas necesitan platillos sin carne. Los dos platos de pollo se mantienen. Seguimos queriendo la salsa aparte.",
+     "why": "This keeps the new meat-free count separate from the unchanged chicken dishes and sauce request."
+    },
+    {
+     "id": "confirm",
+     "goal": "Request confirmation",
+     "text": "¿Podría confirmar el nuevo número de personas y la hora?",
+     "why": "The restaurant is asked to confirm the change, rather than being treated as if it had already agreed."
+    }
+   ],
+   "id": "A2-meals.writing",
+   "model": "Vamos a llegar cinco personas, no cuatro. Solo podemos estar a las siete y media. Tres personas necesitan platillos sin carne. Los dos platos de pollo se mantienen. Seguimos queriendo la salsa aparte. ¿Podría confirmar el nuevo número de personas y la hora?",
+   "guidance": "Connect the useful details: explain a reason, make the change clear and give the reader a next step. The suggested length is practice guidance, not a CEFR requirement."
+  }
+ },
+ "pattern": {
+  "explanation": "No como carne gives a preference; sin carne modifies the requested food. Quisiéramos is a request for we. La salsa aparte asks for sauce separately; it does not establish an allergy.",
+  "phraseNumbers": [
+   0,
+   1,
+   3
+  ]
+ }
+}

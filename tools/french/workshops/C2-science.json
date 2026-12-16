@@ -1,0 +1,956 @@
+{
+ "id": "C2-science",
+ "band": "C2",
+ "skills": {
+  "id": "C2-science",
+  "band": "C2",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "C2-science",
+   "title": "Communicate uncertainty precisely",
+   "focus": "Weigh provisional evidence against competing standards for a decision, and see what a public statement really commits you to.",
+   "phrases": [
+    [
+     "L'incertitude ne constitue ni une preuve ni une réfutation.",
+     "Uncertainty is neither proof nor refutation."
+    ],
+    [
+     "L'absence de données ne permet pas d'affirmer qu'il n'existe aucun effet.",
+     "A lack of data does not allow us to claim that there is no effect."
+    ],
+    [
+     "Le seuil de décision dépend des conséquences.",
+     "The threshold for deciding depends on the consequences."
+    ],
+    [
+     "L'argument de précaution doit, lui aussi, être justifié.",
+     "The argument for caution must be justified too."
+    ],
+    [
+     "Cette réserve modifie la portée de l'affirmation.",
+     "This qualification changes the scope of the claim."
+    ],
+    [
+     "Ce serait une erreur de confondre ces deux questions.",
+     "It would be a mistake to confuse these two questions."
+    ],
+    [
+     "La recommandation devrait être réexaminée si…",
+     "The recommendation should be reviewed if…"
+    ],
+    [
+     "La formulation publique ne devrait pas masquer le critère retenu.",
+     "The public wording should not hide the criterion chosen."
+    ]
+   ],
+   "lesson": [
+    "Separate what the evidence establishes from what decision-makers regard as enough to act.",
+    "Don’t let an ambiguous phrase slip certainty, or caution, into a conclusion. Compare aucune donnée n'indique que le revêtement s'use trop vite, which reports a gap, with le revêtement ne s'use pas trop vite, which claims a fact.",
+    "A precise public explanation can be short and still keep the condition that would change the recommendation."
+   ],
+   "model": "Une commission municipale d'une ville fictive étudie un revêtement routier destiné à atténuer le bruit. Les mesures relevées sur un tronçon pilote font apparaître une baisse du bruit, mais la durabilité du revêtement n'a pas encore été évaluée sur le long terme. Une élue propose d'étendre l'essai, au motif qu'aucune donnée n'indique que le revêtement s'use trop vite. Un autre membre exige que l'essai soit suspendu tant que l'on n'aura pas acquis une certitude absolue sur l'ensemble de ses conséquences. Ces deux formulations dissimulent un critère de décision. La première érige l'ignorance en preuve favorable ; la seconde fixe un seuil que, peut-être, aucun projet concret ne pourra jamais atteindre. Il ne s'ensuit pas que les deux propositions soient également fondées, ni que le juste milieu soit nécessairement la bonne réponse. Il convient d'apprécier séparément le bénéfice possible, le risque de conséquences irréversibles, le coût de nouveaux essais et les effets d'un report de la décision. Une extension limitée et réversible pourrait tolérer davantage d'incertitude qu'une décision irréversible. Encore ce critère devrait-il être énoncé clairement, au lieu d'être présenté comme une nécessité que les données dicteraient à elles seules. Une recommandation motivée pourrait proposer un nouvel essai contrôlé, assorti d'une évaluation de la durabilité et de conditions d'arrêt fixées à l'avance. L'explication donnée au public devrait préserver une distinction fondamentale : la baisse du bruit a été observée ; la durabilité, elle, est toujours à l'étude.",
+   "meaning": "In a fictional town, a trial of a road surface shows less noise but has not established how long the surface lasts. One councillor wants to extend the trial because no data suggest rapid wear; another member wants it suspended until everything is certain. The first turns ignorance into favourable evidence; the second sets a threshold that perhaps no practical project could reach. It does not follow that the two proposals are equally well founded, or that the middle course must be right. Possible benefit, irreversible consequences, the cost of further trials and the effects of delay should be weighed separately. A limited, reversible extension could tolerate more uncertainty than an irreversible decision, but that criterion should be stated. A new controlled trial could measure durability and fix its stopping conditions in advance. The public should be told that the drop in noise has been observed and that durability is still being studied.",
+   "questions": [
+    [
+     "What is wrong with the argument based on having no data about wear?",
+     [
+      "It treats an unanswered question as favourable evidence",
+      "It establishes long-term durability",
+      "It rejects the noise measurements"
+     ],
+     0
+    ],
+    [
+     "What follows from criticising both formulations?",
+     [
+      "The middle course is necessarily right",
+      "Their criteria need to be examined, without assuming that they are equally well founded",
+      "Every decision must wait for absolute certainty"
+     ],
+     1
+    ],
+    [
+     "Which public statement preserves the distinction?",
+     [
+      "The surface has been fully validated",
+      "Durability has been disproved",
+      "Noise fell on the pilot section; durability is still being studied"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Avoid reassurance the evidence doesn’t support, and any undefined demand for certainty.",
+    "Explain reversibility, delay and accountability separately.",
+    "Give a conditional decision and a meaningful trigger for review."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "Lorsque nous disons au public que l'essai a réussi, nous devons préciser en quel sens. Les mesures de bruit sont favorables, mais elles ne nous disent pas dans quel état sera le revêtement dans plusieurs années. Je ne voudrais pas non plus que l'on brandisse le mot « expérimentation » comme une preuve d'irresponsabilité. Un essai limité et réversible peut être responsable si ses limites et ses conditions d'arrêt sont réelles, et non de pure forme. C'est pourquoi je propose non seulement de dresser un bilan à la sortie de l'hiver, mais aussi de désigner à l'avance qui pourra interrompre l'extension si des dégradations apparaissent. Un indicateur technique ne sert pas à grand-chose si personne ne s'engage à agir en conséquence. Ce serait toutefois une erreur de croire que, parce qu'un essai peut être interrompu, toutes ses conséquences seront facilement réparables. La recommandation doit aussi signaler celles dont la réversibilité demeure incertaine. Ma position est conditionnelle : poursuivre à petite échelle, sans présenter cette poursuite comme une validation générale de la technologie.",
+  "translation": "If we tell the public that the trial succeeded, we must say in what sense. The noise measurements are favourable but don’t tell us what condition the surface will be in after several years. Nor should the word “experiment” be brandished as proof of irresponsibility: a limited, reversible trial can be responsible if its limits and stopping conditions are real. The speaker wants a review at the end of winter and, beforehand, the name of whoever can halt the extension if damage appears. But it would be a mistake to think that, because a trial can be halted, all its consequences will be easy to repair; those whose reversibility is uncertain must be pointed out. The position is conditional: continue on a small scale, without calling it general validation of the technology.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "Why should someone be named in advance who can halt the extension?",
+    [
+     "To replace evidence with popularity",
+     "To link the technical indicator to someone who will act on it",
+     "To guarantee that no damage can occur"
+    ],
+    1
+   ],
+   [
+    "Which inference does the speaker reject?",
+    [
+     "If a trial can be halted, all its consequences will be easy to repair",
+     "A limited trial can be responsible",
+     "Noise measurements don’t tell us how long the surface will last"
+    ],
+    0
+   ],
+   [
+    "What does the speaker recommend?",
+    [
+     "Extending the trial without conditions",
+     "Permanently suspending every experiment",
+     "Continuing on a small scale, with explicit conditions"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "Si aucun dommage n'a été démontré, pourquoi imposer des conditions ?",
+    "If no damage has been proved, why impose conditions?",
+    "Distinguish a lack of evidence from evidence that there is no harm, without claiming damage nobody has observed."
+   ],
+   [
+    "La précaution n'est-elle pas ici une façon de freiner le progrès ?",
+    "Isn’t caution, in this case, a way of holding back progress?",
+    "Explain a proportionate standard for deciding. Consider the cost of delay as well as the risk."
+   ],
+   [
+    "Formulez, en une seule phrase, une recommandation à l'intention du conseil municipal.",
+    "Give the town council a recommendation in a single sentence.",
+    "Keep the conditional decision, the unresolved question and the trigger for review."
+   ]
+  ],
+  "strategies": [
+   [
+    "L'incertitude ne constitue ni une preuve ni une réfutation.",
+    "Uncertainty is neither proof nor refutation."
+   ],
+   [
+    "Cette réserve modifie la portée de l'affirmation.",
+    "This qualification changes the scope of the claim."
+   ],
+   [
+    "La formulation publique ne devrait pas masquer le critère retenu.",
+    "The public wording should not hide the criterion chosen."
+   ]
+  ],
+  "production": [
+   "Present a precise recommendation about the fictional trial, facing one person who wants action and another who wants certainty.",
+   [
+    "Separate evidence, uncertainty and the standard for deciding.",
+    "Answer the strongest objection without treating both sides as equal by default.",
+    "State a condition someone can act on, and what would change the recommendation."
+   ]
+  ],
+  "mediation": "Explain to the general public how a pilot can show a benefit while leaving a separate question unresolved, and why it matters who has the authority to stop it.",
+  "project": {
+   "title": "A precise public recommendation",
+   "audience": "A town council and interested residents",
+   "brief": "Write a recommendation that separates the benefit observed from the durability not yet established, and states its standard for deciding.",
+   "goals": [
+    "Avoid reassurance the evidence doesn’t support, and any undefined demand for certainty.",
+    "Explain reversibility, delay and accountability separately.",
+    "Give a conditional decision and a meaningful trigger for review."
+   ],
+   "range": [
+    320,
+    450
+   ]
+  },
+  "language": "fr"
+ },
+ "vocabulary": [
+  {
+   "text": "incertitude",
+   "meaning": "uncertainty"
+  },
+  {
+   "text": "durabilité",
+   "meaning": "durability, how long something lasts"
+  },
+  {
+   "text": "preuve",
+   "meaning": "proof, evidence"
+  },
+  {
+   "text": "seuil",
+   "meaning": "threshold"
+  },
+  {
+   "text": "revêtement",
+   "meaning": "surface, covering (here of a road)"
+  },
+  {
+   "text": "réversibilité",
+   "meaning": "reversibility, the possibility of undoing something"
+  },
+  {
+   "text": "réserve",
+   "meaning": "reservation, qualification to a claim"
+  },
+  {
+   "text": "portée",
+   "meaning": "scope, how far something applies"
+  }
+ ],
+ "support": [
+  {
+   "text": "destiné à atténuer",
+   "meaning": "intended to reduce, designed to soften",
+   "context": "Une commission municipale d'une ville fictive étudie un revêtement routier destiné à atténuer le bruit.",
+   "source": "reading"
+  },
+  {
+   "text": "relevées",
+   "meaning": "taken, recorded, said of measurements",
+   "context": "Les mesures relevées sur un tronçon pilote font apparaître une baisse du bruit, mais la durabilité du revêtement n'a pas encore été évaluée sur le long terme.",
+   "source": "reading"
+  },
+  {
+   "text": "tronçon",
+   "meaning": "section (of a road or a line)",
+   "context": "Les mesures relevées sur un tronçon pilote font apparaître une baisse du bruit, mais la durabilité du revêtement n'a pas encore été évaluée sur le long terme.",
+   "source": "reading"
+  },
+  {
+   "text": "font apparaître",
+   "meaning": "reveal, show",
+   "context": "Les mesures relevées sur un tronçon pilote font apparaître une baisse du bruit, mais la durabilité du revêtement n'a pas encore été évaluée sur le long terme.",
+   "source": "reading"
+  },
+  {
+   "text": "Une élue",
+   "meaning": "an elected representative (a woman), here a town councillor",
+   "context": "Une élue propose d'étendre l'essai, au motif qu'aucune donnée n'indique que le revêtement s'use trop vite.",
+   "source": "reading"
+  },
+  {
+   "text": "au motif qu'aucune donnée n'indique",
+   "meaning": "on the grounds that no data indicate; au motif que often reports a reason the writer doesn’t share",
+   "context": "Une élue propose d'étendre l'essai, au motif qu'aucune donnée n'indique que le revêtement s'use trop vite.",
+   "source": "reading"
+  },
+  {
+   "text": "s'use",
+   "meaning": "wears out (from s'user)",
+   "context": "Une élue propose d'étendre l'essai, au motif qu'aucune donnée n'indique que le revêtement s'use trop vite.",
+   "source": "reading"
+  },
+  {
+   "text": "exige que l'essai soit suspendu",
+   "meaning": "demands that the trial be suspended; exiger que is followed by the subjunctive",
+   "context": "Un autre membre exige que l'essai soit suspendu tant que l'on n'aura pas acquis une certitude absolue sur l'ensemble de ses conséquences.",
+   "source": "reading"
+  },
+  {
+   "text": "tant que l'on n'aura pas acquis",
+   "meaning": "until we have gained; literally “as long as we won’t have gained”: French uses the future here",
+   "context": "Un autre membre exige que l'essai soit suspendu tant que l'on n'aura pas acquis une certitude absolue sur l'ensemble de ses conséquences.",
+   "source": "reading"
+  },
+  {
+   "text": "l'ensemble de",
+   "meaning": "all of, the whole of",
+   "context": "Un autre membre exige que l'essai soit suspendu tant que l'on n'aura pas acquis une certitude absolue sur l'ensemble de ses conséquences.",
+   "source": "reading"
+  },
+  {
+   "text": "dissimulent",
+   "meaning": "conceal (from dissimuler)",
+   "context": "Ces deux formulations dissimulent un critère de décision.",
+   "source": "reading"
+  },
+  {
+   "text": "érige l'ignorance en preuve",
+   "meaning": "turns ignorance into evidence; ériger une chose en is to give it a status it may not deserve",
+   "context": "La première érige l'ignorance en preuve favorable ; la seconde fixe un seuil que, peut-être, aucun projet concret ne pourra jamais atteindre.",
+   "source": "reading"
+  },
+  {
+   "text": "aucun projet concret ne pourra jamais atteindre",
+   "meaning": "no practical project will ever be able to reach",
+   "context": "La première érige l'ignorance en preuve favorable ; la seconde fixe un seuil que, peut-être, aucun projet concret ne pourra jamais atteindre.",
+   "source": "reading"
+  },
+  {
+   "text": "fondées",
+   "meaning": "well founded, justified",
+   "context": "Il ne s'ensuit pas que les deux propositions soient également fondées, ni que le juste milieu soit nécessairement la bonne réponse.",
+   "source": "reading"
+  },
+  {
+   "text": "soient",
+   "meaning": "are, the subjunctive of être, because il ne s'ensuit pas que refuses the conclusion",
+   "context": "Il ne s'ensuit pas que les deux propositions soient également fondées, ni que le juste milieu soit nécessairement la bonne réponse.",
+   "source": "reading"
+  },
+  {
+   "text": "le juste milieu",
+   "meaning": "the happy medium, the middle course",
+   "context": "Il ne s'ensuit pas que les deux propositions soient également fondées, ni que le juste milieu soit nécessairement la bonne réponse.",
+   "source": "reading"
+  },
+  {
+   "text": "apprécier",
+   "meaning": "to assess, to weigh up; here it isn’t “to like”",
+   "context": "Il convient d'apprécier séparément le bénéfice possible, le risque de conséquences irréversibles, le coût de nouveaux essais et les effets d'un report de la décision.",
+   "source": "reading"
+  },
+  {
+   "text": "report",
+   "meaning": "postponement; a false friend of “report”, which is un rapport",
+   "context": "Il convient d'apprécier séparément le bénéfice possible, le risque de conséquences irréversibles, le coût de nouveaux essais et les effets d'un report de la décision.",
+   "source": "reading"
+  },
+  {
+   "text": "davantage d'incertitude",
+   "meaning": "more uncertainty; davantage de is a more formal plus de",
+   "context": "Une extension limitée et réversible pourrait tolérer davantage d'incertitude qu'une décision irréversible.",
+   "source": "reading"
+  },
+  {
+   "text": "Encore ce critère devrait-il",
+   "meaning": "even so, this criterion should; encore at the front adds a condition and turns the verb round",
+   "context": "Encore ce critère devrait-il être énoncé clairement, au lieu d'être présenté comme une nécessité que les données dicteraient à elles seules.",
+   "source": "reading"
+  },
+  {
+   "text": "énoncé",
+   "meaning": "stated, set out in words",
+   "context": "Encore ce critère devrait-il être énoncé clairement, au lieu d'être présenté comme une nécessité que les données dicteraient à elles seules.",
+   "source": "reading"
+  },
+  {
+   "text": "dicteraient à elles seules",
+   "meaning": "would dictate on their own; this conditional shows that the writer doesn’t accept the idea",
+   "context": "Encore ce critère devrait-il être énoncé clairement, au lieu d'être présenté comme une nécessité que les données dicteraient à elles seules.",
+   "source": "reading"
+  },
+  {
+   "text": "motivée",
+   "meaning": "reasoned, supported by reasons (of a decision or an opinion)",
+   "context": "Une recommandation motivée pourrait proposer un nouvel essai contrôlé, assorti d'une évaluation de la durabilité et de conditions d'arrêt fixées à l'avance.",
+   "source": "reading"
+  },
+  {
+   "text": "assorti d'une évaluation",
+   "meaning": "accompanied by an evaluation",
+   "context": "Une recommandation motivée pourrait proposer un nouvel essai contrôlé, assorti d'une évaluation de la durabilité et de conditions d'arrêt fixées à l'avance.",
+   "source": "reading"
+  },
+  {
+   "text": "conditions d'arrêt",
+   "meaning": "stopping conditions",
+   "context": "Une recommandation motivée pourrait proposer un nouvel essai contrôlé, assorti d'une évaluation de la durabilité et de conditions d'arrêt fixées à l'avance.",
+   "source": "reading"
+  },
+  {
+   "text": "la durabilité, elle",
+   "meaning": "durability, for its part; elle repeats the noun to mark the contrast",
+   "context": "L'explication donnée au public devrait préserver une distinction fondamentale : la baisse du bruit a été observée ; la durabilité, elle, est toujours à l'étude.",
+   "source": "reading"
+  },
+  {
+   "text": "à l'étude",
+   "meaning": "being studied",
+   "context": "L'explication donnée au public devrait préserver une distinction fondamentale : la baisse du bruit a été observée ; la durabilité, elle, est toujours à l'étude.",
+   "source": "reading"
+  },
+  {
+   "text": "en quel sens",
+   "meaning": "in what sense",
+   "context": "Lorsque nous disons au public que l'essai a réussi, nous devons préciser en quel sens.",
+   "source": "listen"
+  },
+  {
+   "text": "brandisse",
+   "meaning": "brandish, wave about as a weapon; a subjunctive after je ne voudrais pas que",
+   "context": "Je ne voudrais pas non plus que l'on brandisse le mot « expérimentation » comme une preuve d'irresponsabilité.",
+   "source": "listen"
+  },
+  {
+   "text": "expérimentation",
+   "meaning": "experiment, trial; expérience can also mean “experience”",
+   "context": "Je ne voudrais pas non plus que l'on brandisse le mot « expérimentation » comme une preuve d'irresponsabilité.",
+   "source": "listen"
+  },
+  {
+   "text": "de pure forme",
+   "meaning": "for form’s sake only, existing only on paper",
+   "context": "Un essai limité et réversible peut être responsable si ses limites et ses conditions d'arrêt sont réelles, et non de pure forme.",
+   "source": "listen"
+  },
+  {
+   "text": "dresser un bilan",
+   "meaning": "to take stock, to draw up an assessment",
+   "context": "C'est pourquoi je propose non seulement de dresser un bilan à la sortie de l'hiver, mais aussi de désigner à l'avance qui pourra interrompre l'extension si des dégradations apparaissent.",
+   "source": "listen"
+  },
+  {
+   "text": "à la sortie de l'hiver",
+   "meaning": "at the end of winter",
+   "context": "C'est pourquoi je propose non seulement de dresser un bilan à la sortie de l'hiver, mais aussi de désigner à l'avance qui pourra interrompre l'extension si des dégradations apparaissent.",
+   "source": "listen"
+  },
+  {
+   "text": "désigner",
+   "meaning": "to name, to appoint",
+   "context": "C'est pourquoi je propose non seulement de dresser un bilan à la sortie de l'hiver, mais aussi de désigner à l'avance qui pourra interrompre l'extension si des dégradations apparaissent.",
+   "source": "listen"
+  },
+  {
+   "text": "dégradations",
+   "meaning": "damage, deterioration",
+   "context": "C'est pourquoi je propose non seulement de dresser un bilan à la sortie de l'hiver, mais aussi de désigner à l'avance qui pourra interrompre l'extension si des dégradations apparaissent.",
+   "source": "listen"
+  },
+  {
+   "text": "ne sert pas à grand-chose",
+   "meaning": "isn’t much use",
+   "context": "Un indicateur technique ne sert pas à grand-chose si personne ne s'engage à agir en conséquence.",
+   "source": "listen"
+  },
+  {
+   "text": "s'engage à agir en conséquence",
+   "meaning": "commits to acting accordingly",
+   "context": "Un indicateur technique ne sert pas à grand-chose si personne ne s'engage à agir en conséquence.",
+   "source": "listen"
+  },
+  {
+   "text": "toutefois",
+   "meaning": "however (formal)",
+   "context": "Ce serait toutefois une erreur de croire que, parce qu'un essai peut être interrompu, toutes ses conséquences seront facilement réparables.",
+   "source": "listen"
+  },
+  {
+   "text": "celles dont la réversibilité demeure incertaine",
+   "meaning": "those whose reversibility remains uncertain; celles stands for conséquences",
+   "context": "La recommandation doit aussi signaler celles dont la réversibilité demeure incertaine.",
+   "source": "listen"
+  },
+  {
+   "text": "cette poursuite",
+   "meaning": "this continuation; here poursuite comes from poursuivre, “to continue”",
+   "context": "Ma position est conditionnelle : poursuivre à petite échelle, sans présenter cette poursuite comme une validation générale de la technologie.",
+   "source": "listen"
+  },
+  {
+   "text": "dommage",
+   "meaning": "damage, harm; on its own, dommage ! means “what a pity!”",
+   "context": "Si aucun dommage n'a été démontré, pourquoi imposer des conditions ?",
+   "source": "partner"
+  },
+  {
+   "text": "précaution",
+   "meaning": "caution; le principe de précaution, the precautionary principle, has been part of the French constitution since 2005",
+   "context": "La précaution n'est-elle pas ici une façon de freiner le progrès ?",
+   "source": "partner"
+  },
+  {
+   "text": "freiner",
+   "meaning": "to slow down, to hold back; literally “to brake”",
+   "context": "La précaution n'est-elle pas ici une façon de freiner le progrès ?",
+   "source": "partner"
+  },
+  {
+   "text": "à l'intention du",
+   "meaning": "meant for the, addressed to the",
+   "context": "Formulez, en une seule phrase, une recommandation à l'intention du conseil municipal.",
+   "source": "partner"
+  },
+  {
+   "text": "il n'existe aucun effet",
+   "meaning": "there is no effect; il existe is a formal il y a",
+   "context": "L'absence de données ne permet pas d'affirmer qu'il n'existe aucun effet.",
+   "source": "phrase"
+  },
+  {
+   "text": "réexaminée",
+   "meaning": "reviewed, looked at again",
+   "context": "La recommandation devrait être réexaminée si…",
+   "source": "phrase"
+  },
+  {
+   "text": "masquer le critère retenu",
+   "meaning": "to hide the criterion chosen; retenir une solution is to choose it",
+   "context": "La formulation publique ne devrait pas masquer le critère retenu.",
+   "source": "phrase"
+  }
+ ],
+ "transfer": {
+  "title": "Interpret another conditional public recommendation",
+  "documentKind": "A decision note that separates observation, uncertainty and responsibility",
+  "variants": [
+   {
+    "id": "observed-noise-unresolved-durability",
+    "text": "Les mesures relevées sur un tronçon pilote font apparaître une baisse du bruit, mais la durabilité du revêtement n'a pas encore été évaluée sur le long terme. Une élue propose d'étendre l'essai, au motif qu'aucune donnée n'indique que le revêtement s'use trop vite. Un autre membre exige que l'essai soit suspendu tant que l'on n'aura pas acquis une certitude absolue sur l'ensemble de ses conséquences. Ces deux formulations dissimulent un critère de décision. Il ne s'ensuit pas que les deux propositions soient également fondées, ni que le juste milieu soit nécessairement la bonne réponse. Il convient d'apprécier séparément le bénéfice possible, le risque de conséquences irréversibles, le coût de nouveaux essais et les effets d'un report de la décision. Une extension limitée et réversible pourrait tolérer davantage d'incertitude qu'une décision irréversible. Encore ce critère devrait-il être énoncé clairement, au lieu d'être présenté comme une nécessité que les données dicteraient à elles seules.",
+    "questions": [
+     {
+      "prompt": "What has been observed, and what is still unresolved?",
+      "options": [
+       "Durability has been established; the drop in noise is only assumed",
+       "A drop in noise has been observed; long-term durability has not yet been assessed",
+       "Both the drop in noise and durability have been established"
+      ],
+      "answer": 1,
+      "model": "la durabilité du revêtement n'a pas encore été évaluée sur le long terme.",
+      "explanation": "Pas encore évaluée says that the question is open. It means neither good nor bad durability."
+     },
+     {
+      "prompt": "What follows from criticising both arguments?",
+      "options": [
+       "Neither that they are equally well founded nor that the middle course must be right",
+       "That the evidence supports both conclusions equally",
+       "That the council should take half of each proposal"
+      ],
+      "answer": 0,
+      "model": "Il ne s'ensuit pas que les deux propositions soient également fondées, ni que le juste milieu soit nécessairement la bonne réponse.",
+      "explanation": "Finding a weakness in each argument doesn’t tell you how much each one is worth, or what to do."
+     },
+     {
+      "prompt": "Why should the criterion be stated clearly?",
+      "options": [
+       "Because the data select the acceptable risk by themselves",
+       "Because a reversible project can have no consequences",
+       "Because how much uncertainty is acceptable depends on the consequences, not on the data alone"
+      ],
+      "answer": 2,
+      "model": "Encore ce critère devrait-il être énoncé clairement",
+      "explanation": "Dicteraient is a conditional that keeps its distance: the author doesn’t accept that the data decide on their own."
+     }
+    ]
+   },
+   {
+    "id": "stop-authority-not-full-reversal",
+    "text": "Un essai limité et réversible peut être responsable si ses limites et ses conditions d'arrêt sont réelles, et non de pure forme. Je propose de désigner à l'avance qui pourra interrompre l'extension si des dégradations apparaissent. Un indicateur technique ne sert pas à grand-chose si personne ne s'engage à agir en conséquence. Ce serait toutefois une erreur de croire que, parce qu'un essai peut être interrompu, toutes ses conséquences seront facilement réparables. La recommandation doit aussi signaler celles dont la réversibilité demeure incertaine. Ma position est conditionnelle : poursuivre à petite échelle, sans présenter cette poursuite comme une validation générale de la technologie. Le seuil de décision dépend des conséquences.",
+    "questions": [
+     {
+      "prompt": "What turns a stopping condition into something more than a formality?",
+      "options": [
+       "A good average, with nobody appointed to act",
+       "Describing the project publicly as an experiment",
+       "Naming who can halt the extension if damage appears"
+      ],
+      "answer": 2,
+      "model": "qui pourra interrompre l'extension si des dégradations apparaissent.",
+      "explanation": "De pure forme means “on paper only”. An indicator needs someone who will act on it."
+     },
+     {
+      "prompt": "Which inference does the author reject?",
+      "options": [
+       "Being able to halt a trial means that all its consequences will be easy to repair",
+       "Some consequences may be hard to reverse",
+       "Continuing is not the same as validating the technology"
+      ],
+      "answer": 0,
+      "model": "Ce serait toutefois une erreur de croire que, parce qu'un essai peut être interrompu, toutes ses conséquences seront facilement réparables.",
+      "explanation": "Ce serait une erreur de croire que rejects what follows it. Stopping is one thing, undoing is another."
+     },
+     {
+      "prompt": "How far does the recommendation go?",
+      "options": [
+       "General validation, with no restrictions on use",
+       "A small-scale continuation under set conditions, with some risks still uncertain",
+       "A finding that damage has already occurred"
+      ],
+      "answer": 1,
+      "model": "poursuivre à petite échelle, sans présenter cette poursuite comme une validation générale de la technologie.",
+      "explanation": "However short the public summary is, it must keep this limit."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Follow another precise argument about uncertainty",
+  "documentKind": "A public recommendation with a review date and someone responsible for stopping",
+  "variants": [
+   {
+    "id": "two-month-check-stop-authority",
+    "text": "Les mesures de bruit sont favorables, mais elles ne nous disent pas dans quel état sera le revêtement dans plusieurs années. Un essai limité et réversible peut être responsable si ses limites et ses conditions d'arrêt sont réelles, et non de pure forme. Je propose de dresser un bilan au bout de deux mois. Il faut aussi désigner à l'avance qui pourra interrompre l'extension si des dégradations apparaissent. Un indicateur technique ne sert pas à grand-chose si personne ne s'engage à agir en conséquence. Ce serait toutefois une erreur de croire que, parce qu'un essai peut être interrompu, toutes ses conséquences seront facilement réparables. Ma position est conditionnelle : poursuivre à petite échelle, sans présenter cette poursuite comme une validation générale de la technologie.",
+    "questions": [
+     {
+      "prompt": "When does this speaker want to review the results?",
+      "options": [
+       "At the end of winter",
+       "After two months",
+       "After several years"
+      ],
+      "answer": 1,
+      "model": "au bout de deux mois.",
+      "explanation": "The first recording said à la sortie de l'hiver. This proposal gives another date, so don’t carry over the familiar one."
+     },
+     {
+      "prompt": "Why name someone who can halt the extension?",
+      "options": [
+       "A measurement is of little use unless someone is committed to acting on it",
+       "Stopping automatically undoes every effect",
+       "The noise measurements are said to be unfavourable"
+      ],
+      "answer": 0,
+      "model": "Un indicateur technique ne sert pas à grand-chose si personne ne s'engage à agir en conséquence.",
+      "explanation": "The indicator doesn’t stop anything. A person has to act en conséquence, “accordingly”."
+     },
+     {
+      "prompt": "Which limit remains, even if the trial can be halted?",
+      "options": [
+       "The drop in noise has been disproved",
+       "No trial can ever be responsible",
+       "Some consequences may not be easy to repair"
+      ],
+      "answer": 2,
+      "model": "Ce serait toutefois une erreur de croire que, parce qu'un essai peut être interrompu, toutes ses conséquences seront facilement réparables.",
+      "explanation": "The speaker calls this belief a mistake: halting a trial doesn’t undo what it has already caused."
+     }
+    ],
+    "voice": "Iapetus"
+   },
+   {
+    "id": "uncertainty-not-a-middle-rule",
+    "text": "L'incertitude ne constitue ni une preuve ni une réfutation. L'absence de données ne permet pas d'affirmer qu'il n'existe aucun effet. Mais l'argument de précaution doit, lui aussi, être justifié. Il convient d'apprécier séparément le bénéfice possible, le risque de conséquences irréversibles, le coût de nouveaux essais et les effets d'un report de la décision. Il ne s'ensuit pas que le juste milieu soit toujours la bonne réponse. Une extension limitée et réversible pourrait tolérer davantage d'incertitude qu'une décision irréversible. La formulation publique ne devrait pas masquer le critère retenu. Prenons le nouveau revêtement routier : la baisse du bruit a été observée ; la durabilité, elle, est toujours à l'étude.",
+    "questions": [
+     {
+      "prompt": "What does the speaker ask of the argument for caution?",
+      "options": [
+       "That it be justified, like the opposite argument",
+       "That it automatically win when data are lacking",
+       "That it always lead to a compromise"
+      ],
+      "answer": 0,
+      "model": "l'argument de précaution doit, lui aussi, être justifié.",
+      "explanation": "Lui aussi, “it too”, matters here: refusing easy reassurance doesn’t excuse caution from giving its reasons."
+     },
+     {
+      "prompt": "How does reversibility affect the decision?",
+      "options": [
+       "It guarantees that there is no risk",
+       "It can change how much uncertainty is acceptable",
+       "It proves that the surface will last"
+      ],
+      "answer": 1,
+      "model": "Une extension limitée et réversible pourrait tolérer davantage d'incertitude qu'une décision irréversible.",
+      "explanation": "Pourrait tolérer davantage means “could tolerate more”. The speaker doesn’t say that any amount of uncertainty is acceptable."
+     },
+     {
+      "prompt": "Which public summary keeps the distinction?",
+      "options": [
+       "The surface will last, because noise has fallen",
+       "No benefit has been observed yet",
+       "Noise has fallen, while durability is still being studied"
+      ],
+      "answer": 2,
+      "model": "la baisse du bruit a été observée ; la durabilité, elle, est toujours à l'étude.",
+      "explanation": "La durabilité, elle, marks the contrast: one question has an answer, the other doesn’t yet."
+     }
+    ],
+    "voice": "Achernar"
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Defend a proportionate decision under uncertainty",
+  "goal": "Answer a challenge about damage that hasn’t been proved, or about the practical cost of caution.",
+  "supportMode": "intent_first",
+  "selectionGuide": "Choose the purpose of your question, then formulate it yourself. A prepared question frame and audio model are optional. Your selection drives the recorded reply; the app does not interpret your voice.",
+  "sourceGuide": "Hear the unit’s familiar message as background. In this exchange, use a question to clarify or challenge the speaker’s arrangement or reasoning. This reuses prepared material.",
+  "questionTitle": "2 · Ask, clarify or challenge",
+  "replyTitle": "3 · Hear the partner’s reply",
+  "questionGuide": "Choose an intention. Ask in your own words before opening a frame if you can. Valid paraphrases are welcome; the app records your practice without grading speech meaning.",
+  "questionRecordingPrompt": "Record a question that achieves the selected intention. You may use your own formulation.",
+  "questionReview": "I replayed my question and checked that it achieved the selected intention clearly.",
+  "questions": [
+   [
+    "harm",
+    "Si aucun dommage n'a été démontré, pourquoi imposer des conditions ?",
+    "If no damage has been proved, why impose conditions?"
+   ],
+   [
+    "caution",
+    "La précaution n'est-elle pas ici une façon de freiner le progrès ?",
+    "Isn’t caution, in this case, a way of holding back progress?"
+   ]
+  ],
+  "replies": {
+   "harm": "L'absence de données ne permet pas d'affirmer qu'il n'existe aucun effet. Le seuil de décision dépend des conséquences.",
+   "caution": "Il convient d'apprécier séparément le bénéfice possible, le risque de conséquences irréversibles, le coût de nouveaux essais et les effets d'un report de la décision. L'argument de précaution doit, lui aussi, être justifié."
+  },
+  "branches": {
+   "harm": {
+    "id": "harm",
+    "question": [
+     "Si aucun dommage n'a été démontré, pourquoi imposer des conditions ?",
+     "If no damage has been proved, why impose conditions?"
+    ],
+    "reply": "L'absence de données ne permet pas d'affirmer qu'il n'existe aucun effet. Le seuil de décision dépend des conséquences.",
+    "detailQuestion": "What follows from the lack of data?",
+    "options": [
+     "It doesn’t show that there is no effect, so a standard for deciding is still needed",
+     "Damage has already been proved",
+     "Every experiment must be cancelled for good"
+    ],
+    "answer": 0,
+    "detailModel": "L'absence de données ne permet pas d'affirmer qu'il n'existe aucun effet. Le seuil de décision dépend des conséquences.",
+    "responseGoal": "Distinguish missing evidence from proof of harm or of safety. State a proportionate condition linked to the possible consequences.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   },
+   "caution": {
+    "id": "caution",
+    "question": [
+     "La précaution n'est-elle pas ici une façon de freiner le progrès ?",
+     "Isn’t caution, in this case, a way of holding back progress?"
+    ],
+    "reply": "Il convient d'apprécier séparément le bénéfice possible, le risque de conséquences irréversibles, le coût de nouveaux essais et les effets d'un report de la décision. L'argument de précaution doit, lui aussi, être justifié.",
+    "detailQuestion": "How should caution be justified?",
+    "options": [
+     "By ignoring the effects of delay",
+     "By weighing benefit, irreversible consequences, further trials and delay separately",
+     "By assuming that the middle course is always right"
+    ],
+    "answer": 1,
+    "detailModel": "Il convient d'apprécier séparément le bénéfice possible, le risque de conséquences irréversibles, le coût de nouveaux essais et les effets d'un report de la décision. L'argument de précaution doit, lui aussi, être justifié.",
+    "responseGoal": "Answer the objection about progress with a clear standard for deciding. Mention the cost of delay as well as the risk, and say who should act if the trigger for review is met.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   }
+  }
+ },
+ "extended": {
+  "id": "C2-science",
+  "band": "C2",
+  "title": "What the trial did not promise",
+  "genre": "qualified public explanation",
+  "fictional": true,
+  "purpose": "Brief a public communications team without losing the conditions that limit the technical claim.",
+  "strategy": "For each qualification, ask what it lets a reader conclude and what it does not.",
+  "sections": [
+   {
+    "id": "part-1",
+    "title": "A sentence that travelled",
+    "lines": [
+     [
+      "Dans une ville fictive, un projet de surveillance de l'environnement a permis de tester de nouveaux capteurs de température dans la rivière, et une présentation publique a affirmé que le système détectait plus vite les changements.",
+      "In a fictional town, an environmental monitoring project made it possible to test new temperature sensors in the river, and a public presentation stated that the system detected changes sooner."
+     ],
+     [
+      "Le rapport technique subordonnait cette affirmation à des conditions d'essai précises ; un résumé diffusé plus tard en a fait, au contraire, la promesse d'une surveillance continue et fiable.",
+      "The technical report made that statement depend on specific trial conditions; a summary circulated later turned it, on the contrary, into a promise of continuous, reliable monitoring."
+     ],
+     [
+      "L'écart ne paraissait mineur que tant que personne ne se demandait ce que le public entendrait raisonnablement par « continue », ni qui devrait répondre d'une alerte qui ne viendrait pas.",
+      "The gap seemed minor only as long as nobody asked what the public would reasonably understand by “continuous”, or who would have to answer for an alert that never came."
+     ],
+     [
+      "La rédactrice chargée de revoir le texte ne prêtait à personne l'intention de tromper : en abrégeant le document, l'auteur du résumé avait supprimé une condition de validité, et non un détail accessoire.",
+      "The editor asked to revise the text did not accuse anyone of meaning to deceive: in shortening the document, the author of the summary had removed a condition of validity, not an incidental detail."
+     ]
+    ],
+    "guide": "Keep the condition that limits what the original claim can support."
+   },
+   {
+    "id": "part-2",
+    "title": "The gaps in the record",
+    "lines": [
+     [
+      "Cent mesures étaient prévues pendant l'essai : quatre-vingt-quatorze sont arrivées à temps et six ne sont pas parvenues à la base de données en raison d'une coupure de la connexion.",
+      "One hundred measurements were planned during the trial: ninety-four arrived on time and six did not reach the database because the connection was cut."
+     ],
+     [
+      "Les relevés reçus permettaient de se prononcer sur les moments pour lesquels on disposait d'informations, mais les relevés manquants ne confirmaient ni la stabilité de la température ni un changement soudain.",
+      "The readings received made it possible to reach a view on the moments for which there was information, but the missing readings confirmed neither a stable temperature nor a sudden change."
+     ],
+     [
+      "Récupérer par la suite une partie de ces relevés ne réglait pas le problème, car la promesse n'était pas seulement de connaître un jour le résultat, mais d'en disposer à temps.",
+      "Recovering some of those readings later did not solve the problem, because the promise was not just to know the result some day, but to have it in time."
+     ],
+     [
+      "Affirmer que la plupart des mesures étaient arrivées à temps ne revenait donc pas à affirmer que la surveillance avait été ininterrompue, même si les deux formules pouvaient sembler proches dans un débat public.",
+      "Stating that most measurements had arrived on time was therefore not the same as stating that monitoring had been uninterrupted, even if the two phrases could sound alike in a public debate."
+     ]
+    ],
+    "guide": "Missing or late data are not timely evidence that nothing changed."
+   },
+   {
+    "id": "part-3",
+    "title": "Two objections that deserved different answers",
+    "lines": [
+     [
+      "Une représentante des riverains doutait qu'il soit utile de poursuivre sans garantir une transmission ininterrompue, tandis que le responsable du projet craignait que l'énumération des limites n'occulte les progrès accomplis.",
+      "A representative of the people living by the river doubted that it was worth continuing without guaranteeing uninterrupted transmission, while the project manager feared that listing the limits would hide the progress made."
+     ],
+     [
+      "La rédactrice a proposé de ne pas confondre ces deux inquiétudes : l'une concernait le niveau de service acceptable, l'autre la manière de présenter les limites sans rien perdre en exactitude ni en pertinence.",
+      "The editor suggested keeping these two concerns apart: one was about the level of service that was acceptable, the other about how to present the limits without losing any accuracy or relevance."
+     ],
+     [
+      "Le progrès pouvait être réel tout en restant insuffisant pour un usage donné ; admettre le second point n'obligeait ni à nier le premier, ni à taire à qui le système rendait service.",
+      "The progress could be real and still fall short for a given use; admitting the second point did not mean denying the first, or keeping quiet about whom the system helped."
+     ],
+     [
+      "Mettre en avant les bénéfices ne dispensait cependant pas d'expliquer comment les lacunes seraient signalées, qui examinerait les alertes et quelles conclusions il n'était pas permis de tirer du silence.",
+      "Highlighting the benefits did not, however, remove the need to explain how gaps would be marked, who would examine the alerts and which conclusions could not be drawn from silence."
+     ]
+    ],
+    "guide": "Separate whether a system suits a purpose from how its limits should be explained."
+   },
+   {
+    "id": "part-4",
+    "title": "A shorter explanation that kept its limits",
+    "lines": [
+     [
+      "Le nouveau résumé public expliquait que, dans les conditions de l'essai, le système avait fourni davantage d'observations en temps utile, mais que certaines transmissions avaient échoué et que l'absence d'alerte ne prouvait pas que rien n'ait changé.",
+      "The new public summary explained that, under the trial conditions, the system had provided more observations in good time, but that some transmissions had failed and that the absence of an alert did not prove that nothing had changed."
+     ],
+     [
+      "Un tableau distinct des relevés reçus, tardifs et manquants a été conservé à l'intention des techniciens ; quant aux riverains, on leur a indiqué où consulter l'état de la connexion et à qui signaler les anomalies.",
+      "A separate table of received, late and missing readings was kept for the technicians; as for the people living by the river, they were told where to check the state of the connection and whom to tell about anything unusual."
+     ],
+     [
+      "La poursuite de l'essai a été subordonnée à deux actions vérifiables : tester un moyen de transmission de secours avant d'étendre le réseau et définir à l'avance la manière dont les retards seraient évalués.",
+      "Continuing the trial was made to depend on two actions that could be checked: testing a backup means of transmission before extending the network, and defining in advance how delays would be assessed."
+     ],
+     [
+      "L'incertitude est restée visible, sans devenir ni un prétexte pour tout remettre à plus tard, ni une réserve commode permettant de justifier n'importe quel résultat une fois celui-ci connu.",
+      "The uncertainty remained visible, without becoming either a pretext for putting everything off or a convenient reservation that could justify any result once it was known."
+     ]
+    ],
+    "guide": "Give a next step that can be checked, without promising certainty."
+   }
+  ],
+  "noteExample": {
+   "quote": "Dans une ville fictive, un projet de surveillance de l'environnement a permis de tester de nouveaux capteurs de température dans la rivière, et une présentation publique a affirmé que le système détectait plus vite les changements.",
+   "note": "Selon la présentation publique : nouveaux capteurs → changements détectés plus vite.",
+   "meaning": "According to the public presentation: new sensors → changes detected sooner."
+  },
+  "questions": [
+   {
+    "prompt": "What was lost when the technical statement became a public promise?",
+    "options": [
+     "The date of the trial",
+     "The conditions that limited the original claim",
+     "Every mention of a possible benefit"
+    ],
+    "answer": 1,
+    "sections": [
+     0,
+     3
+    ],
+    "explanation": "A condition of validity was removed, so readers could expect more than the trial had shown. The new summary puts it back: dans les conditions de l'essai."
+   },
+   {
+    "prompt": "Why doesn’t recovering some of the readings later fulfil the promise?",
+    "options": [
+     "Readings recovered later can never be useful",
+     "The missing readings prove that the temperature was stable",
+     "The promise was also to have the information in time"
+    ],
+    "answer": 2,
+    "sections": [
+     0,
+     1
+    ],
+    "explanation": "The public had been promised continuous monitoring. Knowing a result some day is not the same as having it in time, en disposer à temps."
+   },
+   {
+    "prompt": "How should the two objections be handled?",
+    "options": [
+     "Separate whether the service is good enough for its purpose from how its limits are explained",
+     "Treat every concern as evidence that no progress was made",
+     "Talk about the benefits instead of the missing readings"
+    ],
+    "answer": 0,
+    "sections": [
+     1,
+     2
+    ],
+    "explanation": "Progress can be real and still be insufficient for a given use. The gaps have to be explained either way."
+   },
+   {
+    "prompt": "What makes the final reservation useful, and not just an excuse?",
+    "options": [
+     "It lets any later result count as a success",
+     "It keeps the limits visible and names actions that can be checked",
+     "It avoids mentioning the uncertainty that remains"
+    ],
+    "answer": 1,
+    "sections": [
+     2,
+     3
+    ],
+    "explanation": "Testing a backup and deciding in advance how delays will be assessed give others something to check."
+   }
+  ],
+  "noteTeaching": [
+   "Choose notes for your reader’s purpose. Don’t copy every sentence.",
+   "For each part, keep one useful point in French and a short, exact quotation that supports it.",
+   "Use the notes to draft the brief. Keep facts, interpretations and the proposed next step apart."
+  ],
+  "goals": [
+   "Preserve the conditions, the uncertainty and the difference between “on time” and “later”.",
+   "Represent both objections without treating them as one.",
+   "Give a next step that suits the audience and can be checked."
+  ],
+  "practiceRange": [
+   200,
+   300
+  ]
+ },
+ "preparation": {
+  "C2-science.writing": {
+   "range": [
+    270,
+    500
+   ],
+   "lines": [
+    {
+     "id": "standard",
+     "goal": "Make the standard for deciding explicit, without claiming damage nobody has observed",
+     "text": "Une commission municipale d'une ville fictive étudie un revêtement routier destiné à atténuer le bruit. Les mesures relevées sur un tronçon pilote font apparaître une baisse du bruit, mais la durabilité du revêtement n'a pas encore été évaluée sur le long terme. Une élue propose d'étendre l'essai, au motif qu'aucune donnée n'indique que le revêtement s'use trop vite. Un autre membre exige que l'essai soit suspendu tant que l'on n'aura pas acquis une certitude absolue sur l'ensemble de ses conséquences. Ces deux formulations dissimulent un critère de décision. La première érige l'ignorance en preuve favorable ; la seconde fixe un seuil que, peut-être, aucun projet concret ne pourra jamais atteindre. Il ne s'ensuit pas que les deux propositions soient également fondées, ni que le juste milieu soit nécessairement la bonne réponse.",
+     "why": "Neither a lack of contrary data nor a demand for total certainty settles the decision. Criticising two arguments doesn’t make them equally weak, prove the middle course right or show that damage has occurred."
+    },
+    {
+     "id": "tradeoffs",
+     "goal": "Distinguish consequences, reversibility and the cost of delay",
+     "text": "Il convient d'apprécier séparément le bénéfice possible, le risque de conséquences irréversibles, le coût de nouveaux essais et les effets d'un report de la décision. Une extension limitée et réversible pourrait tolérer davantage d'incertitude qu'une décision irréversible. Encore ce critère devrait-il être énoncé clairement, au lieu d'être présenté comme une nécessité que les données dicteraient à elles seules. Une recommandation motivée pourrait proposer un nouvel essai contrôlé, assorti d'une évaluation de la durabilité et de conditions d'arrêt fixées à l'avance. L'explication donnée au public devrait préserver une distinction fondamentale : la baisse du bruit a été observée ; la durabilité, elle, est toujours à l'étude. Ce serait toutefois une erreur de croire que, parce qu'un essai peut être interrompu, toutes ses conséquences seront facilement réparables. La recommandation doit aussi signaler celles dont la réversibilité demeure incertaine.",
+     "why": "Each thing to be weighed is named separately. Being able to halt a trial is not the same as being able to undo every consequence, and the criterion must not hide behind the data."
+    },
+    {
+     "id": "accountability",
+     "goal": "Give a conditional action, a review date and a way to make sure someone can stop the trial",
+     "text": "Un essai limité et réversible peut être responsable si ses limites et ses conditions d'arrêt sont réelles, et non de pure forme. C'est pourquoi je propose non seulement de dresser un bilan à la sortie de l'hiver, mais aussi de désigner à l'avance qui pourra interrompre l'extension si des dégradations apparaissent. Un indicateur technique ne sert pas à grand-chose si personne ne s'engage à agir en conséquence. Ma position est conditionnelle : poursuivre à petite échelle, sans présenter cette poursuite comme une validation générale de la technologie.",
+     "why": "Continuing on a small scale needs real limits, a review date and someone authorised to act. It is not general validation of the technology."
+    }
+   ],
+   "id": "C2-science.writing",
+   "model": "Une commission municipale d'une ville fictive étudie un revêtement routier destiné à atténuer le bruit. Les mesures relevées sur un tronçon pilote font apparaître une baisse du bruit, mais la durabilité du revêtement n'a pas encore été évaluée sur le long terme. Une élue propose d'étendre l'essai, au motif qu'aucune donnée n'indique que le revêtement s'use trop vite. Un autre membre exige que l'essai soit suspendu tant que l'on n'aura pas acquis une certitude absolue sur l'ensemble de ses conséquences. Ces deux formulations dissimulent un critère de décision. La première érige l'ignorance en preuve favorable ; la seconde fixe un seuil que, peut-être, aucun projet concret ne pourra jamais atteindre. Il ne s'ensuit pas que les deux propositions soient également fondées, ni que le juste milieu soit nécessairement la bonne réponse.\n\nIl convient d'apprécier séparément le bénéfice possible, le risque de conséquences irréversibles, le coût de nouveaux essais et les effets d'un report de la décision. Une extension limitée et réversible pourrait tolérer davantage d'incertitude qu'une décision irréversible. Encore ce critère devrait-il être énoncé clairement, au lieu d'être présenté comme une nécessité que les données dicteraient à elles seules. Une recommandation motivée pourrait proposer un nouvel essai contrôlé, assorti d'une évaluation de la durabilité et de conditions d'arrêt fixées à l'avance. L'explication donnée au public devrait préserver une distinction fondamentale : la baisse du bruit a été observée ; la durabilité, elle, est toujours à l'étude. Ce serait toutefois une erreur de croire que, parce qu'un essai peut être interrompu, toutes ses conséquences seront facilement réparables. La recommandation doit aussi signaler celles dont la réversibilité demeure incertaine.\n\nUn essai limité et réversible peut être responsable si ses limites et ses conditions d'arrêt sont réelles, et non de pure forme. C'est pourquoi je propose non seulement de dresser un bilan à la sortie de l'hiver, mais aussi de désigner à l'avance qui pourra interrompre l'extension si des dégradations apparaissent. Un indicateur technique ne sert pas à grand-chose si personne ne s'engage à agir en conséquence. Ma position est conditionnelle : poursuivre à petite échelle, sans présenter cette poursuite comme une validation générale de la technologie.",
+   "guidance": "Try a complete version of your own before you use the model. Test the strongest alternative, keep the distinctions that would change a decision and choose a register for the actual reader. A shorter version should reorganise the reasoning, not just delete the qualifications. The model is one defensible solution, not a required position or a proficiency benchmark."
+  }
+ },
+ "pattern": {
+  "explanation": "Ne … ni … ni rules out two readings at once. It doesn’t say which answer will turn out to be right. L'absence de données names a gap, and ne permet pas d'affirmer que blocks the claim that people are tempted to build on it. Compare il n'existe aucun effet, which claims a fact, with on n'a observé aucun effet, which only reports what was seen. A réserve is what keeps the portée, or scope, of a claim honest.",
+  "phraseNumbers": [
+   0,
+   1,
+   4
+  ]
+ }
+}

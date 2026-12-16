@@ -2,7 +2,7 @@
 (()=>{'use strict';
 const course=window.WordamiSkillsContent;if(!course)return;
 const lt=LANG.code==='lt',units={};
-const rows=lt?[
+const rows=window.WordamiCourseContent?WordamiCourseContent.forms:lt?[
  ['A1','A short meeting form',[['name','Vardas','Name'],['city','Miestas','City'],['time','Susitikimo laikas','Meeting time']],['Lina','Vilnius','septintą valandą'],['Rasa','Vilnius','aštuntą valandą'],'Vilniuje means in Vilnius. A city-name field uses Vilnius. Keep the meeting time from the selected source.'],
  ['A1-travel','A travel details form',[['stop','Stotelės vieta','Stop location'],['turn','Posūkis','Turn'],['time','Atvykimo laikas','Arrival time']],['prie parko','į dešinę','dešimtą'],['prie parduotuvės','į kairę','vienuoliktą'],'Keep the complete location and direction chunks: prie parko / prie parduotuvės and į dešinę / į kairę. Dešimtą and vienuoliktą give the arrival time.'],
  ['A2-services','An appointment change form',[['day','Susitikimo diena','Appointment day'],['time','Susitikimo laikas','Appointment time'],['documents','Reikalingi dokumentai','Required documents']],['antradienį','dešimtą valandą','dokumentus'],['penktadienį','trečią valandą','dokumentus'],'Antradienį / penktadienį answer when. Keep trečią valandą as one time expression; po pietų supplies the afternoon context in the original message. Dokumentus is the document form used after bring.']

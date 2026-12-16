@@ -1,0 +1,590 @@
+{
+ "id": "B1-housing",
+ "band": "B1",
+ "skills": {
+  "id": "B1-housing",
+  "band": "B1",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "B1-housing",
+   "title": "Arrange a repair at home",
+   "focus": "Describe a problem, tell an estimate from a promise and agree when someone can come.",
+   "phrases": [
+    [
+     "Le robinet de la cuisine goutte.",
+     "The kitchen tap is dripping."
+    ],
+    [
+     "Le problème a commencé hier.",
+     "The problem started yesterday."
+    ],
+    [
+     "Je voudrais fixer un rendez-vous.",
+     "I would like to arrange an appointment."
+    ],
+    [
+     "Lundi matin, je ne serai pas chez moi.",
+     "On Monday morning, I won’t be at home."
+    ],
+    [
+     "Vous pouvez passer après quinze heures.",
+     "You can come round after 3 pm."
+    ],
+    [
+     "Pour l'instant, je ne peux pas dire combien de temps ça va prendre.",
+     "For now, I can’t say how long it’s going to take."
+    ],
+    [
+     "Prévenez-moi à l'avance en cas de changement, s'il vous plaît.",
+     "Please let me know in advance if anything changes."
+    ],
+    [
+     "Pouvons-nous confirmer l'horaire par écrit ?",
+     "Can we confirm the time in writing?"
+    ]
+   ],
+   "lesson": [
+    "Say what you can see or hear: le robinet goutte. Leave the cause to the plumber.",
+    "Un créneau is a time slot, for example between 4 pm and 5 pm. It tells you when the plumber will arrive, not when the repair will be finished.",
+    "Say who will be at home, and how you will tell each other about a change. Chez moi means “at my place”; chez vous means “at your place”."
+   ],
+   "model": "Hier, j'ai remarqué que le robinet de la cuisine gouttait. J'ai écrit à un plombier et je lui ai demandé de passer lundi. Il m'a proposé d'arriver entre neuf heures et onze heures, mais je ne serai pas chez moi à ce moment-là. Je lui ai donc demandé de venir après quinze heures. Il m'a expliqué qu'il devrait d'abord examiner le robinet et qu'ensuite, il pourrait me dire combien de temps prendrait la réparation. Nous avons décidé de confirmer l'horaire par écrit avant dimanche soir. Pour l'instant, ce n'est pas la peine de demander au voisin d'ouvrir la porte : je serai chez moi l'après-midi.",
+   "meaning": "Yesterday, the writer noticed that the kitchen tap was dripping and wrote to a plumber to ask him to come on Monday. He suggested between 9 and 11 am, but the writer won’t be at home then and asked for a time after 3 pm. He will have to look at the tap before he can say how long the repair will take. They will confirm the time in writing before Sunday evening. The neighbour doesn’t need to open the door, because the writer will be at home in the afternoon.",
+   "questions": [
+    [
+     "Why doesn’t the first time suit the writer?",
+     [
+      "The writer won’t be at home",
+      "The neighbour can’t open the door",
+      "The kitchen tap isn’t dripping any more"
+     ],
+     0
+    ],
+    [
+     "When will the plumber be able to say how long the repair will take?",
+     [
+      "On Sunday evening",
+      "After he has looked at the tap",
+      "Before he comes on Monday"
+     ],
+     1
+    ],
+    [
+     "Who will open the door in the afternoon?",
+     [
+      "The neighbour",
+      "The plumber has a key",
+      "The writer"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Describe the problem without guessing the cause.",
+    "Confirm the time slot and say who will be at home.",
+    "Say what isn’t certain yet, and ask to hear about any change."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "Bonjour, je vous appelle au sujet du rendez-vous de lundi. Je pourrais arriver entre seize heures et dix-sept heures, si ça vous convient. Attention, c'est un créneau d'arrivée : je ne peux pas vous promettre de finir la réparation avant dix-sept heures. Si je vois qu'il faut une nouvelle pièce, nous fixerons un autre rendez-vous pour finir. Dites-moi aujourd'hui si vous serez chez vous, s'il vous plaît. Si mon rendez-vous précédent dure plus longtemps que prévu, je vous appellerai avant de partir.",
+  "translation": "The plumber is calling about Monday’s appointment: the plumber could arrive between 4 and 5 pm, but can’t promise to finish the repair before 5. If a new part is needed, they will arrange another appointment to finish. The customer should say today whether someone will be at home. If the previous appointment lasts longer than planned, the plumber will call before leaving.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "What does “between 4 and 5 pm” refer to?",
+    [
+     "The end of the repair",
+     "The plumber’s arrival",
+     "The next phone call"
+    ],
+    1
+   ],
+   [
+    "When would a second appointment be necessary?",
+    [
+     "If a new part is needed",
+     "If the customer is at home",
+     "If the plumber arrives after 4 pm"
+    ],
+    0
+   ],
+   [
+    "What will the plumber do if the appointment before this one lasts too long?",
+    [
+     "Cancel without saying anything",
+     "Come on another day",
+     "Call before leaving"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "Quel problème avez-vous remarqué ?",
+    "What problem have you noticed?",
+    "Describe what you see or hear, and say when it started."
+   ],
+   [
+    "Est-ce que vous serez chez vous lundi matin ?",
+    "Will you be at home on Monday morning?",
+    "Say when you are free, and suggest another time."
+   ],
+   [
+    "Je ne peux pas vous promettre de finir la réparation le jour même.",
+    "I can’t promise you that I’ll finish the repair the same day.",
+    "Check what is certain and what isn’t."
+   ]
+  ],
+  "strategies": [
+   [
+    "Le robinet de la cuisine goutte.",
+    "The kitchen tap is dripping."
+   ],
+   [
+    "Vous pouvez passer après quinze heures.",
+    "You can come round after 3 pm."
+   ],
+   [
+    "Pouvons-nous confirmer l'horaire par écrit ?",
+    "Can we confirm the time in writing?"
+   ]
+  ],
+  "production": [
+   "Explain a problem at home and arrange a time for someone to come and repair it.",
+   [
+    "Say what you have noticed, not what you guess.",
+    "Say clearly who will be at home and when.",
+    "Keep the time of arrival separate from the end of the repair."
+   ]
+  ],
+  "mediation": "Tell someone you live with when the plumber could arrive, why nobody knows how long the repair will take, and what has to be answered today.",
+  "project": {
+   "title": "Confirm a repair",
+   "audience": "A plumber, with a copy for the person you live with",
+   "brief": "Write a clear message confirming an invented appointment for a repair at home.",
+   "goals": [
+    "Describe the problem without guessing the cause.",
+    "Confirm the time slot and say who will be at home.",
+    "Say what isn’t certain yet, and ask to hear about any change."
+   ],
+   "range": [
+    120,
+    190
+   ]
+  },
+  "language": "fr"
+ },
+ "vocabulary": [
+  {
+   "text": "robinet",
+   "meaning": "tap"
+  },
+  {
+   "text": "goutte",
+   "meaning": "drips / is dripping; une goutte is also “a drop”"
+  },
+  {
+   "text": "rendez-vous",
+   "meaning": "appointment"
+  },
+  {
+   "text": "chez moi",
+   "meaning": "at my place / at home"
+  },
+  {
+   "text": "arriver",
+   "meaning": "to arrive"
+  },
+  {
+   "text": "examiner",
+   "meaning": "to look at closely / to examine"
+  },
+  {
+   "text": "pièce",
+   "meaning": "part (of a machine or a tap); elsewhere, a room, a coin or a play"
+  },
+  {
+   "text": "par écrit",
+   "meaning": "in writing"
+  }
+ ],
+ "support": [
+  {
+   "text": "Hier, j'ai remarqué que le robinet de la cuisine gouttait.",
+   "meaning": "Yesterday, I noticed that the kitchen tap was dripping.",
+   "context": "Hier, j'ai remarqué que le robinet de la cuisine gouttait.",
+   "source": "reading"
+  },
+  {
+   "text": "J'ai écrit à un plombier et je lui ai demandé de passer lundi.",
+   "meaning": "I wrote to a plumber and asked him to come round on Monday. Passer here means “to come round”.",
+   "context": "J'ai écrit à un plombier et je lui ai demandé de passer lundi.",
+   "source": "reading"
+  },
+  {
+   "text": "Il m'a proposé d'arriver entre neuf heures et onze heures, mais je ne serai pas chez moi à ce moment-là.",
+   "meaning": "He suggested arriving between nine and eleven, but I won’t be at home then.",
+   "context": "Il m'a proposé d'arriver entre neuf heures et onze heures, mais je ne serai pas chez moi à ce moment-là.",
+   "source": "reading"
+  },
+  {
+   "text": "Je lui ai donc demandé de venir après quinze heures.",
+   "meaning": "So I asked him to come after 3 pm.",
+   "context": "Je lui ai donc demandé de venir après quinze heures.",
+   "source": "reading"
+  },
+  {
+   "text": "Il m'a expliqué qu'il devrait d'abord examiner le robinet et qu'ensuite, il pourrait me dire combien de temps prendrait la réparation.",
+   "meaning": "He explained to me that he would first have to look at the tap, and that he would then be able to tell me how long the repair would take. After il m'a expliqué que, the future becomes the conditional: devrait, pourrait, prendrait.",
+   "context": "Il m'a expliqué qu'il devrait d'abord examiner le robinet et qu'ensuite, il pourrait me dire combien de temps prendrait la réparation.",
+   "source": "reading"
+  },
+  {
+   "text": "Nous avons décidé de confirmer l'horaire par écrit avant dimanche soir.",
+   "meaning": "We decided to confirm the time in writing before Sunday evening.",
+   "context": "Nous avons décidé de confirmer l'horaire par écrit avant dimanche soir.",
+   "source": "reading"
+  },
+  {
+   "text": "Pour l'instant, ce n'est pas la peine de demander au voisin d'ouvrir la porte : je serai chez moi l'après-midi.",
+   "meaning": "For now, there’s no need to ask the neighbour to open the door: I will be at home in the afternoon. Ce n'est pas la peine de means “there’s no need to”.",
+   "context": "Pour l'instant, ce n'est pas la peine de demander au voisin d'ouvrir la porte : je serai chez moi l'après-midi.",
+   "source": "reading"
+  },
+  {
+   "text": "Bonjour, je vous appelle au sujet du rendez-vous de lundi.",
+   "meaning": "Hello, I’m calling you about Monday’s appointment.",
+   "context": "Bonjour, je vous appelle au sujet du rendez-vous de lundi.",
+   "source": "listen"
+  },
+  {
+   "text": "Je pourrais arriver entre seize heures et dix-sept heures, si ça vous convient.",
+   "meaning": "I could arrive between 4 and 5 pm, if that suits you.",
+   "context": "Je pourrais arriver entre seize heures et dix-sept heures, si ça vous convient.",
+   "source": "listen"
+  },
+  {
+   "text": "Attention, c'est un créneau d'arrivée : je ne peux pas vous promettre de finir la réparation avant dix-sept heures.",
+   "meaning": "Please note that this is the time slot for my arrival: I can’t promise you that I’ll finish the repair before 5 pm.",
+   "context": "Attention, c'est un créneau d'arrivée : je ne peux pas vous promettre de finir la réparation avant dix-sept heures.",
+   "source": "listen"
+  },
+  {
+   "text": "Si je vois qu'il faut une nouvelle pièce, nous fixerons un autre rendez-vous pour finir.",
+   "meaning": "If I see that a new part is needed, we will arrange another appointment to finish.",
+   "context": "Si je vois qu'il faut une nouvelle pièce, nous fixerons un autre rendez-vous pour finir.",
+   "source": "listen"
+  },
+  {
+   "text": "Dites-moi aujourd'hui si vous serez chez vous, s'il vous plaît.",
+   "meaning": "Please tell me today whether you will be at home. Si means “whether” here, so the future can follow it.",
+   "context": "Dites-moi aujourd'hui si vous serez chez vous, s'il vous plaît.",
+   "source": "listen"
+  },
+  {
+   "text": "Si mon rendez-vous précédent dure plus longtemps que prévu, je vous appellerai avant de partir.",
+   "meaning": "If my previous appointment lasts longer than planned, I will call you before I leave. Si means “if” here, so it takes the present: dure.",
+   "context": "Si mon rendez-vous précédent dure plus longtemps que prévu, je vous appellerai avant de partir.",
+   "source": "listen"
+  },
+  {
+   "text": "Quel problème avez-vous remarqué ?",
+   "meaning": "What problem have you noticed?",
+   "context": "Quel problème avez-vous remarqué ?",
+   "source": "partner"
+  },
+  {
+   "text": "Est-ce que vous serez chez vous lundi matin ?",
+   "meaning": "Will you be at home on Monday morning?",
+   "context": "Est-ce que vous serez chez vous lundi matin ?",
+   "source": "partner"
+  },
+  {
+   "text": "Je ne peux pas vous promettre de finir la réparation le jour même.",
+   "meaning": "I can’t promise you that I’ll finish the repair the same day. Le jour même means “the same day”, “that very day”.",
+   "context": "Je ne peux pas vous promettre de finir la réparation le jour même.",
+   "source": "partner"
+  }
+ ],
+ "transfer": {
+  "title": "Read about another repair",
+  "documentKind": "A message about a repair: who opens the door, and what isn’t certain",
+  "variants": [
+   {
+    "id": "resident-afternoon-access",
+    "text": "Bonjour, le robinet de la cuisine goutte. Le problème a commencé hier. Lundi matin, je ne serai pas chez moi, mais vous pouvez passer après quinze heures. Je serai chez moi l'après-midi, donc ce n'est pas la peine de demander au voisin d'ouvrir la porte. Vous devrez d'abord examiner le robinet, et vous pourrez ensuite me dire combien de temps prendra la réparation. Pouvons-nous confirmer l'horaire par écrit ?",
+    "questions": [
+     {
+      "prompt": "When can the plumber come?",
+      "options": [
+       "After 3 pm, when the writer is at home",
+       "In the morning, when the neighbour is there",
+       "At any time, because the door is open"
+      ],
+      "answer": 0,
+      "model": "vous pouvez passer après quinze heures. Je serai chez moi l'après-midi",
+      "explanation": "Quinze heures is 3 pm. The writer will open the door, so the neighbour doesn’t have to."
+     },
+     {
+      "prompt": "What does the message say about how long the repair will take?",
+      "options": [
+       "It will be finished by 3 pm",
+       "The plumber has to look at the tap first",
+       "It will take all afternoon"
+      ],
+      "answer": 1,
+      "model": "Vous devrez d'abord examiner le robinet, et vous pourrez ensuite me dire combien de temps prendra la réparation.",
+      "explanation": "D'abord and ensuite give the order: first look at the tap, then give an idea of the time."
+     },
+     {
+      "prompt": "What does the writer ask for at the end?",
+      "options": [
+       "The price of the repair",
+       "The neighbour’s phone number",
+       "The time, confirmed in writing"
+      ],
+      "answer": 2,
+      "model": "Pouvons-nous confirmer l'horaire par écrit ?",
+      "explanation": "Par écrit means “in writing”. The writer wants a message that gives the time."
+     }
+    ]
+   },
+   {
+    "id": "neighbour-access-needed",
+    "text": "J'ai écrit à un plombier et je lui ai demandé de passer lundi. Il m'a proposé d'arriver entre neuf heures et onze heures. Attention, c'est un créneau d'arrivée : il ne peut pas promettre de finir la réparation avant onze heures. Je ne serai pas chez moi le matin, donc il faut demander au voisin d'ouvrir la porte. Le plombier devra d'abord examiner le robinet. Je lui ai demandé de me prévenir à l'avance en cas de changement.",
+    "questions": [
+     {
+      "prompt": "Why does the neighbour have to help this time?",
+      "options": [
+       "The writer won’t be at home when the plumber comes",
+       "The neighbour knows how to repair a tap",
+       "The plumber can’t come in the morning"
+      ],
+      "answer": 0,
+      "model": "Je ne serai pas chez moi le matin, donc il faut demander au voisin d'ouvrir la porte.",
+      "explanation": "Donc links the reason to the solution. In the first text, the writer was going to be at home."
+     },
+     {
+      "prompt": "What does “between nine and eleven” tell us?",
+      "options": [
+       "When the repair will be finished",
+       "When the plumber should arrive",
+       "How many hours the repair will take"
+      ],
+      "answer": 1,
+      "model": "c'est un créneau d'arrivée : il ne peut pas promettre de finir la réparation avant onze heures.",
+      "explanation": "Un créneau d'arrivée is a time slot for arriving. It says nothing about the end of the repair."
+     },
+     {
+      "prompt": "What has the writer asked the plumber to do?",
+      "options": [
+       "Call after the repair",
+       "Bring a new tap",
+       "Let the writer know in advance if anything changes"
+      ],
+      "answer": 2,
+      "model": "Je lui ai demandé de me prévenir à l'avance en cas de changement.",
+      "explanation": "Prévenir à l'avance means “to let someone know in advance”. The neighbour needs to know too."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Understand another call about a repair",
+  "documentKind": "A plumber offers a time and explains what could change",
+  "variants": [
+   {
+    "id": "arrival-three-four",
+    "text": "Bonjour, je vous appelle au sujet du rendez-vous de lundi. Je pourrais arriver entre quinze heures et seize heures, si ça vous convient. Attention, c'est un créneau d'arrivée : je ne peux pas vous promettre de finir la réparation avant seize heures. Si je vois qu'il faut une nouvelle pièce, nous fixerons un autre rendez-vous pour finir. Dites-moi aujourd'hui si vous serez chez vous, s'il vous plaît.",
+    "questions": [
+     {
+      "prompt": "When could the plumber arrive?",
+      "options": [
+       "Between 4 and 5 pm",
+       "Between 9 and 11 am",
+       "Between 3 and 4 pm"
+      ],
+      "answer": 2,
+      "model": "entre quinze heures et seize heures",
+      "explanation": "Quinze heures is 3 pm, and seize heures is 4 pm. In the first recording, it was between 4 and 5 pm."
+     },
+     {
+      "prompt": "What can’t the plumber promise?",
+      "options": [
+       "To finish the repair before 4 pm",
+       "To come on Monday",
+       "To look at the tap"
+      ],
+      "answer": 0,
+      "model": "je ne peux pas vous promettre de finir la réparation avant seize heures.",
+      "explanation": "The plumber gives a time for arriving, but not for finishing."
+     },
+     {
+      "prompt": "Why might the plumber have to come back?",
+      "options": [
+       "The customer may not answer today",
+       "The tap may need a new part",
+       "Another customer may call"
+      ],
+      "answer": 1,
+      "model": "Si je vois qu'il faut une nouvelle pièce",
+      "explanation": "Si means “if”: a second appointment is possible, but not certain."
+     }
+    ],
+    "voice": "Iapetus"
+   },
+   {
+    "id": "earlier-job-contact",
+    "text": "Bonjour, je vous appelle au sujet du rendez-vous de lundi. Je pourrais arriver entre seize heures et dix-sept heures. Dites-moi aujourd'hui si vous serez chez vous, s'il vous plaît. Si mon rendez-vous précédent dure plus longtemps que prévu, je vous appellerai avant de partir. Je ne peux pas vous promettre de finir la réparation le jour même. Je dois d'abord examiner le robinet.",
+    "questions": [
+     {
+      "prompt": "What does the plumber want to know today?",
+      "options": [
+       "Whether the customer will be at home",
+       "Whether the tap is still dripping",
+       "Whether the neighbour has a key"
+      ],
+      "answer": 0,
+      "model": "si vous serez chez vous",
+      "explanation": "Dites-moi si means “tell me whether”. The plumber needs someone to open the door."
+     },
+     {
+      "prompt": "When will the plumber call again?",
+      "options": [
+       "After arriving late",
+       "Before leaving, if the previous appointment lasts too long",
+       "In any case, at 4 pm"
+      ],
+      "answer": 1,
+      "model": "Si mon rendez-vous précédent dure plus longtemps que prévu, je vous appellerai avant de partir.",
+      "explanation": "Si gives the condition, and avant de partir says when. If everything goes as planned, the plumber won’t call."
+     },
+     {
+      "prompt": "Will the repair be finished on Monday?",
+      "options": [
+       "Yes, before 5 pm",
+       "Yes, if the customer is at home",
+       "Maybe, but the plumber can’t promise it"
+      ],
+      "answer": 2,
+      "model": "Je ne peux pas vous promettre de finir la réparation le jour même.",
+      "explanation": "Le jour même means “the same day”. The plumber has to look at the tap before saying more."
+     }
+    ],
+    "voice": "Iapetus"
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Check the time and what isn’t certain",
+  "goal": "Ask when the plumber can come, or check when the repair will be finished.",
+  "supportMode": "intent_first",
+  "selectionGuide": "Choose the purpose of your question, then formulate it yourself. A prepared question frame and audio model are optional. Your selection drives the recorded reply; the app does not interpret your voice.",
+  "sourceGuide": "Hear the unit’s familiar message as background. In this exchange, use a question to clarify or challenge the speaker’s arrangement or reasoning. This reuses prepared material.",
+  "questionTitle": "2 · Ask, clarify or challenge",
+  "replyTitle": "3 · Hear the partner’s reply",
+  "questionGuide": "Choose an intention. Ask in your own words before opening a frame if you can. Valid paraphrases are welcome; the app records your practice without grading speech meaning.",
+  "questionRecordingPrompt": "Record a question that achieves the selected intention. You may use your own formulation.",
+  "questionReview": "I replayed my question and checked that it achieved the selected intention clearly.",
+  "questions": [
+   [
+    "arrival",
+    "Pouvez-vous passer après quinze heures ?",
+    "Can you come round after 3 pm?"
+   ],
+   [
+    "completion",
+    "Est-ce que la réparation sera finie avant dix-sept heures ?",
+    "Will the repair be finished before 5 pm?"
+   ]
+  ],
+  "replies": {
+   "arrival": "Je pourrais arriver entre seize heures et dix-sept heures, si ça vous convient. Dites-moi aujourd'hui si vous serez chez vous, s'il vous plaît.",
+   "completion": "Je ne peux pas vous promettre de finir la réparation le jour même. Si je vois qu'il faut une nouvelle pièce, nous fixerons un autre rendez-vous pour finir."
+  },
+  "branches": {
+   "arrival": {
+    "id": "arrival",
+    "question": [
+     "Pouvez-vous passer après quinze heures ?",
+     "Can you come round after 3 pm?"
+    ],
+    "reply": "Je pourrais arriver entre seize heures et dix-sept heures, si ça vous convient. Dites-moi aujourd'hui si vous serez chez vous, s'il vous plaît.",
+    "detailQuestion": "What does the plumber want you to confirm?",
+    "options": [
+     "That the repair will be finished by 3 pm",
+     "That the neighbour has a key",
+     "That you will be at home between 4 and 5 pm"
+    ],
+    "answer": 2,
+    "detailModel": "Je pourrais arriver entre seize heures et dix-sept heures, si ça vous convient. Dites-moi aujourd'hui si vous serez chez vous, s'il vous plaît.",
+    "responseGoal": "Say whether the time suits you and who will be at home. Talk about the plumber’s arrival, not about the end of the repair.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   },
+   "completion": {
+    "id": "completion",
+    "question": [
+     "Est-ce que la réparation sera finie avant dix-sept heures ?",
+     "Will the repair be finished before 5 pm?"
+    ],
+    "reply": "Je ne peux pas vous promettre de finir la réparation le jour même. Si je vois qu'il faut une nouvelle pièce, nous fixerons un autre rendez-vous pour finir.",
+    "detailQuestion": "What isn’t certain yet?",
+    "options": [
+     "Whether the repair will be finished the same day",
+     "Whether the plumber is coming",
+     "Whether the tap is dripping"
+    ],
+    "answer": 0,
+    "detailModel": "Je ne peux pas vous promettre de finir la réparation le jour même. Si je vois qu'il faut une nouvelle pièce, nous fixerons un autre rendez-vous pour finir.",
+    "responseGoal": "Show that you understood that the repair may not be finished the same day. Then ask the plumber to let you know after looking at the tap. Don’t guess what is wrong with it.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   }
+  }
+ },
+ "preparation": {
+  "B1-housing.writing": {
+   "range": [
+    65,
+    180
+   ],
+   "lines": [
+    {
+     "id": "problem",
+     "goal": "Describe the problem without guessing the cause",
+     "text": "Bonjour, le robinet de la cuisine goutte. Le problème a commencé hier. Je vous écris au sujet du rendez-vous de lundi : je ne serai pas chez moi le matin.",
+     "why": "The plumber learns what is happening, since when, and when the writer is out. The message doesn’t guess why the tap is dripping."
+    },
+    {
+     "id": "access",
+     "goal": "Confirm the time slot and who will be at home",
+     "text": "Vous m'avez proposé d'arriver entre seize heures et dix-sept heures, et ça me convient. Je serai chez moi l'après-midi, donc ce n'est pas la peine de demander au voisin d'ouvrir la porte. Pouvons-nous confirmer l'horaire par écrit ?",
+     "why": "The time, the person at home and the next step are all clear. Ça me convient is a polite way to accept."
+    },
+    {
+     "id": "uncertainty",
+     "goal": "Show what isn’t certain, and ask to hear about changes",
+     "text": "J'ai bien compris que c'est un créneau d'arrivée et que vous ne pouvez pas me promettre de finir la réparation avant dix-sept heures. Vous devrez d'abord examiner le robinet. Prévenez-moi à l'avance en cas de changement, s'il vous plaît.",
+     "why": "The writer repeats the limit that the plumber gave, so there is no misunderstanding. Prévenez-moi asks for news before anything changes."
+    }
+   ],
+   "id": "B1-housing.writing",
+   "model": "Bonjour, le robinet de la cuisine goutte. Le problème a commencé hier. Je vous écris au sujet du rendez-vous de lundi : je ne serai pas chez moi le matin.\n\nVous m'avez proposé d'arriver entre seize heures et dix-sept heures, et ça me convient. Je serai chez moi l'après-midi, donc ce n'est pas la peine de demander au voisin d'ouvrir la porte. Pouvons-nous confirmer l'horaire par écrit ?\n\nJ'ai bien compris que c'est un créneau d'arrivée et que vous ne pouvez pas me promettre de finir la réparation avant dix-sept heures. Vous devrez d'abord examiner le robinet. Prévenez-moi à l'avance en cas de changement, s'il vous plaît.",
+   "guidance": "Use the model to inspect how events, reasons and consequences connect. Then close it and plan your own account in keywords. Keep confirmed facts separate from assumptions. The length range is practice guidance, not a CEFR threshold."
+  }
+ },
+ "pattern": {
+  "explanation": "Le problème a commencé is in the passé composé, because it gives the moment when things started. Vous pouvez passer offers a time. Ça va prendre is the near future, aller plus the basic form of the verb, and prendre is the verb for time: ça prend une heure, “it takes an hour”. With je ne peux pas dire in front, it’s clear that nobody knows yet.",
+  "phraseNumbers": [
+   1,
+   4,
+   5
+  ]
+ }
+}

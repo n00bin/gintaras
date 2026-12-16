@@ -1,0 +1,513 @@
+{
+ "id": "C2-capstone",
+ "band": "C2",
+ "skills": {
+  "id": "C2-capstone",
+  "band": "C2",
+  "capstone": true,
+  "theme": "Synthesize without losing force",
+  "focus": "Apply the band’s learned language across two prepared contexts.",
+  "sourceUnits": [
+   "C2-science",
+   "C2-register"
+  ],
+  "reading": "Una comisión municipal ficticia estudia una superficie destinada a reducir el ruido. Las mediciones de un tramo piloto muestran menos ruido, pero aún no se ha evaluado su durabilidad a largo plazo. Una integrante propone ampliarlo porque no hay datos que indiquen que sea poco durable. Otro exige suspenderlo hasta tener certeza total sobre todas las consecuencias. Ambas formulaciones ocultan un criterio de decisión. La primera convierte el desconocimiento en evidencia favorable; la segunda fija un umbral que quizá ningún proyecto práctico pueda alcanzar. Esto no implica que las dos propuestas estén igualmente justificadas ni que el punto medio sea necesariamente correcto. Hay que valorar por separado el beneficio posible, el riesgo de consecuencias irreversibles, el costo de seguir probando y los efectos de aplazar la decisión. Una ampliación limitada y reversible podría admitir más incertidumbre que una decisión irreversible. Pero ese criterio debería hacerse explícito, en lugar de presentarse como una necesidad que los datos dictan por sí solos. Una recomendación razonada podría proponer otra prueba controlada, con evaluación de durabilidad y condiciones de suspensión establecidas de antemano. La explicación pública debería conservar una distinción fundamental: la reducción del ruido ya se observó; la durabilidad sigue investigándose.\n\nLa presidenta de un comité ficticio comenta un informe: «Quizá convendría reconsiderar el fundamento de esta conclusión». La frase aislada no permite decidir con seguridad si ofrece una sugerencia opcional o formula con prudencia una objeción sustancial. Sin embargo, a continuación precisa: «No aprobaremos la conclusión hasta que se distinga el beneficio observado de la causa supuesta». En ese contexto, la cortesía de la primera frase no elimina la condición de la segunda. Al redactar una nota pública sería engañoso decir que el comité solo sugirió un retoque estilístico opcional. También sería inexacto afirmar que rechazó definitivamente todo el informe. La decisión es condicional: se pospone la aprobación de la conclusión hasta resolver un problema concreto de fundamentación. Puede cambiarse el registro según el lector. El equipo necesita saber exactamente qué corregir; el público necesita comprender la decisión y su condición. Ninguna versión debería omitir aquello de lo que depende el siguiente paso. La calidad de la reformulación no se mide solo por su fluidez, sino por conservar la relación entre observación, requisito y posible aprobación.",
+  "readingGuide": "First written source: A fictional surface trial shows noise reduction but has not established long-term durability. Expansion based on no contrary data mistakes ignorance for favourable evidence; a demand for total certainty may impose an unattainable threshold. This does not make both positions equivalent or establish a midpoint. Decisions should weigh benefits, reversibility, further testing and delay. A controlled extension with durability measures and stopping conditions can distinguish observed noise effects from unresolved durability.\n\nSecond written source: A fictional chair first makes a polite suggestion to reconsider support for a conclusion, then explicitly withholds approval until observed benefit is distinguished from assumed cause. Context clarifies the force. Neither an optional stylistic edit nor permanent rejection accurately represents the conditional decision. Team and public versions may differ in register but must preserve the requirement and its relation to possible approval.",
+  "listen": "Cuando decimos al público que la prueba funcionó, debemos aclarar en qué sentido. Las mediciones de ruido son favorables, pero no responden cómo estará la superficie dentro de varios años. Tampoco quisiera que la palabra experimento se utilizara como acusación automática de irresponsabilidad. Una prueba limitada y reversible puede ser responsable si sus límites y condiciones de suspensión son reales, no meramente declarativos. Por eso propongo no solo una revisión después del invierno, sino definir de antemano quién podrá detener la ampliación si aparecen daños. Un indicador técnico sirve de poco si nadie se compromete a actuar conforme a él. Sin embargo, sería erróneo inferir que poder suspender una prueba hace fácilmente reparable cualquiera de sus consecuencias. La recomendación debe señalar también aquellas cuya reversibilidad sigue siendo incierta. Mi postura es condicional: continuar a pequeña escala, sin presentarlo como una validación general de la tecnología.\n\nPara el público propondría decir que el comité solicita precisar el fundamento de la conclusión y retomará la decisión sobre su aprobación después de la revisión. El correo interno necesita más detalle: debe identificar el párrafo que presenta un cambio observado como causa probada y quién lo revisará. También hay que evitar inventar una promesa. La corrección no garantiza por sí sola la aprobación, porque el comité aún deberá valorar si resulta suficiente. Por eso «aprobaremos después de corregir» sería demasiado fuerte. «Retomaremos la cuestión de la aprobación después de la revisión» sería más preciso. La salvedad puede parecer pequeña, pero distingue el compromiso de volver a examinar del compromiso de aceptar. Al abreviar, debemos conservar precisamente esas diferencias que modifican la decisión.",
+  "translation": "First spoken source: The speaker qualifies success as noise reduction, rejects treating experimentation as automatically irresponsible, and requires authority to act on stopping criteria after winter. Stopping a trial does not guarantee every consequence is reversible. They support a small conditional continuation, not general technological validation.\n\nSecond spoken source: A public version should say the committee requests better support and will revisit approval after revision. An internal version should identify the paragraph and responsible reviewer. Revision does not guarantee approval: reconsidering is not promising acceptance. A concise reformulation must preserve that decision-changing distinction.",
+  "readingQuestions": [
+   [
+    "First written source: What is wrong with the no-contrary-data argument?",
+    [
+     "It treats an unresolved question as favourable evidence",
+     "It establishes long-term durability",
+     "It rejects the noise measurements"
+    ],
+    0
+   ],
+   [
+    "Second written source: What clarifies the force of the first polite comment?",
+    [
+     "The explicit condition that follows",
+     "A universal rule that polite suggestions are always mandatory",
+     "The report’s length"
+    ],
+    0
+   ],
+   [
+    "Second written source: What should both audience versions preserve?",
+    [
+     "Exactly the same number of words",
+     "Every technical term regardless of audience",
+     "The condition governing the decision"
+    ],
+    2
+   ]
+  ],
+  "questions": [
+   [
+    "First spoken source: Why identify who can halt expansion?",
+    [
+     "To replace evidence with popularity",
+     "To connect the criterion to actual authority and action",
+     "To guarantee that damage is impossible"
+    ],
+    1
+   ],
+   [
+    "Second spoken source: Why is “we will approve after revision” too strong?",
+    [
+     "It is too long",
+     "Revision still needs to be judged sufficient",
+     "The committee has promised never to read it"
+    ],
+    1
+   ],
+   [
+    "Second spoken source: What distinction must survive shortening?",
+    [
+     "Friendly versus unfriendly punctuation",
+     "Old versus new document titles",
+     "Reconsideration versus guaranteed acceptance"
+    ],
+    2
+   ]
+  ],
+  "notes": [
+   "The reading has two paragraphs. The recording contains the first situation followed by the second, with a short pause.",
+   "These are prepared sources combined for a new purpose. Keep source details separate; this is not an unseen proficiency examination."
+  ],
+  "production": [
+   "Compare the scientific uncertainty and register-adaptation cases. Explain how a qualification affects the claim and its practical force in each. Offer an alternative formulation and explain what it preserves or changes.",
+   [
+    "Preserve the decision-changing distinctions and qualifications in both cases.",
+    "Compare the pragmatic effects without flattening the sources into one position.",
+    "Defend a precise reformulation suitable for the intended reader."
+   ]
+  ],
+  "turns": [
+   [
+    "Si no se ha demostrado un daño, ¿por qué exigir condiciones?",
+    "If harm has not been proved, why require conditions?",
+    "Distinguish lack of evidence from evidence of absence without asserting unobserved harm."
+   ],
+   [
+    "¿La observación cortés era opcional en este contexto?",
+    "Was the courteous comment optional in this context?",
+    "Use the explicit surrounding condition rather than a universal assumption about polite language."
+   ],
+   [
+    "¿Y qué escribiría exactamente al equipo responsable de la revisión?",
+    "What exactly would you write to the team responsible for revision?",
+    "Specify the next action without inventing guaranteed approval."
+   ]
+  ],
+  "strategies": [
+   [
+    "La incertidumbre no constituye ni una prueba ni una refutación.",
+    "Uncertainty is neither proof nor refutation."
+   ],
+   [
+    "El tono cortés no elimina el requisito.",
+    "A courteous tone does not remove the requirement."
+   ],
+   [
+    "Aunque las fuentes persiguen fines distintos, en ambas la omisión de una salvedad alteraría tanto la precisión de lo dicho como su efecto pragmático sobre el destinatario.",
+    "Although the sources have different purposes, in both cases omitting a qualification would change not only the claim’s precision but also its pragmatic effect on the recipient."
+   ]
+  ],
+  "mediation": "Explain the two cases to the specified reader. Preserve the differences between the written and spoken versions, and between the two situations. Do not invent a shared person, date, budget or decision.",
+  "project": {
+   "title": "Synthesize without losing force · written response",
+   "audience": "A reader comparing how precise wording affects different decisions",
+   "brief": "Compare the scientific uncertainty and register-adaptation cases. Explain how a qualification affects the claim and its practical force in each. Offer an alternative formulation and explain what it preserves or changes.",
+   "goals": [
+    "Preserve the decision-changing distinctions and qualifications in both cases.",
+    "Compare the pragmatic effects without flattening the sources into one position.",
+    "Defend a precise reformulation suitable for the intended reader."
+   ],
+   "range": [
+    320,
+    620
+   ]
+  },
+  "sourceGuides": [
+   "Although the sources have different purposes, in both cases omitting a qualification would change not only the claim’s precision but also its pragmatic effect on the recipient."
+  ],
+  "writing": {
+   "lesson": [
+    "Revisit the language and source guides from both preceding cases.",
+    "The conditional explains the consequence of removing a qualification. Contrast different communicative purposes while preserving each source’s scope and force.",
+    "Plan for the stated reader. Use the worked model to study purpose, then supply your own response rather than copying it."
+   ],
+   "phrases": [
+    [
+     "La incertidumbre no constituye ni una prueba ni una refutación.",
+     "Uncertainty is neither proof nor refutation."
+    ],
+    [
+     "La ausencia de datos no permite afirmar que no exista un efecto.",
+     "A lack of data does not establish the absence of an effect."
+    ],
+    [
+     "El umbral para decidir depende de las consecuencias.",
+     "The decision threshold depends on the consequences."
+    ],
+    [
+     "El argumento de precaución también necesita justificación.",
+     "An argument for caution also requires justification."
+    ],
+    [
+     "El tono cortés no elimina el requisito.",
+     "A courteous tone does not remove the requirement."
+    ],
+    [
+     "La suavidad de la formulación no supone renunciar a la condición.",
+     "Soft wording does not abandon the condition."
+    ],
+    [
+     "Hay que conservar la estructura lógica de la decisión.",
+     "The decision’s logical structure must be preserved."
+    ],
+    [
+     "Aunque las fuentes persiguen fines distintos, en ambas la omisión de una salvedad alteraría tanto la precisión de lo dicho como su efecto pragmático sobre el destinatario.",
+     "Although the sources have different purposes, in both cases omitting a qualification would change not only the claim’s precision but also its pragmatic effect on the recipient."
+    ]
+   ],
+   "sources": [
+    [
+     "A useful synthesis pattern",
+     "Aunque las fuentes persiguen fines distintos, en ambas la omisión de una salvedad alteraría tanto la precisión de lo dicho como su efecto pragmático sobre el destinatario."
+    ]
+   ],
+   "focus": "Compare the scientific uncertainty and register-adaptation cases. Explain how a qualification affects the claim and its practical force in each. Offer an alternative formulation and explain what it preserves or changes."
+  }
+ },
+ "vocabulary": [
+  {
+   "text": "incertidumbre",
+   "meaning": "uncertainty"
+  },
+  {
+   "text": "durabilidad",
+   "meaning": "durability"
+  },
+  {
+   "text": "prueba",
+   "meaning": "proof"
+  },
+  {
+   "text": "consecuencias",
+   "meaning": "consequences"
+  },
+  {
+   "text": "registro",
+   "meaning": "register"
+  },
+  {
+   "text": "tono",
+   "meaning": "tone"
+  },
+  {
+   "text": "requisito",
+   "meaning": "requirement"
+  },
+  {
+   "text": "condición",
+   "meaning": "condition"
+  }
+ ],
+ "support": [
+  {
+   "text": "Una comisión municipal ficticia estudia una superficie destinada a reducir el ruido.",
+   "meaning": "A fictional municipal commission is studying a surface intended to reduce noise.",
+   "context": "Una comisión municipal ficticia estudia una superficie destinada a reducir el ruido.",
+   "source": "reading"
+  },
+  {
+   "text": "Las mediciones de un tramo piloto muestran menos ruido, pero aún no se ha evaluado su durabilidad a largo plazo.",
+   "meaning": "Measurements on a pilot section show less noise, but long-term durability has not yet been evaluated.",
+   "context": "Las mediciones de un tramo piloto muestran menos ruido, pero aún no se ha evaluado su durabilidad a largo plazo.",
+   "source": "reading"
+  },
+  {
+   "text": "Una integrante propone ampliarlo porque no hay datos que indiquen que sea poco durable.",
+   "meaning": "One member proposes expansion because no data indicate that it is not durable.",
+   "context": "Una integrante propone ampliarlo porque no hay datos que indiquen que sea poco durable.",
+   "source": "reading"
+  },
+  {
+   "text": "Otro exige suspenderlo hasta tener certeza total sobre todas las consecuencias.",
+   "meaning": "Another demands suspension until there is total certainty about all consequences.",
+   "context": "Otro exige suspenderlo hasta tener certeza total sobre todas las consecuencias.",
+   "source": "reading"
+  },
+  {
+   "text": "Ambas formulaciones ocultan un criterio de decisión.",
+   "meaning": "Both formulations hide a decision criterion.",
+   "context": "Ambas formulaciones ocultan un criterio de decisión.",
+   "source": "reading"
+  },
+  {
+   "text": "La primera convierte el desconocimiento en evidencia favorable; la segunda fija un umbral que quizá ningún proyecto práctico pueda alcanzar.",
+   "meaning": "The first turns ignorance into favourable evidence; the second sets a threshold perhaps unattainable by any practical project.",
+   "context": "La primera convierte el desconocimiento en evidencia favorable; la segunda fija un umbral que quizá ningún proyecto práctico pueda alcanzar.",
+   "source": "reading"
+  },
+  {
+   "text": "Esto no implica que las dos propuestas estén igualmente justificadas ni que el punto medio sea necesariamente correcto.",
+   "meaning": "This implies neither that both proposals are equally justified nor that a midpoint is necessarily correct.",
+   "context": "Esto no implica que las dos propuestas estén igualmente justificadas ni que el punto medio sea necesariamente correcto.",
+   "source": "reading"
+  },
+  {
+   "text": "Hay que valorar por separado el beneficio posible, el riesgo de consecuencias irreversibles, el costo de seguir probando y los efectos de aplazar la decisión.",
+   "meaning": "Possible benefits, irreversible risks, continued testing costs and the effects of delay must be assessed separately.",
+   "context": "Hay que valorar por separado el beneficio posible, el riesgo de consecuencias irreversibles, el costo de seguir probando y los efectos de aplazar la decisión.",
+   "source": "reading"
+  },
+  {
+   "text": "Una ampliación limitada y reversible podría admitir más incertidumbre que una decisión irreversible.",
+   "meaning": "A limited, reversible expansion could allow more uncertainty than an irreversible decision.",
+   "context": "Una ampliación limitada y reversible podría admitir más incertidumbre que una decisión irreversible.",
+   "source": "reading"
+  },
+  {
+   "text": "Pero ese criterio debería hacerse explícito, en lugar de presentarse como una necesidad que los datos dictan por sí solos.",
+   "meaning": "But that criterion should be explicit rather than presented as a necessity dictated by the data alone.",
+   "context": "Pero ese criterio debería hacerse explícito, en lugar de presentarse como una necesidad que los datos dictan por sí solos.",
+   "source": "reading"
+  },
+  {
+   "text": "Una recomendación razonada podría proponer otra prueba controlada, con evaluación de durabilidad y condiciones de suspensión establecidas de antemano.",
+   "meaning": "A reasoned recommendation could propose another controlled trial with durability evaluation and stopping conditions set in advance.",
+   "context": "Una recomendación razonada podría proponer otra prueba controlada, con evaluación de durabilidad y condiciones de suspensión establecidas de antemano.",
+   "source": "reading"
+  },
+  {
+   "text": "La explicación pública debería conservar una distinción fundamental: la reducción del ruido ya se observó; la durabilidad sigue investigándose.",
+   "meaning": "The public explanation should retain the essential distinction: noise reduction has been observed; durability is still being studied.",
+   "context": "La explicación pública debería conservar una distinción fundamental: la reducción del ruido ya se observó; la durabilidad sigue investigándose.",
+   "source": "reading"
+  },
+  {
+   "text": "Cuando decimos al público que la prueba funcionó, debemos aclarar en qué sentido.",
+   "meaning": "When telling the public the trial worked, we must clarify in what sense.",
+   "context": "Cuando decimos al público que la prueba funcionó, debemos aclarar en qué sentido.",
+   "source": "listen"
+  },
+  {
+   "text": "Las mediciones de ruido son favorables, pero no responden cómo estará la superficie dentro de varios años.",
+   "meaning": "Noise measurements are favourable but do not answer how the surface will be in several years.",
+   "context": "Las mediciones de ruido son favorables, pero no responden cómo estará la superficie dentro de varios años.",
+   "source": "listen"
+  },
+  {
+   "text": "Tampoco quisiera que la palabra experimento se utilizara como acusación automática de irresponsabilidad.",
+   "meaning": "Nor would I want experiment used as an automatic accusation of irresponsibility.",
+   "context": "Tampoco quisiera que la palabra experimento se utilizara como acusación automática de irresponsabilidad.",
+   "source": "listen"
+  },
+  {
+   "text": "Una prueba limitada y reversible puede ser responsable si sus límites y condiciones de suspensión son reales, no meramente declarativos.",
+   "meaning": "A limited, reversible trial can be responsible if its limits and stopping conditions are real rather than merely declarative.",
+   "context": "Una prueba limitada y reversible puede ser responsable si sus límites y condiciones de suspensión son reales, no meramente declarativos.",
+   "source": "listen"
+  },
+  {
+   "text": "Por eso propongo no solo una revisión después del invierno, sino definir de antemano quién podrá detener la ampliación si aparecen daños.",
+   "meaning": "I therefore propose not only review after winter but advance identification of who can stop expansion if damage appears.",
+   "context": "Por eso propongo no solo una revisión después del invierno, sino definir de antemano quién podrá detener la ampliación si aparecen daños.",
+   "source": "listen"
+  },
+  {
+   "text": "Un indicador técnico sirve de poco si nadie se compromete a actuar conforme a él.",
+   "meaning": "A technical indicator is of little use if nobody commits to acting on it.",
+   "context": "Un indicador técnico sirve de poco si nadie se compromete a actuar conforme a él.",
+   "source": "listen"
+  },
+  {
+   "text": "Sin embargo, sería erróneo inferir que poder suspender una prueba hace fácilmente reparable cualquiera de sus consecuencias.",
+   "meaning": "However, it would be wrong to infer that stopping a trial makes any consequence easily repairable.",
+   "context": "Sin embargo, sería erróneo inferir que poder suspender una prueba hace fácilmente reparable cualquiera de sus consecuencias.",
+   "source": "listen"
+  },
+  {
+   "text": "La recomendación debe señalar también aquellas cuya reversibilidad sigue siendo incierta.",
+   "meaning": "The recommendation should also identify consequences whose reversibility remains uncertain.",
+   "context": "La recomendación debe señalar también aquellas cuya reversibilidad sigue siendo incierta.",
+   "source": "listen"
+  },
+  {
+   "text": "Mi postura es condicional: continuar a pequeña escala, sin presentarlo como una validación general de la tecnología.",
+   "meaning": "My position is conditional: continue on a small scale without presenting this as general validation of the technology.",
+   "context": "Mi postura es condicional: continuar a pequeña escala, sin presentarlo como una validación general de la tecnología.",
+   "source": "listen"
+  },
+  {
+   "text": "Si no se ha demostrado un daño, ¿por qué exigir condiciones?",
+   "meaning": "If harm has not been proved, why require conditions?",
+   "context": "Si no se ha demostrado un daño, ¿por qué exigir condiciones?",
+   "source": "partner"
+  },
+  {
+   "text": "La presidenta de un comité ficticio comenta un informe: «Quizá convendría reconsiderar el fundamento de esta conclusión».",
+   "meaning": "A fictional committee chair comments on a report, politely suggesting reconsideration of the conclusion’s support.",
+   "context": "La presidenta de un comité ficticio comenta un informe: «Quizá convendría reconsiderar el fundamento de esta conclusión».",
+   "source": "reading"
+  },
+  {
+   "text": "La frase aislada no permite decidir con seguridad si ofrece una sugerencia opcional o formula con prudencia una objeción sustancial.",
+   "meaning": "The isolated phrase does not establish an optional suggestion or a carefully phrased substantial objection.",
+   "context": "La frase aislada no permite decidir con seguridad si ofrece una sugerencia opcional o formula con prudencia una objeción sustancial.",
+   "source": "reading"
+  },
+  {
+   "text": "Sin embargo, a continuación precisa: «No aprobaremos la conclusión hasta que se distinga el beneficio observado de la causa supuesta».",
+   "meaning": "However, she then explicitly withholds approval until observed benefit is distinguished from assumed cause.",
+   "context": "Sin embargo, a continuación precisa: «No aprobaremos la conclusión hasta que se distinga el beneficio observado de la causa supuesta».",
+   "source": "reading"
+  },
+  {
+   "text": "En ese contexto, la cortesía de la primera frase no elimina la condición de la segunda.",
+   "meaning": "In that context the first phrase’s courtesy does not remove the second phrase’s condition.",
+   "context": "En ese contexto, la cortesía de la primera frase no elimina la condición de la segunda.",
+   "source": "reading"
+  },
+  {
+   "text": "Al redactar una nota pública sería engañoso decir que el comité solo sugirió un retoque estilístico opcional.",
+   "meaning": "A public note would be misleading if it said the committee only suggested an optional stylistic edit.",
+   "context": "Al redactar una nota pública sería engañoso decir que el comité solo sugirió un retoque estilístico opcional.",
+   "source": "reading"
+  },
+  {
+   "text": "También sería inexacto afirmar que rechazó definitivamente todo el informe.",
+   "meaning": "It would also be inaccurate to say the entire report was finally rejected.",
+   "context": "También sería inexacto afirmar que rechazó definitivamente todo el informe.",
+   "source": "reading"
+  },
+  {
+   "text": "La decisión es condicional: se pospone la aprobación de la conclusión hasta resolver un problema concreto de fundamentación.",
+   "meaning": "The decision is conditional: approval is postponed until a specific support problem is resolved.",
+   "context": "La decisión es condicional: se pospone la aprobación de la conclusión hasta resolver un problema concreto de fundamentación.",
+   "source": "reading"
+  },
+  {
+   "text": "Puede cambiarse el registro según el lector.",
+   "meaning": "Register can change according to the reader.",
+   "context": "Puede cambiarse el registro según el lector.",
+   "source": "reading"
+  },
+  {
+   "text": "El equipo necesita saber exactamente qué corregir; el público necesita comprender la decisión y su condición.",
+   "meaning": "The team needs to know exactly what to correct; the public needs to understand the decision and its condition.",
+   "context": "El equipo necesita saber exactamente qué corregir; el público necesita comprender la decisión y su condición.",
+   "source": "reading"
+  },
+  {
+   "text": "Ninguna versión debería omitir aquello de lo que depende el siguiente paso.",
+   "meaning": "Neither version should omit what the next step depends on.",
+   "context": "Ninguna versión debería omitir aquello de lo que depende el siguiente paso.",
+   "source": "reading"
+  },
+  {
+   "text": "La calidad de la reformulación no se mide solo por su fluidez, sino por conservar la relación entre observación, requisito y posible aprobación.",
+   "meaning": "Reformulation quality is measured not only by fluency but by preserving the relationship between observation, requirement and possible approval.",
+   "context": "La calidad de la reformulación no se mide solo por su fluidez, sino por conservar la relación entre observación, requisito y posible aprobación.",
+   "source": "reading"
+  },
+  {
+   "text": "Para el público propondría decir que el comité solicita precisar el fundamento de la conclusión y retomará la decisión sobre su aprobación después de la revisión.",
+   "meaning": "For the public I would say the committee requests more precise support for the conclusion and will revisit approval after revision.",
+   "context": "Para el público propondría decir que el comité solicita precisar el fundamento de la conclusión y retomará la decisión sobre su aprobación después de la revisión.",
+   "source": "listen"
+  },
+  {
+   "text": "El correo interno necesita más detalle: debe identificar el párrafo que presenta un cambio observado como causa probada y quién lo revisará.",
+   "meaning": "The internal email needs more detail: identify the paragraph presenting an observed change as proven cause and who will review it.",
+   "context": "El correo interno necesita más detalle: debe identificar el párrafo que presenta un cambio observado como causa probada y quién lo revisará.",
+   "source": "listen"
+  },
+  {
+   "text": "También hay que evitar inventar una promesa.",
+   "meaning": "We must also avoid inventing a promise.",
+   "context": "También hay que evitar inventar una promesa.",
+   "source": "listen"
+  },
+  {
+   "text": "La corrección no garantiza por sí sola la aprobación, porque el comité aún deberá valorar si resulta suficiente.",
+   "meaning": "Correction alone does not guarantee approval because the committee still has to assess whether it is sufficient.",
+   "context": "La corrección no garantiza por sí sola la aprobación, porque el comité aún deberá valorar si resulta suficiente.",
+   "source": "listen"
+  },
+  {
+   "text": "«Retomaremos la cuestión de la aprobación después de la revisión» sería más preciso.",
+   "meaning": "We will revisit the approval question after revision would be more precise.",
+   "context": "«Retomaremos la cuestión de la aprobación después de la revisión» sería más preciso.",
+   "source": "listen"
+  },
+  {
+   "text": "La salvedad puede parecer pequeña, pero distingue el compromiso de volver a examinar del compromiso de aceptar.",
+   "meaning": "The qualification may seem small, but distinguishes a commitment to re-examine from a commitment to accept.",
+   "context": "La salvedad puede parecer pequeña, pero distingue el compromiso de volver a examinar del compromiso de aceptar.",
+   "source": "listen"
+  },
+  {
+   "text": "Al abreviar, debemos conservar precisamente esas diferencias que modifican la decisión.",
+   "meaning": "When abbreviating, we must preserve precisely the differences that change the decision.",
+   "context": "Al abreviar, debemos conservar precisamente esas diferencias que modifican la decisión.",
+   "source": "listen"
+  },
+  {
+   "text": "¿Y qué escribiría exactamente al equipo responsable de la revisión?",
+   "meaning": "What exactly would you write to the team responsible for revision?",
+   "context": "¿Y qué escribiría exactamente al equipo responsable de la revisión?",
+   "source": "partner"
+  },
+  {
+   "text": "Aunque las fuentes persiguen fines distintos, en ambas la omisión de una salvedad alteraría tanto la precisión de lo dicho como su efecto pragmático sobre el destinatario.",
+   "meaning": "Although the sources have different purposes, in both cases omitting a qualification would change not only the claim’s precision but also its pragmatic effect on the recipient.",
+   "context": "Aunque las fuentes persiguen fines distintos, en ambas la omisión de una salvedad alteraría tanto la precisión de lo dicho como su efecto pragmático sobre el destinatario.",
+   "source": "synthesis-pattern"
+  }
+ ],
+ "preparation": {
+  "C2-capstone.writing": {
+   "id": "C2-capstone.writing",
+   "range": [
+    320,
+    620
+   ],
+   "lines": [
+    {
+     "id": "first-case",
+     "goal": "Preserve the decision-changing distinctions and qualifications in both cases.",
+     "text": "Una comisión municipal ficticia estudia una superficie destinada a reducir el ruido. Las mediciones de un tramo piloto muestran menos ruido, pero aún no se ha evaluado su durabilidad a largo plazo. Una integrante propone ampliarlo porque no hay datos que indiquen que sea poco durable. Otro exige suspenderlo hasta tener certeza total sobre todas las consecuencias. Ambas formulaciones ocultan un criterio de decisión. La primera convierte el desconocimiento en evidencia favorable; la segunda fija un umbral que quizá ningún proyecto práctico pueda alcanzar. Esto no implica que las dos propuestas estén igualmente justificadas ni que el punto medio sea necesariamente correcto.\n\nHay que valorar por separado el beneficio posible, el riesgo de consecuencias irreversibles, el costo de seguir probando y los efectos de aplazar la decisión. Una ampliación limitada y reversible podría admitir más incertidumbre que una decisión irreversible. Pero ese criterio debería hacerse explícito, en lugar de presentarse como una necesidad que los datos dictan por sí solos. Una recomendación razonada podría proponer otra prueba controlada, con evaluación de durabilidad y condiciones de suspensión establecidas de antemano. La explicación pública debería conservar una distinción fundamental: la reducción del ruido ya se observó; la durabilidad sigue investigándose. Sin embargo, sería erróneo inferir que poder suspender una prueba hace fácilmente reparable cualquiera de sus consecuencias. La recomendación debe señalar también aquellas cuya reversibilidad sigue siendo incierta.\n\nUna prueba limitada y reversible puede ser responsable si sus límites y condiciones de suspensión son reales, no meramente declarativos. Por eso propongo no solo una revisión después del invierno, sino definir de antemano quién podrá detener la ampliación si aparecen daños. Un indicador técnico sirve de poco si nadie se compromete a actuar conforme a él. Mi postura es condicional: continuar a pequeña escala, sin presentarlo como una validación general de la tecnología.",
+     "why": "The first case keeps its own details and qualifications. These model details come from the prepared unit."
+    },
+    {
+     "id": "second-case",
+     "goal": "Compare the pragmatic effects without flattening the sources into one position.",
+     "text": "Para el público:\nEl comité solicita precisar el fundamento de la conclusión. Retomaremos la cuestión de la aprobación después de la revisión. La corrección no garantiza por sí sola la aprobación, porque el comité aún deberá valorar si resulta suficiente.\n\nEl equipo:\nEn el párrafo de la conclusión, el cambio observado se presenta como causa probada. Propongo: el responsable del equipo debe precisar el fundamento de la conclusión. El comité: «No aprobaremos la conclusión hasta que se distinga el beneficio observado de la causa supuesta». El tono cortés no elimina el requisito.\n\nPor eso «aprobaremos después de corregir» sería demasiado fuerte. «Retomaremos la cuestión de la aprobación después de la revisión» sería más preciso. La salvedad puede parecer pequeña, pero distingue el compromiso de volver a examinar del compromiso de aceptar. Al abreviar, debemos conservar precisamente esas diferencias que modifican la decisión.",
+     "why": "The second case is presented separately, so its people, conditions and decisions do not silently replace those of the first."
+    },
+    {
+     "id": "purpose",
+     "goal": "Defend a precise reformulation suitable for the intended reader.",
+     "text": "Aunque las fuentes persiguen fines distintos, en ambas la omisión de una salvedad alteraría tanto la precisión de lo dicho como su efecto pragmático sobre el destinatario.",
+     "why": "The conditional explains the consequence of removing a qualification. Contrast different communicative purposes while preserving each source’s scope and force."
+    }
+   ],
+   "model": "Una comisión municipal ficticia estudia una superficie destinada a reducir el ruido. Las mediciones de un tramo piloto muestran menos ruido, pero aún no se ha evaluado su durabilidad a largo plazo. Una integrante propone ampliarlo porque no hay datos que indiquen que sea poco durable. Otro exige suspenderlo hasta tener certeza total sobre todas las consecuencias. Ambas formulaciones ocultan un criterio de decisión. La primera convierte el desconocimiento en evidencia favorable; la segunda fija un umbral que quizá ningún proyecto práctico pueda alcanzar. Esto no implica que las dos propuestas estén igualmente justificadas ni que el punto medio sea necesariamente correcto.\n\nHay que valorar por separado el beneficio posible, el riesgo de consecuencias irreversibles, el costo de seguir probando y los efectos de aplazar la decisión. Una ampliación limitada y reversible podría admitir más incertidumbre que una decisión irreversible. Pero ese criterio debería hacerse explícito, en lugar de presentarse como una necesidad que los datos dictan por sí solos. Una recomendación razonada podría proponer otra prueba controlada, con evaluación de durabilidad y condiciones de suspensión establecidas de antemano. La explicación pública debería conservar una distinción fundamental: la reducción del ruido ya se observó; la durabilidad sigue investigándose. Sin embargo, sería erróneo inferir que poder suspender una prueba hace fácilmente reparable cualquiera de sus consecuencias. La recomendación debe señalar también aquellas cuya reversibilidad sigue siendo incierta.\n\nUna prueba limitada y reversible puede ser responsable si sus límites y condiciones de suspensión son reales, no meramente declarativos. Por eso propongo no solo una revisión después del invierno, sino definir de antemano quién podrá detener la ampliación si aparecen daños. Un indicador técnico sirve de poco si nadie se compromete a actuar conforme a él. Mi postura es condicional: continuar a pequeña escala, sin presentarlo como una validación general de la tecnología.\n\nPara el público:\nEl comité solicita precisar el fundamento de la conclusión. Retomaremos la cuestión de la aprobación después de la revisión. La corrección no garantiza por sí sola la aprobación, porque el comité aún deberá valorar si resulta suficiente.\n\nEl equipo:\nEn el párrafo de la conclusión, el cambio observado se presenta como causa probada. Propongo: el responsable del equipo debe precisar el fundamento de la conclusión. El comité: «No aprobaremos la conclusión hasta que se distinga el beneficio observado de la causa supuesta». El tono cortés no elimina el requisito.\n\nPor eso «aprobaremos después de corregir» sería demasiado fuerte. «Retomaremos la cuestión de la aprobación después de la revisión» sería más preciso. La salvedad puede parecer pequeña, pero distingue el compromiso de volver a examinar del compromiso de aceptar. Al abreviar, debemos conservar precisamente esas diferencias que modifican la decisión.\n\nAunque las fuentes persiguen fines distintos, en ambas la omisión de una salvedad alteraría tanto la precisión de lo dicho como su efecto pragmático sobre el destinatario.",
+   "guidance": "Study how the two cases remain separate and how the final sentence serves the reader. Plan, draft and revise your own response. The suggested length is practice guidance, not a CEFR threshold."
+  }
+ },
+ "pattern": {
+  "explanation": "The conditional explains the consequence of removing a qualification. Contrast different communicative purposes while preserving each source’s scope and force.",
+  "phraseNumbers": [
+   0,
+   4,
+   7
+  ]
+ }
+}

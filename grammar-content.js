@@ -1,6 +1,7 @@
 /* Authored worked examples and bounded language-form practice; no proficiency claim. */
 (()=>{
 'use strict';if(!window.WordamiSkillsContent)return;const lt=LANG.code==='lt';
+if(window.WordamiCourseContent){window.WordamiGrammarContent=Object.freeze({version:1,language:LANG.code,lessons:WordamiCourseContent.units.filter(u=>u.grammar).map(u=>u.grammar)});return;}
 const choice=(prompt,options,answer,why)=>({kind:'choice',prompt,options,answer,why});
 const typed=(prompt,accept,why)=>({kind:'typed',prompt,accept:[accept],why});
 const lessons=lt?[

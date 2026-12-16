@@ -1252,9 +1252,9 @@ details.tipcard.tipmore{padding-top:12px;padding-bottom:12px}details.tipcard.tip
 /* APP_RELEASE is the version people see (1.0, 1.0.1 for fixes, 1.1 for new features, 2.0 for big changes).
    APP_VERSION is the build number behind it: raise it by one with every release, together with SHELL in sw.js.
    Add each release to CHANGELOG.md. */
-const APP_RELEASE='3.229';
-const APP_VERSION=301;
-const WHATS_NEW='French is the next language. It’s in the course list, marked coming soon.';
+const APP_RELEASE='3.230';
+const APP_VERSION=302;
+const WHATS_NEW='Spanish has more to do: write your own message, spoken requests, full conversations and new grammar practice.';
 if(typeof document!=='undefined'){const v=document.getElementById('splash-v');if(v)v.textContent='Version '+APP_RELEASE;}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function norm(s){return s.toLowerCase().replace(/[.,!?;:"'¿¡]/g,'').replace(/\s+/g,' ').trim();}
@@ -1285,6 +1285,7 @@ document.write('<script src="lang/'+LANG_CODE+'.js"><\/script>');
 <script src="lithuanian-language-evening-story.js"></script>
 <script src="lithuanian-dialogue-context.js"></script>
 <script src="spanish-dialogue-context.js"></script>
+<script>if(LANG_CODE==='fr')document.write('<script src="french-dialogue-context.js"><\/script>');</script>
 <script src="name-voice.js"></script>
 <script src="lithuanian-dialogue-audio.js"></script>
 <script src="lithuanian-partner-preparation.js"></script>
@@ -3389,14 +3390,14 @@ function whyWrong0(given,target){
 /* (3.226) No list holds every way to say a long sentence. When nothing in the answer is known to be wrong (no other ending, no
    no / never more or less, no other number, no ser / estar or por / para swapped) and it shares much of this one's words, the app
    says it was put another way instead of calling it a mistake. */
-function esMaybe(given,target){if(LANG.code!=='es')return false;const G=norm(given).split(' ').filter(Boolean).map(strip),T=norm(target).split(' ').filter(Boolean).map(strip);if(T.length<8||G.length<T.length*.6||G.length>T.length*1.9||esMarksBad(given,target))return false;
-  const neg=w=>/^(no|nunca|nada|nadie|ni|sin|tampoco|ningun|ninguna|jamas)$/.test(w),num=w=>/^(\d+|uno|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|quince|veinte|treinta|cuarenta|cincuenta|cien|mil|lunes|martes|miercoles|jueves|viernes|sabado|domingo|hoy|ayer|manana|tarde|noche)$/.test(w),bag=(x,f)=>x.filter(f).sort().join();
+function esMaybe(given,target){const fr=LANG.code==='fr';if(LANG.code!=='es'&&!fr)return false;const G=norm(given).split(' ').filter(Boolean).map(strip),T=norm(target).split(' ').filter(Boolean).map(strip);if(T.length<8||G.length<T.length*.6||G.length>T.length*1.9||esMarksBad(given,target))return false;
+  const neg=w=>(fr?/^(ne|pas|jamais|rien|personne|ni|sans|aucun|aucune|plus|guere)$/:/^(no|nunca|nada|nadie|ni|sin|tampoco|ningun|ninguna|jamas)$/).test(w),num=w=>(fr?/^(\d+|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze|quinze|vingt|trente|quarante|cinquante|cent|mille|lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|aujourdhui|hier|demain|matin|soir|midi|minuit)$/:/^(\d+|uno|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|quince|veinte|treinta|cuarenta|cincuenta|cien|mil|lunes|martes|miercoles|jueves|viernes|sabado|domingo|hoy|ayer|manana|tarde|noche)$/).test(w),bag=(x,f)=>x.filter(f).sort().join();
   if(bag(G,neg)!==bag(T,neg)||bag(G,num)!==bag(T,num))return false;
   const left=(x,y)=>{const r=y.slice();return x.filter(w=>{const k=r.indexOf(w);if(k<0)return true;r.splice(k,1);return false;});},uG=left(G,T),uT=left(T,G);if(!uG.length||T.length-uT.length<T.length*.45||!uG.some(w=>w.length>3))return false;
   /* one word in another's place: the usual explanation says it better; another person's verb is a mistake however it is worded */
   if(uG.filter(w=>w.length>3).length<=1&&uT.filter(w=>w.length>3).length<=1)return false;
   const who=w=>{const g=String(fullGloss(w)||'').toLowerCase().match(/^(i|you|he|she|it|we|they)\b/);return g?{he:'x',she:'x',it:'x'}[g[1]]||g[1]:'';},pg=new Set(uG.map(who).filter(Boolean)),pt=new Set(uT.map(who).filter(Boolean));if(pg.size&&pt.size&&![...pg].some(x=>pt.has(x)))return false;
-  const pairs=[/^(es|esta|son|estan|soy|estoy|era|estaba|fue|estuvo|eran|estaban|ser|estar)$/,/^(por|para)$/,/^(el|la|los|las|un|una)$/];
+  const pairs=fr?[/^(suis|es|est|sommes|etes|sont|etais|etait|etaient|ai|as|a|avons|avez|ont|avais|avait|avaient)$/,/^(pour|par|contre|avant|apres)$/,/^(le|la|les|un|une|des|du)$/]:[/^(es|esta|son|estan|soy|estoy|era|estaba|fue|estuvo|eran|estaban|ser|estar)$/,/^(por|para)$/,/^(el|la|los|las|un|una)$/];
   if(pairs.slice(0,2).some(p=>uG.some(w=>p.test(w))&&uT.some(w=>p.test(w))))return false;
   return !uG.some(g=>uT.some(t=>esEnding(g,t)||g.length>3&&t.length>3&&(lev(g,t)<=2||g.slice(0,4)===t.slice(0,4)&&Math.abs(g.length-t.length)<=3)));}
 /* (3.226) an accent left off is a slip (shown, and it counts); one put where there is none, or n for ñ, makes another word */
@@ -3725,7 +3726,7 @@ function restoreMarks(given,targets){const out=[];targets.forEach(t=>{const V={}
     let ch=false;const o=norm(given).split(' ').map(w=>{const r=V[strip(w)];if(r&&r!==w&&!known.has(w)){ch=true;return r;}return w;}).join(' ');if(ch&&!out.includes(o))out.push(o);});
   return out;}
 /* (3.225) About me says who is learning: a woman who types the man's form ("Estoy enfermo") is shown hers, and a man his */
-function esOwnForm(given,x){const me=S.me||{};if(LANG.code!=='es'||!x||!/^[mf]$/.test(me.g||''))return null;const lt0=x.lt0||x.lt,mine=persText(lt0,'me',{g:me.g}),oth=persText(lt0,'me',{g:me.g==='f'?'m':'f'});if(mine===oth)return null;
+function esOwnForm(given,x){const me=S.me||{};if(LANG.code==='lt'||!x||!/^[mf]$/.test(me.g||''))return null;const lt0=x.lt0||x.lt,mine=persText(lt0,'me',{g:me.g}),oth=persText(lt0,'me',{g:me.g==='f'?'m':'f'});if(mine===oth)return null;
   const a=norm(mine).split(' '),b=norm(oth).split(' '),g=norm(given).split(' ').map(strip);if(a.length!==b.length)return null;
   for(let i=0;i<a.length;i++)if(strip(a[i])!==strip(b[i])&&g.includes(strip(b[i]))&&!g.includes(strip(a[i])))return {ok:false,own:true,why:'<b>'+esc(b[i])+'</b> is what a '+(me.g==='f'?'man':'woman')+' says about '+(me.g==='f'?'himself':'herself')+'. You say <b>'+esc(a[i])+'</b>'+fullAns(mine)+(/[.!?]$/.test(mine)?'':'.')};
   return null;}
@@ -4476,7 +4477,7 @@ function convTurn(ln){$('#stage .chat')?.classList.remove('lv-choice');const C=C
     cmsg.innerHTML=other?'That\'s the other choice ("<b>'+esc(other[1])+'</b>"). You picked "'+esc(ln.en)+'", so write that one.':wrongMatch?'That means "<b>'+esc(wrongMatch[1])+'</b>". Read the situation again.':
       stage==='tap'?'Not quite. Check the order, and leave out the words that don\'t belong.':why?(part?'That\'s part of it. ':'Not quite. ')+why:'Not quite. Check each word and try again.';
     /* (3.226) said another way, and nothing known to be wrong: compare, and go on if it says the same */
-    if(LANG.code==='es'&&stage!=='tap'&&!wrongMatch&&!other&&esMaybe(inp.value,ln.lt)){C.mistakes--;used=true;cvMarkSupport(ln,'answer');cmsg.innerHTML='You put it another way. Compare it with this one: <b lang="es">'+esc(ln.lt)+'</b> Does yours say the same? <button type="button" class="linkbtn" id="csame">Yes, go on</button>';
+    if(LANG.code!=='lt'&&stage!=='tap'&&!wrongMatch&&!other&&esMaybe(inp.value,ln.lt)){C.mistakes--;used=true;cvMarkSupport(ln,'answer');cmsg.innerHTML='You put it another way. Compare it with this one: <b lang="'+LANG.code+'">'+esc(ln.lt)+'</b> Does yours say the same? <button type="button" class="linkbtn" id="csame">Yes, go on</button>';
       $('#csame').onclick=()=>{sfx('good');inp.disabled=true;btn.disabled=true;helpBtn.hidden=true;inp.classList.add('right');cvSealReply(ln,false,mine,'also',ln.lt);later(()=>done(false,mine,false,'also',ln.lt),300);};
       cvTrackAttempt(ln,{tries,help,slips:[...slips],draft:inp.value,phase:stage});return;}
     if(stage==='tap')clearTap();
@@ -5003,7 +5004,7 @@ function readyPlan(){const steps=[],lastDone=[];let ahead=0;
   WordamiLearnerArt.files(LANG.code).forEach(file=>extra.add(absUrl(file)));
   if(LANG.code==='lt')WordamiLithuanianArt.files().forEach(file=>extra.add(absUrl(file)));
   if(LANG.code==='lt')[...WordamiStairwellStory.files(),...WordamiRiverStory.files(),...WordamiLanguageEveningStory.files(),...WordamiDialogueCues.files(),...WordamiDialogueAudio.files(),...WordamiMarketWriting.files()].forEach(file=>extra.add(absUrl(file)));
-  if(LANG.code==='es')WordamiSpanishCues.files().forEach(file=>extra.add(absUrl(file)));
+  (LANG.code==='es'?WordamiSpanishCues:LANG.code==='fr'?window.WordamiFrenchCues:null)?.files().forEach(file=>extra.add(absUrl(file)));
   {const mine=artLook(S.look);if(mine)extra.add(absUrl(artFile(mine.face,mine.top)));}
   filesOf(due).concat(picsOf(due)).forEach(f=>extra.add(f));
   Object.keys(S.replies||{}).forEach(k=>{const r=S.replies[k],c=CONV_BY[unitOf(k)];if(c&&r&&r.due<=soon)convFiles(c).forEach(f=>extra.add(f));});
@@ -5051,7 +5052,7 @@ function offlineFiles(){const me=S.voice||'ona';const set=new Set();Object.keys(
   WordamiLearnerArt.files(LANG.code).forEach(file=>set.add(absUrl(file)));
   if(LANG.code==='lt')WordamiLithuanianArt.files().forEach(file=>set.add(absUrl(file)));
   if(LANG.code==='lt')[...WordamiStairwellStory.files(),...WordamiRiverStory.files(),...WordamiLanguageEveningStory.files(),...WordamiDialogueCues.files(),...WordamiDialogueAudio.files(),...WordamiMarketWriting.files()].forEach(file=>set.add(absUrl(file)));
-  if(LANG.code==='es')WordamiSpanishCues.files().forEach(file=>set.add(absUrl(file)));
+  (LANG.code==='es'?WordamiSpanishCues:LANG.code==='fr'?window.WordamiFrenchCues:null)?.files().forEach(file=>set.add(absUrl(file)));
   CONVS.forEach(c=>convFiles(c).concat(castPictureFiles(c)).forEach(f=>set.add(f)));(typeof picFor==='function'?ITEMS.map(i=>picFor(i.lt)):Object.values(EMOJI)).forEach(v=>{if(v&&v[0]!=='#')set.add(absUrl(picFile(v)));});return [...set].filter(f=>!GONE.has(f));}
 /* a recording's size from its length (about 6 KB for each second of speech), an emoji picture's about 4 KB, a drawn one's about 7 KB */
 function fileBytes(f){const m=/\/([a-z]+)_([a-z]+\d+)\.mp3/.exec(f);if(!m)return f.includes('/art-v2/')?30000:f.endsWith('.webp')?7800:4000;const t=(SMAP[m[1]]||{})[m[2]];if(!t)return 300000;let end=0;for(const k in t)end=Math.max(end,t[k][0]+t[k][1]);return Math.round(end*6100+4000);}
@@ -5610,6 +5611,7 @@ window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.ho
 <script src="introductions.js"></script>
 <script src="topic-content.js"></script>
 <script src="topic-practice.js"></script>
+<script>/* a language whose workshops live in one file of their own */if(LANG_CODE==='fr')document.write('<script src="course-content-fr.js"><\/script>');</script>
 <script src="writing-content.js"></script>
 <script src="writing-studio.js"></script>
 <script src="independent-checks.js"></script>
@@ -5657,6 +5659,7 @@ window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.ho
 <script src="interaction-practice-content.js"></script>
 <script src="higher-interaction-content.js"></script>
 <script src="interaction-practice-audio.js"></script>
+<script>if(LANG_CODE==='fr')document.write('<script src="workshops-audio-fr.js"><\/script>');</script>
 <script src="interaction-practice.js"></script>
 <script src="written-interaction-content.js"></script>
 <script src="written-interaction.js"></script>

@@ -1,0 +1,924 @@
+{
+ "id": "A2-services",
+ "band": "A2",
+ "skills": {
+  "id": "A2-services",
+  "band": "A2",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "A2-services",
+   "title": "Arrange and change an appointment",
+   "focus": "Understand an appointment message, explain why a time doesn’t suit you and agree on a new one.",
+   "phrases": [
+    [
+     "Je voudrais prendre rendez-vous.",
+     "I would like to make an appointment."
+    ],
+    [
+     "Vous avez un créneau mardi ?",
+     "Do you have a slot on Tuesday?"
+    ],
+    [
+     "Je peux venir l'après-midi.",
+     "I can come in the afternoon."
+    ],
+    [
+     "Malheureusement, cet horaire ne me convient pas.",
+     "Unfortunately, that time doesn’t suit me."
+    ],
+    [
+     "Je voudrais déplacer mon rendez-vous.",
+     "I would like to move my appointment."
+    ],
+    [
+     "Vendredi, c'est possible ?",
+     "Is Friday possible?"
+    ],
+    [
+     "Merci de confirmer l'horaire.",
+     "Please confirm the time."
+    ],
+    [
+     "Je vais apporter un justificatif de domicile.",
+     "I’m going to bring proof of address."
+    ]
+   ],
+   "lesson": [
+    "Look for three things in an appointment message: the day, the time and what you have to do.",
+    "If a time doesn’t suit you, give a short reason, then suggest another time.",
+    "Keep the old appointment separate from the new one. Déplacer un rendez-vous means moving it to another time, not cancelling it."
+   ],
+   "model": "Bonjour, votre rendez-vous à la mairie est mardi à dix heures. Merci d'arriver dix minutes avant et d'apporter un justificatif de domicile. Si cet horaire ne vous convient pas, écrivez-nous. Vendredi, nous avons un créneau à quinze heures. Vous devez confirmer le nouvel horaire avant jeudi.",
+   "meaning": "The appointment at the town hall is on Tuesday at ten. The visitor should arrive ten minutes early and bring proof of address. If that time doesn’t suit them, they should write to the town hall. There is a slot on Friday at three in the afternoon. The new time must be confirmed before Thursday.",
+   "questions": [
+    [
+     "When is the original appointment?",
+     [
+      "Tuesday at ten",
+      "Friday at ten",
+      "Thursday at three in the afternoon"
+     ],
+     0
+    ],
+    [
+     "What should the visitor bring?",
+     [
+      "A photo",
+      "Proof of address",
+      "A signed letter"
+     ],
+     1
+    ],
+    [
+     "When must the visitor confirm a new time?",
+     [
+      "After Friday",
+      "On Tuesday",
+      "Before Thursday"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Say which appointment you had.",
+    "Explain the problem and suggest another time.",
+    "Ask for confirmation and mention the document you will bring."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "Bonjour, je vous appelle pour mon rendez-vous à la mairie. Mardi matin, je dois travailler et je ne peux pas venir. Je voudrais le déplacer à vendredi, à quinze heures. Je vais apporter un justificatif de domicile et arriver un peu en avance. Pouvez-vous me confirmer le nouvel horaire par mail ? Merci pour votre aide.",
+  "translation": "The caller has to work on Tuesday morning and can’t come to the town hall. They would like to move the appointment to Friday at three in the afternoon. They will bring proof of address and arrive a little early. They ask for the new time to be confirmed by email.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "Why does the caller want to change the appointment?",
+    [
+     "They are travelling",
+     "They have to work",
+     "They have lost the address"
+    ],
+    1
+   ],
+   [
+    "What time does the caller ask for?",
+    [
+     "Friday at three in the afternoon",
+     "Tuesday at three in the afternoon",
+     "Friday at ten in the morning"
+    ],
+    0
+   ],
+   [
+    "How would the caller like to receive the confirmation?",
+    [
+     "By post",
+     "By phone",
+     "By email"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "Vous voulez venir quel jour ?",
+    "Which day would you like to come?",
+    "Ask for a day, and say morning or afternoon."
+   ],
+   [
+    "Mardi matin, c'est complet. L'après-midi, ça vous convient ?",
+    "Tuesday morning is full. Does the afternoon suit you?",
+    "Accept the afternoon, or suggest another day and give a reason."
+   ],
+   [
+    "Comment voulez-vous recevoir la confirmation ?",
+    "How would you like to receive the confirmation?",
+    "Say how you would like the confirmation, and what you will bring."
+   ]
+  ],
+  "strategies": [
+   [
+    "Je voudrais prendre rendez-vous.",
+    "I would like to make an appointment."
+   ],
+   [
+    "Je voudrais déplacer mon rendez-vous.",
+    "I would like to move my appointment."
+   ],
+   [
+    "Je vais apporter un justificatif de domicile.",
+    "I’m going to bring proof of address."
+   ]
+  ],
+  "production": [
+   "Explain that you need to change an appointment and suggest a new time.",
+   [
+    "Say when the original appointment is.",
+    "Explain why it needs to change.",
+    "Suggest a new time and ask for confirmation."
+   ]
+  ],
+  "mediation": "A friend is helping to organise the visit. Explain what the town hall asks visitors to do and what change the caller wants.",
+  "project": {
+   "title": "Change an appointment",
+   "audience": "A town hall or another office",
+   "brief": "Write a polite message to change an invented appointment.",
+   "goals": [
+    "Say which appointment you had.",
+    "Explain the problem and suggest another time.",
+    "Ask for confirmation and mention the document you will bring."
+   ],
+   "range": [
+    65,
+    110
+   ]
+  },
+  "language": "fr"
+ },
+ "vocabulary": [
+  {
+   "text": "rendez-vous",
+   "meaning": "appointment"
+  },
+  {
+   "text": "mairie",
+   "meaning": "town hall"
+  },
+  {
+   "text": "mardi",
+   "meaning": "Tuesday"
+  },
+  {
+   "text": "vendredi",
+   "meaning": "Friday"
+  },
+  {
+   "text": "avant",
+   "meaning": "before; after an amount of time, “earlier”: dix minutes avant"
+  },
+  {
+   "text": "confirmer",
+   "meaning": "to confirm"
+  },
+  {
+   "text": "horaire",
+   "meaning": "time, on a timetable or in a diary"
+  },
+  {
+   "text": "jeudi",
+   "meaning": "Thursday"
+  }
+ ],
+ "support": [
+  {
+   "text": "votre",
+   "meaning": "your, polite",
+   "context": "Bonjour, votre rendez-vous à la mairie est mardi à dix heures."
+  },
+  {
+   "text": "merci de",
+   "meaning": "please, before a verb in a polite request; d' before a vowel",
+   "context": "Merci de confirmer l'horaire."
+  },
+  {
+   "text": "arriver",
+   "meaning": "to arrive",
+   "context": "Merci d'arriver dix minutes avant et d'apporter un justificatif de domicile."
+  },
+  {
+   "text": "minutes",
+   "meaning": "minutes",
+   "context": "Merci d'arriver dix minutes avant et d'apporter un justificatif de domicile."
+  },
+  {
+   "text": "apporter",
+   "meaning": "to bring (a thing)",
+   "context": "Je vais apporter un justificatif de domicile."
+  },
+  {
+   "text": "justificatif de domicile",
+   "meaning": "proof of address, such as a recent electricity bill",
+   "context": "Je vais apporter un justificatif de domicile."
+  },
+  {
+   "text": "si",
+   "meaning": "if",
+   "context": "Si cet horaire ne vous convient pas, écrivez-nous."
+  },
+  {
+   "text": "cet",
+   "meaning": "this / that, before a masculine word that starts with a vowel or a silent h",
+   "context": "Si cet horaire ne vous convient pas, écrivez-nous."
+  },
+  {
+   "text": "ne vous convient pas",
+   "meaning": "doesn’t suit you, polite",
+   "context": "Si cet horaire ne vous convient pas, écrivez-nous."
+  },
+  {
+   "text": "écrivez-nous",
+   "meaning": "write to us, as a polite instruction",
+   "context": "Si cet horaire ne vous convient pas, écrivez-nous."
+  },
+  {
+   "text": "nous avons",
+   "meaning": "we have",
+   "context": "Vendredi, nous avons un créneau à quinze heures."
+  },
+  {
+   "text": "créneau",
+   "meaning": "a free slot in a diary",
+   "context": "Vendredi, nous avons un créneau à quinze heures."
+  },
+  {
+   "text": "quinze heures",
+   "meaning": "3 p.m. on the 24-hour clock (literally “fifteen hours”)",
+   "context": "Vendredi, nous avons un créneau à quinze heures."
+  },
+  {
+   "text": "vous devez",
+   "meaning": "you have to / you must, polite",
+   "context": "Vous devez confirmer le nouvel horaire avant jeudi."
+  },
+  {
+   "text": "nouvel",
+   "meaning": "new, before a masculine word that starts with a vowel or a silent h; elsewhere, nouveau",
+   "context": "Vous devez confirmer le nouvel horaire avant jeudi."
+  },
+  {
+   "text": "je vous appelle",
+   "meaning": "I’m calling you, polite",
+   "context": "Bonjour, je vous appelle pour mon rendez-vous à la mairie."
+  },
+  {
+   "text": "pour",
+   "meaning": "for; here, “about”",
+   "context": "Bonjour, je vous appelle pour mon rendez-vous à la mairie."
+  },
+  {
+   "text": "mon",
+   "meaning": "my, before a masculine word",
+   "context": "Bonjour, je vous appelle pour mon rendez-vous à la mairie."
+  },
+  {
+   "text": "matin",
+   "meaning": "morning",
+   "context": "Mardi matin, je dois travailler et je ne peux pas venir."
+  },
+  {
+   "text": "je dois",
+   "meaning": "I have to / I must",
+   "context": "Mardi matin, je dois travailler et je ne peux pas venir."
+  },
+  {
+   "text": "travailler",
+   "meaning": "to work",
+   "context": "Mardi matin, je dois travailler et je ne peux pas venir."
+  },
+  {
+   "text": "je ne peux pas",
+   "meaning": "I can’t",
+   "context": "Mardi matin, je dois travailler et je ne peux pas venir."
+  },
+  {
+   "text": "venir",
+   "meaning": "to come",
+   "context": "Mardi matin, je dois travailler et je ne peux pas venir."
+  },
+  {
+   "text": "je voudrais",
+   "meaning": "I would like",
+   "context": "Je voudrais prendre rendez-vous."
+  },
+  {
+   "text": "prendre",
+   "meaning": "part of prendre rendez-vous: to make an appointment",
+   "context": "Je voudrais prendre rendez-vous."
+  },
+  {
+   "text": "le déplacer",
+   "meaning": "to move it; here le means “it”, the appointment",
+   "context": "Je voudrais le déplacer à vendredi, à quinze heures."
+  },
+  {
+   "text": "déplacer",
+   "meaning": "to move (to another time or place)",
+   "context": "Je voudrais déplacer mon rendez-vous."
+  },
+  {
+   "text": "je vais",
+   "meaning": "I’m going to, before another verb",
+   "context": "Je vais apporter un justificatif de domicile."
+  },
+  {
+   "text": "un peu",
+   "meaning": "a little",
+   "context": "Je vais apporter un justificatif de domicile et arriver un peu en avance."
+  },
+  {
+   "text": "en avance",
+   "meaning": "early, before the agreed time",
+   "context": "Je vais apporter un justificatif de domicile et arriver un peu en avance."
+  },
+  {
+   "text": "pouvez-vous",
+   "meaning": "can you, polite",
+   "context": "Pouvez-vous me confirmer le nouvel horaire par mail ?"
+  },
+  {
+   "text": "me",
+   "meaning": "to me / for me, before the verb",
+   "context": "Pouvez-vous me confirmer le nouvel horaire par mail ?"
+  },
+  {
+   "text": "par mail",
+   "meaning": "by email",
+   "context": "Pouvez-vous me confirmer le nouvel horaire par mail ?"
+  },
+  {
+   "text": "aide",
+   "meaning": "help",
+   "context": "Merci pour votre aide."
+  },
+  {
+   "text": "vous avez",
+   "meaning": "you have, polite",
+   "context": "Vous avez un créneau mardi ?"
+  },
+  {
+   "text": "je peux",
+   "meaning": "I can",
+   "context": "Je peux venir l'après-midi."
+  },
+  {
+   "text": "après-midi",
+   "meaning": "afternoon",
+   "context": "Je peux venir l'après-midi."
+  },
+  {
+   "text": "malheureusement",
+   "meaning": "unfortunately",
+   "context": "Malheureusement, cet horaire ne me convient pas."
+  },
+  {
+   "text": "ne me convient pas",
+   "meaning": "doesn’t suit me",
+   "context": "Malheureusement, cet horaire ne me convient pas."
+  },
+  {
+   "text": "possible",
+   "meaning": "possible",
+   "context": "Vendredi, c'est possible ?"
+  },
+  {
+   "text": "vous voulez",
+   "meaning": "you want, polite; in a question, “would you like”",
+   "context": "Vous voulez venir quel jour ?"
+  },
+  {
+   "text": "quel jour",
+   "meaning": "which day",
+   "context": "Vous voulez venir quel jour ?"
+  },
+  {
+   "text": "complet",
+   "meaning": "full, with no free slots",
+   "context": "Mardi matin, c'est complet."
+  },
+  {
+   "text": "ça vous convient",
+   "meaning": "that suits you, polite",
+   "context": "L'après-midi, ça vous convient ?"
+  },
+  {
+   "text": "comment",
+   "meaning": "how",
+   "context": "Comment voulez-vous recevoir la confirmation ?"
+  },
+  {
+   "text": "recevoir",
+   "meaning": "to receive",
+   "context": "Comment voulez-vous recevoir la confirmation ?"
+  },
+  {
+   "text": "confirmation",
+   "meaning": "confirmation",
+   "context": "Comment voulez-vous recevoir la confirmation ?"
+  }
+ ],
+ "transfer": {
+  "title": "Tell an appointment from a request",
+  "documentKind": "A message about an appointment at the town hall",
+  "variants": [
+   {
+    "id": "request-tuesday-ten",
+    "text": "Bonjour, mon rendez-vous à la mairie est vendredi à quinze heures. Vendredi après-midi, je dois travailler et je ne peux pas venir. Je voudrais le déplacer à mardi, à dix heures. Pouvez-vous me confirmer le nouvel horaire par mail ? Je vais apporter un justificatif de domicile.",
+    "questions": [
+     {
+      "prompt": "What new time does the writer ask for?",
+      "options": [
+       "Friday at three in the afternoon",
+       "Tuesday at ten",
+       "Friday at ten"
+      ],
+      "answer": 1,
+      "model": "Je voudrais le déplacer à mardi, à dix heures.",
+      "explanation": "Friday at three is the original appointment. Le stands for that appointment, which the writer wants to move to Tuesday at ten."
+     },
+     {
+      "prompt": "Why doesn’t the original appointment suit the writer?",
+      "options": [
+       "The writer has to work on Friday afternoon",
+       "The town hall is closed on Friday",
+       "The writer doesn’t have the right document"
+      ],
+      "answer": 0,
+      "model": "Vendredi après-midi, je dois travailler et je ne peux pas venir.",
+      "explanation": "Je dois travailler gives the reason: work on Friday afternoon."
+     },
+     {
+      "prompt": "What do we know about the new time?",
+      "options": [
+       "The town hall has accepted it",
+       "The town hall has refused it",
+       "The writer is still waiting for confirmation"
+      ],
+      "answer": 2,
+      "model": "Pouvez-vous me confirmer le nouvel horaire par mail ?",
+      "explanation": "The writer asks the town hall to confirm. Nothing is confirmed yet."
+     }
+    ]
+   },
+   {
+    "id": "friday-notice",
+    "text": "Bonjour, votre rendez-vous à la mairie est vendredi à quinze heures. Merci d'arriver dix minutes avant et d'apporter un justificatif de domicile. Si cet horaire ne vous convient pas, écrivez-nous. Vous devez confirmer l'horaire avant jeudi.",
+    "questions": [
+     {
+      "prompt": "What should the visitor do for the appointment?",
+      "options": [
+       "Arrive at three exactly, without any documents",
+       "Arrive ten minutes early with proof of address",
+       "Send proof of address by email"
+      ],
+      "answer": 1,
+      "model": "Merci d'arriver dix minutes avant et d'apporter un justificatif de domicile.",
+      "explanation": "Merci de + a verb is a polite request. Here there are two: arrive early and bring the document."
+     },
+     {
+      "prompt": "When should the visitor write to the town hall?",
+      "options": [
+       "If the time doesn’t suit them",
+       "After the appointment",
+       "If they can’t find the town hall"
+      ],
+      "answer": 0,
+      "model": "Si cet horaire ne vous convient pas, écrivez-nous.",
+      "explanation": "Si introduces the condition: write if the time doesn’t suit you."
+     },
+     {
+      "prompt": "By when must the visitor confirm?",
+      "options": [
+       "After Friday",
+       "On Friday",
+       "Before Thursday"
+      ],
+      "answer": 2,
+      "model": "Vous devez confirmer l'horaire avant jeudi.",
+      "explanation": "Avant means “before”. The appointment itself is on Friday."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Understand a spoken message about an appointment",
+  "documentKind": "A call to the town hall, or a message from the town hall",
+  "variants": [
+   {
+    "id": "request-friday-ten",
+    "text": "Bonjour, je vous appelle pour mon rendez-vous à la mairie. Mon rendez-vous est mardi à dix heures. Mardi matin, je dois travailler et je ne peux pas venir. Je voudrais le déplacer à vendredi, à dix heures. Je vais apporter un justificatif de domicile. Pouvez-vous me confirmer le nouvel horaire par mail ?",
+    "questions": [
+     {
+      "prompt": "What new time does the caller ask for?",
+      "options": [
+       "Tuesday at ten",
+       "Friday at three in the afternoon",
+       "Friday at ten"
+      ],
+      "answer": 2,
+      "model": "Je voudrais le déplacer à vendredi, à dix heures.",
+      "explanation": "Tuesday at ten is the old appointment. Only the day changes: Friday, still at ten."
+     },
+     {
+      "prompt": "Why can’t the caller come to the original appointment?",
+      "options": [
+       "They have to work on Tuesday morning",
+       "They don’t have proof of address",
+       "The town hall is closed on Tuesday"
+      ],
+      "answer": 0,
+      "model": "Mardi matin, je dois travailler et je ne peux pas venir.",
+      "explanation": "Je dois travailler gives the reason."
+     },
+     {
+      "prompt": "How does the caller want the confirmation?",
+      "options": [
+       "By phone",
+       "By email",
+       "By post"
+      ],
+      "answer": 1,
+      "model": "Pouvez-vous me confirmer le nouvel horaire par mail ?",
+      "explanation": "Par mail means “by email”. The caller asks for confirmation; they don’t have it yet."
+     }
+    ]
+   },
+   {
+    "id": "office-tuesday-three",
+    "text": "Bonjour, votre rendez-vous à la mairie est mardi à quinze heures. Merci d'arriver dix minutes avant et d'apporter un justificatif de domicile. Si cet horaire ne vous convient pas, écrivez-nous. Vendredi, nous avons un créneau à dix heures. Vous devez confirmer le nouvel horaire avant jeudi.",
+    "questions": [
+     {
+      "prompt": "When is the appointment at the moment?",
+      "options": [
+       "Friday at ten",
+       "Tuesday at three in the afternoon",
+       "Tuesday at ten"
+      ],
+      "answer": 1,
+      "model": "Bonjour, votre rendez-vous à la mairie est mardi à quinze heures.",
+      "explanation": "Quinze heures is three in the afternoon. Friday is only another possibility."
+     },
+     {
+      "prompt": "What other time does the town hall offer?",
+      "options": [
+       "Friday at ten",
+       "Friday at three in the afternoon",
+       "Thursday at ten"
+      ],
+      "answer": 0,
+      "model": "Vendredi, nous avons un créneau à dix heures.",
+      "explanation": "Un créneau is a free slot. It isn’t booked until the visitor confirms it."
+     },
+     {
+      "prompt": "What should the listener do if Tuesday doesn’t suit them?",
+      "options": [
+       "Come on Friday without writing first",
+       "Phone the town hall on Friday",
+       "Write to the town hall"
+      ],
+      "answer": 2,
+      "model": "Si cet horaire ne vous convient pas, écrivez-nous.",
+      "explanation": "Écrivez-nous means “write to us”."
+     }
+    ]
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Check an appointment request",
+  "goal": "You work at the town hall. Ask the caller which day they want, or how they want the confirmation.",
+  "supportMode": "frames_first",
+  "selectionGuide": "Choose a question about the arrangement, record it, then answer your partner. Your choice decides which prepared reply you hear; the app doesn’t interpret your voice.",
+  "sourceGuide": "Listen again to the message you already know from this unit. Then use your question to check one detail with the speaker. This is prepared material.",
+  "questionTitle": "2 · Ask your question",
+  "replyTitle": "3 · Hear your partner’s reply",
+  "questionGuide": "Choose the question you want to ask. Each one gets a different useful answer.",
+  "questionRecordingPrompt": "Record your question. You can use your own words.",
+  "questionReview": "I listened to my question and checked that it clearly asks what I wanted to know.",
+  "questions": [
+   [
+    "day",
+    "Vous voulez venir quel jour ?",
+    "Which day would you like to come?"
+   ],
+   [
+    "confirmation",
+    "Comment voulez-vous recevoir la confirmation ?",
+    "How would you like to receive the confirmation?"
+   ]
+  ],
+  "replies": {
+   "day": "Je voudrais venir vendredi, à quinze heures. Merci de confirmer l'horaire.",
+   "confirmation": "Par mail, s'il vous plaît. Je vais apporter un justificatif de domicile."
+  },
+  "branches": {
+   "day": {
+    "id": "day",
+    "question": [
+     "Vous voulez venir quel jour ?",
+     "Which day would you like to come?"
+    ],
+    "reply": "Je voudrais venir vendredi, à quinze heures. Merci de confirmer l'horaire.",
+    "detailQuestion": "What time does the caller ask for?",
+    "options": [
+     "Tuesday at ten",
+     "Friday at ten",
+     "Friday at three in the afternoon"
+    ],
+    "answer": 2,
+    "detailModel": "Je voudrais venir vendredi, à quinze heures. Merci de confirmer l'horaire.",
+    "responseGoal": "Repeat the day and the time, then say whether the time is free. Until you confirm it, it is only a request.",
+    "responseContext": "Answer the reply you actually heard. Keep any time, condition or responsibility it mentions.",
+    "responseReview": "I listened to my answer and checked that it fits this reply and doesn’t change what was said."
+   },
+   "confirmation": {
+    "id": "confirmation",
+    "question": [
+     "Comment voulez-vous recevoir la confirmation ?",
+     "How would you like to receive the confirmation?"
+    ],
+    "reply": "Par mail, s'il vous plaît. Je vais apporter un justificatif de domicile.",
+    "detailQuestion": "How does the caller want the confirmation?",
+    "options": [
+     "By email",
+     "By phone",
+     "In person, at the town hall"
+    ],
+    "answer": 0,
+    "detailModel": "Par mail, s'il vous plaît. Je vais apporter un justificatif de domicile.",
+    "responseGoal": "Say that you will confirm by email, and thank the caller for bringing the document.",
+    "responseContext": "Answer the reply you actually heard. Keep any time, condition or responsibility it mentions.",
+    "responseReview": "I listened to my answer and checked that it fits this reply and doesn’t change what was said."
+   }
+  }
+ },
+ "form": {
+  "id": "A2-services",
+  "title": "An appointment change form",
+  "note": "Write the day without an article: mardi is this Tuesday, but le mardi means “on Tuesdays”. Write the time without à: dix heures. Quinze heures is three in the afternoon; French offices use the 24-hour clock. The document is the same in both messages.",
+  "fields": [
+   {
+    "key": "day",
+    "label": "Jour du rendez-vous",
+    "meaning": "Appointment day"
+   },
+   {
+    "key": "time",
+    "label": "Heure du rendez-vous",
+    "meaning": "Appointment time"
+   },
+   {
+    "key": "documents",
+    "label": "Document à apporter",
+    "meaning": "Document to bring"
+   }
+  ],
+  "variants": [
+   {
+    "id": "original",
+    "title": "Record the original details",
+    "source": "Bonjour, votre rendez-vous à la mairie est mardi à dix heures. Merci d'arriver dix minutes avant et d'apporter un justificatif de domicile. Si cet horaire ne vous convient pas, écrivez-nous. Vendredi, nous avons un créneau à quinze heures. Vous devez confirmer le nouvel horaire avant jeudi.",
+    "sourceKind": "prepared reading",
+    "values": [
+     "mardi",
+     "dix heures",
+     "un justificatif de domicile"
+    ]
+   },
+   {
+    "id": "changed",
+    "title": "Record the new time requested",
+    "source": "Bonjour, je vous appelle pour mon rendez-vous à la mairie. Mardi matin, je dois travailler et je ne peux pas venir. Je voudrais le déplacer à vendredi, à quinze heures. Je vais apporter un justificatif de domicile et arriver un peu en avance. Pouvez-vous me confirmer le nouvel horaire par mail ? Merci pour votre aide.",
+    "sourceKind": "prepared message shown as text",
+    "values": [
+     "vendredi",
+     "quinze heures",
+     "un justificatif de domicile"
+    ]
+   }
+  ],
+  "teaching": [
+   {
+    "label": "Jour du rendez-vous",
+    "meaning": "Appointment day",
+    "example": "mardi",
+    "secondExample": "vendredi"
+   },
+   {
+    "label": "Heure du rendez-vous",
+    "meaning": "Appointment time",
+    "example": "dix heures",
+    "secondExample": "quinze heures"
+   },
+   {
+    "label": "Document à apporter",
+    "meaning": "Document to bring",
+    "example": "un justificatif de domicile",
+    "secondExample": "un justificatif de domicile"
+   }
+  ]
+ },
+ "document": {
+  "id": "A2-services",
+  "title": "An appointment change · read a table",
+  "note": "Write the day without an article: mardi is this Tuesday, but le mardi means “on Tuesdays”. Write the time without à: dix heures. Quinze heures is three in the afternoon; French offices use the 24-hour clock. The document is the same in both messages.",
+  "fields": [
+   {
+    "key": "day",
+    "label": "Jour du rendez-vous",
+    "meaning": "Appointment day"
+   },
+   {
+    "key": "time",
+    "label": "Heure du rendez-vous",
+    "meaning": "Appointment time"
+   },
+   {
+    "key": "documents",
+    "label": "Document à apporter",
+    "meaning": "Document to bring"
+   }
+  ],
+  "rows": [
+   {
+    "label": "Original details",
+    "values": [
+     "mardi",
+     "dix heures",
+     "un justificatif de domicile"
+    ],
+    "source": "Bonjour, votre rendez-vous à la mairie est mardi à dix heures. Merci d'arriver dix minutes avant et d'apporter un justificatif de domicile. Si cet horaire ne vous convient pas, écrivez-nous. Vendredi, nous avons un créneau à quinze heures. Vous devez confirmer le nouvel horaire avant jeudi.",
+    "sourceKind": "prepared reading"
+   },
+   {
+    "label": "Changed / requested details",
+    "values": [
+     "vendredi",
+     "quinze heures",
+     "un justificatif de domicile"
+    ],
+    "source": "Bonjour, je vous appelle pour mon rendez-vous à la mairie. Mardi matin, je dois travailler et je ne peux pas venir. Je voudrais le déplacer à vendredi, à quinze heures. Je vais apporter un justificatif de domicile et arriver un peu en avance. Pouvez-vous me confirmer le nouvel horaire par mail ? Merci pour votre aide.",
+    "sourceKind": "prepared message shown as text"
+   }
+  ],
+  "teaching": [
+   "A table gives meaning through its headings and the position of each cell. Find the heading you need, then find the right row or column.",
+   "The labels separate the original details from the changed or requested ones. A suggested change doesn’t prove that a booking is confirmed.",
+   "The second task turns the table: the field labels run down the side. Compare the table with the message before you choose an answer."
+  ],
+  "variants": [
+   {
+    "id": "rows",
+    "title": "Read across the rows",
+    "layout": "rows",
+    "sourceIndex": 0,
+    "questions": [
+     {
+      "prompt": "In the original details, what belongs under Jour du rendez-vous?",
+      "choices": [
+       "mardi",
+       "vendredi",
+       "dix heures",
+       "un justificatif de domicile"
+      ],
+      "answer": "mardi",
+      "explanation": "Jour du rendez-vous means appointment day. Follow that column to the original details row."
+     },
+     {
+      "prompt": "In the changed / requested details, what belongs under Document à apporter?",
+      "choices": [
+       "un justificatif de domicile",
+       "mardi",
+       "dix heures"
+      ],
+      "answer": "un justificatif de domicile",
+      "explanation": "Document à apporter means document to bring. Follow that column to the changed / requested details row."
+     },
+     {
+      "prompt": "Compare the two rows. Which details change?",
+      "choices": [
+       "Appointment day + Appointment time",
+       "Appointment day",
+       "Appointment time",
+       "Document to bring",
+       "None of the details"
+      ],
+      "answer": "Appointment day + Appointment time",
+      "explanation": "Changed: appointment day and appointment time. Unchanged: document to bring."
+     }
+    ]
+   },
+   {
+    "id": "columns",
+    "title": "Compare a message with the table",
+    "layout": "columns",
+    "sourceIndex": 1,
+    "questions": [
+     {
+      "prompt": "In the changed / requested details, what belongs next to Jour du rendez-vous?",
+      "choices": [
+       "vendredi",
+       "mardi",
+       "dix heures",
+       "un justificatif de domicile"
+      ],
+      "answer": "vendredi",
+      "explanation": "Jour du rendez-vous means appointment day. Follow that row to the changed / requested details column."
+     },
+     {
+      "prompt": "In the original details, what belongs next to Heure du rendez-vous?",
+      "choices": [
+       "dix heures",
+       "quinze heures",
+       "mardi",
+       "un justificatif de domicile"
+      ],
+      "answer": "dix heures",
+      "explanation": "Heure du rendez-vous means appointment time. Follow that row to the original details column."
+     },
+     {
+      "prompt": "Which table column matches the displayed changed / requested message?",
+      "choices": [
+       "Original details",
+       "Changed / requested details"
+      ],
+      "answer": "Changed / requested details",
+      "explanation": "Use the changed / requested details column. The other column records the original source."
+     }
+    ]
+   }
+  ]
+ },
+ "preparation": {
+  "A2-services.writing": {
+   "range": [
+    20,
+    85
+   ],
+   "lines": [
+    {
+     "id": "booking",
+     "goal": "Say which appointment you had",
+     "text": "Bonjour, mon rendez-vous à la mairie est mardi à dix heures.",
+     "why": "The office can find your appointment straight away."
+    },
+    {
+     "id": "alternative",
+     "goal": "Explain the problem and suggest another time",
+     "text": "Mardi matin, je dois travailler et je ne peux pas venir. Je voudrais le déplacer à vendredi, à quinze heures.",
+     "why": "Je voudrais makes this a polite request. Le means “it”: the appointment. The office still has to say yes."
+    },
+    {
+     "id": "confirm",
+     "goal": "Ask for confirmation and mention the document",
+     "text": "Je vais apporter un justificatif de domicile. Pouvez-vous me confirmer le nouvel horaire par mail ?",
+     "why": "The office knows what you will bring and how to answer you."
+    }
+   ],
+   "id": "A2-services.writing",
+   "model": "Bonjour, mon rendez-vous à la mairie est mardi à dix heures. Mardi matin, je dois travailler et je ne peux pas venir. Je voudrais le déplacer à vendredi, à quinze heures. Je vais apporter un justificatif de domicile. Pouvez-vous me confirmer le nouvel horaire par mail ?",
+   "guidance": "Connect the useful details: explain a reason, make the change clear and give the reader a next step. The suggested length is practice guidance, not a CEFR requirement."
+  }
+ },
+ "pattern": {
+  "explanation": "Je voudrais is more polite than je veux. Je voudrais and je peux are both followed by the basic verb: prendre, venir. In cet horaire ne me convient pas, ne and pas go round me convient; you turn down that one time, not the appointment. Cet is ce before a masculine word that starts with a vowel or a silent h.",
+  "phraseNumbers": [
+   0,
+   2,
+   3
+  ]
+ }
+}

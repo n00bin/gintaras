@@ -1,0 +1,785 @@
+{
+ "id": "B1-community",
+ "band": "B1",
+ "skills": {
+  "id": "B1-community",
+  "band": "B1",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "B1-community",
+   "title": "Organise a community event",
+   "focus": "Follow proposals and constraints, explain a choice and coordinate practical action.",
+   "phrases": [
+    [
+     "Propongo organizar una reunión comunitaria.",
+     "I suggest organising a community meeting."
+    ],
+    [
+     "El evento sería el sábado.",
+     "The event would be on Saturday."
+    ],
+    [
+     "Tenemos que tomar en cuenta el tiempo.",
+     "We must consider the weather."
+    ],
+    [
+     "En el salón caben treinta personas.",
+     "The room holds thirty people."
+    ],
+    [
+     "Afuera habría más espacio.",
+     "There would be more space outside."
+    ],
+    [
+     "Podríamos pedir ayuda a voluntarios.",
+     "We could ask volunteers for help."
+    ],
+    [
+     "¿Quién podría encargarse de las sillas?",
+     "Who could take care of the chairs?"
+    ],
+    [
+     "Publicaremos el plan final el viernes.",
+     "We will publish the final plan on Friday."
+    ]
+   ],
+   "lesson": [
+    "A proposal is not a confirmed arrangement: notice conditional language and confirmation dates.",
+    "Explain why a constraint changes a recommendation, rather than merely listing options.",
+    "A useful plan assigns responsibilities and states how people will hear about changes."
+   ],
+   "model": "Nuestra comunidad planea organizar un intercambio de libros el sábado por la tarde. La primera propuesta fue reunirnos en el parque porque habría más espacio para las familias. Sin embargo, algunos vecinos recordaron que podría llover. El salón de la biblioteca nos protegería de la lluvia, pero solo caben treinta personas. Proponemos que la gente se registre antes. Si se inscriben más personas, dividiremos el evento en dos sesiones. Dos voluntarios ya ofrecieron llevar sillas. Todavía buscamos a alguien que prepare el anuncio. Publicaremos el plan final el viernes.",
+   "meaning": "A Saturday afternoon book exchange was first proposed for the park. Rain risk favours the library room, limited to thirty people. Advance registration will show whether two sessions are needed. Chairs have volunteers, but the announcement still needs someone. The final plan will be published Friday.",
+   "questions": [
+    [
+     "Why was the park attractive?",
+     [
+      "More space for families",
+      "It had a roof",
+      "It was already booked"
+     ],
+     0
+    ],
+    [
+     "Which task remains unassigned?",
+     [
+      "Bringing chairs",
+      "Preparing an announcement",
+      "Finding books for everyone"
+     ],
+     1
+    ],
+    [
+     "What determines whether two sessions are needed?",
+     [
+      "The price of chairs",
+      "The library’s opening year",
+      "The number registering"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Give the place and relevant times.",
+    "Explain registration or group arrangements.",
+    "Make any required action clear."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "Hola, tengo noticias del intercambio de libros. Se registraron cuarenta personas, así que vamos a organizar dos grupos en el salón. El primero empieza a las dos y el segundo a las cuatro. No iremos al parque aunque mejore el tiempo, porque ya enviamos la dirección de la biblioteca. Prepara hoy un anuncio claro con los dos horarios, por favor. Los voluntarios se encargan de las sillas y yo recibo al primer grupo.",
+  "translation": "Forty people registered, so there will be two indoor groups at two and four. The location will remain the library even if weather improves because the address has already been sent. The listener should prepare an announcement today. Volunteers handle chairs; the speaker welcomes group one.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "What change is now confirmed?",
+    [
+     "A move to the park",
+     "Two indoor groups",
+     "Cancellation of the event"
+    ],
+    1
+   ],
+   [
+    "Why keep the library even in good weather?",
+    [
+     "The address has already been sent",
+     "The park no longer exists",
+     "Volunteers refuse outdoor work"
+    ],
+    0
+   ],
+   [
+    "What should the listener do today?",
+    [
+     "Buy forty chairs",
+     "Welcome both groups",
+     "Prepare an announcement with both times"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "¿Qué lugar sería más adecuado para el evento?",
+    "Which location would be most suitable?",
+    "Recommend a location and explain a practical reason."
+   ],
+   [
+    "¿Y qué haremos si hay demasiados participantes?",
+    "What will we do if too many people attend?",
+    "Propose a workable capacity plan."
+   ],
+   [
+    "¿De qué tarea podría encargarse?",
+    "Which task could you take responsibility for?",
+    "Offer a specific contribution and a deadline."
+   ]
+  ],
+  "strategies": [
+   [
+    "Propongo organizar una reunión comunitaria.",
+    "I suggest organising a community meeting."
+   ],
+   [
+    "Afuera habría más espacio.",
+    "There would be more space outside."
+   ],
+   [
+    "Publicaremos el plan final el viernes.",
+    "We will publish the final plan on Friday."
+   ]
+  ],
+  "production": [
+   "Explain an event plan and how you will handle a practical constraint.",
+   [
+    "Describe the event’s purpose.",
+    "Justify one planning choice.",
+    "Assign a task and explain how changes will be communicated."
+   ]
+  ],
+  "mediation": "Brief a volunteer on the difference between the initial proposal and the confirmed two-session plan.",
+  "project": {
+   "title": "An event announcement",
+   "audience": "Community participants",
+   "brief": "Write a practical announcement using the updated plan or your own consistent invented plan.",
+   "goals": [
+    "Give the place and relevant times.",
+    "Explain registration or group arrangements.",
+    "Make any required action clear."
+   ],
+   "range": [
+    120,
+    190
+   ]
+  },
+  "language": "es"
+ },
+ "vocabulary": [
+  {
+   "text": "comunidad",
+   "meaning": "community"
+  },
+  {
+   "text": "evento",
+   "meaning": "event"
+  },
+  {
+   "text": "voluntarios",
+   "meaning": "volunteers"
+  },
+  {
+   "text": "salón",
+   "meaning": "hall / room"
+  },
+  {
+   "text": "sillas",
+   "meaning": "chairs"
+  },
+  {
+   "text": "anuncio",
+   "meaning": "announcement"
+  },
+  {
+   "text": "grupos",
+   "meaning": "groups"
+  },
+  {
+   "text": "viernes",
+   "meaning": "Friday"
+  }
+ ],
+ "support": [
+  {
+   "text": "Nuestra comunidad planea organizar un intercambio de libros el sábado por la tarde.",
+   "meaning": "Our community plans to organise a book exchange on Saturday afternoon.",
+   "context": "Nuestra comunidad planea organizar un intercambio de libros el sábado por la tarde.",
+   "source": "reading"
+  },
+  {
+   "text": "La primera propuesta fue reunirnos en el parque porque habría más espacio para las familias.",
+   "meaning": "The first proposal was to meet in the park because there would be more room for families.",
+   "context": "La primera propuesta fue reunirnos en el parque porque habría más espacio para las familias.",
+   "source": "reading"
+  },
+  {
+   "text": "Sin embargo, algunos vecinos recordaron que podría llover.",
+   "meaning": "However, some neighbours pointed out that it might rain.",
+   "context": "Sin embargo, algunos vecinos recordaron que podría llover.",
+   "source": "reading"
+  },
+  {
+   "text": "El salón de la biblioteca nos protegería de la lluvia, pero solo caben treinta personas.",
+   "meaning": "The library room would protect us from the rain, but it holds only thirty people.",
+   "context": "El salón de la biblioteca nos protegería de la lluvia, pero solo caben treinta personas.",
+   "source": "reading"
+  },
+  {
+   "text": "Proponemos que la gente se registre antes.",
+   "meaning": "We propose that people register beforehand.",
+   "context": "Proponemos que la gente se registre antes.",
+   "source": "reading"
+  },
+  {
+   "text": "Si se inscriben más personas, dividiremos el evento en dos sesiones.",
+   "meaning": "If more people register, we will divide the event into two sessions.",
+   "context": "Si se inscriben más personas, dividiremos el evento en dos sesiones.",
+   "source": "reading"
+  },
+  {
+   "text": "Dos voluntarios ya ofrecieron llevar sillas.",
+   "meaning": "Two volunteers have already offered to bring chairs.",
+   "context": "Dos voluntarios ya ofrecieron llevar sillas.",
+   "source": "reading"
+  },
+  {
+   "text": "Todavía buscamos a alguien que prepare el anuncio.",
+   "meaning": "We are still looking for someone to prepare the announcement.",
+   "context": "Todavía buscamos a alguien que prepare el anuncio.",
+   "source": "reading"
+  },
+  {
+   "text": "Hola, tengo noticias del intercambio de libros.",
+   "meaning": "Hello, I have news about the book exchange.",
+   "context": "Hola, tengo noticias del intercambio de libros.",
+   "source": "listen"
+  },
+  {
+   "text": "Se registraron cuarenta personas, así que vamos a organizar dos grupos en el salón.",
+   "meaning": "Forty people registered, so we are going to organise two groups in the room.",
+   "context": "Se registraron cuarenta personas, así que vamos a organizar dos grupos en el salón.",
+   "source": "listen"
+  },
+  {
+   "text": "No iremos al parque aunque mejore el tiempo, porque ya enviamos la dirección de la biblioteca.",
+   "meaning": "We will not go to the park even if the weather improves, because we already sent the library address.",
+   "context": "No iremos al parque aunque mejore el tiempo, porque ya enviamos la dirección de la biblioteca.",
+   "source": "listen"
+  },
+  {
+   "text": "Prepara hoy un anuncio claro con los dos horarios, por favor.",
+   "meaning": "Please prepare a clear announcement with both times today.",
+   "context": "Prepara hoy un anuncio claro con los dos horarios, por favor.",
+   "source": "listen"
+  },
+  {
+   "text": "Los voluntarios se encargan de las sillas y yo recibo al primer grupo.",
+   "meaning": "The volunteers are taking care of the chairs, and I am welcoming the first group.",
+   "context": "Los voluntarios se encargan de las sillas y yo recibo al primer grupo.",
+   "source": "listen"
+  },
+  {
+   "text": "¿Qué lugar sería más adecuado para el evento?",
+   "meaning": "Which location would be most suitable?",
+   "context": "¿Qué lugar sería más adecuado para el evento?",
+   "source": "partner"
+  },
+  {
+   "text": "¿Y qué haremos si hay demasiados participantes?",
+   "meaning": "What will we do if too many people attend?",
+   "context": "¿Y qué haremos si hay demasiados participantes?",
+   "source": "partner"
+  },
+  {
+   "text": "¿De qué tarea podría encargarse?",
+   "meaning": "Which task could you take responsibility for?",
+   "context": "¿De qué tarea podría encargarse?",
+   "source": "partner"
+  }
+ ],
+ "transfer": {
+  "title": "Read another community plan",
+  "documentKind": "An event update with capacity and responsibility constraints",
+  "variants": [
+   {
+    "id": "thirty-one-group",
+    "text": "Nuestra comunidad planea organizar un intercambio de libros el sábado por la tarde. Se registraron treinta personas. En el salón caben treinta personas, así que vamos a organizar un grupo. El evento empieza a las cuatro. No iremos al parque aunque mejore el tiempo, porque ya enviamos la dirección de la biblioteca. Los voluntarios se encargan de las sillas.",
+    "questions": [
+     {
+      "prompt": "Why does this plan use one group?",
+      "options": [
+       "The registrations fit the room’s capacity",
+       "Forty people registered for thirty places",
+       "The event has no registered participants"
+      ],
+      "answer": 0,
+      "model": "Se registraron treinta personas. En el salón caben treinta personas",
+      "explanation": "This version has thirty registrations, not the prepared version’s forty."
+     },
+     {
+      "prompt": "Will improving weather move this event outdoors?",
+      "options": [
+       "Yes, any better weather changes the location",
+       "No; the library address has already been sent",
+       "Only the volunteers have confirmed an outdoor move"
+      ],
+      "answer": 1,
+      "model": "No iremos al parque aunque mejore el tiempo, porque ya enviamos la dirección de la biblioteca.",
+      "explanation": "Even if excludes that weather change as a reason to move the venue."
+     },
+     {
+      "prompt": "Which timing and responsibility are given?",
+      "options": [
+       "Two sessions at two and four; nobody handles chairs",
+       "One session at two; the reader must bring every chair",
+       "The event starts at four; volunteers handle chairs"
+      ],
+      "answer": 2,
+      "model": "El evento empieza a las cuatro.",
+      "explanation": "The start is four in this version, and the final sentence assigns the chairs to volunteers."
+     }
+    ]
+   },
+   {
+    "id": "proposal-still-open",
+    "text": "La primera propuesta fue reunirnos en el parque porque habría más espacio para las familias. Sin embargo, algunos vecinos recordaron que podría llover. El salón de la biblioteca nos protegería de la lluvia, pero solo caben treinta personas. Todavía buscamos a alguien que prepare las sillas. Podríamos pedir ayuda a voluntarios. Publicaremos el plan final el viernes.",
+    "questions": [
+     {
+      "prompt": "Which trade-off is presented?",
+      "options": [
+       "The park is sheltered but has no space",
+       "The room offers rain protection but limited capacity",
+       "The room has unlimited capacity"
+      ],
+      "answer": 1,
+      "model": "El salón de la biblioteca nos protegería de la lluvia, pero solo caben treinta personas.",
+      "explanation": "The advantage and constraint belong to the same indoor option."
+     },
+     {
+      "prompt": "Who is already confirmed to handle chairs in this version?",
+      "options": [
+       "Two named volunteers",
+       "The library has confirmed every chair",
+       "Nobody is assigned yet; someone is still being sought"
+      ],
+      "answer": 2,
+      "model": "Todavía buscamos a alguien que prepare las sillas.",
+      "explanation": "Could ask volunteers is a possibility, not an accepted responsibility."
+     },
+     {
+      "prompt": "When will the final arrangement be published?",
+      "options": [
+       "Friday",
+       "After the event has ended",
+       "It is already final in this message"
+      ],
+      "answer": 0,
+      "model": "Publicaremos el plan final el viernes.",
+      "explanation": "The future publication distinguishes the current proposals from a final plan."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Understand another spoken event update",
+  "documentKind": "An organiser explains a revised schedule and venue",
+  "variants": [
+   {
+    "id": "two-sessions-three-four",
+    "text": "Hola, tengo noticias del intercambio de libros. Se registraron cuarenta personas, así que vamos a organizar dos grupos en el salón. El primero empieza a las tres y el segundo a las cuatro. No iremos al parque aunque mejore el tiempo, porque ya enviamos la dirección de la biblioteca. Prepara hoy un anuncio claro con los dos horarios, por favor.",
+    "questions": [
+     {
+      "prompt": "When does the first group start in this version?",
+      "options": [
+       "At two",
+       "At three",
+       "At four"
+      ],
+      "answer": 1,
+      "model": "El primero empieza a las tres",
+      "explanation": "The first session’s time changes; the second remains at four."
+     },
+     {
+      "prompt": "Why will better weather not move the event to the park?",
+      "options": [
+       "The library address has already been sent",
+       "All participants refuse to use a park",
+       "The speaker says rain is guaranteed"
+      ],
+      "answer": 0,
+      "model": "ya enviamos la dirección de la biblioteca.",
+      "explanation": "The stated reason is maintaining communicated arrangements, not a claim about everyone’s preferences or certain weather."
+     },
+     {
+      "prompt": "What is the listener’s task and deadline?",
+      "options": [
+       "Bring all the chairs next month",
+       "Cancel the first group tomorrow",
+       "Prepare a clear notice with both times today"
+      ],
+      "answer": 2,
+      "model": "Prepara hoy un anuncio claro con los dos horarios, por favor.",
+      "explanation": "The action, both times and today’s deadline belong together."
+     }
+    ]
+   },
+   {
+    "id": "single-session-four",
+    "text": "Se registraron treinta personas. En el salón caben treinta personas. El evento empieza a las cuatro. No iremos al parque aunque mejore el tiempo. Ya enviamos la dirección de la biblioteca. Prepara hoy un anuncio claro, por favor. Los voluntarios se encargan de las sillas y yo recibo al grupo.",
+    "questions": [
+     {
+      "prompt": "What does the message establish about capacity?",
+      "options": [
+       "Registrations exceed the room by ten",
+       "The room and registrations are both thirty",
+       "There is no room information"
+      ],
+      "answer": 1,
+      "model": "Se registraron treinta personas. En el salón caben treinta personas.",
+      "explanation": "Do not import the prepared forty-person total and its need for two sessions."
+     },
+     {
+      "prompt": "What is already fixed despite possible weather improvement?",
+      "options": [
+       "The event stays out of the park at the communicated library venue",
+       "The event must move outside if the sun appears",
+       "Every participant must choose a new venue"
+      ],
+      "answer": 0,
+      "model": "No iremos al parque aunque mejore el tiempo. Ya enviamos la dirección de la biblioteca.",
+      "explanation": "The contrast explicitly rules out an automatic weather-based move."
+     },
+     {
+      "prompt": "How are responsibilities divided?",
+      "options": [
+       "The listener welcomes everyone; the speaker brings chairs",
+       "No one has accepted any responsibility",
+       "The listener prepares the notice, volunteers handle chairs and the speaker welcomes the group"
+      ],
+      "answer": 2,
+      "model": "Prepara hoy un anuncio claro, por favor. Los voluntarios se encargan de las sillas y yo recibo al grupo.",
+      "explanation": "The message distinguishes the requested task from other people’s assigned contributions."
+     }
+    ]
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Clarify an event constraint",
+  "goal": "Ask about venue or capacity and respond with a workable communication plan.",
+  "supportMode": "intent_first",
+  "selectionGuide": "Choose the purpose of your question, then formulate it yourself. A prepared question frame and audio model are optional. Your selection drives the recorded reply; the app does not interpret your voice.",
+  "sourceGuide": "Hear the unit’s familiar message as background. In this exchange, use a question to clarify or challenge the speaker’s arrangement or reasoning. This reuses prepared material.",
+  "questionTitle": "2 · Ask, clarify or challenge",
+  "replyTitle": "3 · Hear the partner’s reply",
+  "questionGuide": "Choose an intention. Ask in your own words before opening a frame if you can. Valid paraphrases are welcome; the app records your practice without grading speech meaning.",
+  "questionRecordingPrompt": "Record a question that achieves the selected intention. You may use your own formulation.",
+  "questionReview": "I replayed my question and checked that it achieved the selected intention clearly.",
+  "questions": [
+   [
+    "venue",
+    "¿Qué lugar sería más adecuado para el evento?",
+    "Which location would be most suitable?"
+   ],
+   [
+    "capacity",
+    "¿Y qué haremos si hay demasiados participantes?",
+    "What will we do if too many people attend?"
+   ]
+  ],
+  "replies": {
+   "venue": "No iremos al parque aunque mejore el tiempo, porque ya enviamos la dirección de la biblioteca.",
+   "capacity": "Se registraron cuarenta personas, así que vamos a organizar dos grupos en el salón. El primero empieza a las dos y el segundo a las cuatro."
+  },
+  "branches": {
+   "venue": {
+    "id": "venue",
+    "question": [
+     "¿Qué lugar sería más adecuado para el evento?",
+     "Which location would be most suitable?"
+    ],
+    "reply": "No iremos al parque aunque mejore el tiempo, porque ya enviamos la dirección de la biblioteca.",
+    "detailQuestion": "Why will the event remain at the library?",
+    "options": [
+     "The address has already been sent, even if weather improves",
+     "The organiser guarantees rain",
+     "The park has no possible public use"
+    ],
+    "answer": 0,
+    "detailModel": "No iremos al parque aunque mejore el tiempo, porque ya enviamos la dirección de la biblioteca.",
+    "responseGoal": "Acknowledge the fixed venue and explain how you would keep the announcement consistent with the address already sent.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   },
+   "capacity": {
+    "id": "capacity",
+    "question": [
+     "¿Y qué haremos si hay demasiados participantes?",
+     "What will we do if too many people attend?"
+    ],
+    "reply": "Se registraron cuarenta personas, así que vamos a organizar dos grupos en el salón. El primero empieza a las dos y el segundo a las cuatro.",
+    "detailQuestion": "What is the capacity response?",
+    "options": [
+     "Cancel every registration",
+     "Use two groups at two and four",
+     "Treat forty people as a single group of thirty"
+    ],
+    "answer": 1,
+    "detailModel": "Se registraron cuarenta personas, así que vamos a organizar dos grupos en el salón. El primero empieza a las dos y el segundo a las cuatro.",
+    "responseGoal": "Restate the group arrangement and offer a specific announcement or welcoming task, with a practical deadline.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   }
+  }
+ },
+ "extended": {
+  "id": "B1-community",
+  "band": "B1",
+  "title": "The Saturday that changed our plan",
+  "genre": "narrative",
+  "fictional": true,
+  "purpose": "Brief a new volunteer on what happened and how to prepare next time.",
+  "strategy": "Track events, reasons and changes across the four parts.",
+  "sections": [
+   {
+    "id": "part-1",
+    "title": "A plan on paper",
+    "lines": [
+     [
+      "Era la primera vez que ayudaba a organizar una feria de libros en mi colonia y quería tener un plan muy claro.",
+      "It was my first time helping organise a book event in my neighbourhood, and I wanted a very clear plan."
+     ],
+     [
+      "Mariana y yo acordamos poner las mesas en el patio el sábado; las personas voluntarias llegarían a las nueve, antes de recibir al público.",
+      "Mariana and I agreed to put the tables in the courtyard on Saturday; volunteers would arrive at nine before the public."
+     ],
+     [
+      "Una maestra prometió llevar a su grupo, un vecino ofreció libros que ya no usaba y yo tenía que preparar un anuncio breve.",
+      "A teacher promised to bring her class, a neighbour offered books he no longer used, and I had to prepare a short notice."
+     ],
+     [
+      "Parecía que cada quien sabía qué hacer, pero el viernes por la noche noté que el anuncio solamente decía el lugar y la hora.",
+      "Everyone seemed to know what to do, but on Friday night I noticed the notice gave only the place and time."
+     ],
+     [
+      "No explicaba si había que comprar los libros, si se podían intercambiar o si también se podía ir nada más a platicar.",
+      "It did not explain whether books had to be bought, could be exchanged, or whether people could simply come to chat."
+     ]
+    ],
+    "guide": "A notice should explain the purpose, not just the time."
+   },
+   {
+    "id": "part-2",
+    "title": "Rain and a locked door",
+    "lines": [
+     [
+      "El sábado por la mañana llovía mucho y Mariana propuso mover la feria al salón comunitario, al otro lado del mismo edificio.",
+      "It rained heavily on Saturday morning and Mariana proposed moving the event to the community hall on the other side of the same building."
+     ],
+     [
+      "El salón estaba libre, pero la persona que tenía la llave no podía llegar hasta las nueve y media.",
+      "The hall was free, but the person with the key could not arrive until half past nine."
+     ],
+     [
+      "Un voluntario quería cancelar todo de inmediato porque le preocupaba que la gente se enojara al encontrar la puerta cerrada.",
+      "One volunteer wanted to cancel everything immediately because he worried people would be angry to find the door locked."
+     ],
+     [
+      "Le pedí que primero llamara a la maestra y fui a la entrada del patio para recibir a quienes habían llegado temprano.",
+      "I asked him to call the teacher first and went to the courtyard entrance to receive people who had arrived early."
+     ],
+     [
+      "Les expliqué el cambio y les dije que empezaríamos media hora más tarde, pero que sí habría feria.",
+      "I explained the change and said we would begin half an hour later but that the event would take place."
+     ]
+    ],
+    "guide": "A delay could be managed without cancelling the event."
+   },
+   {
+    "id": "part-3",
+    "title": "A different kind of help",
+    "lines": [
+     [
+      "Mientras esperábamos la llave, vimos que la entrada principal tenía escalones y que sería difícil pasar por ahí con una carriola.",
+      "While waiting for the key, we saw steps at the main entrance that would make access with a pushchair difficult."
+     ],
+     [
+      "Un vecino conocía otra entrada sin escalones, aunque para llegar había que rodear el edificio y no había ninguna señal.",
+      "A neighbour knew another entrance without steps, although reaching it meant going around the building and there were no signs."
+     ],
+     [
+      "En vez de empezar por las cajas de libros, dos personas hicieron letreros claros y otra se quedó junto a la entrada del patio.",
+      "Instead of starting with the book boxes, two people made clear signs and another stayed at the courtyard entrance."
+     ],
+     [
+      "La maestra llegó más tarde con su grupo y así nadie tuvo que esperar mucho bajo la lluvia; quienes ya estaban ayudaron con las mesas.",
+      "The teacher arrived later with her class so nobody had to wait long in the rain; people already there helped with tables."
+     ],
+     [
+      "Entonces entendí que a veces el trabajo más importante no es el que habías escrito primero en tu lista.",
+      "Then I understood that sometimes the most important job is not the one you wrote first on your list."
+     ]
+    ],
+    "guide": "Making the entrance usable mattered more than moving boxes first."
+   },
+   {
+    "id": "part-4",
+    "title": "What we wrote afterwards",
+    "lines": [
+     [
+      "Al terminar contamos los libros y vimos que habíamos entregado menos de lo esperado, aunque sí había llegado bastante gente.",
+      "At the end we counted the books and found we had given away fewer than expected, although quite a few people had come."
+     ],
+     [
+      "Sin embargo, varias personas dijeron que por primera vez habían conocido a sus vecinos y el grupo de la escuela pidió otra feria para el mes siguiente.",
+      "However, several people said they had met their neighbours for the first time, and the school group requested another event next month."
+     ],
+     [
+      "Por eso nuestro informe incluyó tanto el número de libros como las necesidades y los comentarios de quienes participaron.",
+      "Our report therefore included both the book count and participants’ needs and comments."
+     ],
+     [
+      "Para la próxima vez revisaremos antes la llave y la entrada accesible, y explicaremos qué pasará si vuelve a llover.",
+      "Next time we will check the key and accessible entrance beforehand and explain what will happen if it rains again."
+     ],
+     [
+      "Todavía me gustan los planes claros, pero ahora sé que un buen plan también deja espacio para escuchar y cambiar.",
+      "I still like clear plans, but now know that a good plan also leaves room to listen and change."
+     ]
+    ],
+    "guide": "The final judgement used more than the book total."
+   }
+  ],
+  "noteExample": {
+   "quote": "Era la primera vez que ayudaba a organizar una feria de libros en mi colonia y quería tener un plan muy claro.",
+   "note": "Primera feria → necesidad de un plan claro.",
+   "meaning": "First book event: the narrator wants a clear plan."
+  },
+  "questions": [
+   {
+    "prompt": "Why did the first plan need more than a new location?",
+    "options": [
+     "The entrance and communication also needed attention",
+     "The books had all disappeared",
+     "The school had cancelled every event"
+    ],
+    "answer": 0,
+    "sections": [
+     1,
+     2
+    ],
+    "explanation": "The delay could be explained, but visitors also needed a usable route to the hall."
+   },
+   {
+    "prompt": "How did the narrator’s idea of useful work change?",
+    "options": [
+     "Only tasks listed first were important",
+     "Responding to people could take priority over the list",
+     "Counting books became unnecessary"
+    ],
+    "answer": 1,
+    "sections": [
+     0,
+     2
+    ],
+    "explanation": "The initial detailed plan was revised when volunteers discovered practical access needs."
+   },
+   {
+    "prompt": "Why was the event not judged only by the book total?",
+    "options": [
+     "The organisers could not count",
+     "All visitors bought the same number of books",
+     "New connections and requests for another event also mattered"
+    ],
+    "answer": 2,
+    "sections": [
+     0,
+     3
+    ],
+    "explanation": "Compare the original exchange purpose with participants’ later comments."
+   },
+   {
+    "prompt": "Which next plan follows the whole account?",
+    "options": [
+     "Keep a clear plan, check access and keys, and explain the rain arrangement",
+     "Cancel whenever a problem appears",
+     "Publish only a place and starting time again"
+    ],
+    "answer": 0,
+    "sections": [
+     1,
+     2,
+     3
+    ],
+    "explanation": "The final plan keeps preparation while learning from delay, access and communication problems."
+   }
+  ],
+  "noteTeaching": [
+   "Choose notes for the reader’s purpose; do not copy every sentence.",
+   "For each part, keep a useful point in the target language and a short exact source quotation that supports it.",
+   "Use the notes to draft the brief. Distinguish facts, interpretations and the proposed next step."
+  ],
+  "goals": [
+   "Explain the sequence and the reasons for two changes.",
+   "Use details from different parts to explain the final judgement.",
+   "Give a practical next step for the volunteer."
+  ],
+  "practiceRange": [
+   110,
+   170
+  ]
+ },
+ "preparation": {
+  "B1-community.writing": {
+   "range": [
+    65,
+    180
+   ],
+   "lines": [
+    {
+     "id": "arrangement",
+     "goal": "Give the updated place and both times",
+     "text": "Nuestra comunidad planea organizar un intercambio de libros el sábado por la tarde. Se registraron cuarenta personas, así que vamos a organizar dos grupos en el salón. El primero empieza a las dos y el segundo a las cuatro.",
+     "why": "The announcement leads with the arrangement people need and explains why there are two sessions."
+    },
+    {
+     "id": "location",
+     "goal": "Prevent an outdated alternative from confusing participants",
+     "text": "No iremos al parque aunque mejore el tiempo, porque ya enviamos la dirección de la biblioteca. El salón de la biblioteca nos protegería de la lluvia, pero solo caben treinta personas.",
+     "why": "The message removes the earlier outdoor option and states the capacity constraint. Improving weather is not a new location-change condition."
+    },
+    {
+     "id": "action",
+     "goal": "Make the remaining communication task clear",
+     "text": "Proponemos que la gente se registre antes. Publicaremos el plan final el viernes. Los voluntarios se encargan de las sillas y yo recibo al primer grupo.",
+     "why": "The audience is asked to register in advance and told when the final plan will appear. Organising responsibilities are information for attendees, not unexplained instructions to prepare the announcement themselves."
+    }
+   ],
+   "id": "B1-community.writing",
+   "model": "Nuestra comunidad planea organizar un intercambio de libros el sábado por la tarde. Se registraron cuarenta personas, así que vamos a organizar dos grupos en el salón. El primero empieza a las dos y el segundo a las cuatro.\n\nNo iremos al parque aunque mejore el tiempo, porque ya enviamos la dirección de la biblioteca. El salón de la biblioteca nos protegería de la lluvia, pero solo caben treinta personas.\n\nProponemos que la gente se registre antes. Publicaremos el plan final el viernes. Los voluntarios se encargan de las sillas y yo recibo al primer grupo.",
+   "guidance": "Use the model to inspect how events, reasons and consequences connect. Then close it and plan your own account in keywords. Keep confirmed facts separate from assumptions. The length range is practice guidance, not a CEFR threshold."
+  }
+ },
+ "pattern": {
+  "explanation": "Sería, habría and podríamos express proposals or possibilities. Publicaremos states a future action. Conditional proposals are not confirmations.",
+  "phraseNumbers": [
+   1,
+   4,
+   7
+  ]
+ }
+}

@@ -1,0 +1,804 @@
+{
+ "id": "A2-services",
+ "band": "A2",
+ "skills": {
+  "id": "A2-services",
+  "band": "A2",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "A2-services",
+   "title": "Arrange and change an appointment",
+   "focus": "Follow opening times, explain a booking problem and agree a replacement.",
+   "phrases": [
+    [
+     "Quisiera hacer una cita.",
+     "I would like to make an appointment."
+    ],
+    [
+     "¿Tiene algún horario disponible el martes?",
+     "Do you have an available time on Tuesday?"
+    ],
+    [
+     "Puedo ir por la tarde.",
+     "I can come in the afternoon."
+    ],
+    [
+     "Lo siento, ese horario no me viene bien.",
+     "Unfortunately, that time does not work for me."
+    ],
+    [
+     "Quisiera cambiar la hora de la cita.",
+     "I would like to change the appointment time."
+    ],
+    [
+     "¿Se puede el viernes?",
+     "Is Friday possible?"
+    ],
+    [
+     "Por favor, confirme el horario.",
+     "Please confirm the time."
+    ],
+    [
+     "Voy a llevar los documentos.",
+     "I will bring the documents."
+    ]
+   ],
+   "lesson": [
+    "A booking exchange needs the day, time and any required action.",
+    "Use a reason when declining a time, then offer a possible alternative.",
+    "Keep the old booking separate from the new one. “Change” does not mean “cancel without replacing”."
+   ],
+   "model": "Buenos días. Su cita para revisar los documentos es el martes a las diez. Por favor, llegue diez minutos antes y traiga los documentos. Si ese horario no le viene bien, escríbanos. El viernes tenemos un espacio a las tres de la tarde. Debe confirmar el nuevo horario antes del jueves.",
+   "meaning": "The document appointment is Tuesday at ten. Arrive ten minutes early and bring documents. Friday at three in the afternoon is available as a replacement, which must be confirmed before Thursday.",
+   "questions": [
+    [
+     "What is the original appointment?",
+     [
+      "Tuesday at ten",
+      "Friday at ten",
+      "Thursday at three"
+     ],
+     0
+    ],
+    [
+     "What should the visitor bring?",
+     [
+      "A ticket",
+      "Documents",
+      "Food"
+     ],
+     1
+    ],
+    [
+     "When must a replacement be confirmed?",
+     [
+      "After Friday",
+      "On Saturday",
+      "Before Thursday"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Identify the original booking.",
+    "Explain the problem and propose an alternative.",
+    "Request confirmation and acknowledge any required documents."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "Buenos días, llamo por mi cita. El martes por la mañana tengo que trabajar y no puedo ir. Quisiera cambiarla al viernes a las tres. Voy a llevar los documentos y llegar un poco antes. Por favor, confirmen el nuevo horario por mensaje. Gracias por su ayuda.",
+  "translation": "The caller cannot attend Tuesday morning because of work. They ask for Friday at three, will bring documents and arrive early, and request confirmation by message.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "Why does the caller change the booking?",
+    [
+     "They are travelling",
+     "They have to work",
+     "They lost the address"
+    ],
+    1
+   ],
+   [
+    "Which time do they request?",
+    [
+     "Friday at three",
+     "Tuesday at three",
+     "Friday at ten"
+    ],
+    0
+   ],
+   [
+    "How do they request confirmation?",
+    [
+     "By letter",
+     "Only in person",
+     "By message"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "¿Para qué día quisiera la cita?",
+    "Which day would you like an appointment?",
+    "Request a day and a time of day."
+   ],
+   [
+    "Esa mañana no hay lugar. ¿Le sirve por la tarde?",
+    "That morning is full. Would the afternoon work?",
+    "Accept the afternoon or propose another day with a reason."
+   ],
+   [
+    "¿Cómo desea recibir la confirmación?",
+    "How would you like confirmation?",
+    "Request confirmation and mention what you will bring."
+   ]
+  ],
+  "strategies": [
+   [
+    "Quisiera hacer una cita.",
+    "I would like to make an appointment."
+   ],
+   [
+    "Quisiera cambiar la hora de la cita.",
+    "I would like to change the appointment time."
+   ],
+   [
+    "Voy a llevar los documentos.",
+    "I will bring the documents."
+   ]
+  ],
+  "production": [
+   "Explain an appointment change and propose a replacement.",
+   [
+    "State the original appointment.",
+    "Explain why it needs to change.",
+    "Give a replacement and request confirmation."
+   ]
+  ],
+  "mediation": "Explain the office’s instructions and the caller’s requested change to someone helping organise the visit.",
+  "project": {
+   "title": "Change a booking",
+   "audience": "A service office",
+   "brief": "Write a polite message changing an invented appointment.",
+   "goals": [
+    "Identify the original booking.",
+    "Explain the problem and propose an alternative.",
+    "Request confirmation and acknowledge any required documents."
+   ],
+   "range": [
+    65,
+    110
+   ]
+  },
+  "language": "es"
+ },
+ "vocabulary": [
+  {
+   "text": "cita",
+   "meaning": "appointment"
+  },
+  {
+   "text": "documentos",
+   "meaning": "documents"
+  },
+  {
+   "text": "martes",
+   "meaning": "Tuesday"
+  },
+  {
+   "text": "viernes",
+   "meaning": "Friday"
+  },
+  {
+   "text": "antes",
+   "meaning": "before / earlier"
+  },
+  {
+   "text": "confirmar",
+   "meaning": "to confirm"
+  },
+  {
+   "text": "horario",
+   "meaning": "time slot / schedule"
+  },
+  {
+   "text": "jueves",
+   "meaning": "Thursday"
+  }
+ ],
+ "support": [
+  {
+   "text": "ayuda",
+   "meaning": "help",
+   "context": "Gracias por su ayuda."
+  },
+  {
+   "text": "cambiarla",
+   "meaning": "change it, referring to the appointment",
+   "context": "Quisiera cambiarla al viernes a las tres."
+  },
+  {
+   "text": "confirmación",
+   "meaning": "confirmation",
+   "context": "¿Cómo desea recibir la confirmación?"
+  },
+  {
+   "text": "confirmen",
+   "meaning": "confirm, polite plural instruction",
+   "context": "Por favor, confirmen el nuevo horario por mensaje."
+  },
+  {
+   "text": "debe",
+   "meaning": "you must / should, polite usted",
+   "context": "Debe confirmar el nuevo horario antes del jueves."
+  },
+  {
+   "text": "día",
+   "meaning": "day",
+   "context": "¿Para qué día quisiera la cita?"
+  },
+  {
+   "text": "escríbanos",
+   "meaning": "write to us, polite usted instruction",
+   "context": "Si ese horario no le viene bien, escríbanos."
+  },
+  {
+   "text": "espacio",
+   "meaning": "available slot / space in the schedule",
+   "context": "El viernes tenemos un espacio a las tres de la tarde."
+  },
+  {
+   "text": "hay",
+   "meaning": "there is / there are",
+   "context": "Esa mañana no hay lugar."
+  },
+  {
+   "text": "le",
+   "meaning": "to / for you, polite usted in le viene bien",
+   "context": "Si ese horario no le viene bien, escríbanos."
+  },
+  {
+   "text": "llegue",
+   "meaning": "arrive, polite usted instruction",
+   "context": "Por favor, llegue diez minutos antes y traiga los documentos."
+  },
+  {
+   "text": "lugar",
+   "meaning": "place / room in the schedule",
+   "context": "Esa mañana no hay lugar."
+  },
+  {
+   "text": "mensaje",
+   "meaning": "message",
+   "context": "Por favor, confirmen el nuevo horario por mensaje."
+  },
+  {
+   "text": "minutos",
+   "meaning": "minutes",
+   "context": "Por favor, llegue diez minutos antes y traiga los documentos."
+  },
+  {
+   "text": "nuevo",
+   "meaning": "new, masculine singular",
+   "context": "Debe confirmar el nuevo horario antes del jueves."
+  },
+  {
+   "text": "para",
+   "meaning": "for / in order to",
+   "context": "Su cita para revisar los documentos es el martes a las diez."
+  },
+  {
+   "text": "poco",
+   "meaning": "a little, in un poco antes",
+   "context": "Voy a llevar los documentos y llegar un poco antes."
+  },
+  {
+   "text": "recibir",
+   "meaning": "receive",
+   "context": "¿Cómo desea recibir la confirmación?"
+  },
+  {
+   "text": "revisar",
+   "meaning": "review / check",
+   "context": "Su cita para revisar los documentos es el martes a las diez."
+  },
+  {
+   "text": "sirve",
+   "meaning": "works / is suitable, in le sirve",
+   "context": "¿Le sirve por la tarde?"
+  },
+  {
+   "text": "su",
+   "meaning": "your, polite usted; or their, according to context",
+   "context": "Su cita para revisar los documentos es el martes a las diez."
+  },
+  {
+   "text": "tenemos",
+   "meaning": "we have",
+   "context": "El viernes tenemos un espacio a las tres de la tarde."
+  },
+  {
+   "text": "traiga",
+   "meaning": "bring, polite usted instruction",
+   "context": "Por favor, llegue diez minutos antes y traiga los documentos."
+  }
+ ],
+ "transfer": {
+  "title": "Distinguish a booking from a request",
+  "documentKind": "A service appointment message or notice",
+  "variants": [
+   {
+    "id": "request-tuesday-ten",
+    "text": "Mi cita es el viernes a las tres de la tarde. El viernes tengo que trabajar hasta las ocho y no puedo ir. Quisiera cambiarla al martes a las diez. Por favor, confirmen el nuevo horario por mensaje. Voy a llevar los documentos.",
+    "questions": [
+     {
+      "prompt": "Which new appointment is being requested?",
+      "options": [
+       "Friday at three",
+       "Tuesday at ten",
+       "Friday at eight"
+      ],
+      "answer": 1,
+      "model": "Quisiera cambiarla al martes a las diez.",
+      "explanation": "Friday at three identifies the original appointment; Tuesday at ten is the requested replacement."
+     },
+     {
+      "prompt": "Why does the original appointment not work?",
+      "options": [
+       "The writer is working until eight on Friday",
+       "The office refuses to accept documents",
+       "The new appointment has already happened"
+      ],
+      "answer": 0,
+      "model": "El viernes tengo que trabajar hasta las ocho y no puedo ir.",
+      "explanation": "The work commitment conflicts with the original Friday appointment."
+     },
+     {
+      "prompt": "What is the status of the new time?",
+      "options": [
+       "It is guaranteed by the writer’s message",
+       "It has been refused by the office",
+       "Confirmation by message is still requested"
+      ],
+      "answer": 2,
+      "model": "Por favor, confirmen el nuevo horario por mensaje.",
+      "explanation": "Requesting confirmation is different from reporting that confirmation was received."
+     }
+    ]
+   },
+   {
+    "id": "friday-notice",
+    "text": "Su cita es el viernes a las tres de la tarde. Por favor, llegue diez minutos antes y traiga los documentos. Si ese horario no le viene bien, escríbanos. Debe confirmar el horario antes del jueves.",
+    "questions": [
+     {
+      "prompt": "What should the visitor do for the appointment?",
+      "options": [
+       "Arrive exactly ten minutes late without documents",
+       "Arrive ten minutes early and bring documents",
+       "Bring documents only if the appointment is cancelled"
+      ],
+      "answer": 1,
+      "model": "Por favor, llegue diez minutos antes y traiga los documentos.",
+      "explanation": "The instruction contains two actions; neither is conditional on cancellation."
+     },
+     {
+      "prompt": "When should the visitor write to the office?",
+      "options": [
+       "If the proposed time does not work",
+       "Only after missing the appointment",
+       "Only if the office has lost the documents"
+      ],
+      "answer": 0,
+      "model": "Si ese horario no le viene bien, escríbanos.",
+      "explanation": "Si introduces the condition for contacting the office."
+     },
+     {
+      "prompt": "Which confirmation deadline is given?",
+      "options": [
+       "After Friday",
+       "On Tuesday",
+       "Before Thursday"
+      ],
+      "answer": 2,
+      "model": "Debe confirmar el horario antes del jueves.",
+      "explanation": "Antes means before; the appointment itself is on Friday."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Understand a spoken appointment update",
+  "documentKind": "An appointment request or a service office message",
+  "variants": [
+   {
+    "id": "request-friday-ten",
+    "text": "Buenos días, llamo por mi cita. Mi cita es el martes a las diez. El martes por la mañana tengo que trabajar y no puedo ir. Quisiera cambiarla al viernes a las diez. Voy a llevar los documentos. Por favor, confirmen el nuevo horario por mensaje.",
+    "questions": [
+     {
+      "prompt": "Which replacement does the caller request?",
+      "options": [
+       "Tuesday at ten",
+       "Friday at three",
+       "Friday at ten"
+      ],
+      "answer": 2,
+      "model": "Quisiera cambiarla al viernes a las diez.",
+      "explanation": "Tuesday at ten is the old appointment. The request moves it to Friday at ten."
+     },
+     {
+      "prompt": "Why can the caller not attend the original appointment?",
+      "options": [
+       "The caller has to work on Tuesday morning",
+       "The documents have already been refused",
+       "The office is closed all day on Friday"
+      ],
+      "answer": 0,
+      "model": "El martes por la mañana tengo que trabajar y no puedo ir.",
+      "explanation": "The caller gives a work conflict as the reason."
+     },
+     {
+      "prompt": "How does the caller want confirmation?",
+      "options": [
+       "Through a call to a client",
+       "By message",
+       "By arriving without a reply"
+      ],
+      "answer": 1,
+      "model": "Por favor, confirmen el nuevo horario por mensaje.",
+      "explanation": "Confirmation by message is requested; this call itself does not confirm availability."
+     }
+    ]
+   },
+   {
+    "id": "office-tuesday-three",
+    "text": "Buenos días. Su cita para revisar los documentos es el martes a las tres de la tarde. Por favor, llegue diez minutos antes y traiga los documentos. Si ese horario no le viene bien, escríbanos. El viernes tenemos un espacio a las diez. Debe confirmar el nuevo horario antes del jueves.",
+    "questions": [
+     {
+      "prompt": "When is the existing appointment?",
+      "options": [
+       "Friday at ten",
+       "Tuesday at three in the afternoon",
+       "Tuesday at ten"
+      ],
+      "answer": 1,
+      "model": "Su cita para revisar los documentos es el martes a las tres de la tarde.",
+      "explanation": "Tuesday afternoon is the existing appointment; Friday is an alternative."
+     },
+     {
+      "prompt": "Which alternative does the office offer?",
+      "options": [
+       "Friday at ten",
+       "Friday at three",
+       "Tuesday at eight"
+      ],
+      "answer": 0,
+      "model": "El viernes tenemos un espacio a las diez.",
+      "explanation": "An available alternative is offered; it is not automatically a confirmed replacement."
+     },
+     {
+      "prompt": "What should the listener do if the existing time does not work?",
+      "options": [
+       "Wait until after missing the appointment",
+       "Assume the Friday appointment is already booked",
+       "Write to the office"
+      ],
+      "answer": 2,
+      "model": "Si ese horario no le viene bien, escríbanos.",
+      "explanation": "The office asks the listener to make contact if the time is unsuitable."
+     }
+    ]
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Clarify an appointment request",
+  "goal": "Ask the caller which appointment they want or how they want confirmation.",
+  "supportMode": "frames_first",
+  "selectionGuide": "Choose a question to clarify the arrangement, then record it and respond to the partner. Your selection drives a prepared reply; the app does not interpret your voice.",
+  "sourceGuide": "Hear the unit’s familiar message as background. In this exchange, use a question to clarify or challenge the speaker’s arrangement or reasoning. This reuses prepared material.",
+  "questionTitle": "2 · Ask, clarify or challenge",
+  "replyTitle": "3 · Hear the partner’s reply",
+  "questionGuide": "Choose the question you intend to ask. The two choices lead to different useful clarifications.",
+  "questionRecordingPrompt": "Record a question that achieves the selected intention. You may use your own formulation.",
+  "questionReview": "I replayed my question and checked that it achieved the selected intention clearly.",
+  "questions": [
+   [
+    "day",
+    "¿Para qué día quisiera la cita?",
+    "Which day would you like an appointment?"
+   ],
+   [
+    "confirmation",
+    "¿Cómo desea recibir la confirmación?",
+    "How would you like confirmation?"
+   ]
+  ],
+  "replies": {
+   "day": "Quisiera cambiarla al viernes a las tres. Por favor, confirme el horario.",
+   "confirmation": "Por favor, confirmen el nuevo horario por mensaje. Voy a llevar los documentos."
+  },
+  "branches": {
+   "day": {
+    "id": "day",
+    "question": [
+     "¿Para qué día quisiera la cita?",
+     "Which day would you like an appointment?"
+    ],
+    "reply": "Quisiera cambiarla al viernes a las tres. Por favor, confirme el horario.",
+    "detailQuestion": "Which appointment is requested?",
+    "options": [
+     "Tuesday at ten",
+     "Friday at eight",
+     "Friday at three"
+    ],
+    "answer": 2,
+    "detailModel": "Quisiera cambiarla al viernes a las tres. Por favor, confirme el horario.",
+    "responseGoal": "Restate the requested day and time, and distinguish the request from a confirmed appointment.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   },
+   "confirmation": {
+    "id": "confirmation",
+    "question": [
+     "¿Cómo desea recibir la confirmación?",
+     "How would you like confirmation?"
+    ],
+    "reply": "Por favor, confirmen el nuevo horario por mensaje. Voy a llevar los documentos.",
+    "detailQuestion": "How does the caller want confirmation?",
+    "options": [
+     "By a message",
+     "By submitting another full form",
+     "By an unannounced visit"
+    ],
+    "answer": 0,
+    "detailModel": "Por favor, confirmen el nuevo horario por mensaje. Voy a llevar los documentos.",
+    "responseGoal": "Acknowledge the requested confirmation by message and the documents, without claiming confirmation has already arrived.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   }
+  }
+ },
+ "form": {
+  "id": "A2-services",
+  "title": "An appointment change form",
+  "note": "El martes / el viernes identify the day. Keep a las with the time. Los documentos names what to bring; the source gives the afternoon context for the new appointment.",
+  "fields": [
+   {
+    "key": "day",
+    "label": "Día de la cita",
+    "meaning": "Appointment day"
+   },
+   {
+    "key": "time",
+    "label": "Hora de la cita",
+    "meaning": "Appointment time"
+   },
+   {
+    "key": "documents",
+    "label": "Documentos necesarios",
+    "meaning": "Required documents"
+   }
+  ],
+  "variants": [
+   {
+    "id": "original",
+    "title": "Record the original details",
+    "source": "Buenos días. Su cita para revisar los documentos es el martes a las diez. Por favor, llegue diez minutos antes y traiga los documentos. Si ese horario no le viene bien, escríbanos. El viernes tenemos un espacio a las tres de la tarde. Debe confirmar el nuevo horario antes del jueves.",
+    "sourceKind": "prepared reading",
+    "values": [
+     "el martes",
+     "a las diez",
+     "los documentos"
+    ]
+   },
+   {
+    "id": "changed",
+    "title": "Record the requested replacement",
+    "source": "Buenos días, llamo por mi cita. El martes por la mañana tengo que trabajar y no puedo ir. Quisiera cambiarla al viernes a las tres. Voy a llevar los documentos y llegar un poco antes. Por favor, confirmen el nuevo horario por mensaje. Gracias por su ayuda.",
+    "sourceKind": "prepared message shown as text",
+    "values": [
+     "el viernes",
+     "a las tres",
+     "los documentos"
+    ]
+   }
+  ],
+  "teaching": [
+   {
+    "label": "Día de la cita",
+    "meaning": "Appointment day",
+    "example": "el martes",
+    "secondExample": "el viernes"
+   },
+   {
+    "label": "Hora de la cita",
+    "meaning": "Appointment time",
+    "example": "a las diez",
+    "secondExample": "a las tres"
+   },
+   {
+    "label": "Documentos necesarios",
+    "meaning": "Required documents",
+    "example": "los documentos",
+    "secondExample": "los documentos"
+   }
+  ]
+ },
+ "document": {
+  "id": "A2-services",
+  "title": "An appointment change · read a table",
+  "note": "El martes / el viernes identify the day. Keep a las with the time. Los documentos names what to bring; the source gives the afternoon context for the new appointment.",
+  "fields": [
+   {
+    "key": "day",
+    "label": "Día de la cita",
+    "meaning": "Appointment day"
+   },
+   {
+    "key": "time",
+    "label": "Hora de la cita",
+    "meaning": "Appointment time"
+   },
+   {
+    "key": "documents",
+    "label": "Documentos necesarios",
+    "meaning": "Required documents"
+   }
+  ],
+  "rows": [
+   {
+    "label": "Original details",
+    "values": [
+     "el martes",
+     "a las diez",
+     "los documentos"
+    ],
+    "source": "Buenos días. Su cita para revisar los documentos es el martes a las diez. Por favor, llegue diez minutos antes y traiga los documentos. Si ese horario no le viene bien, escríbanos. El viernes tenemos un espacio a las tres de la tarde. Debe confirmar el nuevo horario antes del jueves.",
+    "sourceKind": "prepared reading"
+   },
+   {
+    "label": "Changed / requested details",
+    "values": [
+     "el viernes",
+     "a las tres",
+     "los documentos"
+    ],
+    "source": "Buenos días, llamo por mi cita. El martes por la mañana tengo que trabajar y no puedo ir. Quisiera cambiarla al viernes a las tres. Voy a llevar los documentos y llegar un poco antes. Por favor, confirmen el nuevo horario por mensaje. Gracias por su ayuda.",
+    "sourceKind": "prepared message shown as text"
+   }
+  ],
+  "teaching": [
+   "A table gives meaning through both its headings and the position of each cell. Find the requested column before following its row.",
+   "The row labels distinguish original details from the changed or requested details. A proposed replacement is not proof that a real booking has been confirmed.",
+   "The second task turns the table: field labels run down the side. Compare the table with the displayed message before selecting an answer."
+  ],
+  "variants": [
+   {
+    "id": "rows",
+    "title": "Read across the rows",
+    "layout": "rows",
+    "sourceIndex": 0,
+    "questions": [
+     {
+      "prompt": "In the original details, what belongs under Día de la cita?",
+      "choices": [
+       "el martes",
+       "el viernes",
+       "a las diez",
+       "los documentos"
+      ],
+      "answer": "el martes",
+      "explanation": "Día de la cita means appointment day. Follow that column to the original details row."
+     },
+     {
+      "prompt": "In the changed / requested details, what belongs under Documentos necesarios?",
+      "choices": [
+       "los documentos",
+       "el martes",
+       "a las diez"
+      ],
+      "answer": "los documentos",
+      "explanation": "Documentos necesarios means required documents. Follow that column to the changed / requested details row."
+     },
+     {
+      "prompt": "Compare the two rows. Which details change?",
+      "choices": [
+       "Appointment day + Appointment time",
+       "Appointment day",
+       "Appointment time",
+       "Required documents",
+       "None of the details"
+      ],
+      "answer": "Appointment day + Appointment time",
+      "explanation": "Changed fields: Appointment day + Appointment time. Unchanged: Required documents."
+     }
+    ]
+   },
+   {
+    "id": "columns",
+    "title": "Compare a message with the table",
+    "layout": "columns",
+    "sourceIndex": 1,
+    "questions": [
+     {
+      "prompt": "In the changed / requested details, what belongs under Día de la cita?",
+      "choices": [
+       "el viernes",
+       "el martes",
+       "a las diez",
+       "los documentos"
+      ],
+      "answer": "el viernes",
+      "explanation": "Día de la cita means appointment day. Follow that column to the changed / requested details row."
+     },
+     {
+      "prompt": "In the original details, what belongs under Hora de la cita?",
+      "choices": [
+       "a las diez",
+       "a las tres",
+       "el martes",
+       "los documentos"
+      ],
+      "answer": "a las diez",
+      "explanation": "Hora de la cita means appointment time. Follow that column to the original details row."
+     },
+     {
+      "prompt": "Which table column matches the displayed changed / requested message?",
+      "choices": [
+       "Original details",
+       "Changed / requested details"
+      ],
+      "answer": "Changed / requested details",
+      "explanation": "Use the changed / requested details column. The other column records the original source."
+     }
+    ]
+   }
+  ]
+ },
+ "preparation": {
+  "A2-services.writing": {
+   "range": [
+    20,
+    85
+   ],
+   "lines": [
+    {
+     "id": "booking",
+     "goal": "Identify the original booking",
+     "text": "Mi cita es el martes a las diez.",
+     "why": "This lets the office identify the appointment that needs changing."
+    },
+    {
+     "id": "alternative",
+     "goal": "Explain the problem and propose a replacement",
+     "text": "El martes por la mañana tengo que trabajar y no puedo ir. Quisiera cambiarla al viernes a las tres.",
+     "why": "The replacement is a request. Keep it separate from the original appointment."
+    },
+    {
+     "id": "confirm",
+     "goal": "Request confirmation and acknowledge the documents",
+     "text": "Voy a llevar los documentos. Por favor, confirmen el nuevo horario por mensaje.",
+     "why": "The reader knows what you will bring and how to confirm the new arrangement."
+    }
+   ],
+   "id": "A2-services.writing",
+   "model": "Mi cita es el martes a las diez. El martes por la mañana tengo que trabajar y no puedo ir. Quisiera cambiarla al viernes a las tres. Voy a llevar los documentos. Por favor, confirmen el nuevo horario por mensaje.",
+   "guidance": "Connect the useful details: explain a reason, make the change clear and give the reader a next step. The suggested length is practice guidance, not a CEFR requirement."
+  }
+ },
+ "pattern": {
+  "explanation": "Quisiera makes a polite request; puedo gives availability. Ese horario no me viene bien rejects that time, not every possible appointment. Confirme addresses the other person politely.",
+  "phraseNumbers": [
+   0,
+   2,
+   3
+  ]
+ }
+}

@@ -1,0 +1,813 @@
+{
+ "id": "A2",
+ "band": "A2",
+ "skills": {
+  "id": "A2",
+  "theme": "Change an everyday plan",
+  "listen": "Hola, Ana. Te llamo por nuestra cita. El viernes tengo que trabajar hasta las ocho, así que no puedo llegar a las siete. ¿Podemos vernos el sábado? Propongo a las diez, junto al parque. Podemos caminar y tomar un té. Si llueve, nos vemos en la cafetería que está al lado del parque. Dime si te viene bien el sábado. ¡Gracias!",
+  "translation": "The caller must work until eight on Friday and cannot come at seven. They propose Saturday at ten beside the park, for a walk and tea. If it rains, they suggest the café next to the park. They ask the listener to confirm Saturday.",
+  "notes": [
+   "Separate the cancelled arrangement from the proposed replacement.",
+   "A conditional plan says what changes if something happens; it does not say it has already happened."
+  ],
+  "questions": [
+   [
+    "Why does the Friday plan change?",
+    [
+     "The caller is ill",
+     "The caller has to work",
+     "The park is closed"
+    ],
+    1
+   ],
+   [
+    "What replacement is suggested?",
+    [
+     "Friday at ten",
+     "Saturday at eight",
+     "Saturday at ten"
+    ],
+    2
+   ],
+   [
+    "What happens if it rains?",
+    [
+     "They meet in the nearby café",
+     "They cancel every plan",
+     "They meet at the workplace"
+    ],
+    0
+   ]
+  ],
+  "extraRead": [
+   "How does the writer describe the outing?",
+   [
+    "They stayed home all day",
+    "It was fun before the rain began",
+    "They disliked meeting their friend"
+   ],
+   1
+  ],
+  "production": [
+   "Describe a real or invented day out, explain a practical problem and suggest a new arrangement.",
+   [
+    "Put events in a clear order.",
+    "Explain why the original plan changed.",
+    "Suggest a day and time, and ask for confirmation."
+   ]
+  ],
+  "turns": [
+   [
+    "¿Por qué no puedes venir el viernes?",
+    "Why can you not come on Friday?",
+    "Explain a practical reason."
+   ],
+   [
+    "¿Cuándo podemos vernos?",
+    "When can we meet?",
+    "Suggest another day and time."
+   ],
+   [
+    "¿Y qué hacemos si llueve?",
+    "And what will we do if it rains?",
+    "Offer a practical alternative."
+   ]
+  ],
+  "strategies": [
+   [
+    "No puedo ir porque tengo que trabajar.",
+    "I cannot go because I have to work."
+   ],
+   [
+    "¿Podemos vernos el sábado?",
+    "Can we meet on Saturday?"
+   ],
+   [
+    "Si llueve, nos vemos en una cafetería.",
+    "If it rains, let us meet in a café."
+   ]
+  ],
+  "mediation": "Leave a short voice message explaining the two different changed plans in the reading and listening. Do not confuse Friday’s written proposal with Saturday’s spoken proposal.",
+  "writing": {
+   "id": "A2",
+   "title": "Connect everyday ideas",
+   "range": [
+    60,
+    110
+   ],
+   "focus": "Link familiar events, reasons and plans in short practical texts.",
+   "lesson": [
+    "Use simple connectors to show a real relationship: addition, contrast, reason or sequence.",
+    "A practical message needs both the problem and a clear proposed next step.",
+    "For a past event, keep the order easy to follow. You do not need a long sentence to explain a reason."
+   ],
+   "phrases": [
+    [
+     "Ayer estuve en el centro.",
+     "Yesterday I was downtown."
+    ],
+    [
+     "Primero fui al parque.",
+     "First I went to the park."
+    ],
+    [
+     "Después me encontré con una amiga.",
+     "Then I met a friend."
+    ],
+    [
+     "Fue divertido, pero empezó a llover.",
+     "It was fun, but it started raining."
+    ],
+    [
+     "Regresé a casa porque estaba cansada.",
+     "I went home because I was tired (female speaker)."
+    ],
+    [
+     "Mañana no puedo ir.",
+     "I cannot go tomorrow."
+    ],
+    [
+     "¿Podemos vernos el viernes?",
+     "Can we meet on Friday?"
+    ],
+    [
+     "Gracias por tu comprensión.",
+     "Thank you for understanding."
+    ]
+   ],
+   "model": "¡Hola, Ana! Ayer estuve en el centro. Primero fui al parque y después me encontré con una amiga. Fue divertido, pero empezó a llover. Regresé a casa porque estaba cansada.\n\nMañana no puedo ir porque tengo que trabajar. ¿Podemos vernos el viernes? A mí me viene bien a las siete. Dime si esa hora te parece bien. ¡Gracias por tu comprensión!",
+   "meaning": "The writer describes a day out, explains why she cannot attend tomorrow and proposes Friday at seven instead, asking for confirmation.",
+   "questions": [
+    [
+     "Why does the writer change the plan?",
+     [
+      "She has to work",
+      "She dislikes her friend"
+     ],
+     0
+    ],
+    [
+     "What should the recipient do?",
+     [
+      "Confirm whether the new time works",
+      "Buy train tickets"
+     ],
+     0
+    ]
+   ],
+   "rubric": [
+    "The reader understands the events or practical problem.",
+    "Connectors show sequence, contrast or reasons.",
+    "The proposed next step is clear.",
+    "The tone is appropriate for the recipient."
+   ],
+   "projects": [
+    [
+     "day-out",
+     "Tell a friend about a day out",
+     "A friend",
+     "Describe a recent real or invented outing.",
+     [
+      "Put the events in order.",
+      "Say what you liked or disliked.",
+      "Explain one reason."
+     ]
+    ],
+    [
+     "change-plan",
+     "Change an arrangement",
+     "A friend or classmate",
+     "You cannot attend an agreed meeting. Send a useful message.",
+     [
+      "Explain why you cannot attend.",
+      "Suggest another day or time.",
+      "Ask for confirmation."
+     ]
+    ],
+    [
+     "recommend-place",
+     "Recommend a familiar place",
+     "A visitor",
+     "Describe a place you know or invent a simple place.",
+     [
+      "Say what someone can do there.",
+      "Give a reason to visit.",
+      "Mention a practical detail or limitation."
+     ]
+    ]
+   ]
+  },
+  "reading": "=writing.model",
+  "readingGuide": "Hello, Lina/Ana! Yesterday I was in town. First I went to the park, then I met a friend. It was fun, but it started raining. I went home because I was tired.\n\nI cannot come tomorrow because I have to work. Could we meet on Friday? Seven works for me. Write and say whether that time works for you. Thank you for understanding!",
+  "sourceGuides": [
+   "The service team reports that some readers chose online registration during a short trial. Staff spent less time on simple enquiries and could give more time to complex cases. They propose expanding digital registration. Not all library users were included.",
+   "Some readers welcomed the system; others needed help. The reader group asks to retain in-person and telephone registration. It accepts useful digital tools provided they do not reduce other ways to obtain help."
+  ],
+  "readingQuestions": [
+   [
+    "Why does the writer change the plan?",
+    [
+     "She has to work",
+     "She dislikes her friend"
+    ],
+    0
+   ],
+   [
+    "What should the recipient do?",
+    [
+     "Confirm whether the new time works",
+     "Buy train tickets"
+    ],
+    0
+   ],
+   [
+    "How does the writer describe the outing?",
+    [
+     "They stayed home all day",
+     "It was fun before the rain began",
+     "They disliked meeting their friend"
+    ],
+    1
+   ]
+  ],
+  "language": "es"
+ },
+ "vocabulary": [
+  {
+   "text": "ayer",
+   "meaning": "yesterday"
+  },
+  {
+   "text": "primero",
+   "meaning": "first"
+  },
+  {
+   "text": "después",
+   "meaning": "then / afterwards"
+  },
+  {
+   "text": "cansada",
+   "meaning": "tired (female speaker)"
+  },
+  {
+   "text": "mañana",
+   "meaning": "tomorrow"
+  },
+  {
+   "text": "viernes",
+   "meaning": "Friday"
+  },
+  {
+   "text": "porque",
+   "meaning": "because"
+  },
+  {
+   "text": "llover",
+   "meaning": "to rain"
+  }
+ ],
+ "support": [
+  {
+   "text": "así",
+   "meaning": "part of así que: so / therefore",
+   "context": "El viernes tengo que trabajar hasta las ocho, así que no puedo llegar a las siete."
+  },
+  {
+   "text": "cafetería",
+   "meaning": "café",
+   "context": "Si llueve, nos vemos en la cafetería que está al lado del parque."
+  },
+  {
+   "text": "caminar",
+   "meaning": "walk",
+   "context": "Podemos caminar y tomar un té."
+  },
+  {
+   "text": "cita",
+   "meaning": "appointment / arrangement",
+   "context": "Te llamo por nuestra cita."
+  },
+  {
+   "text": "cuándo",
+   "meaning": "when",
+   "context": "¿Cuándo podemos vernos?"
+  },
+  {
+   "text": "del",
+   "meaning": "de + el: of / from the; in al lado del parque: next to the park",
+   "context": "Si llueve, nos vemos en la cafetería que está al lado del parque."
+  },
+  {
+   "text": "dime",
+   "meaning": "tell me, informal tú instruction",
+   "context": "Dime si esa hora te parece bien."
+  },
+  {
+   "text": "esa",
+   "meaning": "that, feminine singular",
+   "context": "Dime si esa hora te parece bien."
+  },
+  {
+   "text": "hacemos",
+   "meaning": "we do / we will do in this plan",
+   "context": "¿Y qué hacemos si llueve?"
+  },
+  {
+   "text": "hora",
+   "meaning": "hour / time",
+   "context": "Dime si esa hora te parece bien."
+  },
+  {
+   "text": "lado",
+   "meaning": "side, in al lado de: next to",
+   "context": "Si llueve, nos vemos en la cafetería que está al lado del parque."
+  },
+  {
+   "text": "llegar",
+   "meaning": "arrive / get there",
+   "context": "El viernes tengo que trabajar hasta las ocho, así que no puedo llegar a las siete."
+  },
+  {
+   "text": "llueve",
+   "meaning": "it rains / is raining",
+   "context": "Si llueve, nos vemos en la cafetería que está al lado del parque."
+  },
+  {
+   "text": "mí",
+   "meaning": "me, after a in a mí",
+   "context": "A mí me viene bien a las siete."
+  },
+  {
+   "text": "nuestra",
+   "meaning": "our, feminine singular",
+   "context": "Te llamo por nuestra cita."
+  },
+  {
+   "text": "parece",
+   "meaning": "seems; te parece bien asks if that works for you",
+   "context": "Dime si esa hora te parece bien."
+  },
+  {
+   "text": "propongo",
+   "meaning": "I suggest / propose",
+   "context": "Propongo a las diez, junto al parque."
+  },
+  {
+   "text": "que",
+   "meaning": "that / which; also part of tengo que (have to) and así que (so)",
+   "context": "Mañana no puedo ir porque tengo que trabajar."
+  },
+  {
+   "text": "si",
+   "meaning": "if / whether; without an accent",
+   "context": "Dime si esa hora te parece bien."
+  },
+  {
+   "text": "sábado",
+   "meaning": "Saturday",
+   "context": "¿Podemos vernos el sábado?"
+  },
+  {
+   "text": "tengo",
+   "meaning": "I have; tengo que trabajar means I have to work",
+   "context": "Mañana no puedo ir porque tengo que trabajar."
+  },
+  {
+   "text": "tomar",
+   "meaning": "have / drink, with un té here",
+   "context": "Podemos caminar y tomar un té."
+  },
+  {
+   "text": "trabajar",
+   "meaning": "work",
+   "context": "Mañana no puedo ir porque tengo que trabajar."
+  },
+  {
+   "text": "venir",
+   "meaning": "come",
+   "context": "¿Por qué no puedes venir el viernes?"
+  },
+  {
+   "text": "viene",
+   "meaning": "comes; te viene bien means it works for you",
+   "context": "A mí me viene bien a las siete."
+  }
+ ],
+ "transfer": {
+  "title": "Read a changed arrangement",
+  "documentKind": "A message proposing another arrangement",
+  "variants": [
+   {
+    "id": "saturday-eight-rain",
+    "text": "El viernes tengo que trabajar hasta las ocho, así que no puedo llegar a las siete. ¿Podemos vernos el sábado a las ocho junto al parque? Si llueve, nos vemos en la cafetería que está al lado del parque. Dime si te viene bien esa hora.",
+    "questions": [
+     {
+      "prompt": "Why is Friday at seven not possible?",
+      "options": [
+       "The writer works until eight",
+       "The park closes at seven",
+       "The friend has already cancelled Saturday"
+      ],
+      "answer": 0,
+      "model": "El viernes tengo que trabajar hasta las ocho, así que no puedo llegar a las siete.",
+      "explanation": "The reason is the writer’s work, not a closure or a reply from the friend."
+     },
+     {
+      "prompt": "Which replacement is proposed in this message?",
+      "options": [
+       "Saturday at ten",
+       "Friday at eight",
+       "Saturday at eight"
+      ],
+      "answer": 2,
+      "model": "¿Podemos vernos el sábado a las ocho junto al parque?",
+      "explanation": "Read this proposal rather than carrying over the ten o’clock time from the prepared message."
+     },
+     {
+      "prompt": "What changes if it rains?",
+      "options": [
+       "The meeting is automatically cancelled",
+       "They meet in the café beside the park",
+       "The meeting moves back to Friday"
+      ],
+      "answer": 1,
+      "model": "Si llueve, nos vemos en la cafetería que está al lado del parque.",
+      "explanation": "The condition changes the meeting place; it does not cancel the arrangement or change its day."
+     }
+    ]
+   },
+   {
+    "id": "friday-ten-reply",
+    "text": "Mañana no puedo ir porque tengo que trabajar. ¿Podemos vernos el viernes a las diez? Dime si esa hora te parece bien. Si llueve, nos vemos en una cafetería.",
+    "questions": [
+     {
+      "prompt": "What explains the proposed change?",
+      "options": [
+       "The café has confirmed a booking",
+       "The writer has to work tomorrow",
+       "The friend refuses every meeting"
+      ],
+      "answer": 1,
+      "model": "Mañana no puedo ir porque tengo que trabajar.",
+      "explanation": "Porque introduces the reason for not coming tomorrow."
+     },
+     {
+      "prompt": "What should the reader do next?",
+      "options": [
+       "Reply whether the proposed time works",
+       "Assume ten has already been agreed",
+       "Ask the writer to work until ten"
+      ],
+      "answer": 0,
+      "model": "Dime si esa hora te parece bien.",
+      "explanation": "The writer requests a response about the proposed time."
+     },
+     {
+      "prompt": "What can you conclude about Friday at ten?",
+      "options": [
+       "Both people have already confirmed it",
+       "It has been cancelled because of rain",
+       "It is proposed, with a reply still requested"
+      ],
+      "answer": 2,
+      "model": "¿Podemos vernos el viernes a las diez? Dime si esa hora te parece bien.",
+      "explanation": "A proposal and request for a reply do not establish that the other person has accepted."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Understand another spoken plan",
+  "documentKind": "A voice message about an arrangement or a day out",
+  "variants": [
+   {
+    "id": "friday-ten-park",
+    "text": "Hola, Ana. Te llamo por nuestra cita. El viernes tengo que trabajar hasta las ocho. Propongo a las diez, junto al parque. Si llueve, nos vemos en la cafetería que está al lado del parque. Dime si te viene bien esa hora. Gracias por tu comprensión.",
+    "questions": [
+     {
+      "prompt": "Which meeting time does the speaker propose?",
+      "options": [
+       "Eight",
+       "Ten",
+       "Seven"
+      ],
+      "answer": 1,
+      "model": "Propongo a las diez, junto al parque.",
+      "explanation": "Eight is when work ends. Ten is the proposed meeting time."
+     },
+     {
+      "prompt": "What happens if it rains?",
+      "options": [
+       "The friend must work later",
+       "The meeting is automatically cancelled",
+       "They meet in the café beside the park"
+      ],
+      "answer": 2,
+      "model": "Si llueve, nos vemos en la cafetería que está al lado del parque.",
+      "explanation": "The rain condition changes the place, not the time or the need to reply."
+     },
+     {
+      "prompt": "What does the speaker still need from the listener?",
+      "options": [
+       "A reply about whether the time works",
+       "Proof that the park is open",
+       "A confirmation that the meeting already happened"
+      ],
+      "answer": 0,
+      "model": "Dime si te viene bien esa hora.",
+      "explanation": "The message asks for a reply; it does not establish that the listener has accepted."
+     }
+    ]
+   },
+   {
+    "id": "outing-tired-home",
+    "text": "¡Hola! Ayer estuve en el centro. Primero fui al parque. Después me encontré con una amiga. Fue divertido, pero empezó a llover. Regresé a casa porque estaba cansada. ¿Podemos vernos el sábado? Propongo a las siete, junto al parque.",
+    "questions": [
+     {
+      "prompt": "What happened before meeting the friend?",
+      "options": [
+       "The speaker went home",
+       "The speaker went to the park",
+       "The speaker worked until eight"
+      ],
+      "answer": 1,
+      "model": "Primero fui al parque. Después me encontré con una amiga.",
+      "explanation": "Primero and después give the order of the two events."
+     },
+     {
+      "prompt": "What reason does the speaker give for going home?",
+      "options": [
+       "The friend cancelled Saturday",
+       "The café was closed",
+       "The speaker was tired"
+      ],
+      "answer": 2,
+      "model": "Regresé a casa porque estaba cansada.",
+      "explanation": "Rain is mentioned, but the stated reason for returning home is tiredness."
+     },
+     {
+      "prompt": "Which new arrangement is proposed?",
+      "options": [
+       "Saturday at seven",
+       "Friday at ten",
+       "Saturday at eight"
+      ],
+      "answer": 0,
+      "model": "¿Podemos vernos el sábado? Propongo a las siete, junto al parque.",
+      "explanation": "The proposed Saturday meeting is separate from the account of yesterday."
+     }
+    ]
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Clarify a changed arrangement",
+  "goal": "Ask about the replacement time or the rain condition, then make a useful response.",
+  "supportMode": "frames_first",
+  "selectionGuide": "Choose a question to clarify the arrangement, then record it and respond to the partner. Your selection drives a prepared reply; the app does not interpret your voice.",
+  "sourceGuide": "Hear the unit’s familiar message as background. In this exchange, use a question to clarify or challenge the speaker’s arrangement or reasoning. This reuses prepared material.",
+  "questionTitle": "2 · Ask, clarify or challenge",
+  "replyTitle": "3 · Hear the partner’s reply",
+  "questionGuide": "Choose the question you intend to ask. The two choices lead to different useful clarifications.",
+  "questionRecordingPrompt": "Record a question that achieves the selected intention. You may use your own formulation.",
+  "questionReview": "I replayed my question and checked that it achieved the selected intention clearly.",
+  "questions": [
+   [
+    "time",
+    "¿Cuándo podemos vernos?",
+    "When can we meet?"
+   ],
+   [
+    "rain",
+    "¿Y qué hacemos si llueve?",
+    "And what will we do if it rains?"
+   ]
+  ],
+  "replies": {
+   "time": "Propongo a las diez, junto al parque. Dime si te viene bien el sábado.",
+   "rain": "Si llueve, nos vemos en la cafetería que está al lado del parque."
+  },
+  "branches": {
+   "time": {
+    "id": "time",
+    "question": [
+     "¿Cuándo podemos vernos?",
+     "When can we meet?"
+    ],
+    "reply": "Propongo a las diez, junto al parque. Dime si te viene bien el sábado.",
+    "detailQuestion": "What arrangement does your partner propose?",
+    "options": [
+     "Friday at seven",
+     "Saturday at ten near the park",
+     "Saturday at eight inside the library"
+    ],
+    "answer": 1,
+    "detailModel": "Propongo a las diez, junto al parque. Dime si te viene bien el sábado.",
+    "responseGoal": "Acknowledge Saturday at ten and say whether it works for you, or propose a prepared alternative.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   },
+   "rain": {
+    "id": "rain",
+    "question": [
+     "¿Y qué hacemos si llueve?",
+     "And what will we do if it rains?"
+    ],
+    "reply": "Si llueve, nos vemos en la cafetería que está al lado del parque.",
+    "detailQuestion": "What does rain change?",
+    "options": [
+     "The meeting place becomes the café beside the park",
+     "The whole arrangement is automatically cancelled",
+     "The meeting changes back to Friday"
+    ],
+    "answer": 0,
+    "detailModel": "Si llueve, nos vemos en la cafetería que está al lado del parque.",
+    "responseGoal": "Acknowledge the rain plan and restate the café location without changing the day or time.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   }
+  }
+ },
+ "grammar": {
+  "id": "A2",
+  "title": "Time, reasons and conditions",
+  "rule": "Distinguish completed past events from plans and conditional alternatives. Give a reason when changing an arrangement.",
+  "examples": [
+   [
+    "Ayer trabajé. Mañana voy a trabajar.",
+    "Yesterday I worked. Tomorrow I am going to work.",
+    "Trabajé reports the past event; voy a trabajar gives the plan."
+   ],
+   [
+    "No puedo ir porque tengo que trabajar. ¿Podemos vernos el viernes?",
+    "I cannot go because I have to work. Can we meet on Friday?",
+    "Porque gives the reason; the question proposes another day."
+   ],
+   [
+    "Si llueve, nos vemos en una cafetería.",
+    "If it rains, we will meet in a café.",
+    "Si introduces a condition, not a statement that it is already raining."
+   ]
+  ],
+  "tasks": [
+   {
+    "kind": "choice",
+    "prompt": "Choose the plan for tomorrow.",
+    "options": [
+     "Ayer trabajé.",
+     "Mañana voy a trabajar.",
+     "Trabajé ayer."
+    ],
+    "answer": 1,
+    "why": "Voy a trabajar expresses the planned future action."
+   },
+   {
+    "kind": "choice",
+    "prompt": "Choose the connector giving the reason.",
+    "options": [
+     "porque",
+     "pero",
+     "o"
+    ],
+    "answer": 0,
+    "why": "Porque introduces because."
+   },
+   {
+    "kind": "choice",
+    "prompt": "What does “Si llueve” express?",
+    "options": [
+     "It rained yesterday",
+     "It is certainly raining now",
+     "A condition: if it rains"
+    ],
+    "answer": 2,
+    "why": "The clause supplies a condition."
+   },
+   {
+    "kind": "choice",
+    "prompt": "Which sentence proposes another day?",
+    "options": [
+     "Ayer trabajé.",
+     "¿Podemos vernos el viernes?",
+     "No puedo ir."
+    ],
+    "answer": 1,
+    "why": "The question proposes Friday."
+   },
+   {
+    "kind": "typed",
+    "prompt": "Explain that you cannot go because you have to work.",
+    "accept": [
+     "No puedo ir porque tengo que trabajar."
+    ],
+    "why": "Connect the problem and reason with porque."
+   },
+   {
+    "kind": "typed",
+    "prompt": "Write the learned café plan if it rains.",
+    "accept": [
+     "Si llueve, nos vemos en una cafetería."
+    ],
+    "why": "Preserve the condition and the plan."
+   }
+  ]
+ },
+ "preparation": {
+  "A2.day-out": {
+   "range": [
+    20,
+    70
+   ],
+   "lines": [
+    {
+     "id": "sequence",
+     "goal": "Put the events in order",
+     "text": "Ayer estuve en el centro. Primero fui al parque y después me encontré con una amiga.",
+     "why": "The time and sequence words show what happened first and next."
+    },
+    {
+     "id": "reaction",
+     "goal": "Say what you liked or disliked",
+     "text": "Fue divertido, pero empezó a llover.",
+     "why": "This gives a reaction and a contrasting complication."
+    },
+    {
+     "id": "reason",
+     "goal": "Explain one reason",
+     "text": "Regresé a casa porque estaba cansada.",
+     "why": "Nes / porque links the action to its reason, rather than just listing another event."
+    }
+   ],
+   "id": "A2.day-out",
+   "model": "Ayer estuve en el centro. Primero fui al parque y después me encontré con una amiga. Fue divertido, pero empezó a llover. Regresé a casa porque estaba cansada.",
+   "guidance": "Connect the useful details: explain a reason, make the change clear and give the reader a next step. The suggested length is practice guidance, not a CEFR requirement."
+  },
+  "A2.change-plan": {
+   "range": [
+    20,
+    70
+   ],
+   "lines": [
+    {
+     "id": "problem",
+     "goal": "Explain why you cannot attend",
+     "text": "El viernes no puedo ir porque tengo que trabajar.",
+     "why": "The day, problem and reason are connected in one practical explanation."
+    },
+    {
+     "id": "alternative",
+     "goal": "Propose another arrangement",
+     "text": "¿Podemos vernos el sábado a las diez junto al parque?",
+     "why": "A useful alternative gives a day, time and place; it is a proposal, not a confirmed booking."
+    },
+    {
+     "id": "confirm",
+     "goal": "Ask for confirmation",
+     "text": "Dime si te viene bien el sábado.",
+     "why": "This asks the other person to confirm whether the replacement works."
+    }
+   ],
+   "id": "A2.change-plan",
+   "model": "El viernes no puedo ir porque tengo que trabajar. ¿Podemos vernos el sábado a las diez junto al parque? Dime si te viene bien el sábado.",
+   "guidance": "Connect the useful details: explain a reason, make the change clear and give the reader a next step. The suggested length is practice guidance, not a CEFR requirement."
+  },
+  "A2.recommend-place": {
+   "range": [
+    20,
+    70
+   ],
+   "lines": [
+    {
+     "id": "activity",
+     "goal": "Say what someone can do there",
+     "text": "En la cafetería que está al lado del parque podemos tomar un té.",
+     "why": "This identifies the place and a simple activity available there."
+    },
+    {
+     "id": "reason",
+     "goal": "Give a reason to visit",
+     "text": "Propongo vernos junto al parque porque podemos caminar.",
+     "why": "The reason makes the proposal useful for the visitor instead of only naming a place."
+    },
+    {
+     "id": "practical",
+     "goal": "Give a practical detail",
+     "text": "A mí me viene bien a las siete.",
+     "why": "A convenient meeting time is a practical detail. It is not a claim about opening hours."
+    }
+   ],
+   "id": "A2.recommend-place",
+   "model": "En la cafetería que está al lado del parque podemos tomar un té. Propongo vernos junto al parque porque podemos caminar. A mí me viene bien a las siete.",
+   "guidance": "Connect the useful details: explain a reason, make the change clear and give the reader a next step. The suggested length is practice guidance, not a CEFR requirement."
+  }
+ },
+ "pattern": {
+  "explanation": "Primero and después order events. Porque introduces the reason. Estaba cansada describes the background state here, while regresé gives the completed return.",
+  "phraseNumbers": [
+   1,
+   3,
+   4
+  ]
+ }
+}

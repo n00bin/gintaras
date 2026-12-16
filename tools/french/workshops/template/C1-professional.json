@@ -1,0 +1,602 @@
+{
+ "id": "C1-professional",
+ "band": "C1",
+ "skills": {
+  "id": "C1-professional",
+  "band": "C1",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "C1-professional",
+   "title": "Clarify a professional commitment",
+   "focus": "Distinguish an estimate from a commitment and communicate uncertainty without losing accountability.",
+   "phrases": [
+    [
+     "Una fecha provisional no es una promesa incondicional.",
+     "A provisional date is not an unconditional promise."
+    ],
+    [
+     "La condición del correo quedó sin aclarar.",
+     "The condition in the email remained unresolved."
+    ],
+    [
+     "Hay que conciliar lo que entendieron ambas partes.",
+     "Both parties’ understanding needs to be reconciled."
+    ],
+    [
+     "No quisiera atribuirle al colega una promesa que no hizo.",
+     "I would not attribute an unmade promise to the colleague."
+    ],
+    [
+     "Aun así, tenemos que resolver la ambigüedad.",
+     "Nevertheless, we need to resolve the ambiguity."
+    ],
+    [
+     "Confirme de qué depende el plazo, por favor.",
+     "Please confirm what the deadline depends on."
+    ],
+    [
+     "La responsabilidad del siguiente paso debe quedar clara.",
+     "Responsibility for the next step must be clear."
+    ],
+    [
+     "Presentaremos el plan actualizado por escrito.",
+     "We will provide the updated plan in writing."
+    ]
+   ],
+   "lesson": [
+    "A time estimate qualified by a condition is different from an unconditional delivery commitment.",
+    "Avoid inventing someone’s intention when explaining an ambiguous exchange. Attribute what was actually said.",
+    "A diplomatic clarification still needs a responsible person, next action and confirmation point."
+   ],
+   "model": "En el correo de un equipo ficticio se lee: «Esperamos entregar el informe el viernes si recibimos la especificación definitiva antes del miércoles». En las notas de la reunión quedó después solo «El informe estará el viernes». El cliente interpretó esa frase como un plazo confirmado. El equipo sostiene que dio una estimación condicional, no una promesa incondicional. Sería inexacto decidir de inmediato que alguien intentó engañar a la otra parte. Pero una intención de buena fe tampoco basta para resolver el malentendido. Hay que reconstruir qué condición se mencionó, si se cumplió y quién debe confirmar una fecha nueva. La persona que media propone corregir el acta para que muestre la fecha provisional y su dependencia de la especificación. Otra frase debería indicar quién avisará al cliente si esa dependencia modifica el calendario.",
+   "meaning": "An email estimated Friday delivery if final specifications arrived by Wednesday. Meeting notes dropped the condition, and the client understood a confirmed deadline. The source does not establish deliberate deception. Clarification should reconstruct the condition, whether it occurred, who confirms a date and who notifies the client of changes.",
+   "questions": [
+    [
+     "What was lost from the meeting notes?",
+     [
+      "The condition on the Friday estimate",
+      "The name of the report",
+      "A confirmed payment"
+     ],
+     0
+    ],
+    [
+     "What does the source justify concluding about intent?",
+     [
+      "The client certainly lied",
+      "Deliberate deception is not established",
+      "The team made no statement at all"
+     ],
+     1
+    ],
+    [
+     "What should an effective clarification include?",
+     [
+      "Only a general reassurance",
+      "An accusation without evidence",
+      "The condition, next responsibility and confirmation process"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Explain how the two formulations differ without inventing intent.",
+    "Distinguish confirmed facts, uncertainty and commitments.",
+    "Give a responsible next step and update point."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "La especificación definitiva todavía no está confirmada, así que hoy no podemos confirmar con fiabilidad la fecha del viernes. Eso no significa que el informe vaya a retrasarse necesariamente; significa que aún no se cumple la condición de la estimación original. Propongo aclarar los detalles pendientes antes de mañana al mediodía. Yo me encargo de esa tarea. Después, el responsable del equipo enviará un calendario actualizado y distinguirá las partes confirmadas de las que dependen de otras decisiones. Al cliente no le serviría recibir solo una promesa vaga de hacer lo posible. Necesita saber qué podemos hacer ahora, qué no sabemos todavía y cuándo recibirá la siguiente información.",
+  "translation": "Final specifications are unconfirmed, so Friday cannot yet be reliably confirmed; delay is not established as inevitable. The speaker will clarify details by tomorrow noon. The team lead will then send an updated schedule distinguishing confirmed and conditional elements, with a concrete next-information point rather than a vague promise.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "Does the speaker say delay is inevitable?",
+    [
+     "Yes, it is certain",
+     "No, the original condition is still unresolved",
+     "No, Friday is guaranteed"
+    ],
+    1
+   ],
+   [
+    "Who will clarify the missing details?",
+    [
+     "The speaker",
+     "The client alone",
+     "Nobody is identified"
+    ],
+    0
+   ],
+   [
+    "What happens after clarification?",
+    [
+     "The old incomplete notes become final automatically",
+     "All communication stops",
+     "The team lead supplies an updated, qualified schedule"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "¿El equipo prometió entregar el informe el viernes?",
+    "Did the team promise Friday delivery?",
+    "Distinguish the qualified estimate from the shortened note."
+   ],
+   [
+    "¿Cómo explicaría la situación sin culpar al cliente?",
+    "How would you explain this without blaming the client?",
+    "Acknowledge the understandable interpretation and restore the missing condition."
+   ],
+   [
+    "¿Qué tiene que pasar ahora, concretamente?",
+    "What specifically must happen next?",
+    "Name responsibility, the next action and an information deadline."
+   ]
+  ],
+  "strategies": [
+   [
+    "Una fecha provisional no es una promesa incondicional.",
+    "A provisional date is not an unconditional promise."
+   ],
+   [
+    "Aun así, tenemos que resolver la ambigüedad.",
+    "Nevertheless, we need to resolve the ambiguity."
+   ],
+   [
+    "Presentaremos el plan actualizado por escrito.",
+    "We will provide the updated plan in writing."
+   ]
+  ],
+  "production": [
+   "Brief both parties on an ambiguous professional commitment.",
+   [
+    "Attribute the original wording accurately.",
+    "Preserve uncertainty without implying inevitable failure.",
+    "Make responsibility and the next update concrete."
+   ]
+  ],
+  "mediation": "Reconcile the email, shortened meeting note and spoken update for a decision-maker who has seen only the note.",
+  "project": {
+   "title": "A professional clarification",
+   "audience": "A client and project team",
+   "brief": "Write a tactful clarification of the fictional Friday estimate and the updated process.",
+   "goals": [
+    "Explain how the two formulations differ without inventing intent.",
+    "Distinguish confirmed facts, uncertainty and commitments.",
+    "Give a responsible next step and update point."
+   ],
+   "range": [
+    250,
+    380
+   ]
+  },
+  "language": "es"
+ },
+ "vocabulary": [
+  {
+   "text": "promesa",
+   "meaning": "promise"
+  },
+  {
+   "text": "condición",
+   "meaning": "condition"
+  },
+  {
+   "text": "plazo",
+   "meaning": "deadline"
+  },
+  {
+   "text": "especificación",
+   "meaning": "specification"
+  },
+  {
+   "text": "informe",
+   "meaning": "report"
+  },
+  {
+   "text": "responsabilidad",
+   "meaning": "responsibility"
+  },
+  {
+   "text": "confirmar",
+   "meaning": "to confirm"
+  },
+  {
+   "text": "aclarar",
+   "meaning": "to clarify"
+  }
+ ],
+ "support": [
+  {
+   "text": "En el correo de un equipo ficticio se lee: «Esperamos entregar el informe el viernes si recibimos la especificación definitiva antes del miércoles».",
+   "meaning": "A fictional team’s email says they expect to deliver the report on Friday if final specifications arrive before Wednesday.",
+   "context": "En el correo de un equipo ficticio se lee: «Esperamos entregar el informe el viernes si recibimos la especificación definitiva antes del miércoles».",
+   "source": "reading"
+  },
+  {
+   "text": "En las notas de la reunión quedó después solo «El informe estará el viernes».",
+   "meaning": "The later meeting notes retain only that the report will be ready on Friday.",
+   "context": "En las notas de la reunión quedó después solo «El informe estará el viernes».",
+   "source": "reading"
+  },
+  {
+   "text": "El cliente interpretó esa frase como un plazo confirmado.",
+   "meaning": "The client understood that phrase as a confirmed deadline.",
+   "context": "El cliente interpretó esa frase como un plazo confirmado.",
+   "source": "reading"
+  },
+  {
+   "text": "El equipo sostiene que dio una estimación condicional, no una promesa incondicional.",
+   "meaning": "The team says it gave a conditional estimate, not an unconditional promise.",
+   "context": "El equipo sostiene que dio una estimación condicional, no una promesa incondicional.",
+   "source": "reading"
+  },
+  {
+   "text": "Sería inexacto decidir de inmediato que alguien intentó engañar a la otra parte.",
+   "meaning": "It would be inaccurate to decide immediately that someone intended to mislead the other side.",
+   "context": "Sería inexacto decidir de inmediato que alguien intentó engañar a la otra parte.",
+   "source": "reading"
+  },
+  {
+   "text": "Pero una intención de buena fe tampoco basta para resolver el malentendido.",
+   "meaning": "But a good-faith intention is also insufficient to resolve the misunderstanding.",
+   "context": "Pero una intención de buena fe tampoco basta para resolver el malentendido.",
+   "source": "reading"
+  },
+  {
+   "text": "Hay que reconstruir qué condición se mencionó, si se cumplió y quién debe confirmar una fecha nueva.",
+   "meaning": "We must reconstruct the stated condition, whether it was met and who must confirm a new date.",
+   "context": "Hay que reconstruir qué condición se mencionó, si se cumplió y quién debe confirmar una fecha nueva.",
+   "source": "reading"
+  },
+  {
+   "text": "La persona que media propone corregir el acta para que muestre la fecha provisional y su dependencia de la especificación.",
+   "meaning": "The mediator proposes correcting the record to show the provisional date and its dependence on the specifications.",
+   "context": "La persona que media propone corregir el acta para que muestre la fecha provisional y su dependencia de la especificación.",
+   "source": "reading"
+  },
+  {
+   "text": "Otra frase debería indicar quién avisará al cliente si esa dependencia modifica el calendario.",
+   "meaning": "Another sentence should state who will notify the client if that dependency changes the schedule.",
+   "context": "Otra frase debería indicar quién avisará al cliente si esa dependencia modifica el calendario.",
+   "source": "reading"
+  },
+  {
+   "text": "La especificación definitiva todavía no está confirmada, así que hoy no podemos confirmar con fiabilidad la fecha del viernes.",
+   "meaning": "The final specification is still unconfirmed, so today we cannot reliably confirm Friday’s date.",
+   "context": "La especificación definitiva todavía no está confirmada, así que hoy no podemos confirmar con fiabilidad la fecha del viernes.",
+   "source": "listen"
+  },
+  {
+   "text": "Eso no significa que el informe vaya a retrasarse necesariamente; significa que aún no se cumple la condición de la estimación original.",
+   "meaning": "That does not mean the report will necessarily be late; it means the condition in the original estimate is not yet met.",
+   "context": "Eso no significa que el informe vaya a retrasarse necesariamente; significa que aún no se cumple la condición de la estimación original.",
+   "source": "listen"
+  },
+  {
+   "text": "Propongo aclarar los detalles pendientes antes de mañana al mediodía.",
+   "meaning": "I propose clarifying pending details before tomorrow noon.",
+   "context": "Propongo aclarar los detalles pendientes antes de mañana al mediodía.",
+   "source": "listen"
+  },
+  {
+   "text": "Yo me encargo de esa tarea.",
+   "meaning": "I will take responsibility for that task.",
+   "context": "Yo me encargo de esa tarea.",
+   "source": "listen"
+  },
+  {
+   "text": "Después, el responsable del equipo enviará un calendario actualizado y distinguirá las partes confirmadas de las que dependen de otras decisiones.",
+   "meaning": "Afterwards the team lead will send an updated schedule distinguishing confirmed parts from those dependent on other decisions.",
+   "context": "Después, el responsable del equipo enviará un calendario actualizado y distinguirá las partes confirmadas de las que dependen de otras decisiones.",
+   "source": "listen"
+  },
+  {
+   "text": "Al cliente no le serviría recibir solo una promesa vaga de hacer lo posible.",
+   "meaning": "It would not help the client to receive only a vague promise to do what is possible.",
+   "context": "Al cliente no le serviría recibir solo una promesa vaga de hacer lo posible.",
+   "source": "listen"
+  },
+  {
+   "text": "Necesita saber qué podemos hacer ahora, qué no sabemos todavía y cuándo recibirá la siguiente información.",
+   "meaning": "They need to know what we can do now, what remains unknown and when they will receive the next information.",
+   "context": "Necesita saber qué podemos hacer ahora, qué no sabemos todavía y cuándo recibirá la siguiente información.",
+   "source": "listen"
+  },
+  {
+   "text": "¿Cómo explicaría la situación sin culpar al cliente?",
+   "meaning": "How would you explain this without blaming the client?",
+   "context": "¿Cómo explicaría la situación sin culpar al cliente?",
+   "source": "partner"
+  },
+  {
+   "text": "¿Qué tiene que pasar ahora, concretamente?",
+   "meaning": "What specifically must happen next?",
+   "context": "¿Qué tiene que pasar ahora, concretamente?",
+   "source": "partner"
+  }
+ ],
+ "transfer": {
+  "title": "Interpret another professional clarification",
+  "documentKind": "A project message about conditions, commitments and updates",
+  "variants": [
+   {
+    "id": "conditional-friday-not-promise",
+    "text": "La condición del correo quedó sin aclarar. Esperamos entregar el informe el viernes si recibimos la especificación definitiva antes del miércoles. En las notas de la reunión quedó después solo «El informe estará el viernes». El cliente interpretó esa frase como un plazo confirmado. Sería inexacto decidir de inmediato que alguien intentó engañar a la otra parte. Pero una intención de buena fe tampoco basta para resolver el malentendido. Hay que reconstruir qué condición se mencionó, si se cumplió y quién debe confirmar una fecha nueva.",
+    "questions": [
+     {
+      "prompt": "What changed between the email and the later note?",
+      "options": [
+       "A different delivery day was substituted",
+       "The condition attached to the estimate disappeared",
+       "The client’s phone number was removed"
+      ],
+      "answer": 1,
+      "model": "En las notas de la reunión quedó después solo «El informe estará el viernes».",
+      "explanation": "The shortened wording changes the apparent strength of the commitment without changing the named day."
+     },
+     {
+      "prompt": "What judgement about intention is justified?",
+      "options": [
+       "The source establishes deliberate deception by the team",
+       "The source establishes deliberate deception by the client",
+       "The source does not justify immediately attributing deliberate deception"
+      ],
+      "answer": 2,
+      "model": "Sería inexacto decidir de inmediato que alguien intentó engañar a la otra parte.",
+      "explanation": "An understandable misunderstanding does not establish a private intention."
+     },
+     {
+      "prompt": "What would a useful clarification need to reconstruct?",
+      "options": [
+       "The condition, whether it was met and responsibility for confirming a date",
+       "Only a promise to try harder",
+       "A claim that Friday is definitely impossible"
+      ],
+      "answer": 0,
+      "model": "qué condición se mencionó, si se cumplió y quién debe confirmar una fecha nueva.",
+      "explanation": "The task is to restore the decision structure and a responsible next step."
+     }
+    ]
+   },
+   {
+    "id": "noon-details-update",
+    "text": "La especificación definitiva todavía no está confirmada, así que hoy no podemos confirmar con fiabilidad la fecha del viernes. Eso no significa que el informe vaya a retrasarse necesariamente; significa que aún no se cumple la condición de la estimación original. Propongo aclarar los detalles pendientes antes de mañana al mediodía. Yo me encargo de esa tarea. Después, el responsable del equipo enviará un calendario actualizado. Presentaremos el plan actualizado por escrito. Necesita saber qué podemos hacer ahora, qué no sabemos todavía y cuándo recibirá la siguiente información.",
+    "questions": [
+     {
+      "prompt": "What can be concluded about Friday?",
+      "options": [
+       "It cannot yet be reliably confirmed; delay is not established as inevitable",
+       "It is now an unconditional delivery promise",
+       "It has been explicitly cancelled regardless of specifications"
+      ],
+      "answer": 0,
+      "model": "Eso no significa que el informe vaya a retrasarse necesariamente",
+      "explanation": "Not confirming a date and proving a delay are different claims."
+     },
+     {
+      "prompt": "Who takes responsibility for the immediate task?",
+      "options": [
+       "The client must publish a new timetable first",
+       "The speaker will clarify pending details by tomorrow noon",
+       "The committee will approve the report without revision"
+      ],
+      "answer": 1,
+      "model": "Propongo aclarar los detalles pendientes antes de mañana al mediodía. Yo me encargo de esa tarea.",
+      "explanation": "The named immediate task precedes the team lead’s updated schedule."
+     },
+     {
+      "prompt": "What kind of communication is preferred?",
+      "options": [
+       "A vague assurance that everyone will do their best",
+       "A statement that every remaining issue is resolved",
+       "A concrete written update distinguishing action, uncertainty and the next information point"
+      ],
+      "answer": 2,
+      "model": "qué podemos hacer ahora, qué no sabemos todavía y cuándo recibirá la siguiente información.",
+      "explanation": "The useful update makes commitments and unresolved matters separately visible."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Follow another spoken project clarification",
+  "documentKind": "A professional update separating an estimate from a promise",
+  "variants": [
+   {
+    "id": "condition-not-met-noon",
+    "text": "La especificación definitiva todavía no está confirmada, así que hoy no podemos confirmar con fiabilidad la fecha del viernes. Eso no significa que el informe vaya a retrasarse necesariamente; significa que aún no se cumple la condición de la estimación original. Propongo aclarar los detalles pendientes antes de mañana al mediodía. Yo me encargo de esa tarea. Después, el responsable del equipo enviará un calendario actualizado y distinguirá las partes confirmadas de las que dependen de otras decisiones. La responsabilidad del siguiente paso debe quedar clara.",
+    "questions": [
+     {
+      "prompt": "What is the exact status of Friday delivery?",
+      "options": [
+       "A confirmed unconditional promise",
+       "Not reliably confirmable yet, without establishing inevitable delay",
+       "A date the client explicitly rejected"
+      ],
+      "answer": 1,
+      "model": "no podemos confirmar con fiabilidad la fecha del viernes.",
+      "explanation": "The unresolved specification limits confirmation; it does not prove that a delay must occur."
+     },
+     {
+      "prompt": "What is the next responsibility and deadline?",
+      "options": [
+       "The speaker will clarify details by tomorrow noon",
+       "The client must approve the report by Friday",
+       "The team lead has already guaranteed every schedule item"
+      ],
+      "answer": 0,
+      "model": "aclarar los detalles pendientes antes de mañana al mediodía. Yo me encargo de esa tarea.",
+      "explanation": "The immediate clarification is distinct from the subsequent schedule update."
+     },
+     {
+      "prompt": "What must the updated schedule distinguish?",
+      "options": [
+       "Only completed tasks and staff attendance",
+       "Private intentions and public accusations",
+       "Confirmed elements and elements still dependent on decisions"
+      ],
+      "answer": 2,
+      "model": "las partes confirmadas de las que dependen de otras decisiones.",
+      "explanation": "A useful update preserves different levels of commitment rather than making everything sound settled."
+     }
+    ],
+    "voice": "Achernar"
+   },
+   {
+    "id": "restore-record-not-blame",
+    "text": "Una fecha provisional no es una promesa incondicional. La condición del correo quedó sin aclarar. Hay que conciliar lo que entendieron ambas partes. No quisiera atribuirle al colega una promesa que no hizo. Aun así, tenemos que resolver la ambigüedad. La persona que media propone corregir el acta para que muestre la fecha provisional y su dependencia de la especificación. Otra frase debería indicar quién avisará al cliente si esa dependencia modifica el calendario.",
+    "questions": [
+     {
+      "prompt": "What does the speaker avoid while still seeking clarification?",
+      "options": [
+       "Assigning a promise that was not made",
+       "Recording the condition attached to the date",
+       "Naming responsibility for notifying the client"
+      ],
+      "answer": 0,
+      "model": "No quisiera atribuirle al colega una promesa que no hizo.",
+      "explanation": "Avoiding an invented commitment does not mean leaving ambiguity unresolved."
+     },
+     {
+      "prompt": "What must the corrected meeting record preserve?",
+      "options": [
+       "Only the most convenient date",
+       "The provisional date and its dependency on specifications",
+       "A guarantee that specifications can no longer change"
+      ],
+      "answer": 1,
+      "model": "la fecha provisional y su dependencia de la especificación.",
+      "explanation": "The missing condition is decision-relevant information, not optional background."
+     },
+     {
+      "prompt": "What communication responsibility should be stated separately?",
+      "options": [
+       "Who originally preferred digital services",
+       "Who will always prevent every delay",
+       "Who informs the client if the dependency changes the schedule"
+      ],
+      "answer": 2,
+      "model": "quién avisará al cliente si esa dependencia modifica el calendario.",
+      "explanation": "The condition and responsible follow-up make the next step concrete."
+     }
+    ],
+    "voice": "Iapetus"
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Clarify a conditional project estimate",
+  "goal": "Check an apparent promise or ask for the responsible next action.",
+  "supportMode": "intent_first",
+  "selectionGuide": "Choose the purpose of your question, then formulate it yourself. A prepared question frame and audio model are optional. Your selection drives the recorded reply; the app does not interpret your voice.",
+  "sourceGuide": "Hear the unit’s familiar message as background. In this exchange, use a question to clarify or challenge the speaker’s arrangement or reasoning. This reuses prepared material.",
+  "questionTitle": "2 · Ask, clarify or challenge",
+  "replyTitle": "3 · Hear the partner’s reply",
+  "questionGuide": "Choose an intention. Ask in your own words before opening a frame if you can. Valid paraphrases are welcome; the app records your practice without grading speech meaning.",
+  "questionRecordingPrompt": "Record a question that achieves the selected intention. You may use your own formulation.",
+  "questionReview": "I replayed my question and checked that it achieved the selected intention clearly.",
+  "questions": [
+   [
+    "promise",
+    "¿El equipo prometió entregar el informe el viernes?",
+    "Did the team promise Friday delivery?"
+   ],
+   [
+    "next",
+    "¿Qué tiene que pasar ahora, concretamente?",
+    "What specifically must happen next?"
+   ]
+  ],
+  "replies": {
+   "promise": "Una fecha provisional no es una promesa incondicional. La condición del correo quedó sin aclarar. Eso no significa que el informe vaya a retrasarse necesariamente.",
+   "next": "Propongo aclarar los detalles pendientes antes de mañana al mediodía. Yo me encargo de esa tarea. Después, el responsable del equipo enviará un calendario actualizado."
+  },
+  "branches": {
+   "promise": {
+    "id": "promise",
+    "question": [
+     "¿El equipo prometió entregar el informe el viernes?",
+     "Did the team promise Friday delivery?"
+    ],
+    "reply": "Una fecha provisional no es una promesa incondicional. La condición del correo quedó sin aclarar. Eso no significa que el informe vaya a retrasarse necesariamente.",
+    "detailQuestion": "Which distinction is preserved?",
+    "options": [
+     "No confirmation yet does not mean a delay is inevitable",
+     "The client deliberately deceived the team",
+     "The note guarantees Friday regardless of specifications"
+    ],
+    "answer": 0,
+    "detailModel": "Una fecha provisional no es una promesa incondicional. La condición del correo quedó sin aclarar. Eso no significa que el informe vaya a retrasarse necesariamente.",
+    "responseGoal": "Reconstruct the conditional estimate tactfully, recognising the client’s understandable interpretation without inventing intent.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   },
+   "next": {
+    "id": "next",
+    "question": [
+     "¿Qué tiene que pasar ahora, concretamente?",
+     "What specifically must happen next?"
+    ],
+    "reply": "Propongo aclarar los detalles pendientes antes de mañana al mediodía. Yo me encargo de esa tarea. Después, el responsable del equipo enviará un calendario actualizado.",
+    "detailQuestion": "Who does what next?",
+    "options": [
+     "The client guarantees every specification immediately",
+     "The speaker clarifies details by noon, then the team lead updates the schedule",
+     "The report is approved without further action"
+    ],
+    "answer": 1,
+    "detailModel": "Propongo aclarar los detalles pendientes antes de mañana al mediodía. Yo me encargo de esa tarea. Después, el responsable del equipo enviará un calendario actualizado.",
+    "responseGoal": "Summarise the immediate responsibility and next written update, distinguishing commitments from unresolved dependencies.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   }
+  }
+ },
+ "preparation": {
+  "C1-professional.writing": {
+   "range": [
+    170,
+    390
+   ],
+   "lines": [
+    {
+     "id": "difference",
+     "goal": "Reconstruct the two formulations without inventing intent",
+     "text": "En el correo de un equipo ficticio se lee: «Esperamos entregar el informe el viernes si recibimos la especificación definitiva antes del miércoles». En las notas de la reunión quedó después solo «El informe estará el viernes». El cliente interpretó esa frase como un plazo confirmado. El equipo sostiene que dio una estimación condicional, no una promesa incondicional. Sería inexacto decidir de inmediato que alguien intentó engañar a la otra parte. Pero una intención de buena fe tampoco basta para resolver el malentendido.",
+     "why": "The email’s condition and the shortened note explain the misunderstanding. The model does not claim either party deliberately deceived the other."
+    },
+    {
+     "id": "status",
+     "goal": "Distinguish uncertainty from an inevitable delay",
+     "text": "La especificación definitiva todavía no está confirmada, así que hoy no podemos confirmar con fiabilidad la fecha del viernes. Eso no significa que el informe vaya a retrasarse necesariamente; significa que aún no se cumple la condición de la estimación original. Una fecha provisional no es una promesa incondicional.",
+     "why": "The specification is still unconfirmed, so Friday cannot be reliably confirmed. That does not itself establish that delivery will be late or that a new date is guaranteed."
+    },
+    {
+     "id": "responsibility",
+     "goal": "State a responsible next action and update process",
+     "text": "Propongo aclarar los detalles pendientes antes de mañana al mediodía. Yo me encargo de esa tarea. Después, el responsable del equipo enviará un calendario actualizado y distinguirá las partes confirmadas de las que dependen de otras decisiones. Al cliente no le serviría recibir solo una promesa vaga de hacer lo posible. Necesita saber qué podemos hacer ahora, qué no sabemos todavía y cuándo recibirá la siguiente información. Presentaremos el plan actualizado por escrito.",
+     "why": "A named responsibility, information deadline and updated written schedule replace a vague promise to try. Different levels of certainty remain visible in the next communication."
+    }
+   ],
+   "id": "C1-professional.writing",
+   "model": "En el correo de un equipo ficticio se lee: «Esperamos entregar el informe el viernes si recibimos la especificación definitiva antes del miércoles». En las notas de la reunión quedó después solo «El informe estará el viernes». El cliente interpretó esa frase como un plazo confirmado. El equipo sostiene que dio una estimación condicional, no una promesa incondicional. Sería inexacto decidir de inmediato que alguien intentó engañar a la otra parte. Pero una intención de buena fe tampoco basta para resolver el malentendido.\n\nLa especificación definitiva todavía no está confirmada, así que hoy no podemos confirmar con fiabilidad la fecha del viernes. Eso no significa que el informe vaya a retrasarse necesariamente; significa que aún no se cumple la condición de la estimación original. Una fecha provisional no es una promesa incondicional.\n\nPropongo aclarar los detalles pendientes antes de mañana al mediodía. Yo me encargo de esa tarea. Después, el responsable del equipo enviará un calendario actualizado y distinguirá las partes confirmadas de las que dependen de otras decisiones. Al cliente no le serviría recibir solo una promesa vaga de hacer lo posible. Necesita saber qué podemos hacer ahora, qué no sabemos todavía y cuándo recibirá la siguiente información. Presentaremos el plan actualizado por escrito.",
+   "guidance": "Choose an organisation that serves this reader. Attribute source positions, distinguish what was observed from what you infer and make uncertainty useful to a decision. Draft from an outline before consulting the model; alternative supported interpretations can be valid. Length guidance is not a proficiency threshold."
+  }
+ },
+ "pattern": {
+  "explanation": "Provisional and incondicional distinguish estimate from promise. No quisiera atribuirle avoids inventing a commitment; aun así preserves the need to resolve the ambiguity.",
+  "phraseNumbers": [
+   0,
+   3,
+   4
+  ]
+ }
+}

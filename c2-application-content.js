@@ -1,5 +1,5 @@
 /* C2 application preserves scope and rhetorical force, including when a source is stronger. */
-(()=>{'use strict';
+(()=>{'use strict';if(window.WordamiCourseContent)return;
 const lt=LANG.code==='lt';
 const q=(prompt,options,answer,a,b,explanation)=>({prompt,options,answer,model:lt?a:b,explanation});
 const v=(id,a,b,questions,voice)=>({id,text:lt?a:b,questions,...(voice?{voice}:{})});

@@ -8,7 +8,7 @@ try{lastRaw=localStorage.getItem(key);const saved=JSON.parse(lastRaw);if(saved?.
 const clone=v=>JSON.parse(JSON.stringify(v));
 function hash(text){let h=2166136261;for(const c of text)h=Math.imul(h^c.charCodeAt(0),16777619);return(h>>>0).toString(16);}
 const signature=id=>hash(JSON.stringify([bank.version,id,bank.units[id]]));
-const fold=text=>String(text||'').normalize('NFC').toLocaleLowerCase(LANG.code).replace(/[.!?¿¡]+$/g,'').replace(/\s+/g,' ').trim();
+const fold=text=>String(text||'').normalize('NFC').toLocaleLowerCase(LANG.code).replace(/’/g,"'").replace(/[.!?¿¡]+$/g,'').replace(/\s+/g,' ').trim();
 const current=id=>{const row=data.units[id];return row?.signature===signature(id)?row:null;};
 const ready=id=>studio.canWrite(id)===true;
 function update(fn){const next=clone(data);fn(next);try{if(conflict||localStorage.getItem(key)!==lastRaw){conflict=true;ui.status('This form changed in another tab. Export your copy before reloading.');return false;}const raw=JSON.stringify(next);localStorage.setItem(key,raw);data=next;lastRaw=raw;unsavedDraft=null;window.dispatchEvent(new Event('wordami:curriculum-progress'));return true;}catch(e){ui.status('The form could not be saved. Keep it open, retry or export your work.');return false;}}

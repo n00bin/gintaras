@@ -1,0 +1,638 @@
+{
+ "id": "C2-literature",
+ "band": "C2",
+ "skills": {
+  "id": "C2-literature",
+  "band": "C2",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "C2-literature",
+   "title": "Interpret voice and ambiguity",
+   "focus": "Distinguish a narrator’s wording from an authorial judgement and defend an interpretation without closing legitimate ambiguity.",
+   "phrases": [
+    [
+     "Las palabras del narrador no expresan necesariamente la postura del autor.",
+     "The narrator’s words do not necessarily express the author’s position."
+    ],
+    [
+     "Este detalle permite cuestionar la primera impresión.",
+     "This detail invites doubt about the first impression."
+    ],
+    [
+     "La ironía nace de una discrepancia.",
+     "The irony arises from a discrepancy."
+    ],
+    [
+     "El texto no ofrece una respuesta definitiva.",
+     "The text does not provide a definitive answer."
+    ],
+    [
+     "La interpretación debe apoyarse en la formulación.",
+     "The interpretation should be supported by the wording."
+    ],
+    [
+     "La ambigüedad no justifica cualquier lectura.",
+     "Ambiguity does not justify every reading."
+    ],
+    [
+     "Esta lectura resulta convincente en la medida en que...",
+     "This reading is convincing insofar as..."
+    ],
+    [
+     "Una interpretación alternativa pone de relieve...",
+     "An alternative interpretation highlights..."
+    ]
+   ],
+   "lesson": [
+    "Distinguish the narrator’s explicit self-description from details that complicate it.",
+    "Support a possible irony with the relation between wording and action, not merely the word “ironic”.",
+    "Acknowledge an alternative reading, then explain which details make one interpretation stronger."
+   ],
+   "model": "«Yo nunca me meto en asuntos ajenos», dijo el vecino, y volvió a comprobar quién entraba en el departamento de enfrente. Llamaba a su cuaderno una ayuda para la memoria: al fin y al cabo, nadie puede recordarlo todo. Cuando alguien le preguntaba por qué necesitaba conocer los nombres de las visitas, sonreía apenas: «El orden nos beneficia a todos». Una noche llamó a su puerta una nueva vecina. Quería saber si había visto a su padre, que había salido a caminar y no había vuelto a la hora acordada. El vecino indicó enseguida qué dirección había tomado y qué abrigo llevaba. La mujer le dio las gracias. Al cerrar la puerta, miró satisfecho el cuaderno, pero por primera vez dejó sin terminar la anotación del día. Este fragmento original impide dividir al personaje de forma sencilla entre observador bondadoso y entrometido malicioso. Su afirmación de no intervenir queda complicada por sus actos, y la frase sobre el orden suena a justificación propia. Sin embargo, la ayuda concreta impide afirmar que observar se presente únicamente como un defecto inútil. La anotación incompleta podría sugerir una duda, pero también una vacilación momentánea que el narrador no explica. Una interpretación fundada debería conservar esa apertura, en vez de atribuir al personaje una transformación moral inequívoca que el texto no anuncia.",
+   "meaning": "In an original fictional scene, a neighbour denies interfering while monitoring visitors and keeping a notebook. His defence of order sounds self-justifying. When a resident asks about her missing father, his observations help. He then leaves an entry unfinished. The commentary reads a discrepancy between self-description and action but rejects both an exclusively useless vice and a clearly established moral transformation. The unfinished entry leaves room for doubt or a temporary hesitation.",
+   "questions": [
+    [
+     "Where does the clearest initial discrepancy lie?",
+     [
+      "Between the denial of interference and the monitoring",
+      "Between two stated dates",
+      "Between two versions of the woman’s name"
+     ],
+     0
+    ],
+    [
+     "What does the useful observation complicate?",
+     [
+      "The fact that a notebook exists",
+      "A reading of observation as solely a useless vice",
+      "The resident’s request for help"
+     ],
+     1
+    ],
+    [
+     "What does the unfinished entry establish?",
+     [
+      "A permanent moral transformation",
+      "The author’s confirmed intention",
+      "An unresolved detail permitting qualified interpretation"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Develop a reading grounded in wording or structure.",
+    "Test it against a credible alternative.",
+    "Distinguish an unresolved ending from unlimited interpretive freedom."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "Un lector sostuvo que la anotación incompleta muestra claramente una conversión moral. Comprendo esa lectura, pero me parece demasiado categórica. Vemos una acción distinta, no sabemos si se convertirá en un hábito nuevo. Otra lectora interpretó el episodio entero como una justificación de la vigilancia: las notas ayudaron a la vecina. Esa lectura también tiene apoyo, pero no explica la discrepancia inicial entre las palabras y la conducta. Me resulta más convincente entender la ayuda como una prueba para la imagen que el personaje tiene de sí mismo, no como un veredicto definitivo. Puede seguir justificándose; aun así, al lector le cuesta más aceptar una historia de orden exclusivamente beneficioso. Es importante no hacer depender la conclusión de una supuesta intención conocida del autor. La sostiene la estructura: la descripción inicial de sí mismo, su complicación concreta y la falta de cierre que permanece al final.",
+  "translation": "The speaker qualifies the conversion reading: one changed action does not establish a new habit. A wholly pro-surveillance reading has evidence but neglects the opening discrepancy. The preferred reading treats the helpful episode as a test of the character’s self-image, not a final verdict. It rests on textual structure, not claimed knowledge of authorial intent.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "Why qualify the conversion reading?",
+    [
+     "No action changes at all",
+     "One changed action does not establish a lasting habit",
+     "The notebook has disappeared"
+    ],
+    1
+   ],
+   [
+    "What weakens the wholly approving reading?",
+    [
+     "It neglects the opening discrepancy",
+     "It lacks any supporting detail",
+     "It proves authorial intention"
+    ],
+    0
+   ],
+   [
+    "What supports the preferred reading?",
+    [
+     "A private statement by the author",
+     "A universal rule about all neighbours",
+     "The scene’s sequence and unresolved ending"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "¿El final demuestra que el personaje ha cambiado?",
+    "Does the ending prove the character has changed?",
+    "Distinguish one action from a demonstrated lasting transformation."
+   ],
+   [
+    "¿En qué apoyaría una lectura diferente?",
+    "What would support another reading?",
+    "Offer a plausible alternative with a textual detail and a limit."
+   ],
+   [
+    "Explique su interpretación a un lector que discrepa.",
+    "Explain your reading to someone who disagrees.",
+    "Acknowledge the strongest alternative while defending your emphasis through structure or wording."
+   ]
+  ],
+  "strategies": [
+   [
+    "Las palabras del narrador no expresan necesariamente la postura del autor.",
+    "The narrator’s words do not necessarily express the author’s position."
+   ],
+   [
+    "La interpretación debe apoyarse en la formulación.",
+    "The interpretation should be supported by the wording."
+   ],
+   [
+    "Una interpretación alternativa pone de relieve...",
+    "An alternative interpretation highlights..."
+   ]
+  ],
+  "production": [
+   "Defend a nuanced interpretation of the original scene for a reading group.",
+   [
+    "Anchor claims in wording or structure.",
+    "Represent a competing reading fairly.",
+    "Preserve what the ending leaves unresolved."
+   ]
+  ],
+  "mediation": "Introduce the competing interpretations to a reading group and explain why the spoken commentary qualifies both without declaring all readings equally valid.",
+  "project": {
+   "title": "A critical reading",
+   "audience": "A literary discussion group",
+   "brief": "Write a commentary engaging an alternative interpretation without claiming access to the author’s private intention.",
+   "goals": [
+    "Develop a reading grounded in wording or structure.",
+    "Test it against a credible alternative.",
+    "Distinguish an unresolved ending from unlimited interpretive freedom."
+   ],
+   "range": [
+    330,
+    480
+   ]
+  },
+  "language": "es"
+ },
+ "vocabulary": [
+  {
+   "text": "narrador",
+   "meaning": "narrator"
+  },
+  {
+   "text": "autor",
+   "meaning": "author"
+  },
+  {
+   "text": "discrepancia",
+   "meaning": "discrepancy"
+  },
+  {
+   "text": "ambigüedad",
+   "meaning": "ambiguity"
+  },
+  {
+   "text": "intención",
+   "meaning": "intention"
+  },
+  {
+   "text": "formulación",
+   "meaning": "wording"
+  },
+  {
+   "text": "interpretación",
+   "meaning": "interpretation"
+  },
+  {
+   "text": "anotación",
+   "meaning": "entry / note"
+  }
+ ],
+ "support": [
+  {
+   "text": "«Yo nunca me meto en asuntos ajenos», dijo el vecino, y volvió a comprobar quién entraba en el departamento de enfrente.",
+   "meaning": "The neighbour says he never interferes in others’ affairs and again checks who entered the opposite apartment.",
+   "context": "«Yo nunca me meto en asuntos ajenos», dijo el vecino, y volvió a comprobar quién entraba en el departamento de enfrente.",
+   "source": "reading"
+  },
+  {
+   "text": "Llamaba a su cuaderno una ayuda para la memoria: al fin y al cabo, nadie puede recordarlo todo.",
+   "meaning": "He called his notebook a memory aid: after all, nobody can remember everything.",
+   "context": "Llamaba a su cuaderno una ayuda para la memoria: al fin y al cabo, nadie puede recordarlo todo.",
+   "source": "reading"
+  },
+  {
+   "text": "Cuando alguien le preguntaba por qué necesitaba conocer los nombres de las visitas, sonreía apenas: «El orden nos beneficia a todos».",
+   "meaning": "When asked why he needed visitors’ names, he barely smiled and said order benefits everyone.",
+   "context": "Cuando alguien le preguntaba por qué necesitaba conocer los nombres de las visitas, sonreía apenas: «El orden nos beneficia a todos».",
+   "source": "reading"
+  },
+  {
+   "text": "Una noche llamó a su puerta una nueva vecina.",
+   "meaning": "One night a new neighbour knocked on his door.",
+   "context": "Una noche llamó a su puerta una nueva vecina.",
+   "source": "reading"
+  },
+  {
+   "text": "Quería saber si había visto a su padre, que había salido a caminar y no había vuelto a la hora acordada.",
+   "meaning": "She wanted to know whether he had seen her father, who had gone for a walk and not returned at the agreed time.",
+   "context": "Quería saber si había visto a su padre, que había salido a caminar y no había vuelto a la hora acordada.",
+   "source": "reading"
+  },
+  {
+   "text": "El vecino indicó enseguida qué dirección había tomado y qué abrigo llevaba.",
+   "meaning": "The neighbour immediately indicated which way he had gone and what coat he was wearing.",
+   "context": "El vecino indicó enseguida qué dirección había tomado y qué abrigo llevaba.",
+   "source": "reading"
+  },
+  {
+   "text": "La mujer le dio las gracias.",
+   "meaning": "The woman thanked him.",
+   "context": "La mujer le dio las gracias.",
+   "source": "reading"
+  },
+  {
+   "text": "Al cerrar la puerta, miró satisfecho el cuaderno, pero por primera vez dejó sin terminar la anotación del día.",
+   "meaning": "Closing the door, he looked at the notebook with satisfaction but for the first time left that day’s entry unfinished.",
+   "context": "Al cerrar la puerta, miró satisfecho el cuaderno, pero por primera vez dejó sin terminar la anotación del día.",
+   "source": "reading"
+  },
+  {
+   "text": "Este fragmento original impide dividir al personaje de forma sencilla entre observador bondadoso y entrometido malicioso.",
+   "meaning": "This original excerpt prevents a simple division between a kindly observer and a malicious busybody.",
+   "context": "Este fragmento original impide dividir al personaje de forma sencilla entre observador bondadoso y entrometido malicioso.",
+   "source": "reading"
+  },
+  {
+   "text": "Su afirmación de no intervenir queda complicada por sus actos, y la frase sobre el orden suena a justificación propia.",
+   "meaning": "His acts complicate his claim not to interfere, and the phrase about order sounds self-justifying.",
+   "context": "Su afirmación de no intervenir queda complicada por sus actos, y la frase sobre el orden suena a justificación propia.",
+   "source": "reading"
+  },
+  {
+   "text": "Sin embargo, la ayuda concreta impide afirmar que observar se presente únicamente como un defecto inútil.",
+   "meaning": "However, the concrete help prevents claiming observation is presented only as a useless flaw.",
+   "context": "Sin embargo, la ayuda concreta impide afirmar que observar se presente únicamente como un defecto inútil.",
+   "source": "reading"
+  },
+  {
+   "text": "La anotación incompleta podría sugerir una duda, pero también una vacilación momentánea que el narrador no explica.",
+   "meaning": "The unfinished entry could suggest doubt, but also a momentary hesitation the narrator does not explain.",
+   "context": "La anotación incompleta podría sugerir una duda, pero también una vacilación momentánea que el narrador no explica.",
+   "source": "reading"
+  },
+  {
+   "text": "Una interpretación fundada debería conservar esa apertura, en vez de atribuir al personaje una transformación moral inequívoca que el texto no anuncia.",
+   "meaning": "A grounded interpretation should preserve this openness instead of attributing an unequivocal moral transformation the text does not announce.",
+   "context": "Una interpretación fundada debería conservar esa apertura, en vez de atribuir al personaje una transformación moral inequívoca que el texto no anuncia.",
+   "source": "reading"
+  },
+  {
+   "text": "Un lector sostuvo que la anotación incompleta muestra claramente una conversión moral.",
+   "meaning": "One reader claimed the unfinished entry clearly shows a moral conversion.",
+   "context": "Un lector sostuvo que la anotación incompleta muestra claramente una conversión moral.",
+   "source": "listen"
+  },
+  {
+   "text": "Comprendo esa lectura, pero me parece demasiado categórica.",
+   "meaning": "I understand that reading but find it too categorical.",
+   "context": "Comprendo esa lectura, pero me parece demasiado categórica.",
+   "source": "listen"
+  },
+  {
+   "text": "Vemos una acción distinta, no sabemos si se convertirá en un hábito nuevo.",
+   "meaning": "We see a different action, but do not know whether it will become a new habit.",
+   "context": "Vemos una acción distinta, no sabemos si se convertirá en un hábito nuevo.",
+   "source": "listen"
+  },
+  {
+   "text": "Otra lectora interpretó el episodio entero como una justificación de la vigilancia: las notas ayudaron a la vecina.",
+   "meaning": "Another reader interpreted the whole episode as justification for surveillance: the notes helped the neighbour.",
+   "context": "Otra lectora interpretó el episodio entero como una justificación de la vigilancia: las notas ayudaron a la vecina.",
+   "source": "listen"
+  },
+  {
+   "text": "Esa lectura también tiene apoyo, pero no explica la discrepancia inicial entre las palabras y la conducta.",
+   "meaning": "That reading also has support, but does not explain the initial discrepancy between words and conduct.",
+   "context": "Esa lectura también tiene apoyo, pero no explica la discrepancia inicial entre las palabras y la conducta.",
+   "source": "listen"
+  },
+  {
+   "text": "Me resulta más convincente entender la ayuda como una prueba para la imagen que el personaje tiene de sí mismo, no como un veredicto definitivo.",
+   "meaning": "I find it more convincing to understand the help as a test of the character’s self-image, not a final verdict.",
+   "context": "Me resulta más convincente entender la ayuda como una prueba para la imagen que el personaje tiene de sí mismo, no como un veredicto definitivo.",
+   "source": "listen"
+  },
+  {
+   "text": "Puede seguir justificándose; aun así, al lector le cuesta más aceptar una historia de orden exclusivamente beneficioso.",
+   "meaning": "He may continue justifying himself; nevertheless the reader finds an exclusively beneficial story of order harder to accept.",
+   "context": "Puede seguir justificándose; aun así, al lector le cuesta más aceptar una historia de orden exclusivamente beneficioso.",
+   "source": "listen"
+  },
+  {
+   "text": "Es importante no hacer depender la conclusión de una supuesta intención conocida del autor.",
+   "meaning": "The conclusion should not depend on supposedly known authorial intention.",
+   "context": "Es importante no hacer depender la conclusión de una supuesta intención conocida del autor.",
+   "source": "listen"
+  },
+  {
+   "text": "La sostiene la estructura: la descripción inicial de sí mismo, su complicación concreta y la falta de cierre que permanece al final.",
+   "meaning": "The structure supports it: the opening self-description, its concrete complication and the lack of closure remaining at the end.",
+   "context": "La sostiene la estructura: la descripción inicial de sí mismo, su complicación concreta y la falta de cierre que permanece al final.",
+   "source": "listen"
+  },
+  {
+   "text": "¿En qué apoyaría una lectura diferente?",
+   "meaning": "What would support another reading?",
+   "context": "¿En qué apoyaría una lectura diferente?",
+   "source": "partner"
+  },
+  {
+   "text": "Explique su interpretación a un lector que discrepa.",
+   "meaning": "Explain your reading to someone who disagrees.",
+   "context": "Explique su interpretación a un lector que discrepa.",
+   "source": "partner"
+  }
+ ],
+ "transfer": {
+  "title": "Interpret another critical reading",
+  "documentKind": "A literary commentary engaging a credible alternative",
+  "variants": [
+   {
+    "id": "conversion-reading-qualified",
+    "text": "Un lector sostuvo que la anotación incompleta muestra claramente una conversión moral. Comprendo esa lectura, pero me parece demasiado categórica. Vemos una acción distinta, no sabemos si se convertirá en un hábito nuevo. Otra lectora interpretó el episodio entero como una justificación de la vigilancia: las notas ayudaron a la vecina. Esa lectura también tiene apoyo, pero no explica la discrepancia inicial entre las palabras y la conducta. Me resulta más convincente entender la ayuda como una prueba para la imagen que el personaje tiene de sí mismo, no como un veredicto definitivo. Es importante no hacer depender la conclusión de una supuesta intención conocida del autor. La sostiene la estructura: la descripción inicial de sí mismo, su complicación concreta y la falta de cierre que permanece al final.",
+    "questions": [
+     {
+      "prompt": "Why is a definite conversion reading qualified?",
+      "options": [
+       "An unfinished entry is not a demonstrated lasting change of habit",
+       "The text provides no changed action at all",
+       "The narrator explicitly announces the character’s private intention"
+      ],
+      "answer": 0,
+      "model": "no sabemos si se convertirá en un hábito nuevo.",
+      "explanation": "One changed action supports a possibility but does not establish a permanent transformation."
+     },
+     {
+      "prompt": "What limit is identified in the surveillance-justification reading?",
+      "options": [
+       "It cannot account for the fact that the notes helped",
+       "It overlooks the opening discrepancy between words and behaviour",
+       "It proves that no alternative reading has textual support"
+      ],
+      "answer": 1,
+      "model": "no explica la discrepancia inicial entre las palabras y la conducta.",
+      "explanation": "The reader’s useful counterpoint is retained, but it does not explain the whole structure."
+     },
+     {
+      "prompt": "What grounds the preferred interpretation?",
+      "options": [
+       "Knowledge of the author’s private intentions",
+       "The rule that every unresolved ending permits any reading",
+       "The text’s self-description, complication and lack of closure"
+      ],
+      "answer": 2,
+      "model": "la estructura: la descripción inicial de sí mismo",
+      "explanation": "The argument is textual and structured rather than a claim to private knowledge."
+     }
+    ]
+   },
+   {
+    "id": "helpful-observation-not-verdict",
+    "text": "El vecino indicó enseguida qué dirección había tomado y qué abrigo llevaba. La mujer le dio las gracias. La ayuda concreta impide afirmar que observar se presente únicamente como un defecto inútil. Sin embargo, su afirmación de no intervenir queda complicada por sus actos. La frase sobre el orden suena a justificación propia. La anotación incompleta podría sugerir una duda, pero también una vacilación momentánea que el narrador no explica. Una interpretación fundada debería conservar esa apertura, en vez de atribuir al personaje una transformación moral inequívoca. La ambigüedad no justifica cualquier lectura. La interpretación debe apoyarse en la formulación.",
+    "questions": [
+     {
+      "prompt": "What does the helpful episode rule out?",
+      "options": [
+       "The possibility that observation has any troubling aspect",
+       "A reading that observation is presented only as a useless vice",
+       "The possibility of self-justification"
+      ],
+      "answer": 1,
+      "model": "únicamente como un defecto inútil.",
+      "explanation": "Only is decisive: one benefit complicates an exclusively negative description without settling the moral judgement."
+     },
+     {
+      "prompt": "What status does the unfinished entry have?",
+      "options": [
+       "It leaves more than one textually plausible explanation open",
+       "It explicitly proves a permanent conversion",
+       "It establishes that the narrator knows the author’s private plan"
+      ],
+      "answer": 0,
+      "model": "podría sugerir una duda, pero también una vacilación momentánea",
+      "explanation": "The alternatives are qualified possibilities rather than interchangeable established facts."
+     },
+     {
+      "prompt": "What constraint remains on interpretation?",
+      "options": [
+       "No textual detail may challenge a preferred view",
+       "Every unresolved possibility has equal support",
+       "A reading must still be grounded in wording and structure"
+      ],
+      "answer": 2,
+      "model": "La interpretación debe apoyarse en la formulación.",
+      "explanation": "Openness does not eliminate evidential discipline."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Follow another contested literary interpretation",
+  "documentKind": "A spoken reading with a qualified preference and counterargument",
+  "variants": [
+   {
+    "id": "self-image-not-final-verdict",
+    "text": "Otra lectora interpretó el episodio entero como una justificación de la vigilancia: las notas ayudaron a la vecina. Esa lectura también tiene apoyo, pero no explica la discrepancia inicial entre las palabras y la conducta. Me resulta más convincente entender la ayuda como una prueba para la imagen que el personaje tiene de sí mismo, no como un veredicto definitivo. Puede seguir justificándose; aun así, al lector le cuesta más aceptar una historia de orden exclusivamente beneficioso. Es importante no hacer depender la conclusión de una supuesta intención conocida del autor. La sostiene la estructura: la descripción inicial de sí mismo, su complicación concreta y la falta de cierre que permanece al final.",
+    "questions": [
+     {
+      "prompt": "What does the speaker concede to the alternative reading?",
+      "options": [
+       "That the helpful notes provide it some textual support",
+       "That it resolves every discrepancy in the story",
+       "That it establishes the author’s private intention"
+      ],
+      "answer": 0,
+      "model": "Esa lectura también tiene apoyo",
+      "explanation": "Acknowledging support does not remove the criticism about what the reading fails to explain."
+     },
+     {
+      "prompt": "Which preferred emphasis is actually expressed?",
+      "options": [
+       "A proved permanent conversion",
+       "A test of the character’s self-image rather than a final verdict",
+       "A defence of observation without any reservation"
+      ],
+      "answer": 1,
+      "model": "una prueba para la imagen que el personaje tiene de sí mismo",
+      "explanation": "The preference remains an argued interpretation grounded in the episode’s structure."
+     },
+     {
+      "prompt": "What is excluded as the basis of the conclusion?",
+      "options": [
+       "The text’s opening self-description",
+       "The unresolved ending",
+       "Supposed knowledge of private authorial intention"
+      ],
+      "answer": 2,
+      "model": "una supuesta intención conocida del autor.",
+      "explanation": "The speaker locates support in the text rather than inaccessible private knowledge."
+     }
+    ],
+    "voice": "Achernar"
+   },
+   {
+    "id": "useful-help-with-limit",
+    "text": "El vecino indicó enseguida qué dirección había tomado y qué abrigo llevaba. La mujer le dio las gracias. Me resulta más convincente entender la ayuda como una justificación de la vigilancia. Esa lectura también tiene apoyo, pero no explica la discrepancia inicial entre las palabras y la conducta. Su afirmación de no intervenir queda complicada por sus actos, y la frase sobre el orden suena a justificación propia. La interpretación debe apoyarse en la formulación. La ambigüedad no justifica cualquier lectura. La anotación incompleta podría sugerir una duda, pero también una vacilación momentánea que el narrador no explica.",
+    "questions": [
+     {
+      "prompt": "Which emphasis does this different speaker prefer?",
+      "options": [
+       "The helpful episode as support for observation, with a remaining limitation",
+       "A demonstrated permanent conversion of the character",
+       "The claim that observing is exclusively useless"
+      ],
+      "answer": 0,
+      "model": "entender la ayuda como una justificación de la vigilancia.",
+      "explanation": "The speaker’s preference differs from the earlier model; reading fidelity requires following this source rather than choosing a taught preferred opinion."
+     },
+     {
+      "prompt": "What unresolved difficulty does the speaker acknowledge in that preference?",
+      "options": [
+       "The notes provided no useful information",
+       "The opening discrepancy between words and behaviour is not explained",
+       "The narrator explicitly rules out every possible hesitation"
+      ],
+      "answer": 1,
+      "model": "no explica la discrepancia inicial entre las palabras y la conducta.",
+      "explanation": "A qualified preference can acknowledge the strongest challenge to itself."
+     },
+     {
+      "prompt": "What status is given to the unfinished entry?",
+      "options": [
+       "A conclusive verdict in favour of surveillance",
+       "Proof of the author’s intentions",
+       "An open detail permitting doubt or hesitation, still requiring textual support"
+      ],
+      "answer": 2,
+      "model": "podría sugerir una duda, pero también una vacilación momentánea",
+      "explanation": "Neither the preference nor the unresolved ending authorises unlimited interpretation."
+     }
+    ],
+    "voice": "Iapetus"
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Defend a reading under a credible challenge",
+  "goal": "Test the scope of an ending or explain support for another interpretation.",
+  "supportMode": "intent_first",
+  "selectionGuide": "Choose the purpose of your question, then formulate it yourself. A prepared question frame and audio model are optional. Your selection drives the recorded reply; the app does not interpret your voice.",
+  "sourceGuide": "Hear the unit’s familiar message as background. In this exchange, use a question to clarify or challenge the speaker’s arrangement or reasoning. This reuses prepared material.",
+  "questionTitle": "2 · Ask, clarify or challenge",
+  "replyTitle": "3 · Hear the partner’s reply",
+  "questionGuide": "Choose an intention. Ask in your own words before opening a frame if you can. Valid paraphrases are welcome; the app records your practice without grading speech meaning.",
+  "questionRecordingPrompt": "Record a question that achieves the selected intention. You may use your own formulation.",
+  "questionReview": "I replayed my question and checked that it achieved the selected intention clearly.",
+  "questions": [
+   [
+    "ending",
+    "¿El final demuestra que el personaje ha cambiado?",
+    "Does the ending prove the character has changed?"
+   ],
+   [
+    "alternative",
+    "¿En qué apoyaría una lectura diferente?",
+    "What would support another reading?"
+   ]
+  ],
+  "replies": {
+   "ending": "Vemos una acción distinta, no sabemos si se convertirá en un hábito nuevo. La anotación incompleta podría sugerir una duda, pero también una vacilación momentánea.",
+   "alternative": "Las notas ayudaron a la vecina. Pero esa lectura no explica la discrepancia inicial entre las palabras y la conducta. La ambigüedad no justifica cualquier lectura."
+  },
+  "branches": {
+   "ending": {
+    "id": "ending",
+    "question": [
+     "¿El final demuestra que el personaje ha cambiado?",
+     "Does the ending prove the character has changed?"
+    ],
+    "reply": "Vemos una acción distinta, no sabemos si se convertirá en un hábito nuevo. La anotación incompleta podría sugerir una duda, pero también una vacilación momentánea.",
+    "detailQuestion": "What does the ending establish?",
+    "options": [
+     "A permanent conversion is explicitly announced",
+     "No meaningful action changes at all",
+     "A changed action with more than one plausible explanation"
+    ],
+    "answer": 2,
+    "detailModel": "Vemos una acción distinta, no sabemos si se convertirá en un hábito nuevo. La anotación incompleta podría sugerir una duda, pero también una vacilación momentánea.",
+    "responseGoal": "Offer a concise reading grounded in the ending, retaining what one action does not establish about a lasting transformation.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   },
+   "alternative": {
+    "id": "alternative",
+    "question": [
+     "¿En qué apoyaría una lectura diferente?",
+     "What would support another reading?"
+    ],
+    "reply": "Las notas ayudaron a la vecina. Pero esa lectura no explica la discrepancia inicial entre las palabras y la conducta. La ambigüedad no justifica cualquier lectura.",
+    "detailQuestion": "How is the alternative reading treated?",
+    "options": [
+     "It has a concrete supporting detail and an identified limitation",
+     "It is ruled out without any supporting detail",
+     "It proves access to the author’s private intention"
+    ],
+    "answer": 0,
+    "detailModel": "Las notas ayudaron a la vecina. Pero esa lectura no explica la discrepancia inicial entre las palabras y la conducta. La ambigüedad no justifica cualquier lectura.",
+    "responseGoal": "Acknowledge the strongest alternative and defend your emphasis through wording or structure, without claiming knowledge of private authorial intent.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   }
+  }
+ },
+ "preparation": {
+  "C2-literature.writing": {
+   "range": [
+    230,
+    470
+   ],
+   "lines": [
+    {
+     "id": "reading",
+     "goal": "Ground the interpretation in the discrepancy and unresolved detail",
+     "text": "Este fragmento original impide dividir al personaje de forma sencilla entre observador bondadoso y entrometido malicioso. Su afirmación de no intervenir queda complicada por sus actos, y la frase sobre el orden suena a justificación propia. Sin embargo, la ayuda concreta impide afirmar que observar se presente únicamente como un defecto inútil. La anotación incompleta podría sugerir una duda, pero también una vacilación momentánea que el narrador no explica. Una interpretación fundada debería conservar esa apertura, en vez de atribuir al personaje una transformación moral inequívoca que el texto no anuncia.",
+     "why": "The interpretation connects words, conduct, concrete help and the unfinished entry. It preserves the unresolved ending rather than inventing a definitive moral conversion."
+    },
+    {
+     "id": "alternatives",
+     "goal": "Test the preferred reading against credible alternatives",
+     "text": "Un lector sostuvo que la anotación incompleta muestra claramente una conversión moral. Comprendo esa lectura, pero me parece demasiado categórica. Vemos una acción distinta, no sabemos si se convertirá en un hábito nuevo. Otra lectora interpretó el episodio entero como una justificación de la vigilancia: las notas ayudaron a la vecina. Esa lectura también tiene apoyo, pero no explica la discrepancia inicial entre las palabras y la conducta.",
+     "why": "Conversion and justification readings each have textual support and a limitation. Engagement with them strengthens the argument without claiming unlimited interpretive freedom."
+    },
+    {
+     "id": "defence",
+     "goal": "Defend the emphasis through structure rather than supposed authorial intention",
+     "text": "Me resulta más convincente entender la ayuda como una prueba para la imagen que el personaje tiene de sí mismo, no como un veredicto definitivo. Puede seguir justificándose; aun así, al lector le cuesta más aceptar una historia de orden exclusivamente beneficioso. Es importante no hacer depender la conclusión de una supuesta intención conocida del autor. La sostiene la estructura: la descripción inicial de sí mismo, su complicación concreta y la falta de cierre que permanece al final. La ambigüedad no justifica cualquier lectura.",
+     "why": "The preferred emphasis rests on the initial self-description, its complication and the lack of closure. The final qualification rules out treating ambiguity as permission for any interpretation."
+    }
+   ],
+   "id": "C2-literature.writing",
+   "model": "Este fragmento original impide dividir al personaje de forma sencilla entre observador bondadoso y entrometido malicioso. Su afirmación de no intervenir queda complicada por sus actos, y la frase sobre el orden suena a justificación propia. Sin embargo, la ayuda concreta impide afirmar que observar se presente únicamente como un defecto inútil. La anotación incompleta podría sugerir una duda, pero también una vacilación momentánea que el narrador no explica. Una interpretación fundada debería conservar esa apertura, en vez de atribuir al personaje una transformación moral inequívoca que el texto no anuncia.\n\nUn lector sostuvo que la anotación incompleta muestra claramente una conversión moral. Comprendo esa lectura, pero me parece demasiado categórica. Vemos una acción distinta, no sabemos si se convertirá en un hábito nuevo. Otra lectora interpretó el episodio entero como una justificación de la vigilancia: las notas ayudaron a la vecina. Esa lectura también tiene apoyo, pero no explica la discrepancia inicial entre las palabras y la conducta.\n\nMe resulta más convincente entender la ayuda como una prueba para la imagen que el personaje tiene de sí mismo, no como un veredicto definitivo. Puede seguir justificándose; aun así, al lector le cuesta más aceptar una historia de orden exclusivamente beneficioso. Es importante no hacer depender la conclusión de una supuesta intención conocida del autor. La sostiene la estructura: la descripción inicial de sí mismo, su complicación concreta y la falta de cierre que permanece al final. La ambigüedad no justifica cualquier lectura.",
+   "guidance": "Attempt a complete formulation before using the model. Test the strongest alternative, preserve distinctions that would change a decision and choose register for the actual reader. A shorter executive brief should reorganise the reasoning, not merely delete qualifications. The model is one defensible solution, not a required position or proficiency benchmark."
+  }
+ },
+ "pattern": {
+  "explanation": "No necesariamente distinguishes narrator and author without asserting inevitable disagreement. En la medida en que makes an interpretation conditional on its textual support.",
+  "phraseNumbers": [
+   0,
+   4,
+   6
+  ]
+ }
+}

@@ -1,0 +1,742 @@
+{
+ "id": "A2-meals",
+ "band": "A2",
+ "skills": {
+  "id": "A2-meals",
+  "band": "A2",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "A2-meals",
+   "title": "Plan a meal for a group",
+   "focus": "Understand what people want to eat, compare a plan with a changed order and make a practical request.",
+   "phrases": [
+    [
+     "Je ne mange pas de viande.",
+     "I don’t eat meat."
+    ],
+    [
+     "Vous avez des plats sans viande ?",
+     "Do you have dishes without meat?"
+    ],
+    [
+     "Nous voudrions commander pour quatre personnes.",
+     "We would like to order for four people."
+    ],
+    [
+     "La sauce à part, s'il vous plaît.",
+     "The sauce on the side, please."
+    ],
+    [
+     "Il faut attendre combien de temps ?",
+     "How long is the wait?"
+    ],
+    [
+     "Nous pouvons arriver plus tard.",
+     "We can arrive later."
+    ],
+    [
+     "Nos plans ont changé.",
+     "Our plans have changed."
+    ],
+    [
+     "Merci de confirmer la commande.",
+     "Please confirm the order."
+    ]
+   ],
+   "lesson": [
+    "Give the number of people first, then say what each person would like to eat.",
+    "Sans viande tells you that there is no meat, and la sauce à part tells you how to serve the sauce. Neither of them means that somebody has an allergy.",
+    "When you change an order, say what is different and what stays the same."
+   ],
+   "model": "Bonjour, samedi soir, nous voudrions commander le dîner pour quatre personnes. Deux personnes ne mangent pas de viande et voudraient un plat sans viande. Les deux autres voudraient du poulet. Servez la sauce à part pour tout le monde, s'il vous plaît. Nous pouvons arriver à sept heures. S'il faut attendre plus longtemps, prévenez-nous par SMS. Merci de confirmer la commande avant notre arrivée.",
+   "meaning": "The group would like to order dinner for four on Saturday evening. Two people don’t eat meat and would like a dish without meat. The other two would like chicken. The sauce should be served separately for everyone. They can arrive at seven. If the wait is longer, the restaurant should let them know by text message. They would like the order to be confirmed before they arrive.",
+   "questions": [
+    [
+     "How many people need a meal without meat?",
+     [
+      "Two",
+      "Three",
+      "Four"
+     ],
+     0
+    ],
+    [
+     "How should the sauce be served?",
+     [
+      "Only with the chicken",
+      "Separately, for everyone",
+      "On every dish"
+     ],
+     1
+    ],
+    [
+     "What does the group want before they arrive?",
+     [
+      "A different day",
+      "A table outside",
+      "Confirmation of the order"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Say how the number of people or the time has changed.",
+    "Explain which dishes change and which stay the same.",
+    "Ask for confirmation."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "Bonjour, nos plans pour le dîner ont changé. Nous serons cinq, pas quatre, et nous arriverons à sept heures et demie. Trois personnes voudraient un plat sans viande. Nous gardons les deux plats au poulet. Nous voudrions toujours la sauce à part. Pouvez-vous confirmer le nouveau nombre de personnes et l'heure ?",
+  "translation": "The dinner plans have changed. There will be five people, not four, and they will arrive at half past seven. Three people would like a dish without meat. The two chicken dishes stay the same, and the group would still like the sauce served separately. The caller asks the restaurant to confirm the new number of people and the time.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "How many people are coming now?",
+    [
+     "Four",
+     "Five",
+     "Six"
+    ],
+    1
+   ],
+   [
+    "What stays the same?",
+    [
+     "The two chicken dishes",
+     "The arrival time",
+     "The number of dishes without meat"
+    ],
+    0
+   ],
+   [
+    "What is the new arrival time?",
+    [
+     "Seven",
+     "Half past eight",
+     "Half past seven"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "Vous serez combien ?",
+    "How many of you will there be?",
+    "Give the number of people."
+   ],
+   [
+    "Vous avez des préférences pour les plats ?",
+    "Do you have any preferences for the dishes?",
+    "Say what people would like to eat, and how many people it concerns."
+   ],
+   [
+    "Il faut attendre une demi-heure. Ça vous convient ?",
+    "There is a half-hour wait. Does that suit you?",
+    "Accept the wait, or suggest another time and ask for confirmation."
+   ]
+  ],
+  "strategies": [
+   [
+    "Je ne mange pas de viande.",
+    "I don’t eat meat."
+   ],
+   [
+    "Il faut attendre combien de temps ?",
+    "How long is the wait?"
+   ],
+   [
+    "Merci de confirmer la commande.",
+    "Please confirm the order."
+   ]
+  ],
+  "production": [
+   "Explain an order for a group meal and a change to it.",
+   [
+    "Give the number of people.",
+    "Say clearly who would like what.",
+    "Say what changes and ask for confirmation."
+   ]
+  ],
+  "mediation": "Explain the new order to a friend who is coming to the dinner. Give the new number of people, the new time and the number of dishes without meat, and say what stays the same.",
+  "project": {
+   "title": "Update a group order",
+   "audience": "A restaurant",
+   "brief": "Write a message to change an invented order for a group meal.",
+   "goals": [
+    "Say how the number of people or the time has changed.",
+    "Explain which dishes change and which stay the same.",
+    "Ask for confirmation."
+   ],
+   "range": [
+    70,
+    120
+   ]
+  },
+  "language": "fr"
+ },
+ "vocabulary": [
+  {
+   "text": "viande",
+   "meaning": "meat"
+  },
+  {
+   "text": "plats",
+   "meaning": "dishes"
+  },
+  {
+   "text": "personnes",
+   "meaning": "people"
+  },
+  {
+   "text": "sauce",
+   "meaning": "sauce"
+  },
+  {
+   "text": "à part",
+   "meaning": "separately / on the side"
+  },
+  {
+   "text": "attendre",
+   "meaning": "to wait"
+  },
+  {
+   "text": "commande",
+   "meaning": "order"
+  },
+  {
+   "text": "sept heures et demie",
+   "meaning": "half past seven"
+  }
+ ],
+ "support": [
+  {
+   "text": "samedi",
+   "meaning": "Saturday",
+   "context": "Bonjour, samedi soir, nous voudrions commander le dîner pour quatre personnes."
+  },
+  {
+   "text": "soir",
+   "meaning": "evening",
+   "context": "Bonjour, samedi soir, nous voudrions commander le dîner pour quatre personnes."
+  },
+  {
+   "text": "nous voudrions",
+   "meaning": "we would like",
+   "context": "Nous voudrions commander pour quatre personnes."
+  },
+  {
+   "text": "commander",
+   "meaning": "to order",
+   "context": "Nous voudrions commander pour quatre personnes."
+  },
+  {
+   "text": "dîner",
+   "meaning": "dinner",
+   "context": "Bonjour, samedi soir, nous voudrions commander le dîner pour quatre personnes."
+  },
+  {
+   "text": "pour",
+   "meaning": "for",
+   "context": "Nous voudrions commander pour quatre personnes."
+  },
+  {
+   "text": "ne mangent pas",
+   "meaning": "don’t eat, with more than one person",
+   "context": "Deux personnes ne mangent pas de viande et voudraient un plat sans viande."
+  },
+  {
+   "text": "je ne mange pas",
+   "meaning": "I don’t eat",
+   "context": "Je ne mange pas de viande."
+  },
+  {
+   "text": "voudraient",
+   "meaning": "would like, with more than one person",
+   "context": "Deux personnes ne mangent pas de viande et voudraient un plat sans viande."
+  },
+  {
+   "text": "plat",
+   "meaning": "dish",
+   "context": "Deux personnes ne mangent pas de viande et voudraient un plat sans viande."
+  },
+  {
+   "text": "sans",
+   "meaning": "without; the noun follows directly: sans viande",
+   "context": "Vous avez des plats sans viande ?"
+  },
+  {
+   "text": "les deux autres",
+   "meaning": "the other two",
+   "context": "Les deux autres voudraient du poulet."
+  },
+  {
+   "text": "du",
+   "meaning": "some, before a masculine word",
+   "context": "Les deux autres voudraient du poulet."
+  },
+  {
+   "text": "poulet",
+   "meaning": "chicken",
+   "context": "Les deux autres voudraient du poulet."
+  },
+  {
+   "text": "servez",
+   "meaning": "serve, as a polite instruction",
+   "context": "Servez la sauce à part pour tout le monde, s'il vous plaît."
+  },
+  {
+   "text": "tout le monde",
+   "meaning": "everyone (literally “all the world”)",
+   "context": "Servez la sauce à part pour tout le monde, s'il vous plaît."
+  },
+  {
+   "text": "s'il vous plaît",
+   "meaning": "please, to someone you call vous",
+   "context": "La sauce à part, s'il vous plaît."
+  },
+  {
+   "text": "nous pouvons",
+   "meaning": "we can",
+   "context": "Nous pouvons arriver plus tard."
+  },
+  {
+   "text": "arriver",
+   "meaning": "to arrive",
+   "context": "Nous pouvons arriver plus tard."
+  },
+  {
+   "text": "il faut",
+   "meaning": "you have to / it is necessary to",
+   "context": "Il faut attendre combien de temps ?"
+  },
+  {
+   "text": "s'il faut",
+   "meaning": "if it is necessary to: si + il faut",
+   "context": "S'il faut attendre plus longtemps, prévenez-nous par SMS."
+  },
+  {
+   "text": "plus longtemps",
+   "meaning": "longer, for a length of time",
+   "context": "S'il faut attendre plus longtemps, prévenez-nous par SMS."
+  },
+  {
+   "text": "prévenez-nous",
+   "meaning": "let us know, as a polite instruction",
+   "context": "S'il faut attendre plus longtemps, prévenez-nous par SMS."
+  },
+  {
+   "text": "par SMS",
+   "meaning": "by text message",
+   "context": "S'il faut attendre plus longtemps, prévenez-nous par SMS."
+  },
+  {
+   "text": "merci de",
+   "meaning": "please, before a verb in a polite request",
+   "context": "Merci de confirmer la commande."
+  },
+  {
+   "text": "confirmer",
+   "meaning": "to confirm",
+   "context": "Merci de confirmer la commande."
+  },
+  {
+   "text": "avant",
+   "meaning": "before",
+   "context": "Merci de confirmer la commande avant notre arrivée."
+  },
+  {
+   "text": "notre",
+   "meaning": "our",
+   "context": "Merci de confirmer la commande avant notre arrivée."
+  },
+  {
+   "text": "arrivée",
+   "meaning": "arrival",
+   "context": "Merci de confirmer la commande avant notre arrivée."
+  },
+  {
+   "text": "nos",
+   "meaning": "our, before a plural word",
+   "context": "Nos plans ont changé."
+  },
+  {
+   "text": "plans",
+   "meaning": "plans",
+   "context": "Nos plans ont changé."
+  },
+  {
+   "text": "ont changé",
+   "meaning": "have changed",
+   "context": "Nos plans ont changé."
+  },
+  {
+   "text": "nous serons",
+   "meaning": "we will be; nous serons cinq is “there will be five of us”",
+   "context": "Nous serons cinq, pas quatre, et nous arriverons à sept heures et demie."
+  },
+  {
+   "text": "pas",
+   "meaning": "not",
+   "context": "Nous serons cinq, pas quatre, et nous arriverons à sept heures et demie."
+  },
+  {
+   "text": "nous arriverons",
+   "meaning": "we will arrive",
+   "context": "Nous serons cinq, pas quatre, et nous arriverons à sept heures et demie."
+  },
+  {
+   "text": "nous gardons",
+   "meaning": "we are keeping",
+   "context": "Nous gardons les deux plats au poulet."
+  },
+  {
+   "text": "au poulet",
+   "meaning": "with chicken: au (à + le) says what a dish is made with",
+   "context": "Nous gardons les deux plats au poulet."
+  },
+  {
+   "text": "toujours",
+   "meaning": "still, here; it can also mean “always”",
+   "context": "Nous voudrions toujours la sauce à part."
+  },
+  {
+   "text": "pouvez-vous",
+   "meaning": "can you, polite",
+   "context": "Pouvez-vous confirmer le nouveau nombre de personnes et l'heure ?"
+  },
+  {
+   "text": "nouveau",
+   "meaning": "new, before a masculine word",
+   "context": "Pouvez-vous confirmer le nouveau nombre de personnes et l'heure ?"
+  },
+  {
+   "text": "nombre",
+   "meaning": "number, when you count",
+   "context": "Pouvez-vous confirmer le nouveau nombre de personnes et l'heure ?"
+  },
+  {
+   "text": "l'heure",
+   "meaning": "the time",
+   "context": "Pouvez-vous confirmer le nouveau nombre de personnes et l'heure ?"
+  },
+  {
+   "text": "vous avez",
+   "meaning": "you have, polite or to several people",
+   "context": "Vous avez des plats sans viande ?"
+  },
+  {
+   "text": "combien de temps",
+   "meaning": "how long",
+   "context": "Il faut attendre combien de temps ?"
+  },
+  {
+   "text": "plus tard",
+   "meaning": "later",
+   "context": "Nous pouvons arriver plus tard."
+  },
+  {
+   "text": "vous serez",
+   "meaning": "you will be, polite or to several people",
+   "context": "Vous serez combien ?"
+  },
+  {
+   "text": "combien",
+   "meaning": "how many",
+   "context": "Vous serez combien ?"
+  },
+  {
+   "text": "préférences",
+   "meaning": "preferences",
+   "context": "Vous avez des préférences pour les plats ?"
+  },
+  {
+   "text": "une demi-heure",
+   "meaning": "half an hour",
+   "context": "Il faut attendre une demi-heure."
+  },
+  {
+   "text": "ça vous convient",
+   "meaning": "that suits you, polite or to several people",
+   "context": "Ça vous convient ?"
+  }
+ ],
+ "transfer": {
+  "title": "Read a changed group order",
+  "documentKind": "A message to a restaurant about a group order",
+  "variants": [
+   {
+    "id": "five-seven-chicken",
+    "text": "Bonjour, nos plans ont changé. Nous serons cinq, pas quatre. Nous pouvons arriver à sept heures. Trois personnes voudraient un plat sans viande. Nous gardons les deux plats au poulet. Nous voudrions toujours la sauce à part. Merci de confirmer la commande.",
+    "questions": [
+     {
+      "prompt": "How many people are coming now?",
+      "options": [
+       "Four",
+       "Five",
+       "Three"
+      ],
+      "answer": 1,
+      "model": "Nous serons cinq, pas quatre.",
+      "explanation": "Five is the new number. Pas quatre means “not four”, the old number."
+     },
+     {
+      "prompt": "What stays the same in the order?",
+      "options": [
+       "The two chicken dishes and the sauce on the side",
+       "Chicken for everyone",
+       "The number of people"
+      ],
+      "answer": 0,
+      "model": "Nous gardons les deux plats au poulet. Nous voudrions toujours la sauce à part.",
+      "explanation": "Nous gardons means “we are keeping”, and toujours means “still” here."
+     },
+     {
+      "prompt": "What does the writer ask the restaurant to do?",
+      "options": [
+       "Cancel the chicken dishes",
+       "Change the sauce",
+       "Confirm the order"
+      ],
+      "answer": 2,
+      "model": "Merci de confirmer la commande.",
+      "explanation": "Merci de + a verb is a polite request. The restaurant hasn’t answered yet."
+     }
+    ]
+   },
+   {
+    "id": "four-seven-thirty",
+    "text": "Bonjour, samedi soir, nous voudrions commander pour quatre personnes. Deux personnes ne mangent pas de viande. Les deux autres voudraient du poulet. Nous arriverons à sept heures et demie. S'il faut attendre plus longtemps, prévenez-nous par SMS. Merci de confirmer la commande avant notre arrivée.",
+    "questions": [
+     {
+      "prompt": "What would the group like to eat?",
+      "options": [
+       "Chicken for all four people",
+       "Three dishes without meat and two with chicken",
+       "No meat for two people and chicken for the other two"
+      ],
+      "answer": 2,
+      "model": "Deux personnes ne mangent pas de viande. Les deux autres voudraient du poulet.",
+      "explanation": "Two and two make four. The order for five people was in another message."
+     },
+     {
+      "prompt": "When will the group arrive?",
+      "options": [
+       "At half past seven",
+       "At seven",
+       "At half past eight"
+      ],
+      "answer": 0,
+      "model": "Nous arriverons à sept heures et demie.",
+      "explanation": "Et demie adds half an hour: half past seven."
+     },
+     {
+      "prompt": "What should happen if the wait is longer?",
+      "options": [
+       "The restaurant should cancel the order",
+       "The restaurant should send the group a text message",
+       "The group should arrive half an hour later"
+      ],
+      "answer": 1,
+      "model": "S'il faut attendre plus longtemps, prévenez-nous par SMS.",
+      "explanation": "S'il faut attendre means “if we have to wait”. Nobody has said yet that the wait will be longer."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Understand another spoken meal plan",
+  "documentKind": "A change to a group order, or a message from the restaurant",
+  "variants": [
+   {
+    "id": "five-eight-update",
+    "text": "Bonjour, nos plans ont changé. Nous serons cinq, pas quatre, et nous arriverons à huit heures. Trois personnes voudraient un plat sans viande. Nous gardons les deux plats au poulet. Nous voudrions toujours la sauce à part. Merci de confirmer la commande.",
+    "questions": [
+     {
+      "prompt": "How many people are coming, and when?",
+      "options": [
+       "Four people at eight",
+       "Five people at half past seven",
+       "Five people at eight"
+      ],
+      "answer": 2,
+      "model": "Nous serons cinq, pas quatre, et nous arriverons à huit heures.",
+      "explanation": "The new number is five. This message says eight o’clock, not half past seven."
+     },
+     {
+      "prompt": "What stays the same in the order?",
+      "options": [
+       "The two chicken dishes and the sauce on the side",
+       "Chicken for all five people",
+       "The number of people"
+      ],
+      "answer": 0,
+      "model": "Nous gardons les deux plats au poulet. Nous voudrions toujours la sauce à part.",
+      "explanation": "Nous gardons and toujours show what doesn’t change."
+     },
+     {
+      "prompt": "What does the speaker want the restaurant to do?",
+      "options": [
+       "Send a menu",
+       "Confirm the order",
+       "Cancel the meal"
+      ],
+      "answer": 1,
+      "model": "Merci de confirmer la commande.",
+      "explanation": "The speaker asks for confirmation, so the new order isn’t confirmed yet."
+     }
+    ]
+   },
+   {
+    "id": "four-half-hour-wait",
+    "text": "Bonjour, nous avons votre commande pour quatre personnes, samedi soir. Deux personnes ne mangent pas de viande. Les deux autres voudraient du poulet. Il faut attendre une demi-heure. Ça vous convient ? Vous pouvez aussi arriver plus tard.",
+    "questions": [
+     {
+      "prompt": "What is in the order?",
+      "options": [
+       "No meat for two people and chicken for the other two",
+       "Chicken for all four people",
+       "No meat for three people and chicken for two"
+      ],
+      "answer": 0,
+      "model": "Deux personnes ne mangent pas de viande. Les deux autres voudraient du poulet.",
+      "explanation": "The order is for four: two people without meat, and two with chicken."
+     },
+     {
+      "prompt": "What does the restaurant say about the wait?",
+      "options": [
+       "There is no wait",
+       "The wait is half an hour",
+       "The wait is an hour and a half"
+      ],
+      "answer": 1,
+      "model": "Il faut attendre une demi-heure.",
+      "explanation": "Une demi-heure is half an hour. There is no si here: the restaurant says that there is a wait."
+     },
+     {
+      "prompt": "Has the group accepted the wait?",
+      "options": [
+       "Yes, they have agreed to it",
+       "No, they have refused",
+       "We don’t know: the restaurant is asking them"
+      ],
+      "answer": 2,
+      "model": "Ça vous convient ? Vous pouvez aussi arriver plus tard.",
+      "explanation": "Ça vous convient ? asks “does that suit you?”. The restaurant is still waiting for an answer."
+     }
+    ]
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Check a changed group order",
+  "goal": "You work at the restaurant. Check how many people are coming, or what they would like to eat.",
+  "supportMode": "frames_first",
+  "selectionGuide": "Choose a question about the arrangement, record it, then answer your partner. Your choice decides which prepared reply you hear; the app doesn’t interpret your voice.",
+  "sourceGuide": "Listen again to the message you already know from this unit. Then use your question to check one detail with the speaker. This is prepared material.",
+  "questionTitle": "2 · Ask your question",
+  "replyTitle": "3 · Hear your partner’s reply",
+  "questionGuide": "Choose the question you want to ask. Each one gets a different useful answer.",
+  "questionRecordingPrompt": "Record your question. You can use your own words.",
+  "questionReview": "I listened to my question and checked that it clearly asks what I wanted to know.",
+  "questions": [
+   [
+    "group",
+    "Vous serez combien ?",
+    "How many of you will there be?"
+   ],
+   [
+    "preferences",
+    "Vous avez des préférences pour les plats ?",
+    "Do you have any preferences for the dishes?"
+   ]
+  ],
+  "replies": {
+   "group": "Nous serons cinq, pas quatre, et nous arriverons à sept heures et demie.",
+   "preferences": "Trois personnes voudraient un plat sans viande. Nous gardons les deux plats au poulet. Nous voudrions toujours la sauce à part."
+  },
+  "branches": {
+   "group": {
+    "id": "group",
+    "question": [
+     "Vous serez combien ?",
+     "How many of you will there be?"
+    ],
+    "reply": "Nous serons cinq, pas quatre, et nous arriverons à sept heures et demie.",
+    "detailQuestion": "What are the new details?",
+    "options": [
+     "Five people at half past seven",
+     "Four people at seven",
+     "Five people at half past eight"
+    ],
+    "answer": 0,
+    "detailModel": "Nous serons cinq, pas quatre, et nous arriverons à sept heures et demie.",
+    "responseGoal": "Repeat the new number and the new time, then say whether they are possible.",
+    "responseContext": "Answer the reply you actually heard. Keep any time, condition or responsibility it mentions.",
+    "responseReview": "I listened to my answer and checked that it fits this reply and doesn’t change what was said."
+   },
+   "preferences": {
+    "id": "preferences",
+    "question": [
+     "Vous avez des préférences pour les plats ?",
+     "Do you have any preferences for the dishes?"
+    ],
+    "reply": "Trois personnes voudraient un plat sans viande. Nous gardons les deux plats au poulet. Nous voudrions toujours la sauce à part.",
+    "detailQuestion": "What stays the same in the order?",
+    "options": [
+     "Chicken for everyone",
+     "The two chicken dishes and the sauce on the side",
+     "The sauce on every dish"
+    ],
+    "answer": 1,
+    "detailModel": "Trois personnes voudraient un plat sans viande. Nous gardons les deux plats au poulet. Nous voudrions toujours la sauce à part.",
+    "responseGoal": "Repeat the order: three dishes without meat, two with chicken, and the sauce on the side. Don’t add anything the group didn’t say.",
+    "responseContext": "Answer the reply you actually heard. Keep any time, condition or responsibility it mentions.",
+    "responseReview": "I listened to my answer and checked that it fits this reply and doesn’t change what was said."
+   }
+  }
+ },
+ "preparation": {
+  "A2-meals.writing": {
+   "range": [
+    25,
+    90
+   ],
+   "lines": [
+    {
+     "id": "change",
+     "goal": "Give the new number of people and the new time",
+     "text": "Bonjour, nos plans ont changé. Nous serons cinq, pas quatre, et nous arriverons à sept heures et demie.",
+     "why": "Cinq, pas quatre makes the change clear: the new number first, then the old one."
+    },
+    {
+     "id": "meals",
+     "goal": "Say what changes and what stays the same",
+     "text": "Trois personnes voudraient un plat sans viande. Nous gardons les deux plats au poulet. Nous voudrions toujours la sauce à part.",
+     "why": "The number of dishes without meat is new. Nous gardons and toujours show what stays the same."
+    },
+    {
+     "id": "confirm",
+     "goal": "Ask for confirmation",
+     "text": "Pouvez-vous confirmer le nouveau nombre de personnes et l'heure ?",
+     "why": "The restaurant still has to accept the change, so ask for an answer."
+    }
+   ],
+   "id": "A2-meals.writing",
+   "model": "Bonjour, nos plans ont changé. Nous serons cinq, pas quatre, et nous arriverons à sept heures et demie. Trois personnes voudraient un plat sans viande. Nous gardons les deux plats au poulet. Nous voudrions toujours la sauce à part. Pouvez-vous confirmer le nouveau nombre de personnes et l'heure ?",
+   "guidance": "Connect the useful details: explain a reason, make the change clear and give the reader a next step. The suggested length is practice guidance, not a CEFR requirement."
+  }
+ },
+ "pattern": {
+  "explanation": "After ne… pas, du, de la and des usually become de: je mange de la viande, but je ne mange pas de viande. Le, la and les don’t change: je n'aime pas la viande. After sans, the noun comes directly: sans viande. À part means “separately”: la sauce à part is a request about serving and doesn’t mean that somebody has an allergy.",
+  "phraseNumbers": [
+   0,
+   1,
+   3
+  ]
+ }
+}

@@ -1,5 +1,7 @@
 /* Original fictional readings. Every source sentence is prepared before whole-text practice. */
 (()=>{'use strict';
+if(window.WordamiCourseContent){const units={};for(const u of WordamiCourseContent.units.filter(u=>u.extended)){units[u.id]=u.extended;const plans=window.WordamiLearningDesign?.units[u.id];if(plans)for(const skill of ['reading','mediation','writing'])plans.outcomes[skill].relatedPracticeIds=[...(plans.outcomes[skill].relatedPracticeIds||[]),'extended.'+u.id+'.'+skill];}
+ window.WordamiExtendedReadingContent=Object.freeze({version:1,scope:'Prepared longer texts, purposeful notes and self-reviewed source-based briefs; no independent proficiency grade',units});return;}
 if(!['lt','es'].includes(LANG.code))return; // written for these two courses only
 const lt=LANG.code==='lt';
 const rows=lt?[

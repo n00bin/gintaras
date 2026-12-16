@@ -52,7 +52,7 @@ function contextFor(unit,text){
 }
 const units={};
 for(const [index,unit] of (course.units||course.levels).entries()){
- const band=unit.band||unit.id,profile=profiles[band],pattern=patterns[unit.id];
+ const band=unit.band||unit.id,profile=profiles[band],own=window.WordamiCourseContent?.units.find(u=>u.id===unit.id)?.pattern,pattern=own?[[own.explanation,own.explanation],own.phraseNumbers]:patterns[unit.id];
  if(!profile||!pattern)continue;
  units[unit.id]={id:unit.id,band,prerequisite:index?(course.units||course.levels)[index-1].id:null,
   goal:unit.focus||profile.production,

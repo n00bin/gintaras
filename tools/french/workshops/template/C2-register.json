@@ -1,0 +1,614 @@
+{
+ "id": "C2-register",
+ "band": "C2",
+ "skills": {
+  "id": "C2-register",
+  "band": "C2",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "C2-register",
+   "title": "Change register without changing force",
+   "focus": "Reformulate for different audiences while preserving conditions, responsibility and the force of a decision.",
+   "phrases": [
+    [
+     "El tono cortés no elimina el requisito.",
+     "A courteous tone does not remove the requirement."
+    ],
+    [
+     "La suavidad de la formulación no supone renunciar a la condición.",
+     "Soft wording does not abandon the condition."
+    ],
+    [
+     "Hay que conservar la estructura lógica de la decisión.",
+     "The decision’s logical structure must be preserved."
+    ],
+    [
+     "La reducción no debería modificar el compromiso.",
+     "Shortening should not change the commitment."
+    ],
+    [
+     "En este contexto la insinuación se precisa con una afirmación explícita.",
+     "In this context an implication is clarified explicitly."
+    ],
+    [
+     "No debe presentarse una intención inferida como un hecho citado.",
+     "An inferred intention must not be presented as a quoted fact."
+    ],
+    [
+     "Un lector distinto necesita otra explicación.",
+     "A different reader needs a different explanation."
+    ],
+    [
+     "El contenido esencial se mantiene aunque cambie el registro.",
+     "The essential content remains while register changes."
+    ]
+   ],
+   "lesson": [
+    "Do not infer the force of a polite phrase from wording alone when the surrounding context supplies an explicit decision.",
+    "A short public version can omit procedural detail, but must retain any condition that changes the outcome.",
+    "Separate quoted words, contextual inference and your own proposed reformulation."
+   ],
+   "model": "La presidenta de un comité ficticio comenta un informe: «Quizá convendría reconsiderar el fundamento de esta conclusión». La frase aislada no permite decidir con seguridad si ofrece una sugerencia opcional o formula con prudencia una objeción sustancial. Sin embargo, a continuación precisa: «No aprobaremos la conclusión hasta que se distinga el beneficio observado de la causa supuesta». En ese contexto, la cortesía de la primera frase no elimina la condición de la segunda. Al redactar una nota pública sería engañoso decir que el comité solo sugirió un retoque estilístico opcional. También sería inexacto afirmar que rechazó definitivamente todo el informe. La decisión es condicional: se pospone la aprobación de la conclusión hasta resolver un problema concreto de fundamentación. Puede cambiarse el registro según el lector. El equipo necesita saber exactamente qué corregir; el público necesita comprender la decisión y su condición. Ninguna versión debería omitir aquello de lo que depende el siguiente paso. La calidad de la reformulación no se mide solo por su fluidez, sino por conservar la relación entre observación, requisito y posible aprobación.",
+   "meaning": "A fictional chair first makes a polite suggestion to reconsider support for a conclusion, then explicitly withholds approval until observed benefit is distinguished from assumed cause. Context clarifies the force. Neither an optional stylistic edit nor permanent rejection accurately represents the conditional decision. Team and public versions may differ in register but must preserve the requirement and its relation to possible approval.",
+   "questions": [
+    [
+     "What clarifies the force of the first polite comment?",
+     [
+      "The explicit condition that follows",
+      "A universal rule that polite suggestions are always mandatory",
+      "The report’s length"
+     ],
+     0
+    ],
+    [
+     "Which summary overstates rejection?",
+     [
+      "Approval of the conclusion is postponed pending clarification",
+      "The entire report has been permanently rejected",
+      "The reasoning needs correction"
+     ],
+     1
+    ],
+    [
+     "What should both audience versions preserve?",
+     [
+      "Exactly the same number of words",
+      "Every technical term regardless of audience",
+      "The condition governing the decision"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Use different detail and register for the two readers.",
+    "Preserve the condition and avoid inventing intent.",
+    "Distinguish promised reconsideration from guaranteed approval."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "Para el público propondría decir que el comité solicita precisar el fundamento de la conclusión y retomará la decisión sobre su aprobación después de la revisión. El correo interno necesita más detalle: debe identificar el párrafo que presenta un cambio observado como causa probada y quién lo revisará. También hay que evitar inventar una promesa. La corrección no garantiza por sí sola la aprobación, porque el comité aún deberá valorar si resulta suficiente. Por eso «aprobaremos después de corregir» sería demasiado fuerte. «Retomaremos la cuestión de la aprobación después de la revisión» sería más preciso. La salvedad puede parecer pequeña, pero distingue el compromiso de volver a examinar del compromiso de aceptar. Al abreviar, debemos conservar precisamente esas diferencias que modifican la decisión.",
+  "translation": "A public version should say the committee requests better support and will revisit approval after revision. An internal version should identify the paragraph and responsible reviewer. Revision does not guarantee approval: reconsidering is not promising acceptance. A concise reformulation must preserve that decision-changing distinction.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "Why is “we will approve after revision” too strong?",
+    [
+     "It is too long",
+     "Revision still needs to be judged sufficient",
+     "The committee has promised never to read it"
+    ],
+    1
+   ],
+   [
+    "What additional detail belongs in the internal version?",
+    [
+     "The paragraph and responsible reviewer",
+     "A fabricated promise of approval",
+     "An assertion that the issue is only style"
+    ],
+    0
+   ],
+   [
+    "What distinction must survive shortening?",
+    [
+     "Friendly versus unfriendly punctuation",
+     "Old versus new document titles",
+     "Reconsideration versus guaranteed acceptance"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "¿La observación cortés era opcional en este contexto?",
+    "Was the courteous comment optional in this context?",
+    "Use the explicit surrounding condition rather than a universal assumption about polite language."
+   ],
+   [
+    "¿Cómo presentaría esta decisión al público?",
+    "How would you present the decision publicly?",
+    "Give a concise account preserving the conditional status."
+   ],
+   [
+    "¿Y qué escribiría exactamente al equipo responsable de la revisión?",
+    "What exactly would you write to the team responsible for revision?",
+    "Specify the next action without inventing guaranteed approval."
+   ]
+  ],
+  "strategies": [
+   [
+    "El tono cortés no elimina el requisito.",
+    "A courteous tone does not remove the requirement."
+   ],
+   [
+    "En este contexto la insinuación se precisa con una afirmación explícita.",
+    "In this context an implication is clarified explicitly."
+   ],
+   [
+    "El contenido esencial se mantiene aunque cambie el registro.",
+    "The essential content remains while register changes."
+   ]
+  ],
+  "production": [
+   "Reformulate a conditional committee decision for two audiences.",
+   [
+    "Separate quoted wording from contextual interpretation.",
+    "Adapt detail and register to each audience.",
+    "Preserve the distinction between reconsideration and acceptance."
+   ]
+  ],
+  "mediation": "Explain why the written decision and spoken wording advice allow different registers but do not permit a promise of automatic approval.",
+  "project": {
+   "title": "Two registers, one decision",
+   "audience": "A project team and the public",
+   "brief": "Write a short public notice and a separate internal note about the same fictional decision.",
+   "goals": [
+    "Use different detail and register for the two readers.",
+    "Preserve the condition and avoid inventing intent.",
+    "Distinguish promised reconsideration from guaranteed approval."
+   ],
+   "range": [
+    330,
+    480
+   ]
+  },
+  "language": "es"
+ },
+ "vocabulary": [
+  {
+   "text": "registro",
+   "meaning": "register"
+  },
+  {
+   "text": "tono",
+   "meaning": "tone"
+  },
+  {
+   "text": "requisito",
+   "meaning": "requirement"
+  },
+  {
+   "text": "condición",
+   "meaning": "condition"
+  },
+  {
+   "text": "fundamento",
+   "meaning": "justification"
+  },
+  {
+   "text": "aprobación",
+   "meaning": "approval"
+  },
+  {
+   "text": "compromiso",
+   "meaning": "commitment"
+  },
+  {
+   "text": "salvedad",
+   "meaning": "qualification / caveat"
+  }
+ ],
+ "support": [
+  {
+   "text": "La presidenta de un comité ficticio comenta un informe: «Quizá convendría reconsiderar el fundamento de esta conclusión».",
+   "meaning": "A fictional committee chair comments on a report, politely suggesting reconsideration of the conclusion’s support.",
+   "context": "La presidenta de un comité ficticio comenta un informe: «Quizá convendría reconsiderar el fundamento de esta conclusión».",
+   "source": "reading"
+  },
+  {
+   "text": "La frase aislada no permite decidir con seguridad si ofrece una sugerencia opcional o formula con prudencia una objeción sustancial.",
+   "meaning": "The isolated phrase does not establish an optional suggestion or a carefully phrased substantial objection.",
+   "context": "La frase aislada no permite decidir con seguridad si ofrece una sugerencia opcional o formula con prudencia una objeción sustancial.",
+   "source": "reading"
+  },
+  {
+   "text": "Sin embargo, a continuación precisa: «No aprobaremos la conclusión hasta que se distinga el beneficio observado de la causa supuesta».",
+   "meaning": "However, she then explicitly withholds approval until observed benefit is distinguished from assumed cause.",
+   "context": "Sin embargo, a continuación precisa: «No aprobaremos la conclusión hasta que se distinga el beneficio observado de la causa supuesta».",
+   "source": "reading"
+  },
+  {
+   "text": "En ese contexto, la cortesía de la primera frase no elimina la condición de la segunda.",
+   "meaning": "In that context the first phrase’s courtesy does not remove the second phrase’s condition.",
+   "context": "En ese contexto, la cortesía de la primera frase no elimina la condición de la segunda.",
+   "source": "reading"
+  },
+  {
+   "text": "Al redactar una nota pública sería engañoso decir que el comité solo sugirió un retoque estilístico opcional.",
+   "meaning": "A public note would be misleading if it said the committee only suggested an optional stylistic edit.",
+   "context": "Al redactar una nota pública sería engañoso decir que el comité solo sugirió un retoque estilístico opcional.",
+   "source": "reading"
+  },
+  {
+   "text": "También sería inexacto afirmar que rechazó definitivamente todo el informe.",
+   "meaning": "It would also be inaccurate to say the entire report was finally rejected.",
+   "context": "También sería inexacto afirmar que rechazó definitivamente todo el informe.",
+   "source": "reading"
+  },
+  {
+   "text": "La decisión es condicional: se pospone la aprobación de la conclusión hasta resolver un problema concreto de fundamentación.",
+   "meaning": "The decision is conditional: approval is postponed until a specific support problem is resolved.",
+   "context": "La decisión es condicional: se pospone la aprobación de la conclusión hasta resolver un problema concreto de fundamentación.",
+   "source": "reading"
+  },
+  {
+   "text": "Puede cambiarse el registro según el lector.",
+   "meaning": "Register can change according to the reader.",
+   "context": "Puede cambiarse el registro según el lector.",
+   "source": "reading"
+  },
+  {
+   "text": "El equipo necesita saber exactamente qué corregir; el público necesita comprender la decisión y su condición.",
+   "meaning": "The team needs to know exactly what to correct; the public needs to understand the decision and its condition.",
+   "context": "El equipo necesita saber exactamente qué corregir; el público necesita comprender la decisión y su condición.",
+   "source": "reading"
+  },
+  {
+   "text": "Ninguna versión debería omitir aquello de lo que depende el siguiente paso.",
+   "meaning": "Neither version should omit what the next step depends on.",
+   "context": "Ninguna versión debería omitir aquello de lo que depende el siguiente paso.",
+   "source": "reading"
+  },
+  {
+   "text": "La calidad de la reformulación no se mide solo por su fluidez, sino por conservar la relación entre observación, requisito y posible aprobación.",
+   "meaning": "Reformulation quality is measured not only by fluency but by preserving the relationship between observation, requirement and possible approval.",
+   "context": "La calidad de la reformulación no se mide solo por su fluidez, sino por conservar la relación entre observación, requisito y posible aprobación.",
+   "source": "reading"
+  },
+  {
+   "text": "Para el público propondría decir que el comité solicita precisar el fundamento de la conclusión y retomará la decisión sobre su aprobación después de la revisión.",
+   "meaning": "For the public I would say the committee requests more precise support for the conclusion and will revisit approval after revision.",
+   "context": "Para el público propondría decir que el comité solicita precisar el fundamento de la conclusión y retomará la decisión sobre su aprobación después de la revisión.",
+   "source": "listen"
+  },
+  {
+   "text": "El correo interno necesita más detalle: debe identificar el párrafo que presenta un cambio observado como causa probada y quién lo revisará.",
+   "meaning": "The internal email needs more detail: identify the paragraph presenting an observed change as proven cause and who will review it.",
+   "context": "El correo interno necesita más detalle: debe identificar el párrafo que presenta un cambio observado como causa probada y quién lo revisará.",
+   "source": "listen"
+  },
+  {
+   "text": "También hay que evitar inventar una promesa.",
+   "meaning": "We must also avoid inventing a promise.",
+   "context": "También hay que evitar inventar una promesa.",
+   "source": "listen"
+  },
+  {
+   "text": "La corrección no garantiza por sí sola la aprobación, porque el comité aún deberá valorar si resulta suficiente.",
+   "meaning": "Correction alone does not guarantee approval because the committee still has to assess whether it is sufficient.",
+   "context": "La corrección no garantiza por sí sola la aprobación, porque el comité aún deberá valorar si resulta suficiente.",
+   "source": "listen"
+  },
+  {
+   "text": "«Retomaremos la cuestión de la aprobación después de la revisión» sería más preciso.",
+   "meaning": "We will revisit the approval question after revision would be more precise.",
+   "context": "«Retomaremos la cuestión de la aprobación después de la revisión» sería más preciso.",
+   "source": "listen"
+  },
+  {
+   "text": "La salvedad puede parecer pequeña, pero distingue el compromiso de volver a examinar del compromiso de aceptar.",
+   "meaning": "The qualification may seem small, but distinguishes a commitment to re-examine from a commitment to accept.",
+   "context": "La salvedad puede parecer pequeña, pero distingue el compromiso de volver a examinar del compromiso de aceptar.",
+   "source": "listen"
+  },
+  {
+   "text": "Al abreviar, debemos conservar precisamente esas diferencias que modifican la decisión.",
+   "meaning": "When abbreviating, we must preserve precisely the differences that change the decision.",
+   "context": "Al abreviar, debemos conservar precisamente esas diferencias que modifican la decisión.",
+   "source": "listen"
+  },
+  {
+   "text": "¿Cómo presentaría esta decisión al público?",
+   "meaning": "How would you present the decision publicly?",
+   "context": "¿Cómo presentaría esta decisión al público?",
+   "source": "partner"
+  },
+  {
+   "text": "¿Y qué escribiría exactamente al equipo responsable de la revisión?",
+   "meaning": "What exactly would you write to the team responsible for revision?",
+   "context": "¿Y qué escribiría exactamente al equipo responsable de la revisión?",
+   "source": "partner"
+  }
+ ],
+ "transfer": {
+  "title": "Preserve the force of another decision",
+  "documentKind": "A committee statement and a proposed public reformulation",
+  "variants": [
+   {
+    "id": "review-not-guaranteed-approval",
+    "text": "El comité solicita precisar el fundamento de la conclusión. Retomaremos la cuestión de la aprobación después de la revisión. La corrección no garantiza por sí sola la aprobación, porque el comité aún deberá valorar si resulta suficiente. Por eso «aprobaremos después de corregir» sería demasiado fuerte. La salvedad puede parecer pequeña, pero distingue el compromiso de volver a examinar del compromiso de aceptar. El equipo necesita saber exactamente qué corregir; el público necesita comprender la decisión y su condición. Ninguna versión debería omitir aquello de lo que depende el siguiente paso. Al abreviar, debemos conservar precisamente esas diferencias que modifican la decisión.",
+    "questions": [
+     {
+      "prompt": "What commitment is made in this version?",
+      "options": [
+       "To reconsider approval after revision",
+       "To approve automatically after any correction",
+       "To reject the entire report permanently"
+      ],
+      "answer": 0,
+      "model": "Retomaremos la cuestión de la aprobación después de la revisión.",
+      "explanation": "Returning to a question does not decide its outcome."
+     },
+     {
+      "prompt": "Why would will approve after correction be inaccurate here?",
+      "options": [
+       "It changes the planned review into a guaranteed favourable outcome",
+       "It preserves the stated commitment exactly",
+       "It makes the correction sound unnecessary"
+      ],
+      "answer": 0,
+      "model": "La corrección no garantiza por sí sola la aprobación",
+      "explanation": "The shorter phrase strengthens the commitment beyond what was made."
+     },
+     {
+      "prompt": "What may change between internal and public versions?",
+      "options": [
+       "Whether the approval is guaranteed",
+       "Detail and register, while the decision’s condition remains",
+       "Whether the requirement existed at all"
+      ],
+      "answer": 1,
+      "model": "El equipo necesita saber exactamente qué corregir; el público necesita comprender la decisión y su condición.",
+      "explanation": "Audience adaptation can change presentation without changing the logical force."
+     }
+    ]
+   },
+   {
+    "id": "explicit-approval-after-revision",
+    "text": "La presidenta de un comité comenta un informe: «Quizá convendría reconsiderar el fundamento de esta conclusión». Sin embargo, el comité precisa: «Aprobaremos después de corregir». En este contexto la insinuación se precisa con una afirmación explícita. La reducción no debería modificar el compromiso. También sería inexacto afirmar que rechazó definitivamente todo el informe. Puede cambiarse el registro según el lector. Ninguna versión debería omitir aquello de lo que depende el siguiente paso. El tono cortés no elimina el requisito. El contenido esencial se mantiene aunque cambie el registro.",
+    "questions": [
+     {
+      "prompt": "What is explicitly committed in this different source?",
+      "options": [
+       "Only a new discussion, with no promised outcome",
+       "Approval after correction",
+       "An unconditional approval already issued"
+      ],
+      "answer": 1,
+      "model": "«Aprobaremos después de corregir».",
+      "explanation": "Unlike the earlier source, this one explicitly makes the stronger conditional promise. Faithful interpretation must not weaken it automatically."
+     },
+     {
+      "prompt": "What remains a condition rather than an accomplished fact?",
+      "options": [
+       "The correction before approval",
+       "Permanent rejection of every part of the report",
+       "The committee having no expressed position"
+      ],
+      "answer": 0,
+      "model": "después de corregir",
+      "explanation": "The source promises a favourable next outcome conditionally; it does not say the condition has already been fulfilled."
+     },
+     {
+      "prompt": "What does this case show about polite wording?",
+      "options": [
+       "It always makes every subsequent statement optional",
+       "It always means permanent rejection",
+       "Its force must be read with the explicit surrounding statement"
+      ],
+      "answer": 2,
+      "model": "la insinuación se precisa con una afirmación explícita.",
+      "explanation": "Neither politeness nor a rule learned from another source can replace reading the actual commitment."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Follow the exact force of a spoken commitment",
+  "documentKind": "A spoken committee explanation with contrasting commitment levels",
+  "variants": [
+   {
+    "id": "reconsider-not-accept",
+    "text": "El comité solicita precisar el fundamento de la conclusión. El correo interno necesita más detalle: debe identificar el párrafo que presenta un cambio observado como causa probada y quién lo revisará. También hay que evitar inventar una promesa. La corrección no garantiza por sí sola la aprobación, porque el comité aún deberá valorar si resulta suficiente. Por eso «aprobaremos después de corregir» sería demasiado fuerte. «Retomaremos la cuestión de la aprobación después de la revisión» sería más preciso. La salvedad distingue el compromiso de volver a examinar del compromiso de aceptar.",
+    "questions": [
+     {
+      "prompt": "What does the internal communication need beyond the public message?",
+      "options": [
+       "Identification of the problematic paragraph and who will review it",
+       "A stronger promise of guaranteed approval",
+       "A claim that the committee rejected every conclusion permanently"
+      ],
+      "answer": 0,
+      "model": "el párrafo que presenta un cambio observado como causa probada y quién lo revisará.",
+      "explanation": "The extra detail concerns an actionable revision, not a stronger commitment."
+     },
+     {
+      "prompt": "What outcome is actually promised after revision?",
+      "options": [
+       "Automatic acceptance regardless of adequacy",
+       "Returning to the approval question",
+       "Permanent cancellation of any decision"
+      ],
+      "answer": 1,
+      "model": "Retomaremos la cuestión de la aprobación después de la revisión",
+      "explanation": "Reconsidering an outcome is not promising that outcome."
+     },
+     {
+      "prompt": "Why is the qualification decision-relevant?",
+      "options": [
+       "It makes every correction optional",
+       "It removes the need to judge sufficiency",
+       "It separates a review commitment from an acceptance promise"
+      ],
+      "answer": 2,
+      "model": "el compromiso de volver a examinar del compromiso de aceptar.",
+      "explanation": "A concise version that loses this distinction changes what the committee committed to do."
+     }
+    ],
+    "voice": "Iapetus"
+   },
+   {
+    "id": "actual-conditional-acceptance",
+    "text": "La presidenta comenta: «Quizá convendría reconsiderar el fundamento de esta conclusión». Sin embargo, el comité precisa: «Aprobaremos después de corregir». En este contexto la insinuación se precisa con una afirmación explícita. El tono cortés no elimina el requisito. La reducción no debería modificar el compromiso. Al redactar una nota pública sería engañoso decir que el comité solo sugirió un retoque estilístico opcional. También sería inexacto afirmar que rechazó definitivamente todo el informe. El contenido esencial se mantiene aunque cambie el registro. Un lector distinto necesita otra explicación.",
+    "questions": [
+     {
+      "prompt": "Which commitment is explicitly stated in this new case?",
+      "options": [
+       "Only consideration of whether to review",
+       "Approval after correction",
+       "An unconditional approval already completed"
+      ],
+      "answer": 1,
+      "model": "«Aprobaremos después de corregir».",
+      "explanation": "The stronger commitment is actually present here, so automatically substituting the earlier source’s weaker wording would also be inaccurate."
+     },
+     {
+      "prompt": "Which public account would preserve its conditional force?",
+      "options": [
+       "Approval is promised after the required correction",
+       "The committee merely offered an optional stylistic suggestion",
+       "The whole report has been rejected permanently"
+      ],
+      "answer": 0,
+      "model": "Aprobaremos después de corregir",
+      "explanation": "Neither optionality nor permanent rejection matches the quoted commitment."
+     },
+     {
+      "prompt": "What principle applies when changing register?",
+      "options": [
+       "Prefer the weakest possible wording regardless of the source",
+       "Preserve only fluency and remove all conditions",
+       "Change explanation and detail without altering the actual commitment"
+      ],
+      "answer": 2,
+      "model": "La reducción no debería modificar el compromiso.",
+      "explanation": "Faithfulness requires retaining the source’s actual force, whether that force is cautious or strong."
+     }
+    ],
+    "voice": "Achernar"
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Preserve a decision while changing register",
+  "goal": "Clarify the force of a courteous comment or formulate the public decision precisely.",
+  "supportMode": "intent_first",
+  "selectionGuide": "Choose the purpose of your question, then formulate it yourself. A prepared question frame and audio model are optional. Your selection drives the recorded reply; the app does not interpret your voice.",
+  "sourceGuide": "Hear the unit’s familiar message as background. In this exchange, use a question to clarify or challenge the speaker’s arrangement or reasoning. This reuses prepared material.",
+  "questionTitle": "2 · Ask, clarify or challenge",
+  "replyTitle": "3 · Hear the partner’s reply",
+  "questionGuide": "Choose an intention. Ask in your own words before opening a frame if you can. Valid paraphrases are welcome; the app records your practice without grading speech meaning.",
+  "questionRecordingPrompt": "Record a question that achieves the selected intention. You may use your own formulation.",
+  "questionReview": "I replayed my question and checked that it achieved the selected intention clearly.",
+  "questions": [
+   [
+    "courtesy",
+    "¿La observación cortés era opcional en este contexto?",
+    "Was the courteous comment optional in this context?"
+   ],
+   [
+    "public",
+    "¿Cómo presentaría esta decisión al público?",
+    "How would you present the decision publicly?"
+   ]
+  ],
+  "replies": {
+   "courtesy": "No aprobaremos la conclusión hasta que se distinga el beneficio observado de la causa supuesta. El tono cortés no elimina el requisito.",
+   "public": "Retomaremos la cuestión de la aprobación después de la revisión. La corrección no garantiza por sí sola la aprobación, porque el comité aún deberá valorar si resulta suficiente."
+  },
+  "branches": {
+   "courtesy": {
+    "id": "courtesy",
+    "question": [
+     "¿La observación cortés era opcional en este contexto?",
+     "Was the courteous comment optional in this context?"
+    ],
+    "reply": "No aprobaremos la conclusión hasta que se distinga el beneficio observado de la causa supuesta. El tono cortés no elimina el requisito.",
+    "detailQuestion": "What determines the comment’s force in this context?",
+    "options": [
+     "A universal rule that politeness always means rejection",
+     "The explicit surrounding condition on approval",
+     "A universal rule that polite requests are optional"
+    ],
+    "answer": 1,
+    "detailModel": "No aprobaremos la conclusión hasta que se distinga el beneficio observado de la causa supuesta. El tono cortés no elimina el requisito.",
+    "responseGoal": "Use the explicit context to explain the requirement. Avoid treating either politeness or your inferred intention as a quoted fact.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   },
+   "public": {
+    "id": "public",
+    "question": [
+     "¿Cómo presentaría esta decisión al público?",
+     "How would you present the decision publicly?"
+    ],
+    "reply": "Retomaremos la cuestión de la aprobación después de la revisión. La corrección no garantiza por sí sola la aprobación, porque el comité aún deberá valorar si resulta suficiente.",
+    "detailQuestion": "What must a short public version preserve?",
+    "options": [
+     "Approval is already guaranteed after any correction",
+     "The whole report is permanently rejected",
+     "A promise to reconsider, without inventing guaranteed approval"
+    ],
+    "answer": 2,
+    "detailModel": "Retomaremos la cuestión de la aprobación después de la revisión. La corrección no garantiza por sí sola la aprobación, porque el comité aún deberá valorar si resulta suficiente.",
+    "responseGoal": "Give a concise public formulation, then say what extra action detail the internal team needs. Preserve the actual condition and level of commitment.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   }
+  }
+ },
+ "preparation": {
+  "C2-register.writing": {
+   "range": [
+    130,
+    370
+   ],
+   "lines": [
+    {
+     "id": "public",
+     "goal": "Give the public the decision and its condition",
+     "text": "Para el público:\nEl comité solicita precisar el fundamento de la conclusión. Retomaremos la cuestión de la aprobación después de la revisión. La corrección no garantiza por sí sola la aprobación, porque el comité aún deberá valorar si resulta suficiente.",
+     "why": "The public notice is concise and preserves the difference between reconsideration and guaranteed approval. It does not present the polite initial comment as merely optional."
+    },
+    {
+     "id": "internal",
+     "goal": "Give the team a more precise account of the revision need",
+     "text": "El equipo:\nEn el párrafo de la conclusión, el cambio observado se presenta como causa probada. Propongo: el responsable del equipo debe precisar el fundamento de la conclusión. El comité: «No aprobaremos la conclusión hasta que se distinga el beneficio observado de la causa supuesta». El tono cortés no elimina el requisito.",
+     "why": "The internal note locates the substantive problem and proposes a responsible reviewer. That proposal is not attributed to the source as an existing commitment. The committee’s explicit condition is quoted instead of inferring intent from polite wording alone."
+    },
+    {
+     "id": "commitment",
+     "goal": "Preserve the exact commitment when shortening either version",
+     "text": "Por eso «aprobaremos después de corregir» sería demasiado fuerte. «Retomaremos la cuestión de la aprobación después de la revisión» sería más preciso. La salvedad puede parecer pequeña, pero distingue el compromiso de volver a examinar del compromiso de aceptar. Al abreviar, debemos conservar precisamente esas diferencias que modifican la decisión.",
+     "why": "This explanation belongs with the internal note. It makes the contrast between promising a review and promising acceptance explicit, so shorter wording cannot silently strengthen the commitment."
+    }
+   ],
+   "id": "C2-register.writing",
+   "model": "Para el público:\nEl comité solicita precisar el fundamento de la conclusión. Retomaremos la cuestión de la aprobación después de la revisión. La corrección no garantiza por sí sola la aprobación, porque el comité aún deberá valorar si resulta suficiente.\n\nEl equipo:\nEn el párrafo de la conclusión, el cambio observado se presenta como causa probada. Propongo: el responsable del equipo debe precisar el fundamento de la conclusión. El comité: «No aprobaremos la conclusión hasta que se distinga el beneficio observado de la causa supuesta». El tono cortés no elimina el requisito.\n\nPor eso «aprobaremos después de corregir» sería demasiado fuerte. «Retomaremos la cuestión de la aprobación después de la revisión» sería más preciso. La salvedad puede parecer pequeña, pero distingue el compromiso de volver a examinar del compromiso de aceptar. Al abreviar, debemos conservar precisamente esas diferencias que modifican la decisión.",
+   "guidance": "Attempt a complete formulation before using the model. Test the strongest alternative, preserve distinctions that would change a decision and choose register for the actual reader. A shorter executive brief should reorganise the reasoning, not merely delete qualifications. The model is one defensible solution, not a required position or proficiency benchmark."
+  }
+ },
+ "pattern": {
+  "explanation": "No elimina and no supone renunciar preserve the requirement despite softened wording. Aunque cambie concedes a register change while keeping the essential content.",
+  "phraseNumbers": [
+   0,
+   1,
+   7
+  ]
+ }
+}

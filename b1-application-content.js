@@ -1,5 +1,5 @@
 /* New B1 reading and spoken accounts. Existing A1/A2 task identities stay intact. */
-(()=>{'use strict';
+(()=>{'use strict';if(window.WordamiCourseContent)return;
 const lt=LANG.code==='lt';
 const q=(prompt,options,answer,a,b,explanation)=>({prompt,options,answer,model:lt?a:b,explanation});
 const v=(id,a,b,questions)=>({id,text:lt?a:b,questions});

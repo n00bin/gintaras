@@ -4,10 +4,11 @@
 const studio=window.WordamiSkillsStudio,content=window.WordamiSkillsContent;
 if(!COURSE_V2||!studio||!content)return;
 const units=content.units||content.levels,rows=new Map(),originalSteps=[...STEPS];
-const anchors=LANG.code==='lt'?['u244','u245','u246','u247','u34','u17','u17','u18']:['u25','u16','u30','u30','u33','u13','u13','u36'];
+const french=LANG.code==='fr';
+const anchors=french?['u397','u26','u39','u28','u48','u80','u74','u69']:LANG.code==='lt'?['u244','u245','u246','u247','u34','u17','u17','u18']:['u25','u16','u30','u30','u33','u13','u13','u36'];
 const wanted=Object.fromEntries(['A1','A1-shopping','A1-home','A1-travel','A2','A2-services','A2-work','A2-meals'].map((id,i)=>[id,anchors[i]]));
-wanted['A1-capstone']=anchors[3];wanted['A2-capstone']=anchors[7];
-const bandAnchors=LANG.code==='lt'?{B1:'u95',B2:'u141',C1:'u186',C2:'u222'}:{};
+wanted['A1-capstone']=anchors[3];wanted['A2-capstone']=anchors[7];if(french)Object.assign(wanted,{'A1-capstone':'u42','A2-capstone':'u79'});
+const bandAnchors=french?{B1:'u136',B2:'u181',C1:'u252',C2:'u395'}:LANG.code==='lt'?{B1:'u95',B2:'u141',C1:'u186',C2:'u222'}:{};
 const last=[...PATH].reverse().find(id=>typeof id==='string'&&UNIT_BY[id]&&!UNIT_BY[id].retire);
 const groups=new Map();let position=-1;
 for(const [index,unit] of units.entries()){

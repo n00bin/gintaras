@@ -1,0 +1,564 @@
+{
+ "id": "B1-housing",
+ "band": "B1",
+ "skills": {
+  "id": "B1-housing",
+  "band": "B1",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "B1-housing",
+   "title": "Arrange a household repair",
+   "focus": "Report an observed problem, distinguish an estimate from a promise and agree access arrangements.",
+   "phrases": [
+    [
+     "La llave de la cocina gotea.",
+     "The kitchen tap is dripping."
+    ],
+    [
+     "El problema empezó ayer.",
+     "The problem started yesterday."
+    ],
+    [
+     "Quisiera acordar una visita.",
+     "I would like to arrange a visit."
+    ],
+    [
+     "El lunes por la mañana no voy a estar en casa.",
+     "I will not be home on Monday morning."
+    ],
+    [
+     "Puede venir después de las tres.",
+     "You can come after three."
+    ],
+    [
+     "Por ahora no puedo decir cuánto va a tardar.",
+     "For now I cannot say how long it will take."
+    ],
+    [
+     "Avise con anticipación si hay cambios, por favor.",
+     "Please give advance notice of changes."
+    ],
+    [
+     "Confirmemos el horario por escrito.",
+     "Let us confirm the time in writing."
+    ]
+   ],
+   "lesson": [
+    "Report what you observed without inventing a technical diagnosis.",
+    "An arrival window, an estimated repair time and a guaranteed finish are different claims.",
+    "A useful arrangement states who can provide access and how changes will be communicated."
+   ],
+   "model": "Ayer noté que la llave de la cocina gotea. Le escribí a un técnico y le pedí una visita el lunes. Propuso llegar entre las nueve y las once, pero no voy a estar en casa a esa hora. Pedí cambiar la visita para después de las tres. El técnico explicó que primero tendría que revisar la llave y solo entonces podría decir cuánto tardaría la reparación. Acordamos confirmar el horario por escrito antes del domingo por la noche. Por ahora no hace falta pedirle al vecino que abra: yo voy a estar en casa por la tarde.",
+   "meaning": "A dripping tap prompts a Monday visit request. The initial nine-to-eleven window does not work, so the resident requests after three. The technician must inspect before estimating repair duration. They will confirm the visit by Sunday evening. The resident, not a neighbour, will provide afternoon access.",
+   "questions": [
+    [
+     "Why reject the initial visit window?",
+     [
+      "The resident will be away",
+      "The neighbour refuses to help",
+      "The repair is already complete"
+     ],
+     0
+    ],
+    [
+     "When can the technician estimate repair duration?",
+     [
+      "Before reading the message",
+      "After inspecting the tap",
+      "Only after Sunday has passed"
+     ],
+     1
+    ],
+    [
+     "Who plans to provide afternoon access?",
+     [
+      "The neighbour",
+      "Nobody",
+      "The resident"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Describe the problem without inventing its cause.",
+    "Confirm access and an arrival window.",
+    "Preserve any uncertainty about completion and ask for notice of changes."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "Le llamo por la visita del lunes. Podría llegar entre las cuatro y las cinco, si le viene bien. Ese es el horario de llegada, no una promesa de terminar la reparación antes de las cinco. Si al revisar veo que hace falta otra pieza, acordaremos otro horario para terminar. Confirme hoy si va a estar en casa, por favor. Si el trabajo anterior se alarga, llamaré antes de salir.",
+  "translation": "The technician offers Monday arrival between four and five, not a guarantee of completion by five. Another part may require a later visit. The resident should confirm today; the technician will call before departure if delayed.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "What does four-to-five describe?",
+    [
+     "A guaranteed completion deadline",
+     "An arrival window",
+     "The price of a part"
+    ],
+    1
+   ],
+   [
+    "What could require a further arrangement?",
+    [
+     "A needed replacement part",
+     "The resident confirming today",
+     "A written message"
+    ],
+    0
+   ],
+   [
+    "What will happen if the earlier job runs late?",
+    [
+     "The visit will silently disappear",
+     "A neighbour will automatically open",
+     "The technician will call before leaving"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "¿Qué problema ha observado?",
+    "What problem have you observed?",
+    "Describe the observed problem and when it began."
+   ],
+   [
+    "¿Podría recibirme el lunes por la mañana?",
+    "Could you let me in on Monday morning?",
+    "Respond with your availability and a practical alternative."
+   ],
+   [
+    "No puedo prometer que termine la reparación ese mismo día.",
+    "I cannot promise to finish the repair that day.",
+    "Check what is confirmed and what remains uncertain."
+   ]
+  ],
+  "strategies": [
+   [
+    "La llave de la cocina gotea.",
+    "The kitchen tap is dripping."
+   ],
+   [
+    "Puede venir después de las tres.",
+    "You can come after three."
+   ],
+   [
+    "Confirmemos el horario por escrito.",
+    "Let us confirm the time in writing."
+   ]
+  ],
+  "production": [
+   "Explain a household problem and a workable visit arrangement.",
+   [
+    "Separate observations from assumptions.",
+    "Give clear access arrangements.",
+    "Distinguish arrival from repair completion."
+   ]
+  ],
+  "mediation": "Brief a household member on the confirmed arrival window, the uncertain repair duration and the resident’s response deadline.",
+  "project": {
+   "title": "Confirm a repair visit",
+   "audience": "A technician and a household member",
+   "brief": "Write a clear confirmation for an invented household repair visit.",
+   "goals": [
+    "Describe the problem without inventing its cause.",
+    "Confirm access and an arrival window.",
+    "Preserve any uncertainty about completion and ask for notice of changes."
+   ],
+   "range": [
+    120,
+    190
+   ]
+  },
+  "language": "es"
+ },
+ "vocabulary": [
+  {
+   "text": "llave",
+   "meaning": "tap"
+  },
+  {
+   "text": "gotea",
+   "meaning": "drips"
+  },
+  {
+   "text": "visita",
+   "meaning": "visit"
+  },
+  {
+   "text": "casa",
+   "meaning": "home"
+  },
+  {
+   "text": "llegar",
+   "meaning": "to arrive"
+  },
+  {
+   "text": "revisar",
+   "meaning": "to inspect"
+  },
+  {
+   "text": "pieza",
+   "meaning": "part"
+  },
+  {
+   "text": "por escrito",
+   "meaning": "in writing"
+  }
+ ],
+ "support": [
+  {
+   "text": "Ayer noté que la llave de la cocina gotea.",
+   "meaning": "Yesterday I noticed that the kitchen tap was dripping.",
+   "context": "Ayer noté que la llave de la cocina gotea.",
+   "source": "reading"
+  },
+  {
+   "text": "Le escribí a un técnico y le pedí una visita el lunes.",
+   "meaning": "I wrote to a technician and asked him for a visit on Monday.",
+   "context": "Le escribí a un técnico y le pedí una visita el lunes.",
+   "source": "reading"
+  },
+  {
+   "text": "Propuso llegar entre las nueve y las once, pero no voy a estar en casa a esa hora.",
+   "meaning": "He proposed arriving between nine and eleven, but I am not going to be at home then.",
+   "context": "Propuso llegar entre las nueve y las once, pero no voy a estar en casa a esa hora.",
+   "source": "reading"
+  },
+  {
+   "text": "El técnico explicó que primero tendría que revisar la llave y solo entonces podría decir cuánto tardaría la reparación.",
+   "meaning": "The technician explained that he would first have to inspect the tap and only then could say how long the repair would take.",
+   "context": "El técnico explicó que primero tendría que revisar la llave y solo entonces podría decir cuánto tardaría la reparación.",
+   "source": "reading"
+  },
+  {
+   "text": "Acordamos confirmar el horario por escrito antes del domingo por la noche.",
+   "meaning": "We agreed to confirm the time in writing before Sunday night.",
+   "context": "Acordamos confirmar el horario por escrito antes del domingo por la noche.",
+   "source": "reading"
+  },
+  {
+   "text": "Por ahora no hace falta pedirle al vecino que abra: yo voy a estar en casa por la tarde.",
+   "meaning": "For now there is no need to ask the neighbour to open the door: I will be at home in the afternoon.",
+   "context": "Por ahora no hace falta pedirle al vecino que abra: yo voy a estar en casa por la tarde.",
+   "source": "reading"
+  },
+  {
+   "text": "Ese es el horario de llegada, no una promesa de terminar la reparación antes de las cinco.",
+   "meaning": "That is the arrival window, not a promise to finish the repair before five.",
+   "context": "Ese es el horario de llegada, no una promesa de terminar la reparación antes de las cinco.",
+   "source": "listen"
+  },
+  {
+   "text": "Si al revisar veo que hace falta otra pieza, acordaremos otro horario para terminar.",
+   "meaning": "If inspection shows that another part is needed, we will agree on another time to finish.",
+   "context": "Si al revisar veo que hace falta otra pieza, acordaremos otro horario para terminar.",
+   "source": "listen"
+  },
+  {
+   "text": "Si el trabajo anterior se alarga, llamaré antes de salir.",
+   "meaning": "If the previous job takes longer, I will call before leaving.",
+   "context": "Si el trabajo anterior se alarga, llamaré antes de salir.",
+   "source": "listen"
+  },
+  {
+   "text": "¿Qué problema ha observado?",
+   "meaning": "What problem have you observed?",
+   "context": "¿Qué problema ha observado?",
+   "source": "partner"
+  },
+  {
+   "text": "¿Podría recibirme el lunes por la mañana?",
+   "meaning": "Could you let me in on Monday morning?",
+   "context": "¿Podría recibirme el lunes por la mañana?",
+   "source": "partner"
+  },
+  {
+   "text": "No puedo prometer que termine la reparación ese mismo día.",
+   "meaning": "I cannot promise to finish the repair that day.",
+   "context": "No puedo prometer que termine la reparación ese mismo día.",
+   "source": "partner"
+  }
+ ],
+ "transfer": {
+  "title": "Read another repair arrangement",
+  "documentKind": "A resident’s message about access and uncertain completion",
+  "variants": [
+   {
+    "id": "resident-afternoon-access",
+    "text": "La llave de la cocina gotea. El problema empezó ayer. El lunes por la mañana no voy a estar en casa. Puede venir después de las tres. Yo voy a estar en casa por la tarde. Por ahora no hace falta pedirle al vecino que abra. Primero hace falta revisar la llave y solo entonces podría decir cuánto tardaría la reparación. Confirmemos el horario por escrito.",
+    "questions": [
+     {
+      "prompt": "What access arrangement is proposed?",
+      "options": [
+       "The resident is available after three",
+       "A neighbour must open the door in the morning",
+       "The technician may enter whenever they want"
+      ],
+      "answer": 0,
+      "model": "Puede venir después de las tres. Yo voy a estar en casa por la tarde.",
+      "explanation": "The resident provides afternoon access; no unrestricted access is granted."
+     },
+     {
+      "prompt": "Does the message establish the repair duration?",
+      "options": [
+       "Yes, it will be complete by three",
+       "No; inspection is needed first",
+       "Yes, the resident has diagnosed the part"
+      ],
+      "answer": 1,
+      "model": "Primero hace falta revisar la llave",
+      "explanation": "An access time and a symptom do not establish repair duration or diagnosis."
+     },
+     {
+      "prompt": "What still needs a written next step?",
+      "options": [
+       "Proof the neighbour owns the flat",
+       "A guarantee that the tap is already repaired",
+       "Confirmation of the visit time"
+      ],
+      "answer": 2,
+      "model": "Confirmemos el horario por escrito.",
+      "explanation": "The final request asks for written confirmation rather than reporting a completed repair."
+     }
+    ]
+   },
+   {
+    "id": "neighbour-access-needed",
+    "text": "Le escribí a un técnico y le pedí una visita el lunes. Propuso llegar entre las nueve y las once. No voy a estar en casa a esa hora. Hace falta pedirle al vecino que abra. El técnico explicó que primero tendría que revisar la llave. Ese es el horario de llegada, no una promesa de terminar la reparación antes de las once. Avise con anticipación si hay cambios, por favor.",
+    "questions": [
+     {
+      "prompt": "Why does this arrangement need the neighbour’s help?",
+      "options": [
+       "The resident will not be at home during the proposed window",
+       "The neighbour has already fixed the tap",
+       "The technician has refused afternoon work forever"
+      ],
+      "answer": 0,
+      "model": "No voy a estar en casa a esa hora. Hace falta pedirle al vecino que abra.",
+      "explanation": "This version requires arranging someone else’s access, unlike the prepared resident-at-home version."
+     },
+     {
+      "prompt": "What does nine to eleven describe?",
+      "options": [
+       "A guaranteed repair-completion window",
+       "A proposed arrival window",
+       "The duration of the repair"
+      ],
+      "answer": 1,
+      "model": "Ese es el horario de llegada, no una promesa de terminar la reparación antes de las once.",
+      "explanation": "The explicit contrast prevents treating arrival as a completion promise."
+     },
+     {
+      "prompt": "What communication is requested?",
+      "options": [
+       "Notify the resident only after entering",
+       "Do not report delays",
+       "Give advance notice of changes"
+      ],
+      "answer": 2,
+      "model": "Avise con anticipación si hay cambios, por favor.",
+      "explanation": "A changed access arrangement makes advance notice useful; no unrestricted entry is implied."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Understand another spoken repair visit",
+  "documentKind": "A technician qualifies an arrival offer and follow-up",
+  "variants": [
+   {
+    "id": "arrival-three-four",
+    "text": "Le llamo por la visita del lunes. Podría llegar entre las tres y las cuatro, si le viene bien. Ese es el horario de llegada, no una promesa de terminar la reparación antes de las cuatro. Si al revisar veo que hace falta otra pieza, acordaremos otro horario para terminar. Confirme hoy si va a estar en casa, por favor.",
+    "questions": [
+     {
+      "prompt": "Which arrival window is offered?",
+      "options": [
+       "Four to five",
+       "Nine to eleven",
+       "Three to four"
+      ],
+      "answer": 2,
+      "model": "entre las tres y las cuatro",
+      "explanation": "The offered arrival window changes from the prepared recording."
+     },
+     {
+      "prompt": "What does the offer not promise?",
+      "options": [
+       "Completion by four",
+       "An inspection before any further estimate",
+       "A chance for the resident to confirm availability"
+      ],
+      "answer": 0,
+      "model": "no una promesa de terminar la reparación antes de las cuatro.",
+      "explanation": "The recording explicitly separates arrival from repair completion."
+     },
+     {
+      "prompt": "What could require a separate finishing visit?",
+      "options": [
+       "Every minor delay automatically cancels the repair",
+       "Inspection showing another part is needed",
+       "The resident replying today"
+      ],
+      "answer": 1,
+      "model": "Si al revisar veo que hace falta otra pieza",
+      "explanation": "The later visit is conditional on the inspection, not already established as inevitable."
+     }
+    ]
+   },
+   {
+    "id": "earlier-job-contact",
+    "text": "Le llamo por la visita del lunes. Podría llegar entre las cuatro y las cinco. Confirme hoy si va a estar en casa, por favor. Si el trabajo anterior se alarga, llamaré antes de salir. No puedo prometer que la reparación termine ese mismo día. Primero hace falta revisar la llave.",
+    "questions": [
+     {
+      "prompt": "What does the technician ask the resident to confirm?",
+      "options": [
+       "Whether they will be at home during the offered window",
+       "That the repair is already complete",
+       "That the neighbour will pay for a new part"
+      ],
+      "answer": 0,
+      "model": "si va a estar en casa",
+      "explanation": "The requested confirmation concerns access, not completion or payment."
+     },
+     {
+      "prompt": "When will the technician call about a delay?",
+      "options": [
+       "Only after arriving late",
+       "Before departure if the previous job takes longer",
+       "Only if the resident submits a new request"
+      ],
+      "answer": 1,
+      "model": "Si el trabajo anterior se alarga, llamaré antes de salir.",
+      "explanation": "The promise to call has a stated trigger and timing; the message does not assert the earlier job is already delayed."
+     },
+     {
+      "prompt": "Is same-day completion guaranteed?",
+      "options": [
+       "Yes, the arrival window guarantees it",
+       "Yes, because every tap needs the same repair",
+       "No; inspection comes first and no same-day promise is made"
+      ],
+      "answer": 2,
+      "model": "No puedo prometer que la reparación termine ese mismo día.",
+      "explanation": "The explicit qualification must survive a summary of the arrangement."
+     }
+    ]
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Clarify arrival and repair uncertainty",
+  "goal": "Ask about access or check what a technician’s time window actually promises.",
+  "supportMode": "intent_first",
+  "selectionGuide": "Choose the purpose of your question, then formulate it yourself. A prepared question frame and audio model are optional. Your selection drives the recorded reply; the app does not interpret your voice.",
+  "sourceGuide": "Hear the unit’s familiar message as background. In this exchange, use a question to clarify or challenge the speaker’s arrangement or reasoning. This reuses prepared material.",
+  "questionTitle": "2 · Ask, clarify or challenge",
+  "replyTitle": "3 · Hear the partner’s reply",
+  "questionGuide": "Choose an intention. Ask in your own words before opening a frame if you can. Valid paraphrases are welcome; the app records your practice without grading speech meaning.",
+  "questionRecordingPrompt": "Record a question that achieves the selected intention. You may use your own formulation.",
+  "questionReview": "I replayed my question and checked that it achieved the selected intention clearly.",
+  "questions": [
+   [
+    "arrival",
+    "¿Puede venir después de las tres?",
+    "Ask whether an afternoon arrival is possible"
+   ],
+   [
+    "completion",
+    "¿Ese es el horario de llegada, no una promesa de terminar la reparación antes de las cinco?",
+    "Check whether the window concerns arrival rather than completion"
+   ]
+  ],
+  "replies": {
+   "arrival": "Podría llegar entre las cuatro y las cinco, si le viene bien. Confirme hoy si va a estar en casa, por favor.",
+   "completion": "No puedo prometer que termine la reparación ese mismo día. Si al revisar veo que hace falta otra pieza, acordaremos otro horario para terminar."
+  },
+  "branches": {
+   "arrival": {
+    "id": "arrival",
+    "question": [
+     "¿Puede venir después de las tres?",
+     "Ask whether an afternoon arrival is possible"
+    ],
+    "reply": "Podría llegar entre las cuatro y las cinco, si le viene bien. Confirme hoy si va a estar en casa, por favor.",
+    "detailQuestion": "Which arrangement needs confirmation?",
+    "options": [
+     "Completion of the repair by three",
+     "Arrival at an unspecified time without access permission",
+     "Arrival between four and five with the resident at home"
+    ],
+    "answer": 2,
+    "detailModel": "Podría llegar entre las cuatro y las cinco, si le viene bien. Confirme hoy si va a estar en casa, por favor.",
+    "responseGoal": "Respond with your availability and access plan, keeping the offered window separate from repair completion.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   },
+   "completion": {
+    "id": "completion",
+    "question": [
+     "¿Ese es el horario de llegada, no una promesa de terminar la reparación antes de las cinco?",
+     "Check whether the window concerns arrival rather than completion"
+    ],
+    "reply": "No puedo prometer que termine la reparación ese mismo día. Si al revisar veo que hace falta otra pieza, acordaremos otro horario para terminar.",
+    "detailQuestion": "What is still uncertain?",
+    "options": [
+     "Same-day completion, depending on inspection and any additional part",
+     "Whether the technician has ever offered an arrival window",
+     "Whether the resident may ask a question"
+    ],
+    "answer": 0,
+    "detailModel": "No puedo prometer que termine la reparación ese mismo día. Si al revisar veo que hace falta otra pieza, acordaremos otro horario para terminar.",
+    "responseGoal": "Acknowledge the completion uncertainty and ask for notice of changes or a follow-up after inspection, without inventing a diagnosis.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   }
+  }
+ },
+ "preparation": {
+  "B1-housing.writing": {
+   "range": [
+    65,
+    180
+   ],
+   "lines": [
+    {
+     "id": "problem",
+     "goal": "Describe the observed problem without guessing its cause",
+     "text": "La llave de la cocina gotea. El problema empezó ayer. Le escribí a un técnico y le pedí una visita el lunes. No voy a estar en casa el lunes por la mañana.",
+     "why": "The symptom, onset and availability are useful facts. They do not diagnose a part before inspection."
+    },
+    {
+     "id": "access",
+     "goal": "Confirm the arrival window and who can provide access",
+     "text": "Puede venir entre las cuatro y las cinco. Yo voy a estar en casa por la tarde. Por ahora no hace falta pedirle al vecino que abra. Confirmemos el horario por escrito.",
+     "why": "The arrival window and access plan are explicit. A window for arrival is not a promised completion time."
+    },
+    {
+     "id": "uncertainty",
+     "goal": "Preserve repair uncertainty and ask for notice of changes",
+     "text": "Ese es el horario de llegada, no una promesa de terminar la reparación antes de las cinco. Primero hace falta revisar la llave. Avise con anticipación si hay cambios, por favor.",
+     "why": "The uncertainty is retained and the next communication need is clear. Do not promise a repair duration simply because access has been arranged."
+    }
+   ],
+   "id": "B1-housing.writing",
+   "model": "La llave de la cocina gotea. El problema empezó ayer. Le escribí a un técnico y le pedí una visita el lunes. No voy a estar en casa el lunes por la mañana.\n\nPuede venir entre las cuatro y las cinco. Yo voy a estar en casa por la tarde. Por ahora no hace falta pedirle al vecino que abra. Confirmemos el horario por escrito.\n\nEse es el horario de llegada, no una promesa de terminar la reparación antes de las cinco. Primero hace falta revisar la llave. Avise con anticipación si hay cambios, por favor.",
+   "guidance": "Use the model to inspect how events, reasons and consequences connect. Then close it and plan your own account in keywords. Keep confirmed facts separate from assumptions. The length range is practice guidance, not a CEFR threshold."
+  }
+ },
+ "pattern": {
+  "explanation": "Empezó gives the onset; puede venir gives an available visit. No puedo decir cuánto va a tardar explicitly withholds a duration estimate.",
+  "phraseNumbers": [
+   1,
+   4,
+   5
+  ]
+ }
+}

@@ -59,8 +59,7 @@ def main():
           reports.append({'unit':uid,'real_nonspoken_tasks':7,'changed_writing_responses':seen,'speaking_pending_without_credit':True,'old_visit_retained':True,'earned_course_data_unchanged':True})
           d.get_by_role('button',name='Save & close',exact=True).click()
         assert not errors,errors;c.close()
-        c=browser.new_context(service_workers='block');p=c.new_page();p.goto(url+'?lang=es');ready(p)
-        assert p.evaluate('!window.WordamiPatternApplication&&!window.WordamiPatternApplicationContent');c.close();browser.close()
+        browser.close()  # Spanish and French have units of their own: tools/check_pattern_languages.py
     finally:server.shutdown()
     (OUT/'verification.json').write_text(json.dumps({'passed':True,'checks':reports,'page_errors':errors,'scope':'Synthetic prerequisite fixture, real authored UI and local course recordings; no human fluency or pronunciation claim.'},indent=2)+'\n',encoding='utf8');print(json.dumps(reports,indent=2))
 if __name__=='__main__':main()

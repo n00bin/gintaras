@@ -1,9 +1,9 @@
 /* Narrow, local feedback on prepared patterns. Never a semantic/proficiency grader. */
 (()=>{
 'use strict';
-if(!['lt','es'].includes(LANG.code))return; // written for these two courses only
-const lt=LANG.code==='lt';
-const fold=s=>String(s).normalize('NFD').replace(/\p{M}/gu,'').toLocaleLowerCase().replace(/[¡¿]/g,'').replace(/\s+/g,' ').trim();
+if(!['lt','es','fr'].includes(LANG.code))return; // each language has its own patterns below
+const lt=LANG.code==='lt',fr=LANG.code==='fr';
+const fold=s=>String(s).normalize('NFD').replace(/\p{M}/gu,'').toLocaleLowerCase().replace(/[¡¿]/g,'').replace(/’/g,"'").replace(/\s+/g,' ').trim();
 const rule=(label,pattern,example)=>({label,pattern,example});
 const rules=lt?{
  name:rule('Give a name',/^(?:as )?mano vardas [a-z][a-z '\u2019-]*$/,'Mano vardas Lina.'),
@@ -25,6 +25,26 @@ const rules=lt?{
  stop:rule('Locate the stop',/^stotele yra prie (?:parko|parduotuves)$/,'Stotelė yra prie parko.'),
  direction:rule('Give a direction',/^(?:eikite tiesiai(?:,? (?:ir |paskui )sukite i (?:desine|kaire))?|sukite i (?:desine|kaire))$/,'Eikite tiesiai.'),
  bus:rule('Include a bus time or ticket detail',/^(?:autobusas (?:i stoti )?atvaziuoja (?:desimta|vienuolikta)(?: valanda)?|bilieta pirkite autobuse|viena bilieta(?:,? prasau| galite nusipirkti autobuse))$/,'Autobusas atvažiuoja dešimtą.')
+}:fr?{
+ name:rule('Give a name',/^(?:(?:bonjour|bonsoir|salut|coucou)(?: [a-z-]+)?,? )?(?:(?:moi,? )?je m'appelle|moi,? c'est|je suis) (?!(?:de|du|des|un|une|etudiante?)\b)[a-z][a-z '-]*/,"Je m'appelle Manon."),
+ place:rule('Give a residence or origin',/(?:^|[ ,])(?:j'habite|je vis) (?:(?:a|en|au|aux|dans|pres d|chez) ?)?[a-z]|(?:^|[ ,])je (?:viens|suis) (?:de |d'|du |des )[a-z]/,"J'habite à Lyon."),
+ interest:rule('Mention an interest',/^j'(?:aime|adore) (?:bien |beaucoup )?[a-z][a-z '-]*$/,"J'aime la musique."),
+ greeting:rule('Begin with a greeting',/^(?:bonjour|salut|bonsoir|coucou)(?:[ ,].*)?$/,'Bonjour !'),
+ tomorrow:rule('Suggest meeting tomorrow',/\b(?:on (?:se (?:voit|retrouve)|va) .*demain|on se (?:voit|retrouve) demain|rendez-vous .*demain|rendez-vous demain|a demain|demain,? (?:on|rendez-vous|a))\b/,'On se voit demain.'),
+ time:rule('Give a meeting time',/\b(?:a|vers) (?:[a-z-]+ heures?|\d{1,2} ?h(?: ?\d\d|eures?)?|midi)\b/,'Rendez-vous à sept heures.'),
+ home:rule('Describe a home or room',/^(?:mon appartement est (?:petit|grand|lumineux)(?:,? (?:mais|et) (?:petit|grand|lumineux))?|ma maison est (?:petite|grande|lumineuse)|(?:la|ma) (?:chambre|cuisine) est (?:petite|grande|lumineuse)(?:,? et la (?:chambre|cuisine) est (?:petite|grande|lumineuse))?)$/,'Mon appartement est petit.'),
+ items:rule('Name two different items',null,'deux kilos de pommes / Je voudrais du pain.'),
+ item:rule('Name an item',null,'deux kilos de pommes'),
+ room:rule('Describe one room',/^(?:la|ma) (?:chambre|cuisine) est (?:petite|grande|lumineuse)(?:,? et la (?:chambre|cuisine) est (?:petite|grande|lumineuse))?$/,'La chambre est lumineuse.'),
+ quantity:rule('Give an item quantity',/\b(?:un|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|\d+) (?:kilos? (?:et demi )?de )?pommes?\b/,'deux kilos de pommes'),
+ closing:rule('Add a polite closing',/^(?:merci(?: beaucoup)?(?:(?:,| et)? (?:bonne (?:journee|soiree)|au revoir|a bientot))?|bonne (?:journee|soiree)|au revoir|a bientot)$/,'Merci, bonne journée !'),
+ payment:rule('State the payment method',/^je (?:vais payer|paie|paye) (?:par carte|en especes)$/,'Je vais payer par carte.'),
+ welcome:rule('Welcome the visitor',/^(?:entre|entrez)(?:,? bienvenue(?: chez moi)?)?$|^bienvenue(?: chez moi)?$/,'Entre, bienvenue chez moi !'),
+ location:rule('Locate a room or useful object',/^(?:voici (?:la|ta) (?:cuisine|chambre|salle de bains)|la (?:salle de bains|cuisine|chambre) est (?:ici|la|a (?:gauche|droite)|a cote d(?:e la|u) [a-z ]+)|(?:la|ta) (?:cle|clef) est sur la (?:table|chaise))$/,'La clé est sur la table.'),
+ offer:rule('Give an instruction or offer',/^(?:tu (?:veux|voudrais) (?:un (?:peu de |peu d')?|une |du |de la |de l')[a-z][a-z ']*|assieds-toi(?: ici)?|entre(?:,? bienvenue(?: chez moi)?)?)$/,'Tu veux un thé ?'),
+ stop:rule('Locate the stop',/^l'arret(?: de bus)? est (?:a cote d(?:u|e la|e l')|pres d(?:u|e la|e l')|devant l(?:e |a |')|en face d(?:u|e la|e l')) ?[a-z][a-z -]*$/,"L'arrêt de bus est à côté du parc."),
+ direction:rule('Give a direction',/\b(?:(?:allez|va|continuez|continue) tout droit|(?:tournez|tourne|prenez|prends) a (?:droite|gauche))\b/,'Allez tout droit.'),
+ bus:rule('Include a bus time or ticket detail',/^(?:le bus (?:pour la gare )?arrive a (?:dix|onze|1[01]) ?h(?:eures)?|achetez (?:votre|un) ticket dans le bus|vous pouvez acheter (?:un|votre) ticket dans le bus|un ticket,? s'il vous plait)$/,'Le bus arrive à dix heures.')
 }:{
  name:rule('Give a name',/^me llamo [a-z][a-z '\u2019-]*$/,'Me llamo Ana.'),
  place:rule('Give a residence or origin',/^(?:vivo en (?:la ciudad de )?mexico|soy de mexico)$/,'Vivo en la Ciudad de México.'),
@@ -65,10 +85,10 @@ function analyse(id,text){
  const normalized=clauses.map(fold),warnings=[];
  const checks=ids.map(key=>{const spec=rules[key];let index=-1;
   if(key==='items'||key==='item'){
-   const apple=normalized.findIndex(c=>lt?/\bobuoli(?:ai|us|u)\b/.test(c):/\bmanzanas\b/.test(c));
-   const bread=normalized.findIndex(c=>lt?/\bduonos\b/.test(c):/\bpan\b/.test(c));
+   const apple=normalized.findIndex(c=>lt?/\bobuoli(?:ai|us|u)\b/.test(c):fr?/\bpommes?\b/.test(c):/\bmanzanas\b/.test(c));
+   const bread=normalized.findIndex(c=>lt?/\bduonos\b/.test(c):fr?/\bpain\b/.test(c):/\bpan\b/.test(c));
    // Merely mentioning an item under a negation is not a positive request.
-   const positive=c=>lt?!/\b(?:ne|neperku|nenoriu|nenoreciau)\b/.test(c):!/\b(?:no|ni|sin)\b/.test(c);
+   const positive=c=>lt?!/\b(?:ne|neperku|nenoriu|nenoreciau)\b/.test(c):fr?!/\b(?:pas|sans|ni)\b/.test(c):!/\b(?:no|ni|sin)\b/.test(c);
    if(key==='items'&&apple>=0&&bread>=0&&positive(normalized[apple])&&positive(normalized[bread]))index=apple;
    if(key==='item')index=apple>=0&&positive(normalized[apple])?apple:bread>=0&&positive(normalized[bread])?bread:-1;
   }else if(key==='greeting')index=spec.pattern.test(normalized[0]||'')?0:-1;
@@ -80,6 +100,11 @@ function analyse(id,text){
   if(normalized.some(c=>/\bgyvenu vilnius\b/.test(c)))warnings.push({issue:'With gyvenu, use the learned location form for Vilnius.',example:'Aš gyvenu Vilniuje.'});
   if(rank>=2&&normalized.some(c=>/\bmano namai mazas\b/.test(c)))warnings.push({issue:'The learned plural home description uses a plural adjective.',example:'Mano namai maži.'});
   if(rank>=1&&normalized.some(c=>/\bperku du obuoliai\b/.test(c)))warnings.push({issue:'After perku, check the learned object form for two apples.',example:'Parduotuvėje perku du obuolius ir duonos.'});
+ }else if(fr){
+  if(normalized.some(c=>/\bappartement est petite\b/.test(c)))warnings.push({issue:'Appartement is a “him” word, so the describing word has no extra e.',example:'Mon appartement est petit.'});
+  if(rank>=1&&normalized.some(c=>/\bkilos? des? les? pommes\b|\bkilos? des pommes\b/.test(c)))warnings.push({issue:'After a quantity, French uses only de.',example:'deux kilos de pommes'});
+  if(rank>=2&&normalized.some(c=>/\bsur le (?:table|chaise)\b/.test(c)))warnings.push({issue:'Table and chaise are “her” words: sur la.',example:'La clé est sur la table.'});
+  if(rank>=3&&normalized.some(c=>/\ba cote de le\b/.test(c)))warnings.push({issue:'De and le join into du.',example:"L'arrêt de bus est à côté du parc."});
  }else{
   if(normalized.some(c=>/\byo vive\b/.test(c)))warnings.push({issue:'For “I live”, use vivo in the learned pattern.',example:'Vivo en la Ciudad de México.'});
   if(normalized.some(c=>/\b(?:mi|la) casa es pequeno\b/.test(c)))warnings.push({issue:'Casa uses the feminine adjective in the learned example.',example:'Mi casa es pequeña.'});

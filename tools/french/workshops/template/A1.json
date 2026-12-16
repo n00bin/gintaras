@@ -1,0 +1,879 @@
+{
+ "id": "A1",
+ "band": "A1",
+ "skills": {
+  "id": "A1",
+  "theme": "Meet and make a plan",
+  "listen": "¡Hola! Me llamo Rosa. Vivo en la Ciudad de México. Me gusta la música. Nos vemos mañana en el parque. A las ocho. ¡Hasta mañana!",
+  "translation": "Hello! My name is Rasa/Rosa. I live in Vilnius/Mexico City. I like music. Let us meet tomorrow in the park, at eight. See you tomorrow!",
+  "notes": [
+   "A name, a place and a time are separate pieces of information. Listen for each one.",
+   "The listening invitation is different from the reading invitation. Keep the two plans separate."
+  ],
+  "questions": [
+   [
+    "When is the listening meeting?",
+    [
+     "Tomorrow at eight",
+     "Tomorrow at seven",
+     "Today at eight"
+    ],
+    0
+   ],
+   [
+    "Where will they meet?",
+    [
+     "At home",
+     "In the park",
+     "At the station"
+    ],
+    1
+   ],
+   [
+    "What interest does the speaker mention?",
+    [
+     "Cooking",
+     "Football",
+     "Music"
+    ],
+    2
+   ]
+  ],
+  "extraRead": [
+   "Which detail describes the writer’s home?",
+   [
+    "It is small",
+    "It has a garden",
+    "It is near a station"
+   ],
+   0
+  ],
+  "production": [
+   "Introduce a real or invented person, say where they live and mention an interest. Then invite your listener to meet and give a time.",
+   [
+    "Give a name and a place.",
+    "State an interest.",
+    "Make the day and time clear."
+   ]
+  ],
+  "turns": [
+   [
+    "¡Hola! ¿Cómo te llamas?",
+    "Hello! What is your name?",
+    "Introduce yourself."
+   ],
+   [
+    "¿Dónde vives?",
+    "Where do you live?",
+    "Say where you live."
+   ],
+   [
+    "¿Nos vemos mañana a las ocho?",
+    "Shall we meet tomorrow at eight?",
+    "Accept the invitation or propose another time."
+   ]
+  ],
+  "strategies": [
+   [
+    "Me llamo...",
+    "My name is..."
+   ],
+   [
+    "Vivo en...",
+    "I live in..."
+   ],
+   [
+    "Sí, ¡hasta mañana!",
+    "Yes, see you tomorrow!"
+   ]
+  ],
+  "mediation": "Tell a friend how the reading and listening meeting plans differ. Make both meeting times clear.",
+  "writing": {
+   "id": "A1",
+   "title": "Make yourself understood",
+   "range": [
+    20,
+    60
+   ],
+   "focus": "Write short personal messages with clear everyday information.",
+   "lesson": [
+    "Use a short sentence for each fact. The reader should be able to find your name, place or plan easily.",
+    "A name or place can change without changing the useful sentence pattern. Start from what you know.",
+    "Read your message aloud, then check whether the person receiving it has the information they need."
+   ],
+   "phrases": [
+    [
+     "¡Hola!",
+     "Hello!"
+    ],
+    [
+     "Me llamo Ana.",
+     "My name is Ana."
+    ],
+    [
+     "Soy de México.",
+     "I am from Mexico."
+    ],
+    [
+     "Vivo en la Ciudad de México.",
+     "I live in Mexico City."
+    ],
+    [
+     "Me gusta la música.",
+     "I like music."
+    ],
+    [
+     "Nos vemos mañana.",
+     "See you tomorrow."
+    ],
+    [
+     "A las siete.",
+     "At seven o’clock."
+    ],
+    [
+     "Mi casa es pequeña.",
+     "My home is small."
+    ]
+   ],
+   "model": "¡Hola! Me llamo Ana. Soy de México. Vivo en la Ciudad de México. Mi casa es pequeña. Me gusta la música. Nos vemos mañana. A las siete.",
+   "meaning": "A person introduces herself, says where she lives and what she likes, then suggests meeting tomorrow at seven.",
+   "questions": [
+    [
+     "What is the main purpose?",
+     [
+      "Introduce someone and arrange a meeting",
+      "Complain about a hotel"
+     ],
+     0
+    ],
+    [
+     "When is the meeting?",
+     [
+      "Tomorrow at seven",
+      "Today at eight"
+     ],
+     0
+    ]
+   ],
+   "rubric": [
+    "The reader can identify the personal facts or plan.",
+    "Each sentence expresses a clear fact.",
+    "Names, places and times are easy to find.",
+    "The message suits the person receiving it."
+   ],
+   "projects": [
+    [
+     "profile",
+     "Introduce yourself",
+     "A new member of your language group",
+     "Write a short introduction. Use your own details or an invented profile.",
+     [
+      "Give a name.",
+      "Say where you live or are from.",
+      "Mention one interest."
+     ]
+    ],
+    [
+     "home-note",
+     "A note about home",
+     "A friend who is visiting",
+     "Write a brief note describing your home and inviting your friend to meet.",
+     [
+      "Give one simple fact about your home.",
+      "Suggest meeting tomorrow.",
+      "Include a meeting time."
+     ]
+    ],
+    [
+     "meeting-message",
+     "Arrange a first meeting",
+     "Someone you have just met",
+     "Write a friendly message arranging to meet.",
+     [
+      "Begin with a greeting.",
+      "Introduce yourself briefly.",
+      "Give a day and a time."
+     ]
+    ]
+   ]
+  },
+  "reading": "=writing.model",
+  "readingGuide": "Hello! My name is Ana. I am from Mexico. I live in Mexico City. My home is small. I like music. See you tomorrow, at seven.",
+  "sourceGuides": [
+   "The service team reports that some readers chose online registration during a short trial. Staff spent less time on simple enquiries and could give more time to complex cases. They propose expanding digital registration. Not all library users were included.",
+   "Some readers welcomed the system; others needed help. The reader group asks to retain in-person and telephone registration. It accepts useful digital tools provided they do not reduce other ways to obtain help."
+  ],
+  "readingQuestions": [
+   [
+    "What is the main purpose?",
+    [
+     "Introduce someone and arrange a meeting",
+     "Complain about a hotel"
+    ],
+    0
+   ],
+   [
+    "When is the meeting?",
+    [
+     "Tomorrow at seven",
+     "Today at eight"
+    ],
+    0
+   ],
+   [
+    "Which detail describes the writer’s home?",
+    [
+     "It is small",
+     "It has a garden",
+     "It is near a station"
+    ],
+    0
+   ]
+  ],
+  "language": "es"
+ },
+ "vocabulary": [
+  {
+   "text": "Hola",
+   "meaning": "hello"
+  },
+  {
+   "text": "llamo",
+   "meaning": "am called (in me llamo)"
+  },
+  {
+   "text": "vivo",
+   "meaning": "I live"
+  },
+  {
+   "text": "México",
+   "meaning": "Mexico"
+  },
+  {
+   "text": "casa",
+   "meaning": "house / home"
+  },
+  {
+   "text": "pequeña",
+   "meaning": "small (feminine singular)"
+  },
+  {
+   "text": "música",
+   "meaning": "music"
+  },
+  {
+   "text": "mañana",
+   "meaning": "tomorrow"
+  }
+ ],
+ "support": [
+  {
+   "text": "cómo",
+   "meaning": "how, in ¿cómo te llamas?",
+   "context": "¿Cómo te llamas?"
+  },
+  {
+   "text": "dónde",
+   "meaning": "where",
+   "context": "¿Dónde vives?"
+  },
+  {
+   "text": "el",
+   "meaning": "the, masculine singular article",
+   "context": "Nos vemos mañana en el parque."
+  },
+  {
+   "text": "hasta",
+   "meaning": "until / see you, in hasta mañana",
+   "context": "¡Hasta mañana!"
+  },
+  {
+   "text": "llamas",
+   "meaning": "are called, addressing tú in te llamas",
+   "context": "¿Cómo te llamas?"
+  },
+  {
+   "text": "ocho",
+   "meaning": "eight",
+   "context": "A las ocho."
+  },
+  {
+   "text": "parque",
+   "meaning": "park",
+   "context": "Nos vemos mañana en el parque."
+  },
+  {
+   "text": "Rosa",
+   "meaning": "a person’s name",
+   "context": "Me llamo Rosa."
+  },
+  {
+   "text": "te",
+   "meaning": "part of te llamas when asking someone’s name",
+   "context": "¿Cómo te llamas?"
+  },
+  {
+   "text": "vives",
+   "meaning": "you live, addressing tú",
+   "context": "¿Dónde vives?"
+  },
+  {
+   "text": "sí",
+   "meaning": "yes, with an accent; si without an accent means if / whether",
+   "context": "Sí, ¡hasta mañana!"
+  }
+ ],
+ "transfer": {
+  "title": "Read a different invitation",
+  "documentKind": "A message from a classmate",
+  "variants": [
+   {
+    "id": "rosa-seven",
+    "text": "¡Hola! Me llamo Rosa. Vivo en la Ciudad de México. Me gusta la música. Nos vemos mañana. A las siete.",
+    "questions": [
+     {
+      "prompt": "Who wrote the invitation?",
+      "answers": [
+       "Rosa"
+      ],
+      "model": "Rosa"
+     },
+     {
+      "prompt": "Which city does the writer live in?",
+      "answers": [
+       "Mexico City",
+       "Ciudad de México",
+       "la Ciudad de México",
+       "in Mexico City"
+      ],
+      "model": "La Ciudad de México"
+     },
+     {
+      "prompt": "At what time is the meeting?",
+      "answers": [
+       "7",
+       "7:00",
+       "seven",
+       "at seven",
+       "a las siete"
+      ],
+      "model": "A las siete."
+     }
+    ]
+   },
+   {
+    "id": "ana-eight",
+    "text": "¡Hola! Me llamo Ana. Mi casa es pequeña. Vivo en la Ciudad de México. Nos vemos mañana. A las ocho.",
+    "questions": [
+     {
+      "prompt": "Who wrote the invitation?",
+      "answers": [
+       "Ana"
+      ],
+      "model": "Ana"
+     },
+     {
+      "prompt": "Which city does the writer live in?",
+      "answers": [
+       "Mexico City",
+       "Ciudad de México",
+       "la Ciudad de México",
+       "in Mexico City"
+      ],
+      "model": "La Ciudad de México"
+     },
+     {
+      "prompt": "At what time is the meeting?",
+      "answers": [
+       "8",
+       "8:00",
+       "eight",
+       "at eight",
+       "a las ocho"
+      ],
+      "model": "A las ocho."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Understand another spoken invitation",
+  "documentKind": "A short voice message from a classmate",
+  "variants": [
+   {
+    "id": "spoken-1",
+    "text": "¡Hola! Me llamo Rosa. Soy de México. Vivo en la Ciudad de México. Nos vemos mañana. A las ocho.",
+    "questions": [
+     {
+      "prompt": "Who is speaking?",
+      "answers": [
+       "Rosa"
+      ],
+      "model": "Rosa"
+     },
+     {
+      "prompt": "Which country is the speaker from?",
+      "answers": [
+       "Mexico",
+       "México",
+       "de México"
+      ],
+      "model": "De México."
+     },
+     {
+      "prompt": "At what time is the meeting?",
+      "answers": [
+       "8",
+       "8:00",
+       "eight",
+       "at eight",
+       "a las ocho"
+      ],
+      "model": "A las ocho."
+     }
+    ]
+   },
+   {
+    "id": "spoken-2",
+    "text": "¡Hola! Me llamo Ana. Me gusta la música. Soy de México. Mi casa es pequeña. Nos vemos mañana. A las siete.",
+    "questions": [
+     {
+      "prompt": "Who is speaking?",
+      "answers": [
+       "Ana"
+      ],
+      "model": "Ana"
+     },
+     {
+      "prompt": "Which country is the speaker from?",
+      "answers": [
+       "Mexico",
+       "México",
+       "de México"
+      ],
+      "model": "De México."
+     },
+     {
+      "prompt": "At what time is the meeting?",
+      "answers": [
+       "7",
+       "7:00",
+       "seven",
+       "at seven",
+       "a las siete"
+      ],
+      "model": "A las siete."
+     }
+    ]
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Check a meeting time",
+  "goal": "Ask a short question to check the meeting time, then respond to the clarified time.",
+  "questions": [
+   [
+    "confirm",
+    "¿A las ocho?",
+    "At eight?"
+   ],
+   [
+    "correct",
+    "¿A las siete?",
+    "At seven?"
+   ]
+  ],
+  "replies": {
+   "confirm": "A las ocho.",
+   "correct": "Mañana. A las ocho."
+  },
+  "detailQuestion": "Which time did your partner clarify?",
+  "options": [
+   "Seven",
+   "Eight",
+   "Ten"
+  ],
+  "answer": 1,
+  "detailModel": "A las ocho.",
+  "responseGoal": "Restate the clarified time so your partner can hear you understood."
+ },
+ "form": {
+  "id": "A1",
+  "title": "A short meeting form",
+  "note": "Vivo en la Ciudad de México gives the city. In a city field, write Ciudad de México. Keep a las with the meeting time.",
+  "fields": [
+   {
+    "key": "name",
+    "label": "Nombre",
+    "meaning": "Name"
+   },
+   {
+    "key": "city",
+    "label": "Ciudad",
+    "meaning": "City"
+   },
+   {
+    "key": "time",
+    "label": "Hora de la reunión",
+    "meaning": "Meeting time"
+   }
+  ],
+  "variants": [
+   {
+    "id": "original",
+    "title": "Record the original details",
+    "source": "¡Hola! Me llamo Ana. Soy de México. Vivo en la Ciudad de México. Mi casa es pequeña. Me gusta la música. Nos vemos mañana. A las siete.",
+    "sourceKind": "prepared reading",
+    "values": [
+     "Ana",
+     "Ciudad de México",
+     "a las siete"
+    ]
+   },
+   {
+    "id": "changed",
+    "title": "Record the changed source details",
+    "source": "¡Hola! Me llamo Rosa. Vivo en la Ciudad de México. Me gusta la música. Nos vemos mañana en el parque. A las ocho. ¡Hasta mañana!",
+    "sourceKind": "prepared message shown as text",
+    "values": [
+     "Rosa",
+     "Ciudad de México",
+     "a las ocho"
+    ]
+   }
+  ],
+  "teaching": [
+   {
+    "label": "Nombre",
+    "meaning": "Name",
+    "example": "Ana",
+    "secondExample": "Rosa"
+   },
+   {
+    "label": "Ciudad",
+    "meaning": "City",
+    "example": "Ciudad de México",
+    "secondExample": "Ciudad de México"
+   },
+   {
+    "label": "Hora de la reunión",
+    "meaning": "Meeting time",
+    "example": "a las siete",
+    "secondExample": "a las ocho"
+   }
+  ]
+ },
+ "document": {
+  "id": "A1",
+  "title": "A short meeting · read a table",
+  "note": "Vivo en la Ciudad de México gives the city. In a city field, write Ciudad de México. Keep a las with the meeting time.",
+  "fields": [
+   {
+    "key": "name",
+    "label": "Nombre",
+    "meaning": "Name"
+   },
+   {
+    "key": "city",
+    "label": "Ciudad",
+    "meaning": "City"
+   },
+   {
+    "key": "time",
+    "label": "Hora de la reunión",
+    "meaning": "Meeting time"
+   }
+  ],
+  "rows": [
+   {
+    "label": "Original details",
+    "values": [
+     "Ana",
+     "Ciudad de México",
+     "a las siete"
+    ],
+    "source": "¡Hola! Me llamo Ana. Soy de México. Vivo en la Ciudad de México. Mi casa es pequeña. Me gusta la música. Nos vemos mañana. A las siete.",
+    "sourceKind": "prepared reading"
+   },
+   {
+    "label": "Changed / requested details",
+    "values": [
+     "Rosa",
+     "Ciudad de México",
+     "a las ocho"
+    ],
+    "source": "¡Hola! Me llamo Rosa. Vivo en la Ciudad de México. Me gusta la música. Nos vemos mañana en el parque. A las ocho. ¡Hasta mañana!",
+    "sourceKind": "prepared message shown as text"
+   }
+  ],
+  "teaching": [
+   "A table gives meaning through both its headings and the position of each cell. Find the requested column before following its row.",
+   "The row labels distinguish original details from the changed or requested details. A proposed replacement is not proof that a real booking has been confirmed.",
+   "The second task turns the table: field labels run down the side. Compare the table with the displayed message before selecting an answer."
+  ],
+  "variants": [
+   {
+    "id": "rows",
+    "title": "Read across the rows",
+    "layout": "rows",
+    "sourceIndex": 0,
+    "questions": [
+     {
+      "prompt": "In the original details, what belongs under Nombre?",
+      "choices": [
+       "Ana",
+       "Rosa",
+       "Ciudad de México",
+       "a las siete"
+      ],
+      "answer": "Ana",
+      "explanation": "Nombre means name. Follow that column to the original details row."
+     },
+     {
+      "prompt": "In the changed / requested details, what belongs under Hora de la reunión?",
+      "choices": [
+       "a las ocho",
+       "a las siete",
+       "Ana",
+       "Ciudad de México"
+      ],
+      "answer": "a las ocho",
+      "explanation": "Hora de la reunión means meeting time. Follow that column to the changed / requested details row."
+     },
+     {
+      "prompt": "Compare the two rows. Which details change?",
+      "choices": [
+       "Name + Meeting time",
+       "Name",
+       "City",
+       "Meeting time",
+       "None of the details"
+      ],
+      "answer": "Name + Meeting time",
+      "explanation": "Changed fields: Name + Meeting time. Unchanged: City."
+     }
+    ]
+   },
+   {
+    "id": "columns",
+    "title": "Compare a message with the table",
+    "layout": "columns",
+    "sourceIndex": 1,
+    "questions": [
+     {
+      "prompt": "In the changed / requested details, what belongs under Nombre?",
+      "choices": [
+       "Rosa",
+       "Ana",
+       "Ciudad de México",
+       "a las siete"
+      ],
+      "answer": "Rosa",
+      "explanation": "Nombre means name. Follow that column to the changed / requested details row."
+     },
+     {
+      "prompt": "In the original details, what belongs under Ciudad?",
+      "choices": [
+       "Ciudad de México",
+       "Ana",
+       "a las siete"
+      ],
+      "answer": "Ciudad de México",
+      "explanation": "Ciudad means city. Follow that column to the original details row."
+     },
+     {
+      "prompt": "Which table column matches the displayed changed / requested message?",
+      "choices": [
+       "Original details",
+       "Changed / requested details"
+      ],
+      "answer": "Changed / requested details",
+      "explanation": "Use the changed / requested details column. The other column records the original source."
+     }
+    ]
+   }
+  ]
+ },
+ "grammar": {
+  "id": "A1",
+  "title": "Origin, location and agreement",
+  "rule": "Learn origin and location as complete patterns. Use ser for the quality in these examples, estar for location, and match adjectives to their nouns.",
+  "examples": [
+   [
+    "¿Dónde vives? Vivo en México. Soy de México.",
+    "Where do you live? I live in Mexico. I am from Mexico.",
+    "Vivo en gives a place of residence; soy de gives origin."
+   ],
+   [
+    "La casa es pequeña. La cocina está aquí.",
+    "The house is small. The kitchen is here.",
+    "Es describes the quality here; está locates the kitchen."
+   ],
+   [
+    "Los cuartos son pequeños.",
+    "The rooms are small.",
+    "The plural noun takes plural son and pequeños."
+   ]
+  ],
+  "tasks": [
+   {
+    "kind": "choice",
+    "prompt": "Say that you are from Mexico.",
+    "options": [
+     "Soy de México.",
+     "Estoy de México.",
+     "Vivo de México."
+    ],
+    "answer": 0,
+    "why": "The learned origin pattern is soy de."
+   },
+   {
+    "kind": "choice",
+    "prompt": "Complete the location: “La cocina … aquí”.",
+    "options": [
+     "es",
+     "está",
+     "son"
+    ],
+    "answer": 1,
+    "why": "Use está for location here."
+   },
+   {
+    "kind": "choice",
+    "prompt": "Complete “Los cuartos son …”.",
+    "options": [
+     "pequeña",
+     "pequeño",
+     "pequeños"
+    ],
+    "answer": 2,
+    "why": "The adjective agrees with the plural masculine noun."
+   },
+   {
+    "kind": "choice",
+    "prompt": "Which question asks where someone lives?",
+    "options": [
+     "¿Cómo te llamas?",
+     "¿Dónde vives?",
+     "¿Quieres un té?"
+    ],
+    "answer": 1,
+    "why": "Dónde asks where; vives means you live."
+   },
+   {
+    "kind": "typed",
+    "prompt": "Use the example to write “I live in Mexico”.",
+    "accept": [
+     "Vivo en México."
+    ],
+    "why": "Use vivo en for residence."
+   },
+   {
+    "kind": "typed",
+    "prompt": "Use the example to locate the kitchen here.",
+    "accept": [
+     "La cocina está aquí."
+    ],
+    "why": "Use está for the location."
+   }
+  ]
+ },
+ "preparation": {
+  "A1.profile": {
+   "range": [
+    8,
+    35
+   ],
+   "lines": [
+    {
+     "id": "name",
+     "goal": "Give a name",
+     "text": "Me llamo Rosa.",
+     "why": "This identifies the person writing."
+    },
+    {
+     "id": "place",
+     "goal": "Say where you live or are from",
+     "text": "Soy de México.",
+     "why": "This supplies origin; a residence would also meet this goal."
+    },
+    {
+     "id": "interest",
+     "goal": "Mention an interest",
+     "text": "Me gusta la música.",
+     "why": "This gives the new group member something to talk about."
+    }
+   ],
+   "id": "A1.profile",
+   "model": "Me llamo Rosa. Soy de México. Me gusta la música.",
+   "guidance": "Use the information your reader needs. A short, complete message is fine; the suggested length is practice guidance, not a CEFR requirement."
+  },
+  "A1.home-note": {
+   "range": [
+    6,
+    30
+   ],
+   "lines": [
+    {
+     "id": "home",
+     "goal": "Give a simple fact about home",
+     "text": "Mi casa es pequeña.",
+     "why": "This gives the visitor one useful description."
+    },
+    {
+     "id": "invitation",
+     "goal": "Suggest meeting tomorrow",
+     "text": "Nos vemos mañana.",
+     "why": "This proposes the meeting day."
+    },
+    {
+     "id": "time",
+     "goal": "Give the meeting time",
+     "text": "A las ocho.",
+     "why": "This makes the arrangement usable; a day alone is incomplete."
+    }
+   ],
+   "id": "A1.home-note",
+   "model": "Mi casa es pequeña. Nos vemos mañana. A las ocho.",
+   "guidance": "Use the information your reader needs. A short, complete message is fine; the suggested length is practice guidance, not a CEFR requirement."
+  },
+  "A1.meeting-message": {
+   "range": [
+    8,
+    30
+   ],
+   "lines": [
+    {
+     "id": "opening",
+     "goal": "Greet and introduce yourself",
+     "text": "¡Hola! Me llamo Ana.",
+     "why": "The reader can identify who is contacting them."
+    },
+    {
+     "id": "day",
+     "goal": "Give a day",
+     "text": "Nos vemos mañana.",
+     "why": "This supplies tomorrow as the meeting day."
+    },
+    {
+     "id": "time",
+     "goal": "Give a time",
+     "text": "A las siete.",
+     "why": "This supplies the time without changing the day."
+    }
+   ],
+   "id": "A1.meeting-message",
+   "model": "¡Hola! Me llamo Ana. Nos vemos mañana. A las siete.",
+   "guidance": "Use the information your reader needs. A short, complete message is fine; the suggested length is practice guidance, not a CEFR requirement."
+  }
+ },
+ "pattern": {
+  "explanation": "Use me llamo for a name, vivo en for residence and me gusta with la música. Soy de gives origin; it does not give the meeting place.",
+  "phraseNumbers": [
+   1,
+   3,
+   4
+  ]
+ }
+}

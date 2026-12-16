@@ -1,0 +1,594 @@
+{
+ "id": "B1-appointments",
+ "band": "B1",
+ "skills": {
+  "id": "B1-appointments",
+  "band": "B1",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "B1-appointments",
+   "title": "Solve a booking problem",
+   "focus": "Explain a practical problem with a service, follow instructions and check what still has to be settled.",
+   "phrases": [
+    [
+     "Je voudrais vous expliquer ce qui s'est passé.",
+     "I would like to explain to you what happened."
+    ],
+    [
+     "J'ai pris rendez-vous la semaine dernière.",
+     "I made an appointment last week."
+    ],
+    [
+     "Je n'ai pas reçu de confirmation.",
+     "I haven’t received a confirmation."
+    ],
+    [
+     "Il y a peut-être eu une erreur.",
+     "There may have been a mistake."
+    ],
+    [
+     "J'ai une copie du message.",
+     "I have a copy of the message."
+    ],
+    [
+     "Qu'est-ce que je dois faire maintenant ?",
+     "What should I do now?"
+    ],
+    [
+     "Est-ce que j'ai bien compris ?",
+     "Have I understood correctly?"
+    ],
+    [
+     "Pourriez-vous m'envoyer les informations par écrit ?",
+     "Could you send me the information in writing?"
+    ]
+   ],
+   "lesson": [
+    "To explain a problem clearly, say what you did, what you were expecting and what really happened.",
+    "Un accusé de réception only says that your request has arrived. Une confirmation says that the appointment is yours. Look for the word confirmé, or for its opposite, pas encore définitif.",
+    "Repeat the next step in your own words to check it. Est-ce que j'ai bien compris ? is a polite way to finish."
+   ],
+   "model": "La semaine dernière, j'ai fait une demande de rendez-vous à la mairie par internet, mais je n'ai pas reçu de confirmation. Je pensais que le rendez-vous était déjà pris, et lundi, je suis allée à l'accueil. L'employé n'a pas trouvé mon nom sur la liste. Je lui ai montré le message que j'avais gardé. En fait, c'était seulement un accusé de réception : la mairie avait bien reçu ma demande, mais le rendez-vous n'était pas confirmé. L'employé m'a proposé de venir mercredi et il a promis de m'envoyer une confirmation. Cette fois, j'ai demandé que le message indique l'heure, l'adresse et les documents à apporter.",
+   "meaning": "Last week, the writer went online to ask the town hall for an appointment, but didn’t receive a confirmation. She thought the appointment was already made and went to the reception desk on Monday. The employee couldn’t find her name on the list. She showed him the message she had kept: it only said that her request had arrived. He suggested Wednesday and promised to send a confirmation. This time, she asked for a message with the time, the address and the documents to bring.",
+   "questions": [
+    [
+     "What did the message she had kept really say?",
+     [
+      "The town hall had received her request",
+      "Her appointment was confirmed for Monday",
+      "Some documents were missing"
+     ],
+     0
+    ],
+    [
+     "Which day did the employee suggest?",
+     [
+      "Monday",
+      "Wednesday",
+      "Friday"
+     ],
+     1
+    ],
+    [
+     "Why did she ask for the time, the address and the documents?",
+     [
+      "To cancel the appointment",
+      "To send them to a friend",
+      "To have all the practical details in the message"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Say what you asked for and what you received.",
+    "Say what isn’t settled yet, without accusing anyone.",
+    "Ask for one clear next step, in writing."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "Bonjour, ici l'accueil de la mairie. Nous avons bien reçu votre demande vendredi, mais il manquait votre adresse mail, et nous n'avons pas pu vous écrire. Rappelez-nous aujourd'hui pour nous la donner, s'il vous plaît. Nous pouvons vous proposer un rendez-vous jeudi à quatorze heures. Attention, cet horaire n'est pas encore définitif : vous recevrez une confirmation par mail. Si vous n'êtes pas libre jeudi, dites-nous quels jours vous conviennent. Vous n'avez pas besoin de refaire toute la demande.",
+  "translation": "The town hall received the request on Friday, but the email address was missing, so they couldn’t write. The listener should call back today to give it. They can offer an appointment on Thursday at 2 pm, but the time isn’t final yet: a confirmation will come by email. If Thursday doesn’t work, the listener should say which days do. There’s no need to do the whole request again.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "What was missing from the request?",
+    [
+     "The date of birth",
+     "The email address",
+     "The signature"
+    ],
+    1
+   ],
+   [
+    "What do we know about Thursday at 2 pm?",
+    [
+     "It’s an offer, and a confirmation will follow",
+     "It’s cancelled",
+     "It’s already confirmed"
+    ],
+    0
+   ],
+   [
+    "What does the listener not need to do?",
+    [
+     "Call back today",
+     "Give an email address",
+     "Do the whole request again"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "Quel message avez-vous reçu après votre demande ?",
+    "What message did you receive after your request?",
+    "Say what you received. Don’t call it a confirmation if it wasn’t one."
+   ],
+   [
+    "Pourriez-vous me confirmer vos coordonnées ?",
+    "Could you confirm your contact details for me?",
+    "Give invented contact details, or say what needs correcting."
+   ],
+   [
+    "Que ferez-vous si la confirmation n'arrive pas ?",
+    "What will you do if the confirmation doesn’t arrive?",
+    "Say what you would do next, and check that it’s the right step."
+   ]
+  ],
+  "strategies": [
+   [
+    "Je voudrais vous expliquer ce qui s'est passé.",
+    "I would like to explain to you what happened."
+   ],
+   [
+    "J'ai une copie du message.",
+    "I have a copy of the message."
+   ],
+   [
+    "Pourriez-vous m'envoyer les informations par écrit ?",
+    "Could you send me the information in writing?"
+   ]
+  ],
+  "production": [
+   "Explain an invented problem with an appointment and what needs to happen next.",
+   [
+    "Keep the request and the confirmation separate.",
+    "Support your explanation with one useful detail.",
+    "Check what still has to be done."
+   ]
+  ],
+  "mediation": "A family member thinks that an automatic message, or a time offered on the phone, means that the appointment is booked. Explain why neither of them is a confirmation yet.",
+  "project": {
+   "title": "Ask about a request that isn’t settled",
+   "audience": "The reception desk of a public service",
+   "brief": "Write a clear message about an invented problem with an appointment.",
+   "goals": [
+    "Say what you asked for and what you received.",
+    "Say what isn’t settled yet, without accusing anyone.",
+    "Ask for one clear next step, in writing."
+   ],
+   "range": [
+    120,
+    190
+   ]
+  },
+  "language": "fr"
+ },
+ "vocabulary": [
+  {
+   "text": "demande",
+   "meaning": "request (a false friend: not “demand”)"
+  },
+  {
+   "text": "confirmation",
+   "meaning": "confirmation"
+  },
+  {
+   "text": "erreur",
+   "meaning": "mistake"
+  },
+  {
+   "text": "copie",
+   "meaning": "copy"
+  },
+  {
+   "text": "coordonnées",
+   "meaning": "contact details (always plural in this meaning)"
+  },
+  {
+   "text": "il manquait",
+   "meaning": "was missing (literally “it was lacking”)"
+  },
+  {
+   "text": "jeudi",
+   "meaning": "Thursday; on its own, it can mean “on Thursday”"
+  },
+  {
+   "text": "par écrit",
+   "meaning": "in writing"
+  }
+ ],
+ "support": [
+  {
+   "text": "La semaine dernière, j'ai fait une demande de rendez-vous à la mairie par internet, mais je n'ai pas reçu de confirmation.",
+   "meaning": "Last week, I went online to ask the town hall for an appointment, but I didn’t receive a confirmation. After pas, une becomes de: pas de confirmation.",
+   "context": "La semaine dernière, j'ai fait une demande de rendez-vous à la mairie par internet, mais je n'ai pas reçu de confirmation.",
+   "source": "reading"
+  },
+  {
+   "text": "Je pensais que le rendez-vous était déjà pris, et lundi, je suis allée à l'accueil.",
+   "meaning": "I thought the appointment was already made, and on Monday, I went to the reception desk. Allée ends in -e because the writer is a woman.",
+   "context": "Je pensais que le rendez-vous était déjà pris, et lundi, je suis allée à l'accueil.",
+   "source": "reading"
+  },
+  {
+   "text": "L'employé n'a pas trouvé mon nom sur la liste.",
+   "meaning": "The employee didn’t find my name on the list.",
+   "context": "L'employé n'a pas trouvé mon nom sur la liste.",
+   "source": "reading"
+  },
+  {
+   "text": "Je lui ai montré le message que j'avais gardé.",
+   "meaning": "I showed him the message I had kept. Lui means “to him” or “to her”.",
+   "context": "Je lui ai montré le message que j'avais gardé.",
+   "source": "reading"
+  },
+  {
+   "text": "En fait, c'était seulement un accusé de réception : la mairie avait bien reçu ma demande, mais le rendez-vous n'était pas confirmé.",
+   "meaning": "In fact, it only said that my request had arrived: the town hall had received it, but the appointment wasn’t confirmed. Un accusé de réception is the message that says “we have received this”.",
+   "context": "En fait, c'était seulement un accusé de réception : la mairie avait bien reçu ma demande, mais le rendez-vous n'était pas confirmé.",
+   "source": "reading"
+  },
+  {
+   "text": "L'employé m'a proposé de venir mercredi et il a promis de m'envoyer une confirmation.",
+   "meaning": "The employee suggested that I come on Wednesday, and he promised to send me a confirmation.",
+   "context": "L'employé m'a proposé de venir mercredi et il a promis de m'envoyer une confirmation.",
+   "source": "reading"
+  },
+  {
+   "text": "Cette fois, j'ai demandé que le message indique l'heure, l'adresse et les documents à apporter.",
+   "meaning": "This time, I asked for the message to give the time, the address and the documents to bring. After demander que, indique is in the subjunctive, which looks the same here.",
+   "context": "Cette fois, j'ai demandé que le message indique l'heure, l'adresse et les documents à apporter.",
+   "source": "reading"
+  },
+  {
+   "text": "Bonjour, ici l'accueil de la mairie.",
+   "meaning": "Hello, this is the reception desk at the town hall. On the phone, ici means “this is”.",
+   "context": "Bonjour, ici l'accueil de la mairie.",
+   "source": "listen"
+  },
+  {
+   "text": "Nous avons bien reçu votre demande vendredi, mais il manquait votre adresse mail, et nous n'avons pas pu vous écrire.",
+   "meaning": "We received your request on Friday, but your email address was missing, and we couldn’t write to you. Bien here confirms that the request arrived; it doesn’t mean “well”.",
+   "context": "Nous avons bien reçu votre demande vendredi, mais il manquait votre adresse mail, et nous n'avons pas pu vous écrire.",
+   "source": "listen"
+  },
+  {
+   "text": "Rappelez-nous aujourd'hui pour nous la donner, s'il vous plaît.",
+   "meaning": "Please call us back today to give it to us. La stands for votre adresse mail.",
+   "context": "Rappelez-nous aujourd'hui pour nous la donner, s'il vous plaît.",
+   "source": "listen"
+  },
+  {
+   "text": "Nous pouvons vous proposer un rendez-vous jeudi à quatorze heures.",
+   "meaning": "We can offer you an appointment on Thursday at 2 pm.",
+   "context": "Nous pouvons vous proposer un rendez-vous jeudi à quatorze heures.",
+   "source": "listen"
+  },
+  {
+   "text": "Attention, cet horaire n'est pas encore définitif : vous recevrez une confirmation par mail.",
+   "meaning": "Please note that this time isn’t final yet: you will receive a confirmation by email.",
+   "context": "Attention, cet horaire n'est pas encore définitif : vous recevrez une confirmation par mail.",
+   "source": "listen"
+  },
+  {
+   "text": "Si vous n'êtes pas libre jeudi, dites-nous quels jours vous conviennent.",
+   "meaning": "If you aren’t free on Thursday, tell us which days suit you.",
+   "context": "Si vous n'êtes pas libre jeudi, dites-nous quels jours vous conviennent.",
+   "source": "listen"
+  },
+  {
+   "text": "Vous n'avez pas besoin de refaire toute la demande.",
+   "meaning": "You don’t need to do the whole request again.",
+   "context": "Vous n'avez pas besoin de refaire toute la demande.",
+   "source": "listen"
+  },
+  {
+   "text": "Quel message avez-vous reçu après votre demande ?",
+   "meaning": "What message did you receive after your request?",
+   "context": "Quel message avez-vous reçu après votre demande ?",
+   "source": "partner"
+  },
+  {
+   "text": "Pourriez-vous me confirmer vos coordonnées ?",
+   "meaning": "Could you confirm your contact details for me?",
+   "context": "Pourriez-vous me confirmer vos coordonnées ?",
+   "source": "partner"
+  },
+  {
+   "text": "Que ferez-vous si la confirmation n'arrive pas ?",
+   "meaning": "What will you do if the confirmation doesn’t arrive?",
+   "context": "Que ferez-vous si la confirmation n'arrive pas ?",
+   "source": "partner"
+  }
+ ],
+ "transfer": {
+  "title": "Check another appointment",
+  "documentKind": "A text message from a town hall: an offer or a confirmation?",
+  "variants": [
+   {
+    "id": "offer-friday-three",
+    "text": "Bonjour, nous avons bien reçu votre demande, mais il manquait votre adresse mail, et nous n'avons pas pu vous écrire. Appelez-nous aujourd'hui pour nous la donner, s'il vous plaît. Nous pouvons vous proposer un rendez-vous vendredi à quinze heures. Cet horaire n'est pas encore définitif : vous recevrez une confirmation par mail. Vous n'avez pas besoin de refaire toute la demande. L'accueil de la mairie",
+    "questions": [
+     {
+      "prompt": "Why couldn’t the town hall write an email?",
+      "options": [
+       "The request never arrived",
+       "The email address was missing",
+       "The appointment was cancelled"
+      ],
+      "answer": 1,
+      "model": "il manquait votre adresse mail, et nous n'avons pas pu vous écrire.",
+      "explanation": "The request did arrive: nous avons bien reçu votre demande. Only the address was missing."
+     },
+     {
+      "prompt": "What do we know about Friday at 3 pm?",
+      "options": [
+       "It’s an offer, and a confirmation still has to come",
+       "It’s the day the request arrived",
+       "It’s already confirmed"
+      ],
+      "answer": 0,
+      "model": "Nous pouvons vous proposer un rendez-vous vendredi à quinze heures. Cet horaire n'est pas encore définitif",
+      "explanation": "The day and the time are exact, but pas encore définitif means “not final yet”."
+     },
+     {
+      "prompt": "What should the person do today?",
+      "options": [
+       "Fill in the whole request again",
+       "Wait for an email",
+       "Call and give the email address"
+      ],
+      "answer": 2,
+      "model": "Appelez-nous aujourd'hui pour nous la donner, s'il vous plaît.",
+      "explanation": "La stands for votre adresse mail. The message also says that there’s no need to do the whole request again."
+     }
+    ]
+   },
+   {
+    "id": "confirmed-wednesday-two",
+    "text": "Bonjour, votre rendez-vous est confirmé : mercredi à quatorze heures, à l'accueil de la mairie. Merci d'arriver dix minutes à l'avance avec les documents demandés. Si cet horaire ne vous convient pas, écrivez-nous. Vous n'avez pas besoin de refaire la demande. Ce message est une confirmation, et pas seulement un accusé de réception.",
+    "questions": [
+     {
+      "prompt": "What does this message tell the person?",
+      "options": [
+       "The request has arrived, nothing more",
+       "A time will be offered soon",
+       "The appointment on Wednesday is booked"
+      ],
+      "answer": 2,
+      "model": "votre rendez-vous est confirmé",
+      "explanation": "Confirmé leaves no doubt, and the last sentence repeats it: this isn’t just un accusé de réception."
+     },
+     {
+      "prompt": "What should the person do on Wednesday?",
+      "options": [
+       "Arrive ten minutes early with the documents",
+       "Arrive at 2.10 pm without any documents",
+       "Fill in a new request at the reception desk"
+      ],
+      "answer": 0,
+      "model": "Merci d'arriver dix minutes à l'avance avec les documents demandés.",
+      "explanation": "Merci de, followed by a verb, is a polite instruction. À l'avance here means “early”."
+     },
+     {
+      "prompt": "What if Wednesday at 2 pm isn’t possible?",
+      "options": [
+       "The appointment moves to Friday by itself",
+       "The person should write to the town hall",
+       "The person has to start a new request"
+      ],
+      "answer": 1,
+      "model": "Si cet horaire ne vous convient pas, écrivez-nous.",
+      "explanation": "Ne vous convient pas means “doesn’t suit you”. Even a confirmed time can be changed if you write."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Understand another message about an appointment",
+  "documentKind": "A town hall leaves a message: the appointment and the next step",
+  "variants": [
+   {
+    "id": "thursday-three-provisional",
+    "text": "Bonjour, ici l'accueil de la mairie. Nous avons bien reçu votre demande. Rappelez-nous aujourd'hui pour nous donner votre adresse mail, s'il vous plaît. Nous pouvons vous proposer un rendez-vous jeudi à quinze heures. Attention, cet horaire n'est pas encore définitif : vous recevrez une confirmation par mail. Si vous n'êtes pas libre jeudi, dites-nous quels jours vous conviennent. Vous n'avez pas besoin de refaire toute la demande.",
+    "questions": [
+     {
+      "prompt": "Which time does this message offer?",
+      "options": [
+       "Thursday at 2 pm",
+       "Thursday at 3 pm",
+       "Friday at 10 am"
+      ],
+      "answer": 1,
+      "model": "jeudi à quinze heures.",
+      "explanation": "Quinze heures is 3 pm. In the first recording, it was quatorze heures, 2 pm."
+     },
+     {
+      "prompt": "When will the time be final?",
+      "options": [
+       "When the confirmation arrives by email",
+       "As soon as the message ends",
+       "When the person has done the request again"
+      ],
+      "answer": 0,
+      "model": "cet horaire n'est pas encore définitif : vous recevrez une confirmation par mail.",
+      "explanation": "Pas encore means “not yet”. The confirmation is the step that makes the time final."
+     },
+     {
+      "prompt": "What should the person do if Thursday isn’t possible?",
+      "options": [
+       "Come anyway and wait",
+       "Do the whole request again",
+       "Say which days are possible"
+      ],
+      "answer": 2,
+      "model": "dites-nous quels jours vous conviennent.",
+      "explanation": "The town hall wants to know which days suit the person. There’s no need to start again."
+     }
+    ]
+   },
+   {
+    "id": "confirmed-friday-two",
+    "text": "Bonjour, ici l'accueil de la mairie. Votre rendez-vous est confirmé : vendredi à quatorze heures. Merci d'arriver dix minutes à l'avance avec les documents demandés. Si cet horaire ne vous convient pas, rappelez-nous. Nous pouvons aussi vous proposer mercredi, mais il faudra alors confirmer le nouvel horaire.",
+    "questions": [
+     {
+      "prompt": "Which appointment is confirmed?",
+      "options": [
+       "Wednesday, at a time to be agreed",
+       "Both Wednesday and Friday",
+       "Friday at 2 pm"
+      ],
+      "answer": 2,
+      "model": "Votre rendez-vous est confirmé : vendredi à quatorze heures.",
+      "explanation": "Only Friday is confirmé. Wednesday is another possibility: nous pouvons aussi vous proposer."
+     },
+     {
+      "prompt": "What would happen if the person preferred Wednesday?",
+      "options": [
+       "The new time would have to be confirmed",
+       "Nothing, because Wednesday is booked too",
+       "The town hall would say no"
+      ],
+      "answer": 0,
+      "model": "mais il faudra alors confirmer le nouvel horaire.",
+      "explanation": "Il faudra is the future of il faut: “it will be necessary to”. Wednesday is possible, but not booked."
+     },
+     {
+      "prompt": "What should the person bring, and when should they arrive?",
+      "options": [
+       "Nothing, at exactly 2 pm",
+       "The documents, ten minutes early",
+       "A new request, ten minutes late"
+      ],
+      "answer": 1,
+      "model": "Merci d'arriver dix minutes à l'avance avec les documents demandés.",
+      "explanation": "One sentence gives both details: dix minutes à l'avance, and avec les documents demandés."
+     }
+    ]
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Check the appointment and the next step",
+  "goal": "Find out whether the appointment is confirmed, or ask what you have to do now.",
+  "supportMode": "intent_first",
+  "selectionGuide": "Choose the purpose of your question, then formulate it yourself. A prepared question frame and audio model are optional. Your selection drives the recorded reply; the app does not interpret your voice.",
+  "sourceGuide": "Hear the unit’s familiar message as background. In this exchange, use a question to clarify or challenge the speaker’s arrangement or reasoning. This reuses prepared material.",
+  "questionTitle": "2 · Ask, clarify or challenge",
+  "replyTitle": "3 · Hear the partner’s reply",
+  "questionGuide": "Choose an intention. Ask in your own words before opening a frame if you can. Valid paraphrases are welcome; the app records your practice without grading speech meaning.",
+  "questionRecordingPrompt": "Record a question that achieves the selected intention. You may use your own formulation.",
+  "questionReview": "I replayed my question and checked that it achieved the selected intention clearly.",
+  "questions": [
+   [
+    "status",
+    "Est-ce que le rendez-vous est déjà confirmé ?",
+    "Is the appointment already confirmed?"
+   ],
+   [
+    "next",
+    "Qu'est-ce que je dois faire maintenant ?",
+    "What should I do now?"
+   ]
+  ],
+  "replies": {
+   "status": "Pas encore. Nous pouvons vous proposer jeudi à quatorze heures, mais cet horaire n'est pas encore définitif : vous recevrez une confirmation par mail.",
+   "next": "Donnez-nous votre adresse mail aujourd'hui, s'il vous plaît. Vous n'avez pas besoin de refaire toute la demande."
+  },
+  "branches": {
+   "status": {
+    "id": "status",
+    "question": [
+     "Est-ce que le rendez-vous est déjà confirmé ?",
+     "Is the appointment already confirmed?"
+    ],
+    "reply": "Pas encore. Nous pouvons vous proposer jeudi à quatorze heures, mais cet horaire n'est pas encore définitif : vous recevrez une confirmation par mail.",
+    "detailQuestion": "What do you know about the appointment now?",
+    "options": [
+     "It’s final, because you were given a time",
+     "It’s only an offer until the confirmation arrives",
+     "It was refused, and you have to ask again"
+    ],
+    "answer": 1,
+    "detailModel": "Pas encore. Nous pouvons vous proposer jeudi à quatorze heures, mais cet horaire n'est pas encore définitif : vous recevrez une confirmation par mail.",
+    "responseGoal": "Say in your own words that the time isn’t final yet. Then ask when the confirmation will arrive, politely and without accusing anyone.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   },
+   "next": {
+    "id": "next",
+    "question": [
+     "Qu'est-ce que je dois faire maintenant ?",
+     "What should I do now?"
+    ],
+    "reply": "Donnez-nous votre adresse mail aujourd'hui, s'il vous plaît. Vous n'avez pas besoin de refaire toute la demande.",
+    "detailQuestion": "What does your partner ask you to do?",
+    "options": [
+     "Fill in the whole request again",
+     "Come to the town hall without a confirmation",
+     "Give your email address today"
+    ],
+    "answer": 2,
+    "detailModel": "Donnez-nous votre adresse mail aujourd'hui, s'il vous plaît. Vous n'avez pas besoin de refaire toute la demande.",
+    "responseGoal": "Say that you will give your email address today, and ask how you will receive the confirmation. Giving the address doesn’t mean that the appointment is booked.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   }
+  }
+ },
+ "preparation": {
+  "B1-appointments.writing": {
+   "range": [
+    65,
+    180
+   ],
+   "lines": [
+    {
+     "id": "history",
+     "goal": "Say what you asked for and what you received",
+     "text": "Bonjour, je voudrais vous expliquer ce qui s'est passé. La semaine dernière, j'ai fait une demande de rendez-vous par internet, mais je n'ai pas reçu de confirmation. J'ai reçu un message et j'en ai gardé une copie, mais c'est seulement un accusé de réception.",
+     "why": "The facts come in order: the request, then the message. The writer doesn’t call the message a confirmation, because it isn’t one."
+    },
+    {
+     "id": "unresolved",
+     "goal": "Say what isn’t settled yet",
+     "text": "Hier, au téléphone, vous m'avez proposé de venir jeudi à quatorze heures, mais vous m'avez dit que cet horaire n'était pas encore définitif. Est-ce que j'ai bien compris ?",
+     "why": "The writer repeats the offer and its limit. Est-ce que j'ai bien compris ? asks for an answer without accusing anyone. After vous m'avez dit que, est becomes était."
+    },
+    {
+     "id": "next",
+     "goal": "Ask for a clear next step in writing",
+     "text": "Qu'est-ce que je dois faire maintenant ? Pourriez-vous m'envoyer les informations par écrit ? J'ai besoin de l'heure, de l'adresse et de la liste des documents à apporter. Je vous remercie d'avance de votre réponse.",
+     "why": "The reader knows exactly what to send. After avoir besoin, each thing on the list needs de: de l'heure, de l'adresse, de la liste."
+    }
+   ],
+   "id": "B1-appointments.writing",
+   "model": "Bonjour, je voudrais vous expliquer ce qui s'est passé. La semaine dernière, j'ai fait une demande de rendez-vous par internet, mais je n'ai pas reçu de confirmation. J'ai reçu un message et j'en ai gardé une copie, mais c'est seulement un accusé de réception.\n\nHier, au téléphone, vous m'avez proposé de venir jeudi à quatorze heures, mais vous m'avez dit que cet horaire n'était pas encore définitif. Est-ce que j'ai bien compris ?\n\nQu'est-ce que je dois faire maintenant ? Pourriez-vous m'envoyer les informations par écrit ? J'ai besoin de l'heure, de l'adresse et de la liste des documents à apporter. Je vous remercie d'avance de votre réponse.",
+   "guidance": "Use the model to inspect how events, reasons and consequences connect. Then close it and plan your own account in keywords. Keep confirmed facts separate from assumptions. The length range is practice guidance, not a CEFR threshold."
+  }
+ },
+ "pattern": {
+  "explanation": "J'ai pris rendez-vous says what you did; with rendez-vous, French uses prendre, usually with no article. Je n'ai pas reçu de confirmation says what didn’t arrive: after pas, une becomes de. Peut-être turns the last phrase into a possibility, so nobody is accused: il y a eu une erreur, “there was a mistake”; il y a peut-être eu une erreur, “there may have been a mistake”.",
+  "phraseNumbers": [
+   1,
+   2,
+   3
+  ]
+ }
+}

@@ -1,5 +1,5 @@
 /* C1 composition models: source attribution, evidence limits and audience adaptation. */
-(()=>{'use strict';
+(()=>{'use strict';if(window.WordamiCourseContent)return;
 const api=window.WordamiWritingPreparation,course=window.WordamiSkillsContent;if(!api||!course)return;
 const lt=LANG.code==='lt',unit=id=>course.units.find(u=>u.id===id);
 const pick=(id,kind,indices)=>{const texts=unit(id)[kind].split(/(?<=[.!?])\s+|\n+/u).filter(s=>s.trim());return indices.map(i=>texts[i]).join(' ');};

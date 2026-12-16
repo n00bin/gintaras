@@ -1,0 +1,669 @@
+{
+ "id": "A1-shopping",
+ "band": "A1",
+ "skills": {
+  "id": "A1-shopping",
+  "band": "A1",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "A1-shopping",
+   "title": "Buy everyday things",
+   "focus": "Understand an item, a quantity and a price, and make a short request in a shop.",
+   "phrases": [
+    [
+     "le magasin",
+     "the shop"
+    ],
+    [
+     "des pommes",
+     "apples"
+    ],
+    [
+     "deux kilos de pommes",
+     "two kilos of apples"
+    ],
+    [
+     "cinq euros",
+     "five euros"
+    ],
+    [
+     "Je voudrais du pain.",
+     "I would like some bread."
+    ],
+    [
+     "C'est combien ?",
+     "How much is it?"
+    ],
+    [
+     "Je vais payer par carte.",
+     "I’m going to pay by card."
+    ],
+    [
+     "Merci, bonne journée !",
+     "Thank you, have a good day!"
+    ]
+   ],
+   "lesson": [
+    "Say the item and the quantity clearly. A price and a quantity answer different questions.",
+    "Use je voudrais to ask politely. After a quantity French uses de: deux kilos de pommes. When you give no quantity, use du, de la or des: du pain, des pommes.",
+    "The two customers buy different quantities and pay different prices. Keep each customer’s details separate."
+   ],
+   "model": "Au magasin, j'achète deux kilos de pommes et du pain. Les pommes coûtent cinq euros. Je vais payer par carte. Merci, bonne journée !",
+   "meaning": "At the shop, I’m buying two kilos of apples and some bread. The apples cost five euros. I’m going to pay by card. Thank you, have a good day!",
+   "questions": [
+    [
+     "How many kilos of apples are bought?",
+     [
+      "Two",
+      "Three",
+      "Four"
+     ],
+     0
+    ],
+    [
+     "How will the customer pay?",
+     [
+      "In cash",
+      "By card",
+      "With a voucher"
+     ],
+     1
+    ],
+    [
+     "What else is bought?",
+     [
+      "Milk",
+      "Tea",
+      "Bread"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Name two items.",
+    "Give at least one quantity.",
+    "Add a polite closing."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "Bonjour ! Je voudrais trois kilos de pommes, s'il vous plaît. C'est combien ? Sept euros ? D'accord. Je vais payer en espèces. Merci !",
+  "translation": "The customer asks for three kilos of apples, checks the price of seven euros, and pays in cash.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "How many kilos of apples does the customer ask for?",
+    [
+     "Two",
+     "Three",
+     "Four"
+    ],
+    1
+   ],
+   [
+    "How will this customer pay?",
+    [
+     "In cash",
+     "By card",
+     "A friend will pay"
+    ],
+    0
+   ],
+   [
+    "Which price does the customer agree to?",
+    [
+     "Five euros",
+     "Ten euros",
+     "Seven euros"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "Bonjour ! Vous désirez ?",
+    "Hello! What would you like?",
+    "Ask for an item and give a quantity."
+   ],
+   [
+    "Et avec ça ?",
+    "Anything else?",
+    "Add one item or politely say that is all."
+   ],
+   [
+    "Vous payez par carte ou en espèces ?",
+    "Are you paying by card or in cash?",
+    "Say how you will pay and close politely."
+   ]
+  ],
+  "strategies": [
+   [
+    "le magasin",
+    "the shop"
+   ],
+   [
+    "Je voudrais du pain.",
+    "I would like some bread."
+   ],
+   [
+    "Merci, bonne journée !",
+    "Thank you, have a good day!"
+   ]
+  ],
+  "production": [
+   "Describe a small shopping trip, including the items, one quantity and your payment method.",
+   [
+    "Name the items.",
+    "Keep quantities and prices distinct.",
+    "Make the payment method clear."
+   ]
+  ],
+  "mediation": "Tell a friend the difference between the two customers’ purchases and payment methods.",
+  "project": {
+   "title": "A shopping message",
+   "audience": "A neighbour buying things for you",
+   "brief": "Write a short message asking your neighbour to buy everyday items. Use real or invented details.",
+   "goals": [
+    "Name two items.",
+    "Give at least one quantity.",
+    "Add a polite closing."
+   ],
+   "range": [
+    25,
+    60
+   ]
+  },
+  "language": "fr"
+ },
+ "vocabulary": [
+  {
+   "text": "magasin",
+   "meaning": "shop"
+  },
+  {
+   "text": "pommes",
+   "meaning": "apples"
+  },
+  {
+   "text": "deux",
+   "meaning": "two"
+  },
+  {
+   "text": "cinq",
+   "meaning": "five"
+  },
+  {
+   "text": "pain",
+   "meaning": "bread"
+  },
+  {
+   "text": "coûtent",
+   "meaning": "cost (with more than one thing)"
+  },
+  {
+   "text": "carte",
+   "meaning": "card"
+  },
+  {
+   "text": "espèces",
+   "meaning": "cash, in en espèces"
+  }
+ ],
+ "support": [
+  {
+   "text": "au",
+   "meaning": "at the / in the: à + le",
+   "context": "Au magasin, j'achète deux kilos de pommes et du pain."
+  },
+  {
+   "text": "j'achète",
+   "meaning": "I buy / I’m buying",
+   "context": "Au magasin, j'achète deux kilos de pommes et du pain."
+  },
+  {
+   "text": "kilos",
+   "meaning": "kilos; after a quantity comes de: deux kilos de pommes",
+   "context": "Au magasin, j'achète deux kilos de pommes et du pain."
+  },
+  {
+   "text": "et",
+   "meaning": "and",
+   "context": "Au magasin, j'achète deux kilos de pommes et du pain."
+  },
+  {
+   "text": "du",
+   "meaning": "some, before a masculine word: du pain",
+   "context": "Je voudrais du pain."
+  },
+  {
+   "text": "je voudrais",
+   "meaning": "I would like",
+   "context": "Je voudrais du pain."
+  },
+  {
+   "text": "je vais",
+   "meaning": "I’m going to, before another verb",
+   "context": "Je vais payer par carte."
+  },
+  {
+   "text": "payer",
+   "meaning": "to pay",
+   "context": "Je vais payer par carte."
+  },
+  {
+   "text": "par",
+   "meaning": "by, in par carte: by card",
+   "context": "Je vais payer par carte."
+  },
+  {
+   "text": "en",
+   "meaning": "in, in en espèces: in cash",
+   "context": "Je vais payer en espèces."
+  },
+  {
+   "text": "trois",
+   "meaning": "three",
+   "context": "Je voudrais trois kilos de pommes, s'il vous plaît."
+  },
+  {
+   "text": "s'il vous plaît",
+   "meaning": "please, to a stranger or someone you call vous",
+   "context": "Je voudrais trois kilos de pommes, s'il vous plaît."
+  },
+  {
+   "text": "combien",
+   "meaning": "how much; c'est combien ? means “how much is it?”",
+   "context": "C'est combien ?"
+  },
+  {
+   "text": "sept",
+   "meaning": "seven",
+   "context": "Sept euros ?"
+  },
+  {
+   "text": "d'accord",
+   "meaning": "all right / OK",
+   "context": "D'accord."
+  },
+  {
+   "text": "vous désirez",
+   "meaning": "you would like; as a question, what shop staff often ask",
+   "context": "Vous désirez ?"
+  },
+  {
+   "text": "avec",
+   "meaning": "with; et avec ça ? means “anything else?”",
+   "context": "Et avec ça ?"
+  },
+  {
+   "text": "ça",
+   "meaning": "that",
+   "context": "Et avec ça ?"
+  },
+  {
+   "text": "vous payez",
+   "meaning": "you are paying, polite",
+   "context": "Vous payez par carte ou en espèces ?"
+  },
+  {
+   "text": "ou",
+   "meaning": "or; with an accent, où means “where”",
+   "context": "Vous payez par carte ou en espèces ?"
+  },
+  {
+   "text": "merci",
+   "meaning": "thank you",
+   "context": "Merci, bonne journée !"
+  },
+  {
+   "text": "bonne journée",
+   "meaning": "have a good day, said when you leave",
+   "context": "Merci, bonne journée !"
+  }
+ ],
+ "transfer": {
+  "title": "Check a different shopping note",
+  "documentKind": "A short shopping note: item, price and planned payment",
+  "variants": [
+   {
+    "id": "two-forty-card",
+    "text": "Deux kilos de pommes. Sept euros. Je vais payer par carte.",
+    "questions": [
+     {
+      "prompt": "How many kilos of apples are listed?",
+      "answers": [
+       "2",
+       "2 kg",
+       "2kg",
+       "2 kilos",
+       "2 kilos of apples",
+       "2 kilos de pommes",
+       "two",
+       "two kilos",
+       "two kilos of apples",
+       "deux",
+       "deux kilos",
+       "deux kilos de pommes",
+       "two kilograms",
+       "2 kilograms"
+      ],
+      "model": "Deux kilos."
+     },
+     {
+      "prompt": "What is the total price in euros?",
+      "answers": [
+       "7",
+       "7 euros",
+       "7 €",
+       "7€",
+       "€7",
+       "seven",
+       "seven euros",
+       "sept",
+       "sept euros"
+      ],
+      "model": "Sept euros."
+     },
+     {
+      "prompt": "How will the shopper pay?",
+      "answers": [
+       "card",
+       "by card",
+       "with a card",
+       "with card",
+       "credit card",
+       "by credit card",
+       "debit card",
+       "by debit card",
+       "bank card",
+       "by bank card",
+       "carte",
+       "la carte",
+       "par carte",
+       "en carte",
+       "avec une carte",
+       "par carte bancaire",
+       "je vais payer par carte",
+       "carte bancaire",
+       "carte bleue",
+       "par carte bleue",
+       "avec la carte",
+       "une carte",
+       "paying by card"
+      ],
+      "model": "Par carte."
+     }
+    ]
+   },
+   {
+    "id": "three-thirty-cash",
+    "text": "Trois kilos de pommes. Cinq euros. Je vais payer en espèces.",
+    "questions": [
+     {
+      "prompt": "How many kilos of apples are listed?",
+      "answers": [
+       "3",
+       "3 kg",
+       "3kg",
+       "3 kilos",
+       "3 kilos of apples",
+       "3 kilos de pommes",
+       "three",
+       "three kilos",
+       "three kilos of apples",
+       "trois",
+       "trois kilos",
+       "trois kilos de pommes",
+       "three kilograms",
+       "3 kilograms"
+      ],
+      "model": "Trois kilos."
+     },
+     {
+      "prompt": "What is the total price in euros?",
+      "answers": [
+       "5",
+       "5 euros",
+       "5 €",
+       "5€",
+       "€5",
+       "five",
+       "five euros",
+       "cinq",
+       "cinq euros"
+      ],
+      "model": "Cinq euros."
+     },
+     {
+      "prompt": "How will the shopper pay?",
+      "answers": [
+       "cash",
+       "in cash",
+       "with cash",
+       "by cash",
+       "en espèces",
+       "espèces",
+       "en liquide",
+       "liquide",
+       "je vais payer en espèces",
+       "des espèces",
+       "avec des espèces",
+       "argent liquide",
+       "en argent liquide",
+       "paying in cash"
+      ],
+      "model": "En espèces."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Understand another spoken purchase",
+  "documentKind": "A shopper says the quantity, price and payment method",
+  "variants": [
+   {
+    "id": "spoken-1",
+    "text": "Bonjour ! Je voudrais trois kilos de pommes, s'il vous plaît. Sept euros ? D'accord. Je vais payer par carte. Merci !",
+    "questions": [
+     {
+      "prompt": "How many kilos of apples does the shopper want?",
+      "answers": [
+       "3",
+       "3 kg",
+       "3kg",
+       "3 kilos",
+       "3 kilos of apples",
+       "3 kilos de pommes",
+       "three",
+       "three kilos",
+       "three kilos of apples",
+       "trois",
+       "trois kilos",
+       "trois kilos de pommes",
+       "three kilograms",
+       "3 kilograms"
+      ],
+      "model": "Trois kilos."
+     },
+     {
+      "prompt": "What is the total price in euros?",
+      "answers": [
+       "7",
+       "7 euros",
+       "7 €",
+       "7€",
+       "€7",
+       "seven",
+       "seven euros",
+       "sept",
+       "sept euros"
+      ],
+      "model": "Sept euros."
+     },
+     {
+      "prompt": "How will the shopper pay?",
+      "answers": [
+       "card",
+       "by card",
+       "with a card",
+       "with card",
+       "credit card",
+       "by credit card",
+       "debit card",
+       "by debit card",
+       "bank card",
+       "by bank card",
+       "carte",
+       "la carte",
+       "par carte",
+       "en carte",
+       "avec une carte",
+       "par carte bancaire",
+       "je vais payer par carte",
+       "carte bancaire",
+       "carte bleue",
+       "par carte bleue",
+       "avec la carte",
+       "une carte",
+       "paying by card"
+      ],
+      "model": "Par carte."
+     }
+    ]
+   },
+   {
+    "id": "spoken-2",
+    "text": "Bonjour ! Je voudrais deux kilos de pommes, s'il vous plaît. Cinq euros ? D'accord. Je vais payer en espèces. Merci, bonne journée !",
+    "questions": [
+     {
+      "prompt": "How many kilos of apples does the shopper want?",
+      "answers": [
+       "2",
+       "2 kg",
+       "2kg",
+       "2 kilos",
+       "2 kilos of apples",
+       "2 kilos de pommes",
+       "two",
+       "two kilos",
+       "two kilos of apples",
+       "deux",
+       "deux kilos",
+       "deux kilos de pommes",
+       "two kilograms",
+       "2 kilograms"
+      ],
+      "model": "Deux kilos."
+     },
+     {
+      "prompt": "What is the total price in euros?",
+      "answers": [
+       "5",
+       "5 euros",
+       "5 €",
+       "5€",
+       "€5",
+       "five",
+       "five euros",
+       "cinq",
+       "cinq euros"
+      ],
+      "model": "Cinq euros."
+     },
+     {
+      "prompt": "How will the shopper pay?",
+      "answers": [
+       "cash",
+       "in cash",
+       "with cash",
+       "by cash",
+       "en espèces",
+       "espèces",
+       "en liquide",
+       "liquide",
+       "je vais payer en espèces",
+       "des espèces",
+       "avec des espèces",
+       "argent liquide",
+       "en argent liquide",
+       "paying in cash"
+      ],
+      "model": "En espèces."
+     }
+    ]
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Check a price",
+  "goal": "You work in the shop. Ask the customer from the recording a short question to check the price, then respond to the clarified amount.",
+  "questions": [
+   [
+    "confirm",
+    "Sept euros ?",
+    "Seven euros?"
+   ],
+   [
+    "correct",
+    "Cinq euros ?",
+    "Five euros?"
+   ]
+  ],
+  "replies": {
+   "confirm": "Oui, sept euros.",
+   "correct": "Non, sept euros. Je vais payer en espèces."
+  },
+  "detailQuestion": "Which price did your partner give?",
+  "options": [
+   "Seven euros",
+   "Five euros",
+   "Three euros"
+  ],
+  "answer": 0,
+  "detailModel": "Sept euros.",
+  "responseGoal": "Repeat the price in euros. Don’t mix it up with the quantity."
+ },
+ "preparation": {
+  "A1-shopping.writing": {
+   "range": [
+    6,
+    25
+   ],
+   "lines": [
+    {
+     "id": "apples",
+     "goal": "Name an item and quantity",
+     "text": "Deux kilos de pommes, s'il vous plaît.",
+     "why": "A short shopping note can give the item and its quantity without a full sentence. S'il vous plaît suits a neighbour you call vous; to a friend, write s'il te plaît."
+    },
+    {
+     "id": "bread",
+     "goal": "Name a different item",
+     "text": "Je voudrais aussi du pain.",
+     "why": "Your neighbour needs two different items. Aussi means “also”, and shows that this is the second one."
+    },
+    {
+     "id": "closing",
+     "goal": "Close politely",
+     "text": "Merci, bonne journée !",
+     "why": "This closes the short note politely."
+    }
+   ],
+   "id": "A1-shopping.writing",
+   "model": "Deux kilos de pommes, s'il vous plaît. Je voudrais aussi du pain. Merci, bonne journée !",
+   "guidance": "Use the information your reader needs. A short, complete message is fine; the suggested length is practice guidance, not a CEFR requirement."
+  }
+ },
+ "pattern": {
+  "explanation": "Deux kilos de pommes gives a quantity, so de comes before the noun. Je voudrais du pain is a polite request; du means “some” before a masculine word. Je vais payer par carte says what you are going to do: je vais, then the basic form of the verb.",
+  "phraseNumbers": [
+   2,
+   4,
+   6
+  ]
+ }
+}

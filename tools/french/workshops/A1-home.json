@@ -1,0 +1,669 @@
+{
+ "id": "A1-home",
+ "band": "A1",
+ "skills": {
+  "id": "A1-home",
+  "band": "A1",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "A1-home",
+   "title": "Welcome someone to your home",
+   "focus": "Understand simple room descriptions and give a visitor useful information.",
+   "phrases": [
+    [
+     "Mon appartement est petit.",
+     "My flat is small."
+    ],
+    [
+     "Voici la cuisine.",
+     "Here is the kitchen."
+    ],
+    [
+     "La chambre est lumineuse.",
+     "The bedroom is bright."
+    ],
+    [
+     "La salle de bains est ici.",
+     "The bathroom is here."
+    ],
+    [
+     "Entre, bienvenue chez moi !",
+     "Come in, welcome to my home!"
+    ],
+    [
+     "Assieds-toi ici.",
+     "Sit here."
+    ],
+    [
+     "Tu veux un thé ?",
+     "Would you like a tea?"
+    ],
+    [
+     "La clé est sur la table.",
+     "The key is on the table."
+    ]
+   ],
+   "lesson": [
+    "Use a short sentence to say where each room or object is.",
+    "Describing words match their noun: mon appartement est petit, but la cuisine est petite. The last t is silent in petit and heard in petite.",
+    "Tell a visitor what is useful. You don’t need to list everything in your home."
+   ],
+   "model": "Salut ! Entre, bienvenue chez moi ! Mon appartement est petit, mais lumineux. Voici la cuisine. La salle de bains est à côté de la cuisine. La clé est sur la table. Tu veux un thé ?",
+   "meaning": "The host welcomes a friend to a small, bright flat. The bathroom is next to the kitchen. The key is on the table, and the host offers tea.",
+   "questions": [
+    [
+     "Where is the bathroom?",
+     [
+      "Next to the kitchen",
+      "Outside the building",
+      "Next to the bedroom"
+     ],
+     0
+    ],
+    [
+     "Where is the key?",
+     [
+      "On the chair",
+      "On the table",
+      "In a bag"
+     ],
+     1
+    ],
+    [
+     "What drink is offered?",
+     [
+      "Coffee",
+      "Water",
+      "Tea"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Welcome the visitor.",
+    "Describe where to find a room or object.",
+    "Give one useful instruction or offer."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "Salut ! Mon appartement est au deuxième étage. Entre ! La chambre est grande et la cuisine est petite. Ta clé est sur la chaise. Tu veux de l'eau ?",
+  "translation": "The flat is on the second floor. The bedroom is big and the kitchen is small. The visitor’s key is on the chair, and the host offers water.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "Which floor is mentioned?",
+    [
+     "The first",
+     "The second",
+     "The third"
+    ],
+    1
+   ],
+   [
+    "Where is this key?",
+    [
+     "On the chair",
+     "On the table",
+     "By the door"
+    ],
+    0
+   ],
+   [
+    "How is the kitchen described?",
+    [
+     "Large",
+     "Dark",
+     "Small"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "Où est la cuisine ?",
+    "Where is the kitchen?",
+    "Tell your visitor where the kitchen is."
+   ],
+   [
+    "Où est-ce que je peux mettre mon sac ?",
+    "Where can I put my bag?",
+    "Suggest a simple place for the bag."
+   ],
+   [
+    "Je peux avoir de l'eau, s'il te plaît ?",
+    "Can I have some water, please?",
+    "Answer your visitor’s request politely."
+   ]
+  ],
+  "strategies": [
+   [
+    "Mon appartement est petit.",
+    "My flat is small."
+   ],
+   [
+    "Entre, bienvenue chez moi !",
+    "Come in, welcome to my home!"
+   ],
+   [
+    "La clé est sur la table.",
+    "The key is on the table."
+   ]
+  ],
+  "production": [
+   "Welcome a visitor and describe a real or invented home.",
+   [
+    "Describe one room.",
+    "Locate a useful object.",
+    "Make a simple offer to the visitor."
+   ]
+  ],
+  "mediation": "Leave a voice note telling the visitor where to find the key in each of the two homes. Don’t mix up the table and the chair.",
+  "project": {
+   "title": "A note for a visitor",
+   "audience": "A friend arriving at your home",
+   "brief": "Write a useful arrival note for a real or invented home.",
+   "goals": [
+    "Welcome the visitor.",
+    "Describe where to find a room or object.",
+    "Give one useful instruction or offer."
+   ],
+   "range": [
+    30,
+    70
+   ]
+  },
+  "language": "fr"
+ },
+ "vocabulary": [
+  {
+   "text": "appartement",
+   "meaning": "flat"
+  },
+  {
+   "text": "cuisine",
+   "meaning": "kitchen"
+  },
+  {
+   "text": "chambre",
+   "meaning": "bedroom"
+  },
+  {
+   "text": "salle de bains",
+   "meaning": "bathroom"
+  },
+  {
+   "text": "clé",
+   "meaning": "key"
+  },
+  {
+   "text": "table",
+   "meaning": "table"
+  },
+  {
+   "text": "chaise",
+   "meaning": "chair"
+  },
+  {
+   "text": "eau",
+   "meaning": "water"
+  }
+ ],
+ "support": [
+  {
+   "text": "entre",
+   "meaning": "come in, to a friend",
+   "context": "Entre, bienvenue chez moi !"
+  },
+  {
+   "text": "bienvenue",
+   "meaning": "welcome",
+   "context": "Entre, bienvenue chez moi !"
+  },
+  {
+   "text": "chez moi",
+   "meaning": "at my place / to my home",
+   "context": "Entre, bienvenue chez moi !"
+  },
+  {
+   "text": "petit",
+   "meaning": "small, with a masculine word",
+   "context": "Mon appartement est petit, mais lumineux."
+  },
+  {
+   "text": "mais",
+   "meaning": "but",
+   "context": "Mon appartement est petit, mais lumineux."
+  },
+  {
+   "text": "lumineux",
+   "meaning": "bright, full of light, with a masculine word",
+   "context": "Mon appartement est petit, mais lumineux."
+  },
+  {
+   "text": "lumineuse",
+   "meaning": "bright, full of light, with a feminine word",
+   "context": "La chambre est lumineuse."
+  },
+  {
+   "text": "voici",
+   "meaning": "here is",
+   "context": "Voici la cuisine."
+  },
+  {
+   "text": "ici",
+   "meaning": "here",
+   "context": "La salle de bains est ici."
+  },
+  {
+   "text": "à côté de",
+   "meaning": "next to",
+   "context": "La salle de bains est à côté de la cuisine."
+  },
+  {
+   "text": "sur",
+   "meaning": "on",
+   "context": "La clé est sur la table."
+  },
+  {
+   "text": "assieds-toi",
+   "meaning": "sit down, to a friend",
+   "context": "Assieds-toi ici."
+  },
+  {
+   "text": "tu veux",
+   "meaning": "you want; as a question, “would you like…?” to a friend",
+   "context": "Tu veux un thé ?"
+  },
+  {
+   "text": "thé",
+   "meaning": "tea",
+   "context": "Tu veux un thé ?"
+  },
+  {
+   "text": "au",
+   "meaning": "on the, in au deuxième étage: à + le",
+   "context": "Mon appartement est au deuxième étage."
+  },
+  {
+   "text": "deuxième",
+   "meaning": "second",
+   "context": "Mon appartement est au deuxième étage."
+  },
+  {
+   "text": "étage",
+   "meaning": "floor, storey; the ground floor is le rez-de-chaussée",
+   "context": "Mon appartement est au deuxième étage."
+  },
+  {
+   "text": "grande",
+   "meaning": "big, with a feminine word",
+   "context": "La chambre est grande et la cuisine est petite."
+  },
+  {
+   "text": "petite",
+   "meaning": "small, with a feminine word",
+   "context": "La chambre est grande et la cuisine est petite."
+  },
+  {
+   "text": "ta",
+   "meaning": "your, before a feminine word, to a friend",
+   "context": "Ta clé est sur la chaise."
+  },
+  {
+   "text": "de l'",
+   "meaning": "some, before a vowel or a silent h: de l'eau",
+   "context": "Tu veux de l'eau ?"
+  },
+  {
+   "text": "où",
+   "meaning": "where",
+   "context": "Où est la cuisine ?"
+  },
+  {
+   "text": "est-ce que",
+   "meaning": "makes the sentence a question; you don’t translate it",
+   "context": "Où est-ce que je peux mettre mon sac ?"
+  },
+  {
+   "text": "je peux",
+   "meaning": "I can; as a question, “can I…?”",
+   "context": "Où est-ce que je peux mettre mon sac ?"
+  },
+  {
+   "text": "mettre",
+   "meaning": "to put",
+   "context": "Où est-ce que je peux mettre mon sac ?"
+  },
+  {
+   "text": "sac",
+   "meaning": "bag",
+   "context": "Où est-ce que je peux mettre mon sac ?"
+  },
+  {
+   "text": "avoir",
+   "meaning": "to have",
+   "context": "Je peux avoir de l'eau, s'il te plaît ?"
+  },
+  {
+   "text": "s'il te plaît",
+   "meaning": "please, to a friend",
+   "context": "Je peux avoir de l'eau, s'il te plaît ?"
+  }
+ ],
+ "transfer": {
+  "title": "Read a different welcome message",
+  "documentKind": "A message from a host to a visitor",
+  "variants": [
+   {
+    "id": "bright-chair-water",
+    "text": "Salut ! La chambre est lumineuse. La clé est sur la chaise. Tu veux de l'eau ?",
+    "questions": [
+     {
+      "prompt": "What is the bedroom like?",
+      "answers": [
+       "bright",
+       "it is bright",
+       "it's bright",
+       "light",
+       "it is light",
+       "it's light",
+       "full of light",
+       "lumineuse",
+       "lumineux",
+       "elle est lumineuse",
+       "la chambre est lumineuse",
+       "the bedroom is bright",
+       "the bedroom is light"
+      ],
+      "model": "La chambre est lumineuse."
+     },
+     {
+      "prompt": "Where is the key?",
+      "answers": [
+       "chair",
+       "the chair",
+       "on the chair",
+       "on a chair",
+       "it is on the chair",
+       "it's on the chair",
+       "the key is on the chair",
+       "chaise",
+       "la chaise",
+       "sur la chaise",
+       "sur une chaise",
+       "elle est sur la chaise",
+       "la clé est sur la chaise"
+      ],
+      "model": "Sur la chaise."
+     },
+     {
+      "prompt": "What drink is offered?",
+      "answers": [
+       "water",
+       "some water",
+       "eau",
+       "l'eau",
+       "de l'eau",
+       "a glass of water",
+       "un verre d'eau",
+       "un peu d'eau"
+      ],
+      "model": "De l'eau."
+     }
+    ]
+   },
+   {
+    "id": "large-table-tea",
+    "text": "Salut ! La chambre est grande. La clé est sur la table. Tu veux un thé ?",
+    "questions": [
+     {
+      "prompt": "What is the bedroom like?",
+      "answers": [
+       "big",
+       "it is big",
+       "it's big",
+       "large",
+       "it is large",
+       "it's large",
+       "grande",
+       "grand",
+       "elle est grande",
+       "la chambre est grande",
+       "the bedroom is big",
+       "the bedroom is large"
+      ],
+      "model": "La chambre est grande."
+     },
+     {
+      "prompt": "Where is the key?",
+      "answers": [
+       "table",
+       "the table",
+       "on the table",
+       "on a table",
+       "it is on the table",
+       "it's on the table",
+       "the key is on the table",
+       "la table",
+       "sur la table",
+       "sur une table",
+       "elle est sur la table",
+       "la clé est sur la table"
+      ],
+      "model": "Sur la table."
+     },
+     {
+      "prompt": "What drink is offered?",
+      "answers": [
+       "tea",
+       "a tea",
+       "some tea",
+       "a cup of tea",
+       "thé",
+       "un thé",
+       "le thé",
+       "du thé",
+       "cup of tea",
+       "une tasse de thé"
+      ],
+      "model": "Un thé."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Understand another welcome message",
+  "documentKind": "A host describes the bedroom, says where the key is and offers a drink",
+  "variants": [
+   {
+    "id": "spoken-1",
+    "text": "Salut ! Entre, bienvenue chez moi ! La chambre est grande. La clé est sur la chaise. Tu veux un thé ?",
+    "questions": [
+     {
+      "prompt": "What is the bedroom like?",
+      "answers": [
+       "big",
+       "it is big",
+       "it's big",
+       "large",
+       "it is large",
+       "it's large",
+       "grande",
+       "grand",
+       "elle est grande",
+       "la chambre est grande",
+       "the bedroom is big",
+       "the bedroom is large"
+      ],
+      "model": "La chambre est grande."
+     },
+     {
+      "prompt": "Where is the key?",
+      "answers": [
+       "chair",
+       "the chair",
+       "on the chair",
+       "on a chair",
+       "it is on the chair",
+       "it's on the chair",
+       "the key is on the chair",
+       "chaise",
+       "la chaise",
+       "sur la chaise",
+       "sur une chaise",
+       "elle est sur la chaise",
+       "la clé est sur la chaise"
+      ],
+      "model": "Sur la chaise."
+     },
+     {
+      "prompt": "What drink is offered?",
+      "answers": [
+       "tea",
+       "a tea",
+       "some tea",
+       "a cup of tea",
+       "thé",
+       "un thé",
+       "le thé",
+       "du thé",
+       "cup of tea",
+       "une tasse de thé"
+      ],
+      "model": "Un thé."
+     }
+    ]
+   },
+   {
+    "id": "spoken-2",
+    "text": "Salut ! Entre, bienvenue chez moi ! La chambre est lumineuse. La clé est sur la table. Tu veux de l'eau ?",
+    "questions": [
+     {
+      "prompt": "What is the bedroom like?",
+      "answers": [
+       "bright",
+       "it is bright",
+       "it's bright",
+       "light",
+       "it is light",
+       "it's light",
+       "full of light",
+       "lumineuse",
+       "lumineux",
+       "elle est lumineuse",
+       "la chambre est lumineuse",
+       "the bedroom is bright",
+       "the bedroom is light"
+      ],
+      "model": "La chambre est lumineuse."
+     },
+     {
+      "prompt": "Where is the key?",
+      "answers": [
+       "table",
+       "the table",
+       "on the table",
+       "on a table",
+       "it is on the table",
+       "it's on the table",
+       "the key is on the table",
+       "la table",
+       "sur la table",
+       "sur une table",
+       "elle est sur la table",
+       "la clé est sur la table"
+      ],
+      "model": "Sur la table."
+     },
+     {
+      "prompt": "What drink is offered?",
+      "answers": [
+       "water",
+       "some water",
+       "eau",
+       "l'eau",
+       "de l'eau",
+       "a glass of water",
+       "un verre d'eau",
+       "un peu d'eau"
+      ],
+      "model": "De l'eau."
+     }
+    ]
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Check where the key is",
+  "goal": "Ask a short question to check a location, then respond to the clarified location.",
+  "questions": [
+   [
+    "confirm",
+    "Sur la chaise ?",
+    "On the chair?"
+   ],
+   [
+    "correct",
+    "Sur la table ?",
+    "On the table?"
+   ]
+  ],
+  "replies": {
+   "confirm": "Oui, sur la chaise.",
+   "correct": "Non, sur la chaise. Tu veux de l'eau ?"
+  },
+  "detailQuestion": "Where did your partner say the key is?",
+  "options": [
+   "On the table",
+   "In the kitchen",
+   "On the chair"
+  ],
+  "answer": 2,
+  "detailModel": "Sur la chaise.",
+  "responseGoal": "Say where the key is, as your partner told you. Don’t repeat the other place you asked about."
+ },
+ "preparation": {
+  "A1-home.writing": {
+   "range": [
+    8,
+    35
+   ],
+   "lines": [
+    {
+     "id": "welcome",
+     "goal": "Welcome the visitor",
+     "text": "Entre, bienvenue chez moi !",
+     "why": "This tells a friend they can come in. To someone you call vous, write entrez."
+    },
+    {
+     "id": "key",
+     "goal": "Say where a useful object is",
+     "text": "La clé est sur la chaise.",
+     "why": "This tells the visitor where to find the key."
+    },
+    {
+     "id": "offer",
+     "goal": "Make a simple offer",
+     "text": "Tu veux un thé ?",
+     "why": "This offers a drink; a useful instruction could also meet this goal."
+    }
+   ],
+   "id": "A1-home.writing",
+   "model": "Entre, bienvenue chez moi ! La clé est sur la chaise. Tu veux un thé ?",
+   "guidance": "Use the information your reader needs. A short, complete message is fine; the suggested length is practice guidance, not a CEFR requirement."
+  }
+ },
+ "pattern": {
+  "explanation": "Mon appartement est petit says what the flat is like; petit has no e because appartement is masculine. Voici la cuisine shows someone a room. La clé est sur la table says where the key is: est, then sur.",
+  "phraseNumbers": [
+   0,
+   1,
+   7
+  ]
+ }
+}

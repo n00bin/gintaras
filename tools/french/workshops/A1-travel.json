@@ -1,0 +1,972 @@
+{
+ "id": "A1-travel",
+ "band": "A1",
+ "skills": {
+  "id": "A1-travel",
+  "band": "A1",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "A1-travel",
+   "title": "Find a stop and buy a ticket",
+   "focus": "Understand simple directions, an arrival time and a ticket request.",
+   "phrases": [
+    [
+     "l'arrêt de bus",
+     "the bus stop"
+    ],
+    [
+     "la gare",
+     "the train station"
+    ],
+    [
+     "Allez tout droit.",
+     "Go straight on."
+    ],
+    [
+     "Tournez à droite.",
+     "Turn right."
+    ],
+    [
+     "Tournez à gauche.",
+     "Turn left."
+    ],
+    [
+     "Où est l'arrêt de bus ?",
+     "Where is the bus stop?"
+    ],
+    [
+     "Un ticket, s'il vous plaît.",
+     "A ticket, please."
+    ],
+    [
+     "Le bus arrive à dix heures.",
+     "The bus arrives at ten."
+    ]
+   ],
+   "lesson": [
+    "Keep the walking directions separate from where the bus is going.",
+    "The directions use the polite vous form: allez, tournez. Listen for the last sound: the t is silent in tout droit, “straight on”, and heard in à droite, “on the right”.",
+    "L'arrêt de bus and la gare are different places. Check the place, the direction and the time."
+   ],
+   "model": "L'arrêt de bus est à côté du parc. Allez tout droit et tournez à droite. Le bus pour la gare arrive à dix heures. Achetez votre ticket dans le bus.",
+   "meaning": "The bus stop is next to the park. Go straight on and turn right. The bus to the train station arrives at ten. Buy your ticket on the bus.",
+   "questions": [
+    [
+     "What is next to the bus stop?",
+     [
+      "The park",
+      "The bakery",
+      "The library"
+     ],
+     0
+    ],
+    [
+     "Which turn is given?",
+     [
+      "Left",
+      "Right",
+      "No turn"
+     ],
+     1
+    ],
+    [
+     "When does the bus arrive?",
+     [
+      "At eleven",
+      "At nine",
+      "At ten"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Locate the stop.",
+    "Give a clear direction.",
+    "Include a time or ticket instruction."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "L'arrêt de bus est à côté de la boulangerie. Allez tout droit, puis tournez à gauche. Le bus pour la gare arrive à onze heures. Vous pouvez acheter un ticket dans le bus.",
+  "translation": "This bus stop is next to the bakery. Go straight on, then turn left. The bus to the train station arrives at eleven. You can buy a ticket on the bus.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "Which turn is given in the recording?",
+    [
+     "Right",
+     "Left",
+     "No turn"
+    ],
+    1
+   ],
+   [
+    "Where is this bus stop?",
+    [
+     "Next to the bakery",
+     "Inside the station",
+     "Next to the library"
+    ],
+    0
+   ],
+   [
+    "What time is mentioned?",
+    [
+     "Ten",
+     "Twelve",
+     "Eleven"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "Vous allez où ?",
+    "Where are you going?",
+    "Name a simple destination."
+   ],
+   [
+    "Vous savez où est l'arrêt de bus ?",
+    "Do you know where the bus stop is?",
+    "Say no and ask where it is, or say yes and check a direction."
+   ],
+   [
+    "Vous voulez combien de tickets ?",
+    "How many tickets would you like?",
+    "Say how many and close politely."
+   ]
+  ],
+  "strategies": [
+   [
+    "l'arrêt de bus",
+    "the bus stop"
+   ],
+   [
+    "Tournez à gauche.",
+    "Turn left."
+   ],
+   [
+    "Le bus arrive à dix heures.",
+    "The bus arrives at ten."
+   ]
+  ],
+  "production": [
+   "Explain how a visitor can find a stop and catch a bus.",
+   [
+    "Locate the stop.",
+    "Give a direction.",
+    "State a time and ticket detail."
+   ]
+  ],
+  "mediation": "Tell a visitor how the written and spoken routes differ, especially the turning direction and bus time.",
+  "project": {
+   "title": "A short travel note",
+   "audience": "A visitor to your town",
+   "brief": "Write simple directions to a real or invented stop, with a useful bus detail.",
+   "goals": [
+    "Locate the stop.",
+    "Give a clear direction.",
+    "Include a time or ticket instruction."
+   ],
+   "range": [
+    30,
+    70
+   ]
+  },
+  "language": "fr"
+ },
+ "vocabulary": [
+  {
+   "text": "arrêt",
+   "meaning": "stop, in arrêt de bus: bus stop"
+  },
+  {
+   "text": "bus",
+   "meaning": "bus"
+  },
+  {
+   "text": "tout droit",
+   "meaning": "straight on"
+  },
+  {
+   "text": "droite",
+   "meaning": "right (direction)"
+  },
+  {
+   "text": "gauche",
+   "meaning": "left (direction)"
+  },
+  {
+   "text": "ticket",
+   "meaning": "ticket, for the bus or the metro"
+  },
+  {
+   "text": "arrive",
+   "meaning": "arrives"
+  },
+  {
+   "text": "onze",
+   "meaning": "eleven"
+  }
+ ],
+ "support": [
+  {
+   "text": "à côté",
+   "meaning": "part of à côté de: next to",
+   "context": "L'arrêt de bus est à côté de la boulangerie."
+  },
+  {
+   "text": "boulangerie",
+   "meaning": "bakery",
+   "context": "L'arrêt de bus est à côté de la boulangerie."
+  },
+  {
+   "text": "du",
+   "meaning": "de + le, in à côté du parc: next to the park",
+   "context": "L'arrêt de bus est à côté du parc."
+  },
+  {
+   "text": "parc",
+   "meaning": "park",
+   "context": "L'arrêt de bus est à côté du parc."
+  },
+  {
+   "text": "allez",
+   "meaning": "go, as a polite instruction",
+   "context": "Allez tout droit et tournez à droite."
+  },
+  {
+   "text": "et",
+   "meaning": "and",
+   "context": "Allez tout droit et tournez à droite."
+  },
+  {
+   "text": "tournez",
+   "meaning": "turn, as a polite instruction",
+   "context": "Allez tout droit et tournez à droite."
+  },
+  {
+   "text": "puis",
+   "meaning": "then",
+   "context": "Allez tout droit, puis tournez à gauche."
+  },
+  {
+   "text": "pour",
+   "meaning": "for; with a bus or a train, “to”",
+   "context": "Le bus pour la gare arrive à dix heures."
+  },
+  {
+   "text": "gare",
+   "meaning": "train station",
+   "context": "Le bus pour la gare arrive à dix heures."
+  },
+  {
+   "text": "dix",
+   "meaning": "ten",
+   "context": "Le bus pour la gare arrive à dix heures."
+  },
+  {
+   "text": "heures",
+   "meaning": "hours; with a number it gives the time: dix heures is “ten o’clock”",
+   "context": "Le bus pour la gare arrive à dix heures."
+  },
+  {
+   "text": "achetez",
+   "meaning": "buy, as a polite instruction",
+   "context": "Achetez votre ticket dans le bus."
+  },
+  {
+   "text": "votre",
+   "meaning": "your, polite",
+   "context": "Achetez votre ticket dans le bus."
+  },
+  {
+   "text": "dans",
+   "meaning": "in; with a bus, “on”",
+   "context": "Achetez votre ticket dans le bus."
+  },
+  {
+   "text": "vous pouvez",
+   "meaning": "you can, polite",
+   "context": "Vous pouvez acheter un ticket dans le bus."
+  },
+  {
+   "text": "acheter",
+   "meaning": "to buy",
+   "context": "Vous pouvez acheter un ticket dans le bus."
+  },
+  {
+   "text": "vous allez",
+   "meaning": "you are going, polite",
+   "context": "Vous allez où ?"
+  },
+  {
+   "text": "où",
+   "meaning": "where",
+   "context": "Vous allez où ?"
+  },
+  {
+   "text": "vous savez",
+   "meaning": "you know, polite",
+   "context": "Vous savez où est l'arrêt de bus ?"
+  },
+  {
+   "text": "vous voulez",
+   "meaning": "you want, polite",
+   "context": "Vous voulez combien de tickets ?"
+  },
+  {
+   "text": "combien",
+   "meaning": "how many, in combien de",
+   "context": "Vous voulez combien de tickets ?"
+  },
+  {
+   "text": "s'il vous plaît",
+   "meaning": "please, to a stranger or someone you call vous",
+   "context": "Un ticket, s'il vous plaît."
+  }
+ ],
+ "transfer": {
+  "title": "Follow different directions",
+  "documentKind": "Directions from a local person",
+  "variants": [
+   {
+    "id": "park-right-eleven",
+    "text": "L'arrêt de bus est à côté du parc. Allez tout droit et tournez à droite. Le bus pour la gare arrive à onze heures. Achetez votre ticket dans le bus.",
+    "questions": [
+     {
+      "prompt": "What is the bus stop next to?",
+      "answers": [
+       "park",
+       "the park",
+       "a park",
+       "near the park",
+       "by the park",
+       "beside the park",
+       "next to the park",
+       "parc",
+       "le parc",
+       "un parc",
+       "du parc",
+       "à côté du parc",
+       "il est à côté du parc",
+       "l'arrêt de bus est à côté du parc",
+       "it is next to the park",
+       "it's next to the park",
+       "next to a park"
+      ],
+      "model": "À côté du parc."
+     },
+     {
+      "prompt": "Which way should you turn?",
+      "answers": [
+       "right",
+       "to the right",
+       "on the right",
+       "turn right",
+       "go right",
+       "straight on then right",
+       "go straight on and turn right",
+       "go straight on then turn right",
+       "droite",
+       "à droite",
+       "tournez à droite",
+       "tourner à droite",
+       "tout droit puis à droite",
+       "allez tout droit et tournez à droite",
+       "allez tout droit puis tournez à droite",
+       "tout droit et à droite"
+      ],
+      "model": "À droite."
+     },
+     {
+      "prompt": "At what time does the bus arrive?",
+      "answers": [
+       "11",
+       "11:00",
+       "11h",
+       "11 h",
+       "11 heures",
+       "à 11h",
+       "à 11 h",
+       "à 11 heures",
+       "at 11",
+       "11 o'clock",
+       "at 11 o'clock",
+       "eleven",
+       "at eleven",
+       "eleven o'clock",
+       "at eleven o'clock",
+       "onze",
+       "onze heures",
+       "à onze heures",
+       "11h00",
+       "11 h 00",
+       "à 11h00",
+       "11.00",
+       "at 11.00",
+       "at 11:00",
+       "il arrive à onze heures",
+       "le bus arrive à onze heures",
+       "le bus pour la gare arrive à onze heures",
+       "it arrives at eleven",
+       "11 am",
+       "11am",
+       "at 11 am"
+      ],
+      "model": "À onze heures."
+     }
+    ]
+   },
+   {
+    "id": "shop-left-ten",
+    "text": "L'arrêt de bus est à côté de la boulangerie. Allez tout droit, puis tournez à gauche. Le bus pour la gare arrive à dix heures. Vous pouvez acheter un ticket dans le bus.",
+    "questions": [
+     {
+      "prompt": "What is the bus stop next to?",
+      "answers": [
+       "bakery",
+       "the bakery",
+       "a bakery",
+       "baker's",
+       "the baker's",
+       "bread shop",
+       "the bread shop",
+       "near the bakery",
+       "by the bakery",
+       "beside the bakery",
+       "next to the bakery",
+       "next to the baker's",
+       "boulangerie",
+       "la boulangerie",
+       "une boulangerie",
+       "de la boulangerie",
+       "à côté de la boulangerie",
+       "il est à côté de la boulangerie",
+       "l'arrêt de bus est à côté de la boulangerie",
+       "it is next to the bakery",
+       "it's next to the bakery",
+       "next to a bakery"
+      ],
+      "model": "À côté de la boulangerie."
+     },
+     {
+      "prompt": "Which way should you turn?",
+      "answers": [
+       "left",
+       "to the left",
+       "on the left",
+       "turn left",
+       "go left",
+       "straight on then left",
+       "go straight on and turn left",
+       "go straight on then turn left",
+       "gauche",
+       "à gauche",
+       "tournez à gauche",
+       "tourner à gauche",
+       "tout droit puis à gauche",
+       "allez tout droit et tournez à gauche",
+       "allez tout droit puis tournez à gauche",
+       "tout droit et à gauche"
+      ],
+      "model": "À gauche."
+     },
+     {
+      "prompt": "At what time does the bus arrive?",
+      "answers": [
+       "10",
+       "10:00",
+       "10h",
+       "10 h",
+       "10 heures",
+       "à 10h",
+       "à 10 h",
+       "à 10 heures",
+       "at 10",
+       "10 o'clock",
+       "at 10 o'clock",
+       "ten",
+       "at ten",
+       "ten o'clock",
+       "at ten o'clock",
+       "dix",
+       "dix heures",
+       "à dix heures",
+       "10h00",
+       "10 h 00",
+       "à 10h00",
+       "10.00",
+       "at 10.00",
+       "at 10:00",
+       "il arrive à dix heures",
+       "le bus arrive à dix heures",
+       "le bus pour la gare arrive à dix heures",
+       "it arrives at ten",
+       "10 am",
+       "10am",
+       "at 10 am"
+      ],
+      "model": "À dix heures."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Understand different spoken directions",
+  "documentKind": "A local person gives directions and a bus time",
+  "variants": [
+   {
+    "id": "spoken-1",
+    "text": "L'arrêt de bus est à côté du parc. Allez tout droit, puis tournez à gauche. Le bus pour la gare arrive à dix heures. Achetez votre ticket dans le bus.",
+    "questions": [
+     {
+      "prompt": "What is the bus stop next to?",
+      "answers": [
+       "park",
+       "the park",
+       "a park",
+       "near the park",
+       "by the park",
+       "beside the park",
+       "next to the park",
+       "parc",
+       "le parc",
+       "un parc",
+       "du parc",
+       "à côté du parc",
+       "il est à côté du parc",
+       "l'arrêt de bus est à côté du parc",
+       "it is next to the park",
+       "it's next to the park",
+       "next to a park"
+      ],
+      "model": "À côté du parc."
+     },
+     {
+      "prompt": "Which way should you turn?",
+      "answers": [
+       "left",
+       "to the left",
+       "on the left",
+       "turn left",
+       "go left",
+       "straight on then left",
+       "go straight on and turn left",
+       "go straight on then turn left",
+       "gauche",
+       "à gauche",
+       "tournez à gauche",
+       "tourner à gauche",
+       "tout droit puis à gauche",
+       "allez tout droit et tournez à gauche",
+       "allez tout droit puis tournez à gauche",
+       "tout droit et à gauche"
+      ],
+      "model": "À gauche."
+     },
+     {
+      "prompt": "At what time does the bus arrive?",
+      "answers": [
+       "10",
+       "10:00",
+       "10h",
+       "10 h",
+       "10 heures",
+       "à 10h",
+       "à 10 h",
+       "à 10 heures",
+       "at 10",
+       "10 o'clock",
+       "at 10 o'clock",
+       "ten",
+       "at ten",
+       "ten o'clock",
+       "at ten o'clock",
+       "dix",
+       "dix heures",
+       "à dix heures",
+       "10h00",
+       "10 h 00",
+       "à 10h00",
+       "10.00",
+       "at 10.00",
+       "at 10:00",
+       "il arrive à dix heures",
+       "le bus arrive à dix heures",
+       "le bus pour la gare arrive à dix heures",
+       "it arrives at ten",
+       "10 am",
+       "10am",
+       "at 10 am"
+      ],
+      "model": "À dix heures."
+     }
+    ]
+   },
+   {
+    "id": "spoken-2",
+    "text": "L'arrêt de bus est à côté de la boulangerie. Allez tout droit et tournez à droite. Le bus pour la gare arrive à onze heures. Vous pouvez acheter un ticket dans le bus.",
+    "questions": [
+     {
+      "prompt": "What is the bus stop next to?",
+      "answers": [
+       "bakery",
+       "the bakery",
+       "a bakery",
+       "baker's",
+       "the baker's",
+       "bread shop",
+       "the bread shop",
+       "near the bakery",
+       "by the bakery",
+       "beside the bakery",
+       "next to the bakery",
+       "next to the baker's",
+       "boulangerie",
+       "la boulangerie",
+       "une boulangerie",
+       "de la boulangerie",
+       "à côté de la boulangerie",
+       "il est à côté de la boulangerie",
+       "l'arrêt de bus est à côté de la boulangerie",
+       "it is next to the bakery",
+       "it's next to the bakery",
+       "next to a bakery"
+      ],
+      "model": "À côté de la boulangerie."
+     },
+     {
+      "prompt": "Which way should you turn?",
+      "answers": [
+       "right",
+       "to the right",
+       "on the right",
+       "turn right",
+       "go right",
+       "straight on then right",
+       "go straight on and turn right",
+       "go straight on then turn right",
+       "droite",
+       "à droite",
+       "tournez à droite",
+       "tourner à droite",
+       "tout droit puis à droite",
+       "allez tout droit et tournez à droite",
+       "allez tout droit puis tournez à droite",
+       "tout droit et à droite"
+      ],
+      "model": "À droite."
+     },
+     {
+      "prompt": "At what time does the bus arrive?",
+      "answers": [
+       "11",
+       "11:00",
+       "11h",
+       "11 h",
+       "11 heures",
+       "à 11h",
+       "à 11 h",
+       "à 11 heures",
+       "at 11",
+       "11 o'clock",
+       "at 11 o'clock",
+       "eleven",
+       "at eleven",
+       "eleven o'clock",
+       "at eleven o'clock",
+       "onze",
+       "onze heures",
+       "à onze heures",
+       "11h00",
+       "11 h 00",
+       "à 11h00",
+       "11.00",
+       "at 11.00",
+       "at 11:00",
+       "il arrive à onze heures",
+       "le bus arrive à onze heures",
+       "le bus pour la gare arrive à onze heures",
+       "it arrives at eleven",
+       "11 am",
+       "11am",
+       "at 11 am"
+      ],
+      "model": "À onze heures."
+     }
+    ]
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Check a direction",
+  "goal": "Ask a short question to check a turn, then respond to the clarified direction.",
+  "questions": [
+   [
+    "confirm",
+    "À gauche ?",
+    "To the left?"
+   ],
+   [
+    "correct",
+    "À droite ?",
+    "To the right?"
+   ]
+  ],
+  "replies": {
+   "confirm": "Oui, tournez à gauche.",
+   "correct": "Non, allez tout droit, puis tournez à gauche."
+  },
+  "detailQuestion": "Which turn did your partner give?",
+  "options": [
+   "Right",
+   "Left",
+   "No turn"
+  ],
+  "answer": 1,
+  "detailModel": "Tournez à gauche.",
+  "responseGoal": "Repeat the correct turn, so your partner can hear you understood."
+ },
+ "form": {
+  "id": "A1-travel",
+  "title": "A form with travel details",
+  "note": "Keep the whole location: à côté du parc, à côté de la boulangerie. De + le becomes du, but de la doesn’t change. Keep à in à droite and à gauche. In the time field, write dix heures, without à.",
+  "fields": [
+   {
+    "key": "stop",
+    "label": "Emplacement de l'arrêt",
+    "meaning": "Stop location"
+   },
+   {
+    "key": "turn",
+    "label": "Où tourner",
+    "meaning": "Which way to turn"
+   },
+   {
+    "key": "time",
+    "label": "Heure d'arrivée",
+    "meaning": "Arrival time"
+   }
+  ],
+  "variants": [
+   {
+    "id": "original",
+    "title": "Record the original details",
+    "source": "L'arrêt de bus est à côté du parc. Allez tout droit et tournez à droite. Le bus pour la gare arrive à dix heures. Achetez votre ticket dans le bus.",
+    "sourceKind": "prepared reading",
+    "values": [
+     "à côté du parc",
+     "à droite",
+     "dix heures"
+    ]
+   },
+   {
+    "id": "changed",
+    "title": "Record the changed source details",
+    "source": "L'arrêt de bus est à côté de la boulangerie. Allez tout droit, puis tournez à gauche. Le bus pour la gare arrive à onze heures. Vous pouvez acheter un ticket dans le bus.",
+    "sourceKind": "prepared message shown as text",
+    "values": [
+     "à côté de la boulangerie",
+     "à gauche",
+     "onze heures"
+    ]
+   }
+  ],
+  "teaching": [
+   {
+    "label": "Emplacement de l'arrêt",
+    "meaning": "Stop location",
+    "example": "à côté du parc",
+    "secondExample": "à côté de la boulangerie"
+   },
+   {
+    "label": "Où tourner",
+    "meaning": "Which way to turn",
+    "example": "à droite",
+    "secondExample": "à gauche"
+   },
+   {
+    "label": "Heure d'arrivée",
+    "meaning": "Arrival time",
+    "example": "dix heures",
+    "secondExample": "onze heures"
+   }
+  ]
+ },
+ "document": {
+  "id": "A1-travel",
+  "title": "Travel details · read a table",
+  "note": "Keep the whole location: à côté du parc, à côté de la boulangerie. De + le becomes du, but de la doesn’t change. Keep à in à droite and à gauche. In the time field, write dix heures, without à.",
+  "fields": [
+   {
+    "key": "stop",
+    "label": "Emplacement de l'arrêt",
+    "meaning": "Stop location"
+   },
+   {
+    "key": "turn",
+    "label": "Où tourner",
+    "meaning": "Which way to turn"
+   },
+   {
+    "key": "time",
+    "label": "Heure d'arrivée",
+    "meaning": "Arrival time"
+   }
+  ],
+  "rows": [
+   {
+    "label": "Original details",
+    "values": [
+     "à côté du parc",
+     "à droite",
+     "dix heures"
+    ],
+    "source": "L'arrêt de bus est à côté du parc. Allez tout droit et tournez à droite. Le bus pour la gare arrive à dix heures. Achetez votre ticket dans le bus.",
+    "sourceKind": "prepared reading"
+   },
+   {
+    "label": "Changed / requested details",
+    "values": [
+     "à côté de la boulangerie",
+     "à gauche",
+     "onze heures"
+    ],
+    "source": "L'arrêt de bus est à côté de la boulangerie. Allez tout droit, puis tournez à gauche. Le bus pour la gare arrive à onze heures. Vous pouvez acheter un ticket dans le bus.",
+    "sourceKind": "prepared message shown as text"
+   }
+  ],
+  "teaching": [
+   "A table gives meaning through its headings and the position of each cell. Find the heading you need, then find the right row or column.",
+   "The labels separate the original details from the changed or requested ones. A suggested change doesn’t prove that a booking is confirmed.",
+   "The second task turns the table: the field labels run down the side. Compare the table with the message before you choose an answer."
+  ],
+  "variants": [
+   {
+    "id": "rows",
+    "title": "Read across the rows",
+    "layout": "rows",
+    "sourceIndex": 0,
+    "questions": [
+     {
+      "prompt": "In the original details, what belongs under Emplacement de l'arrêt?",
+      "choices": [
+       "à côté du parc",
+       "à côté de la boulangerie",
+       "à droite",
+       "dix heures"
+      ],
+      "answer": "à côté du parc",
+      "explanation": "Emplacement de l'arrêt means stop location. Follow that column to the original details row."
+     },
+     {
+      "prompt": "In the changed / requested details, what belongs under Heure d'arrivée?",
+      "choices": [
+       "onze heures",
+       "dix heures",
+       "à côté du parc",
+       "à droite"
+      ],
+      "answer": "onze heures",
+      "explanation": "Heure d'arrivée means arrival time. Follow that column to the changed / requested details row."
+     },
+     {
+      "prompt": "Compare the two rows. Which details change?",
+      "choices": [
+       "Stop location + Which way to turn + Arrival time",
+       "Stop location",
+       "Which way to turn",
+       "Arrival time",
+       "None of the details"
+      ],
+      "answer": "Stop location + Which way to turn + Arrival time",
+      "explanation": "All three details change: the stop location, which way to turn and the arrival time."
+     }
+    ]
+   },
+   {
+    "id": "columns",
+    "title": "Compare a message with the table",
+    "layout": "columns",
+    "sourceIndex": 1,
+    "questions": [
+     {
+      "prompt": "In the changed / requested details, what belongs next to Emplacement de l'arrêt?",
+      "choices": [
+       "à côté de la boulangerie",
+       "à côté du parc",
+       "à droite",
+       "dix heures"
+      ],
+      "answer": "à côté de la boulangerie",
+      "explanation": "Emplacement de l'arrêt means stop location. Follow that row to the changed / requested details column."
+     },
+     {
+      "prompt": "In the original details, what belongs next to Où tourner?",
+      "choices": [
+       "à droite",
+       "à gauche",
+       "à côté du parc",
+       "dix heures"
+      ],
+      "answer": "à droite",
+      "explanation": "Où tourner means which way to turn. Follow that row to the original details column."
+     },
+     {
+      "prompt": "Which table column matches the displayed changed / requested message?",
+      "choices": [
+       "Original details",
+       "Changed / requested details"
+      ],
+      "answer": "Changed / requested details",
+      "explanation": "Use the changed / requested details column. The other column records the original source."
+     }
+    ]
+   }
+  ]
+ },
+ "preparation": {
+  "A1-travel.writing": {
+   "range": [
+    12,
+    40
+   ],
+   "lines": [
+    {
+     "id": "stop",
+     "goal": "Say where the stop is",
+     "text": "L'arrêt de bus est à côté de la boulangerie.",
+     "why": "The bakery tells the visitor what to look for."
+    },
+    {
+     "id": "direction",
+     "goal": "Give a direction",
+     "text": "Allez tout droit. Tournez à droite.",
+     "why": "This gives the walking directions in order. Don’t mix up droit and droite."
+    },
+    {
+     "id": "bus",
+     "goal": "Give a useful bus detail",
+     "text": "Le bus arrive à onze heures.",
+     "why": "The arrival time is a useful detail; how to buy a ticket would be another good choice."
+    }
+   ],
+   "id": "A1-travel.writing",
+   "model": "L'arrêt de bus est à côté de la boulangerie. Allez tout droit. Tournez à droite. Le bus arrive à onze heures.",
+   "guidance": "Use the information your reader needs. A short, complete message is fine; the suggested length is practice guidance, not a CEFR requirement."
+  }
+ },
+ "pattern": {
+  "explanation": "Allez and tournez are polite instructions: they are the vous forms without vous. Tout droit means straight on. À droite and à gauche are opposite directions.",
+  "phraseNumbers": [
+   2,
+   3,
+   4
+  ]
+ }
+}

@@ -1,0 +1,767 @@
+{
+ "id": "A2-work",
+ "band": "A2",
+ "skills": {
+  "id": "A2-work",
+  "band": "A2",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "A2-work",
+   "title": "Plan a working day",
+   "focus": "Compare routines, understand a change of schedule and say who does what.",
+   "phrases": [
+    [
+     "Je commence à neuf heures.",
+     "I start at nine."
+    ],
+    [
+     "D'abord, je lis mes mails.",
+     "First I read my emails."
+    ],
+    [
+     "Après la réunion, je vais appeler le client.",
+     "After the meeting, I’m going to call the client."
+    ],
+    [
+     "Je déjeune à midi et demi.",
+     "I have lunch at half past twelve."
+    ],
+    [
+     "Aujourd'hui, je suis en télétravail.",
+     "I’m working from home today."
+    ],
+    [
+     "Demain, je serai au bureau.",
+     "Tomorrow I’ll be at the office."
+    ],
+    [
+     "J'ai besoin d'aide.",
+     "I need help."
+    ],
+    [
+     "On peut se partager les tâches.",
+     "We can share the tasks."
+    ]
+   ],
+   "lesson": [
+    "Words like d'habitude, d'abord and ensuite show how a working day is organised.",
+    "Keep the usual routine and today’s change separate: d'habitude means “usually”, but aujourd'hui is only today.",
+    "When you share work, say who does what and when it is needed."
+   ],
+   "model": "D'habitude, je commence à neuf heures au bureau. D'abord, je lis mes mails, puis j'ai une réunion avec l'équipe à dix heures. Ensuite, j'appelle les clients. Je déjeune à midi et demi. Aujourd'hui, je suis en télétravail parce que j'attends un technicien. À dix heures, je vais participer à la réunion en ligne, mais je vais appeler les clients cet après-midi.",
+   "meaning": "The writer usually starts at nine at the office, reads their emails, has a team meeting at ten and then calls the clients. Lunch is at half past twelve. Today they are working from home because they are waiting for a technician. They will attend the meeting online at ten, but call the clients in the afternoon.",
+   "questions": [
+    [
+     "Why is the writer working from home today?",
+     [
+      "They are waiting for a technician",
+      "The office is closed",
+      "They are ill"
+     ],
+     0
+    ],
+    [
+     "What will the writer still do this morning?",
+     [
+      "Call the clients",
+      "Attend the team meeting",
+      "Go to the office"
+     ],
+     1
+    ],
+    [
+     "When does the writer usually have lunch?",
+     [
+      "At eleven",
+      "At half past one",
+      "At half past twelve"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Say what changes and why.",
+    "Give clear times or a clear order.",
+    "Say who does what, and when to ask for help."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "Salut ! Demain, notre réunion est à onze heures, pas à dix heures. Le matin, prépare la liste des clients, s'il te plaît. Moi, je vais vérifier les documents. L'après-midi, on va appeler un nouveau client ensemble. Si tu ne peux pas finir la liste, préviens-moi avant onze heures. On peut se partager les tâches.",
+  "translation": "Tomorrow’s meeting is at eleven, not ten. In the morning, the listener should prepare the client list, and the speaker will check the documents. In the afternoon, they will call a new client together. If the listener can’t finish the list, they should tell the speaker before eleven. They can share the tasks.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "What time is tomorrow’s meeting?",
+    [
+     "Ten",
+     "Eleven",
+     "Twelve"
+    ],
+    1
+   ],
+   [
+    "Who will check the documents?",
+    [
+     "The speaker",
+     "The new client",
+     "The listener"
+    ],
+    0
+   ],
+   [
+    "What should the listener do if they can’t finish the list?",
+    [
+     "Cancel the meeting",
+     "Finish it in the afternoon",
+     "Tell the speaker before eleven"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "Comment se passe ta matinée de travail, d'habitude ?",
+    "What is your working morning usually like?",
+    "Describe two activities in order."
+   ],
+   [
+    "La réunion est à quelle heure demain ?",
+    "What time is the meeting tomorrow?",
+    "Give a new time and say how it changes your day."
+   ],
+   [
+    "Comment est-ce qu'on peut se partager les tâches ?",
+    "How can we share the tasks?",
+    "Offer to do one task and ask your partner to do another."
+   ]
+  ],
+  "strategies": [
+   [
+    "Je commence à neuf heures.",
+    "I start at nine."
+   ],
+   [
+    "Aujourd'hui, je suis en télétravail.",
+    "I’m working from home today."
+   ],
+   [
+    "On peut se partager les tâches.",
+    "We can share the tasks."
+   ]
+  ],
+  "production": [
+   "Describe your working routine, real or invented, and explain how a change affects it.",
+   [
+    "Give the usual routine in a clear order.",
+    "Say what is different this time.",
+    "Explain who will do the necessary tasks."
+   ]
+  ],
+  "mediation": "Tell a colleague which details are about working from home today and which are about tomorrow’s meeting. Don’t mix up the two meeting times.",
+  "project": {
+   "title": "A useful update for a colleague",
+   "audience": "A colleague on your team",
+   "brief": "Write a message explaining a change to today’s or tomorrow’s schedule and how you will share the work.",
+   "goals": [
+    "Say what changes and why.",
+    "Give clear times or a clear order.",
+    "Say who does what, and when to ask for help."
+   ],
+   "range": [
+    70,
+    120
+   ]
+  },
+  "language": "fr"
+ },
+ "vocabulary": [
+  {
+   "text": "mails",
+   "meaning": "emails"
+  },
+  {
+   "text": "réunion",
+   "meaning": "meeting"
+  },
+  {
+   "text": "clients",
+   "meaning": "clients / customers"
+  },
+  {
+   "text": "bureau",
+   "meaning": "office; it also means “desk”"
+  },
+  {
+   "text": "équipe",
+   "meaning": "team"
+  },
+  {
+   "text": "télétravail",
+   "meaning": "working from home, in en télétravail"
+  },
+  {
+   "text": "liste",
+   "meaning": "list"
+  },
+  {
+   "text": "tâches",
+   "meaning": "tasks"
+  }
+ ],
+ "support": [
+  {
+   "text": "d'habitude",
+   "meaning": "usually",
+   "context": "D'habitude, je commence à neuf heures au bureau."
+  },
+  {
+   "text": "je commence",
+   "meaning": "I start",
+   "context": "Je commence à neuf heures."
+  },
+  {
+   "text": "d'abord",
+   "meaning": "first",
+   "context": "D'abord, je lis mes mails."
+  },
+  {
+   "text": "je lis",
+   "meaning": "I read",
+   "context": "D'abord, je lis mes mails."
+  },
+  {
+   "text": "puis",
+   "meaning": "then",
+   "context": "D'abord, je lis mes mails, puis j'ai une réunion avec l'équipe à dix heures."
+  },
+  {
+   "text": "j'ai",
+   "meaning": "I have",
+   "context": "D'abord, je lis mes mails, puis j'ai une réunion avec l'équipe à dix heures."
+  },
+  {
+   "text": "avec",
+   "meaning": "with",
+   "context": "D'abord, je lis mes mails, puis j'ai une réunion avec l'équipe à dix heures."
+  },
+  {
+   "text": "ensuite",
+   "meaning": "then / next",
+   "context": "Ensuite, j'appelle les clients."
+  },
+  {
+   "text": "j'appelle",
+   "meaning": "I call / I phone",
+   "context": "Ensuite, j'appelle les clients."
+  },
+  {
+   "text": "je déjeune",
+   "meaning": "I have lunch",
+   "context": "Je déjeune à midi et demi."
+  },
+  {
+   "text": "midi et demi",
+   "meaning": "half past twelve, in the middle of the day: midi is noon",
+   "context": "Je déjeune à midi et demi."
+  },
+  {
+   "text": "aujourd'hui",
+   "meaning": "today",
+   "context": "Aujourd'hui, je suis en télétravail."
+  },
+  {
+   "text": "parce que",
+   "meaning": "because",
+   "context": "Aujourd'hui, je suis en télétravail parce que j'attends un technicien."
+  },
+  {
+   "text": "j'attends",
+   "meaning": "I’m waiting for; French has no extra word for “for” here",
+   "context": "Aujourd'hui, je suis en télétravail parce que j'attends un technicien."
+  },
+  {
+   "text": "technicien",
+   "meaning": "technician, who comes to repair or install something",
+   "context": "Aujourd'hui, je suis en télétravail parce que j'attends un technicien."
+  },
+  {
+   "text": "je vais",
+   "meaning": "I’m going to, before another verb",
+   "context": "Après la réunion, je vais appeler le client."
+  },
+  {
+   "text": "participer à",
+   "meaning": "to take part in / to attend",
+   "context": "À dix heures, je vais participer à la réunion en ligne, mais je vais appeler les clients cet après-midi."
+  },
+  {
+   "text": "en ligne",
+   "meaning": "online",
+   "context": "À dix heures, je vais participer à la réunion en ligne, mais je vais appeler les clients cet après-midi."
+  },
+  {
+   "text": "mais",
+   "meaning": "but",
+   "context": "À dix heures, je vais participer à la réunion en ligne, mais je vais appeler les clients cet après-midi."
+  },
+  {
+   "text": "appeler",
+   "meaning": "to call / to phone",
+   "context": "Après la réunion, je vais appeler le client."
+  },
+  {
+   "text": "cet après-midi",
+   "meaning": "this afternoon",
+   "context": "À dix heures, je vais participer à la réunion en ligne, mais je vais appeler les clients cet après-midi."
+  },
+  {
+   "text": "salut",
+   "meaning": "hi, to friends and colleagues you know well",
+   "context": "Salut !"
+  },
+  {
+   "text": "demain",
+   "meaning": "tomorrow",
+   "context": "Demain, je serai au bureau."
+  },
+  {
+   "text": "notre",
+   "meaning": "our",
+   "context": "Demain, notre réunion est à onze heures, pas à dix heures."
+  },
+  {
+   "text": "pas",
+   "meaning": "not",
+   "context": "Demain, notre réunion est à onze heures, pas à dix heures."
+  },
+  {
+   "text": "matin",
+   "meaning": "morning; le matin here is “in the morning”",
+   "context": "Le matin, prépare la liste des clients, s'il te plaît."
+  },
+  {
+   "text": "prépare",
+   "meaning": "prepare, as an instruction to someone you call tu",
+   "context": "Le matin, prépare la liste des clients, s'il te plaît."
+  },
+  {
+   "text": "des",
+   "meaning": "of the: de + les",
+   "context": "Le matin, prépare la liste des clients, s'il te plaît."
+  },
+  {
+   "text": "s'il te plaît",
+   "meaning": "please, to someone you call tu",
+   "context": "Le matin, prépare la liste des clients, s'il te plaît."
+  },
+  {
+   "text": "moi",
+   "meaning": "me; moi, je… stresses who does it",
+   "context": "Moi, je vais vérifier les documents."
+  },
+  {
+   "text": "vérifier",
+   "meaning": "to check",
+   "context": "Moi, je vais vérifier les documents."
+  },
+  {
+   "text": "documents",
+   "meaning": "documents",
+   "context": "Moi, je vais vérifier les documents."
+  },
+  {
+   "text": "après-midi",
+   "meaning": "afternoon; l'après-midi here is “in the afternoon”",
+   "context": "L'après-midi, on va appeler un nouveau client ensemble."
+  },
+  {
+   "text": "on va",
+   "meaning": "we’re going to, in everyday French",
+   "context": "L'après-midi, on va appeler un nouveau client ensemble."
+  },
+  {
+   "text": "nouveau",
+   "meaning": "new, before a masculine word",
+   "context": "L'après-midi, on va appeler un nouveau client ensemble."
+  },
+  {
+   "text": "client",
+   "meaning": "client / customer",
+   "context": "Après la réunion, je vais appeler le client."
+  },
+  {
+   "text": "ensemble",
+   "meaning": "together",
+   "context": "L'après-midi, on va appeler un nouveau client ensemble."
+  },
+  {
+   "text": "si",
+   "meaning": "if",
+   "context": "Si tu ne peux pas finir la liste, préviens-moi avant onze heures."
+  },
+  {
+   "text": "tu ne peux pas",
+   "meaning": "you can’t, to someone you call tu",
+   "context": "Si tu ne peux pas finir la liste, préviens-moi avant onze heures."
+  },
+  {
+   "text": "finir",
+   "meaning": "to finish",
+   "context": "Si tu ne peux pas finir la liste, préviens-moi avant onze heures."
+  },
+  {
+   "text": "préviens-moi",
+   "meaning": "let me know, to someone you call tu",
+   "context": "Si tu ne peux pas finir la liste, préviens-moi avant onze heures."
+  },
+  {
+   "text": "avant",
+   "meaning": "before",
+   "context": "Si tu ne peux pas finir la liste, préviens-moi avant onze heures."
+  },
+  {
+   "text": "on peut",
+   "meaning": "we can, in everyday French",
+   "context": "On peut se partager les tâches."
+  },
+  {
+   "text": "se partager",
+   "meaning": "to share between us",
+   "context": "On peut se partager les tâches."
+  },
+  {
+   "text": "après",
+   "meaning": "after",
+   "context": "Après la réunion, je vais appeler le client."
+  },
+  {
+   "text": "je serai",
+   "meaning": "I will be",
+   "context": "Demain, je serai au bureau."
+  },
+  {
+   "text": "j'ai besoin d'",
+   "meaning": "I need (literally “I have need of”); before a consonant, j'ai besoin de",
+   "context": "J'ai besoin d'aide."
+  },
+  {
+   "text": "aide",
+   "meaning": "help",
+   "context": "J'ai besoin d'aide."
+  },
+  {
+   "text": "comment",
+   "meaning": "how",
+   "context": "Comment est-ce qu'on peut se partager les tâches ?"
+  },
+  {
+   "text": "se passe",
+   "meaning": "goes / happens; comment se passe… ? asks what something is like",
+   "context": "Comment se passe ta matinée de travail, d'habitude ?"
+  },
+  {
+   "text": "ta",
+   "meaning": "your, before a feminine word, to someone you call tu",
+   "context": "Comment se passe ta matinée de travail, d'habitude ?"
+  },
+  {
+   "text": "matinée",
+   "meaning": "morning, as a stretch of time",
+   "context": "Comment se passe ta matinée de travail, d'habitude ?"
+  },
+  {
+   "text": "travail",
+   "meaning": "work",
+   "context": "Comment se passe ta matinée de travail, d'habitude ?"
+  },
+  {
+   "text": "quelle heure",
+   "meaning": "what time",
+   "context": "La réunion est à quelle heure demain ?"
+  },
+  {
+   "text": "est-ce qu'",
+   "meaning": "words that turn a sentence into a question; before a consonant, est-ce que",
+   "context": "Comment est-ce qu'on peut se partager les tâches ?"
+  }
+ ],
+ "transfer": {
+  "title": "Read a changed working plan",
+  "documentKind": "A practical message to a colleague",
+  "variants": [
+   {
+    "id": "remote-ten-deadline",
+    "text": "Aujourd'hui, je suis en télétravail parce que j'attends un technicien. Je vais participer à la réunion en ligne. Notre réunion est à dix heures, pas à onze heures. Prépare la liste des clients, s'il te plaît. Moi, je vais vérifier les documents. Si tu ne peux pas finir la liste, préviens-moi avant midi.",
+    "questions": [
+     {
+      "prompt": "Why is the writer working from home?",
+      "options": [
+       "They are waiting for a technician",
+       "The meeting is cancelled",
+       "They are calling clients all day"
+      ],
+      "answer": 0,
+      "model": "Aujourd'hui, je suis en télétravail parce que j'attends un technicien.",
+      "explanation": "The reason comes after parce que. The writer will still attend the meeting, online."
+     },
+     {
+      "prompt": "What time is the meeting in this message?",
+      "options": [
+       "Eleven",
+       "Noon",
+       "Ten"
+      ],
+      "answer": 2,
+      "model": "Notre réunion est à dix heures, pas à onze heures.",
+      "explanation": "Pas à onze heures means “not at eleven”. The message you heard before said the opposite, so read this one carefully."
+     },
+     {
+      "prompt": "What should the colleague do if they can’t finish the list?",
+      "options": [
+       "Ask the clients for help",
+       "Tell the writer before noon",
+       "Check the documents instead"
+      ],
+      "answer": 1,
+      "model": "Si tu ne peux pas finir la liste, préviens-moi avant midi.",
+      "explanation": "Préviens-moi means “let me know”, and avant midi means “before noon”."
+     }
+    ]
+   },
+   {
+    "id": "office-after-meeting",
+    "text": "Demain, je serai au bureau. Je commence à neuf heures. Après la réunion, je vais appeler le client. Prépare la liste des clients, s'il te plaît. Moi, je vais vérifier les documents. On peut se partager les tâches.",
+    "questions": [
+     {
+      "prompt": "When will the writer call the client?",
+      "options": [
+       "Before nine",
+       "After the meeting",
+       "During the meeting"
+      ],
+      "answer": 1,
+      "model": "Après la réunion, je vais appeler le client.",
+      "explanation": "Après la réunion gives the order. The message doesn’t give a time for the call."
+     },
+     {
+      "prompt": "Who will check the documents?",
+      "options": [
+       "The writer",
+       "The client",
+       "The colleague"
+      ],
+      "answer": 0,
+      "model": "Moi, je vais vérifier les documents.",
+      "explanation": "Moi, je… shows that this is the writer’s job. The colleague prepares the list."
+     },
+     {
+      "prompt": "By when must the list be ready?",
+      "options": [
+       "Before eleven",
+       "Before lunch",
+       "The message doesn’t say"
+      ],
+      "answer": 2,
+      "model": "Prépare la liste des clients, s'il te plaît.",
+      "explanation": "The writer asks for the list but gives no time. Don’t add a time from another message."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Understand another spoken work message",
+  "documentKind": "A colleague explains times, tasks or a change",
+  "variants": [
+   {
+    "id": "office-eleven-call",
+    "text": "Salut ! Demain, je serai au bureau. Je commence à neuf heures. Notre réunion est à onze heures, pas à dix heures. Après la réunion, je vais appeler le client. Prépare la liste des clients, s'il te plaît. Moi, je vais vérifier les documents. On peut se partager les tâches.",
+    "questions": [
+     {
+      "prompt": "What time is the meeting?",
+      "options": [
+       "Nine",
+       "Ten",
+       "Eleven"
+      ],
+      "answer": 2,
+      "model": "Notre réunion est à onze heures, pas à dix heures.",
+      "explanation": "Nine is when the speaker starts work. Pas à dix heures means “not at ten”."
+     },
+     {
+      "prompt": "Who should prepare the client list?",
+      "options": [
+       "The colleague who gets this message",
+       "The speaker",
+       "The client"
+      ],
+      "answer": 0,
+      "model": "Prépare la liste des clients, s'il te plaît. Moi, je vais vérifier les documents.",
+      "explanation": "Prépare is an instruction to the colleague. The speaker checks the documents."
+     },
+     {
+      "prompt": "When will the speaker call the client?",
+      "options": [
+       "Before nine",
+       "After the meeting",
+       "Before the meeting"
+      ],
+      "answer": 1,
+      "model": "Après la réunion, je vais appeler le client.",
+      "explanation": "Après means “after”: first the meeting, then the call."
+     }
+    ]
+   },
+   {
+    "id": "remote-online-help",
+    "text": "Salut ! Aujourd'hui, je suis en télétravail parce que j'attends un technicien. Je vais participer à la réunion en ligne et appeler les clients cet après-midi. Si tu ne peux pas finir la liste, préviens-moi avant onze heures. On peut se partager les tâches.",
+    "questions": [
+     {
+      "prompt": "Why is the speaker working from home today?",
+      "options": [
+       "They are ill",
+       "They are waiting for a technician",
+       "The office is closed"
+      ],
+      "answer": 1,
+      "model": "Aujourd'hui, je suis en télétravail parce que j'attends un technicien.",
+      "explanation": "The reason comes after parce que: j'attends un technicien."
+     },
+     {
+      "prompt": "How will the speaker take part in the meeting?",
+      "options": [
+       "Online",
+       "At the office",
+       "They won’t take part"
+      ],
+      "answer": 0,
+      "model": "Je vais participer à la réunion en ligne et appeler les clients cet après-midi.",
+      "explanation": "En ligne means “online”. The speaker works from home but still attends."
+     },
+     {
+      "prompt": "What should the listener do if they can’t finish the list?",
+      "options": [
+       "Call the clients this afternoon",
+       "Finish it tomorrow",
+       "Tell the speaker before eleven"
+      ],
+      "answer": 2,
+      "model": "Si tu ne peux pas finir la liste, préviens-moi avant onze heures. On peut se partager les tâches.",
+      "explanation": "The speaker wants to know before eleven, so that they can share the work."
+     }
+    ]
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Check a time and the tasks",
+  "goal": "Check the new meeting time, or ask how to share the work.",
+  "supportMode": "frames_first",
+  "selectionGuide": "Choose a question about the arrangement, record it, then answer your partner. Your choice decides which prepared reply you hear; the app doesn’t interpret your voice.",
+  "sourceGuide": "Listen again to the message you already know from this unit. Then use your question to check one detail with the speaker. This is prepared material.",
+  "questionTitle": "2 · Ask your question",
+  "replyTitle": "3 · Hear your partner’s reply",
+  "questionGuide": "Choose the question you want to ask. Each one gets a different useful answer.",
+  "questionRecordingPrompt": "Record your question. You can use your own words.",
+  "questionReview": "I listened to my question and checked that it clearly asks what I wanted to know.",
+  "questions": [
+   [
+    "meeting",
+    "La réunion est à quelle heure demain ?",
+    "What time is the meeting tomorrow?"
+   ],
+   [
+    "tasks",
+    "Comment est-ce qu'on peut se partager les tâches ?",
+    "How can we share the tasks?"
+   ]
+  ],
+  "replies": {
+   "meeting": "Demain, notre réunion est à onze heures, pas à dix heures.",
+   "tasks": "Moi, je vais vérifier les documents. Demain matin, prépare la liste des clients, s'il te plaît. Si tu ne peux pas finir la liste, préviens-moi avant onze heures."
+  },
+  "branches": {
+   "meeting": {
+    "id": "meeting",
+    "question": [
+     "La réunion est à quelle heure demain ?",
+     "What time is the meeting tomorrow?"
+    ],
+    "reply": "Demain, notre réunion est à onze heures, pas à dix heures.",
+    "detailQuestion": "What time is the meeting?",
+    "options": [
+     "Ten",
+     "Eleven",
+     "Nine"
+    ],
+    "answer": 1,
+    "detailModel": "Demain, notre réunion est à onze heures, pas à dix heures.",
+    "responseGoal": "Repeat the new time, eleven, and say whether it suits you.",
+    "responseContext": "Answer the reply you actually heard. Keep any time, condition or responsibility it mentions.",
+    "responseReview": "I listened to my answer and checked that it fits this reply and doesn’t change what was said."
+   },
+   "tasks": {
+    "id": "tasks",
+    "question": [
+     "Comment est-ce qu'on peut se partager les tâches ?",
+     "How can we share the tasks?"
+    ],
+    "reply": "Moi, je vais vérifier les documents. Demain matin, prépare la liste des clients, s'il te plaît. Si tu ne peux pas finir la liste, préviens-moi avant onze heures.",
+    "detailQuestion": "What does your partner ask you to do?",
+    "options": [
+     "Check the documents",
+     "Call the clients at nine",
+     "Prepare the list, and say before eleven if you can’t finish it"
+    ],
+    "answer": 2,
+    "detailModel": "Moi, je vais vérifier les documents. Demain matin, prépare la liste des clients, s'il te plaît. Si tu ne peux pas finir la liste, préviens-moi avant onze heures.",
+    "responseGoal": "Say that you will prepare the list and that your partner will check the documents. Say when you will let them know if there is a problem.",
+    "responseContext": "Answer the reply you actually heard. Keep any time, condition or responsibility it mentions.",
+    "responseReview": "I listened to my answer and checked that it fits this reply and doesn’t change what was said."
+   }
+  }
+ },
+ "preparation": {
+  "A2-work.writing": {
+   "range": [
+    25,
+    90
+   ],
+   "lines": [
+    {
+     "id": "change",
+     "goal": "Say what changes and why",
+     "text": "Aujourd'hui, je suis en télétravail parce que j'attends un technicien.",
+     "why": "The change comes first, then the reason after parce que."
+    },
+    {
+     "id": "sequence",
+     "goal": "Give times or a clear order",
+     "text": "Je commence à neuf heures. À dix heures, je vais participer à la réunion en ligne.",
+     "why": "Your colleague knows when you start and how you will join the meeting."
+    },
+    {
+     "id": "tasks",
+     "goal": "Say who does what, and when to ask for help",
+     "text": "Moi, je vais vérifier les documents. Prépare la liste des clients, s'il te plaît. Si tu ne peux pas finir la liste, préviens-moi avant onze heures.",
+     "why": "Each task belongs to one person. The sentence with si says what to do if there is a problem, and by when."
+    }
+   ],
+   "id": "A2-work.writing",
+   "model": "Aujourd'hui, je suis en télétravail parce que j'attends un technicien. Je commence à neuf heures. À dix heures, je vais participer à la réunion en ligne. Moi, je vais vérifier les documents. Prépare la liste des clients, s'il te plaît. Si tu ne peux pas finir la liste, préviens-moi avant onze heures.",
+   "guidance": "Connect the useful details: explain a reason, make the change clear and give the reader a next step. The suggested length is practice guidance, not a CEFR requirement."
+  }
+ },
+ "pattern": {
+  "explanation": "Je commence and je déjeune are in the present: they describe the routine. Je vais appeler gives a plan: je vais, then the basic verb. Après goes straight before la réunion, with no de. Midi et demi is half past twelve in the day; after heure or heures, write demie with an e: neuf heures et demie.",
+  "phraseNumbers": [
+   0,
+   2,
+   3
+  ]
+ }
+}

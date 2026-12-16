@@ -1,19 +1,19 @@
 /* Full recorded conversations. Only real playback completion creates listening evidence. */
 (()=>{
 'use strict';
-const core=window.WordamiActivities,ui=window.WordamiPracticeUI,content=globalThis.WordamiA1DialogueContent,assets=globalThis.WordamiA1DialogueAssets;
-if(!core||!ui||!content||!assets||LANG.code!=='lt')return;
+const core=window.WordamiActivities,ui=window.WordamiPracticeUI,content=globalThis.WordamiA1DialogueContent,allAssets=globalThis.WordamiA1DialogueAssets||{},assets=LANG.code==='lt'?allAssets:Object.fromEntries((content||[]).filter(d=>allAssets[LANG.code+'-'+d.id]).map(d=>[d.id,allAssets[LANG.code+'-'+d.id]]));
+if(!core||!ui||!content?.length||!Object.keys(assets).length)return;
 const {node:n,button:b,dialog}=ui;let player=null,cancel=null,playing=false,heard=false,active=null,generation=0;
 const sessions=new Map();
 function stop(){generation++;if(cancel)cancel();if(player)player.pause();player=null;playing=false;}
 ui.registerMediaStop(stop);
-function key(d){return 'wordami.dialogue.v1.lt.'+d.id;}
+function key(d){return 'wordami.dialogue.v1.'+LANG.code+'.'+d.id;}
 for(const d of content){if(!assets[d.id])continue;const id='a1.dialogue-'+d.id,requiredPhrases=[...new Set(d.lines.map(l=>l[1]))];core.define({id,version:1,objectiveId:d.id.startsWith('meeting')?'a1.simple-arrangement':d.id.startsWith('shop')?'a1.simple-purchase':d.id==='family'?'a1.family-description':'a1.home-information',title:d.title,requiredPhrases,tasks:d.questions.map((q,index)=>({id:'detail-'+index,skill:'listening',method:'comprehension'}))});
  try{const s=JSON.parse(localStorage.getItem(key(d))),a=core.attempt(s?.attemptId);if(a?.activityId===id&&a.version===1&&Number.isInteger(s.step)&&s.step>=0&&s.step<=d.questions.length)sessions.set(d.id,s);}catch(e){}
  ui.registerTopic({title:'Listen · '+d.title,activityId:id,route:'#listen-'+d.id,hiddenInHub:true,open:()=>open(d)});
 }
 function save(d){try{localStorage.setItem(key(d),JSON.stringify(sessions.get(d.id)));}catch(e){ui.status('This conversation could not be saved on this device.');}}
-function home(){ui.show('Listen to full conversations',()=>{dialog.append(n('p','Listen to short conversations with two different voices. Answer questions about the meaning. Each conversation opens after its phrases have been taught.'));for(const d of content){const id='a1.dialogue-'+d.id,r=core.requirements(id),card=n('section',null,'a1-panel');card.append(n('h3',d.title),n('p',r.ready?'Ready to listen':'Learn '+r.missing.length+' required phrases first','a1-small'),b(r.ready?'Open conversation':'See required lessons',()=>open(d),r.ready?'a1-primary':''));dialog.append(card);}dialog.append(b('Back to practice',ui.hub));});}
+function home(){ui.show('Listen to full conversations',()=>{dialog.append(n('p','Listen to short conversations with two different voices. Answer questions about the meaning. Each conversation opens after its phrases have been taught.'));for(const d of content.filter(d=>assets[d.id])){const id='a1.dialogue-'+d.id,r=core.requirements(id),card=n('section',null,'a1-panel');card.append(n('h3',d.title),n('p',r.ready?'Ready to listen':'Learn '+r.missing.length+' required phrases first','a1-small'),b(r.ready?'Open conversation':'See required lessons',()=>open(d),r.ready?'a1-primary':''));dialog.append(card);}dialog.append(b('Back to practice',ui.hub));});}
 function open(d){heard=false;active=d.id;draw(d);}
 function start(d){const attemptId=core.begin('a1.dialogue-'+d.id);if(!attemptId){draw(d);return;}sessions.set(d.id,{attemptId,step:0});heard=false;save(d);draw(d);}
 function play(d){const mine=++generation,p=new Audio(assets[d.id].url);player=p;return new Promise((resolve,reject)=>{let done=false;const finish=error=>{if(done)return;done=true;clearTimeout(timeout);p.pause();if(player===p)player=null;cancel=null;error?reject(error):resolve();};const timeout=setTimeout(()=>finish(Error('timeout')),60000);cancel=()=>finish(Error('cancelled'));p.onended=()=>finish(mine!==generation?Error('cancelled'):p.currentTime+.1<assets[d.id].duration?Error('recording ended early'):null);p.onerror=()=>finish(Error('audio unavailable'));p.play().catch(()=>finish(Error('audio unavailable')));});}

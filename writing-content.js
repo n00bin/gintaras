@@ -1,6 +1,7 @@
 /* Original workshop materials. CEFR bands are design targets, not validated awards. */
 (()=>{
 'use strict';
+if(window.WordamiCourseContent){window.WordamiWritingContent=Object.freeze({version:1,language:LANG.code,levels:WordamiCourseContent.units.filter(u=>u.level).map(u=>u.skills.writing)});return;} // a language with its own content file (course-content-fr.js)
 if(!['lt','es'].includes(LANG.code))return; // written for these two courses only
 if(!window.WordamiPracticeUI)return;
 const lt=LANG.code==='lt';

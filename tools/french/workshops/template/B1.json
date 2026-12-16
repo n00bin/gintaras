@@ -1,0 +1,832 @@
+{
+ "id": "B1",
+ "band": "B1",
+ "skills": {
+  "id": "B1",
+  "theme": "Handle a travel complication",
+  "listen": "Ayer viajé a un congreso en otra ciudad. Había comprado el boleto con anticipación, pero en la terminal me dijeron que mi autobús llevaba dos horas de retraso. Al principio me preocupé mucho porque tenía que hablar antes del mediodía. Le pedí consejo a una empleada. Me propuso tomar otro autobús y cambiar en un pueblo pequeño. El viaje costó un poco más, pero llegué a tiempo. Llamé a un compañero para avisarle del cambio de ruta. Ahora creo que conviene tener un plan alternativo. Sin embargo, no se puede prever todo. A veces sirve más preguntar con calma qué opciones hay que enojarse por algo que no puedes cambiar.",
+  "translation": "A traveller has to speak at a conference before noon. Their booked bus is delayed by two hours. An employee suggests another bus with a change in a small town. The alternative costs more but arrives on time. The traveller phones a colleague and concludes that a backup plan and calmly asking about options are useful, though not everything is predictable.",
+  "notes": [
+   "Distinguish a delay from a cancellation: they are different problems.",
+   "Follow the connection between the practical action, its cost and its result. The speaker’s conclusion is more general than the single event."
+  ],
+  "questions": [
+   [
+    "Why is the delay especially serious?",
+    [
+     "The traveller has no ticket",
+     "The traveller must speak before noon",
+     "The traveller dislikes the town"
+    ],
+    1
+   ],
+   [
+    "What trade-off does the alternative involve?",
+    [
+     "It is cheaper but arrives later",
+     "It requires staying overnight",
+     "It costs more but arrives on time"
+    ],
+    2
+   ],
+   [
+    "Which conclusion best represents the speaker?",
+    [
+     "Prepare alternatives and calmly ask about options",
+     "Every disruption can be predicted",
+     "Complaining is always the best response"
+    ],
+    0
+   ]
+  ],
+  "extraRead": [
+   "What caused the original written travel plan to fail?",
+   [
+    "A service was cancelled",
+    "They forgot their tickets",
+    "Their friend refused to travel"
+   ],
+   0
+  ],
+  "production": [
+   "Tell a connected account of an unexpected travel or service problem. Explain your response and what you learned.",
+   [
+    "Separate the original plan, problem and response.",
+    "Give one concrete detail supporting your account.",
+    "Explain the outcome and a lesson for another traveller."
+   ]
+  ],
+  "turns": [
+   [
+    "¿Qué cambió durante su viaje?",
+    "What changed during your journey?",
+    "Describe the original plan and the complication."
+   ],
+   [
+    "¿Por qué eligió esa solución?",
+    "Why did you choose that solution?",
+    "Give a reason and acknowledge a cost or limitation."
+   ],
+   [
+    "¿Qué le recomendaría a otra persona que va a viajar?",
+    "What would you recommend to another traveller?",
+    "Give practical advice based on the experience."
+   ]
+  ],
+  "strategies": [
+   [
+    "Al principio pensaba...",
+    "At first I was planning..."
+   ],
+   [
+    "Elegí esta solución porque...",
+    "I chose this solution because..."
+   ],
+   [
+    "La próxima vez recomendaría...",
+    "Next time I would recommend..."
+   ]
+  ],
+  "mediation": "Brief a traveller on the written cancellation and the spoken delay. Compare the responses and give a practical recommendation without treating the two stories as the same journey.",
+  "writing": {
+   "id": "B1",
+   "title": "Develop a connected account",
+   "range": [
+    120,
+    190
+   ],
+   "focus": "Explain experiences, problems and opinions in connected paragraphs.",
+   "lesson": [
+    "Organise a familiar account around a beginning, a development and a result.",
+    "Support an opinion with a reason and a concrete example. A list of preferences is not an explanation.",
+    "A complaint should distinguish what happened, why it matters and what you want the recipient to do."
+   ],
+   "phrases": [
+    [
+     "Al principio todo salió según lo previsto.",
+     "At first everything went according to plan."
+    ],
+    [
+     "Sin embargo, pronto surgió un problema.",
+     "However, a problem soon arose."
+    ],
+    [
+     "Decidí pedir ayuda.",
+     "I decided to ask for help."
+    ],
+    [
+     "Al final encontramos una solución.",
+     "In the end we found a solution."
+    ],
+    [
+     "En mi opinión, es importante prepararse con tiempo.",
+     "In my opinion, it is important to prepare in advance."
+    ],
+    [
+     "Por ejemplo, se puede consultar el horario antes de salir.",
+     "For example, you can check the timetable before leaving."
+    ],
+    [
+     "Quisiera explicar lo que ocurrió.",
+     "I would like to explain what happened."
+    ],
+    [
+     "Agradecería una respuesta.",
+     "I would be grateful for a reply."
+    ]
+   ],
+   "model": "El fin de semana pasado viajé con una amiga a otra ciudad. Al principio todo salió según lo previsto: llegamos a la terminal a tiempo y compramos los boletos. Sin embargo, pronto surgió un problema. El autobús se había cancelado y el siguiente salía varias horas después.\n\nDecidí pedir ayuda. Una empleada nos explicó que había otra ruta. Al final encontramos una solución y continuamos el viaje, aunque llegamos más tarde de lo esperado. Aun así, pudimos pasear por el centro y disfrutar de la tarde.\n\nEsta experiencia me enseñó que no sirve de mucho buscar culpables cuando cambian los planes. En mi opinión, conviene prepararse con tiempo y mantener la calma para encontrar una salida. La próxima vez consultaré el horario antes de salir y tendré en cuenta otra forma de llegar.",
+   "meaning": "A planned trip is disrupted. The writer asks for help, finds an alternative and explains a lesson for future journeys.",
+   "questions": [
+    [
+     "What turns the account into more than a list of events?",
+     [
+      "The writer explains a problem, response and lesson",
+      "Every sentence begins with the same word"
+     ],
+     0
+    ],
+    [
+     "What is the writer’s conclusion?",
+     [
+      "Prepare, but adapt calmly when plans change",
+      "Never ask other people for help"
+     ],
+     0
+    ]
+   ],
+   "rubric": [
+    "The text has a clear sequence or line of thought.",
+    "Reasons are supported with specific examples.",
+    "Paragraphs connect the problem, response and outcome.",
+    "The reader understands the main message without guessing."
+   ],
+   "projects": [
+    [
+     "unexpected-event",
+     "When a plan changed",
+     "Readers of a personal blog",
+     "Tell a real or invented story about an unexpected problem.",
+     [
+      "Describe the original plan.",
+      "Explain what changed and how you responded.",
+      "Reflect on the outcome."
+     ]
+    ],
+    [
+     "reasoned-review",
+     "Write a useful review",
+     "Someone choosing a place, book or activity",
+     "Write a review that helps another person decide.",
+     [
+      "Describe the experience briefly.",
+      "Explain a strength and a limitation with examples.",
+      "Give a justified recommendation."
+     ]
+    ],
+    [
+     "practical-complaint",
+     "Explain a practical complaint",
+     "A service provider",
+     "Write a polite complaint about an invented service problem.",
+     [
+      "State what happened accurately.",
+      "Explain its effect on you.",
+      "Request a reasonable next step."
+     ]
+    ]
+   ]
+  },
+  "reading": "=writing.model",
+  "readingGuide": "Last weekend a friend and I travelled to another city. At first everything went to plan: we reached the terminal on time and bought tickets. Then a problem arose. The bus had been cancelled and the next one would not leave for several hours.\n\nI asked for help. An employee explained that another route was available. We found a solution and continued, arriving later than expected. We still walked around the centre and enjoyed the afternoon.\n\nThe experience taught me that seeking someone to blame is not very helpful when plans change. Prepare early and stay calm enough to find a solution. Next time I will check the timetable and consider another way to arrive.",
+  "sourceGuides": [
+   "The service team reports that some readers chose online registration during a short trial. Staff spent less time on simple enquiries and could give more time to complex cases. They propose expanding digital registration. Not all library users were included.",
+   "Some readers welcomed the system; others needed help. The reader group asks to retain in-person and telephone registration. It accepts useful digital tools provided they do not reduce other ways to obtain help."
+  ],
+  "readingQuestions": [
+   [
+    "What turns the account into more than a list of events?",
+    [
+     "The writer explains a problem, response and lesson",
+     "Every sentence begins with the same word"
+    ],
+    0
+   ],
+   [
+    "What is the writer’s conclusion?",
+    [
+     "Prepare, but adapt calmly when plans change",
+     "Never ask other people for help"
+    ],
+    0
+   ],
+   [
+    "What caused the original written travel plan to fail?",
+    [
+     "A service was cancelled",
+     "They forgot their tickets",
+     "Their friend refused to travel"
+    ],
+    0
+   ]
+  ],
+  "language": "es"
+ },
+ "vocabulary": [
+  {
+   "text": "boletos",
+   "meaning": "tickets"
+  },
+  {
+   "text": "problema",
+   "meaning": "problem"
+  },
+  {
+   "text": "ayuda",
+   "meaning": "help"
+  },
+  {
+   "text": "al final",
+   "meaning": "in the end"
+  },
+  {
+   "text": "por ejemplo",
+   "meaning": "for example"
+  },
+  {
+   "text": "horario",
+   "meaning": "timetable"
+  },
+  {
+   "text": "ruta",
+   "meaning": "route"
+  },
+  {
+   "text": "calma",
+   "meaning": "calmness"
+  }
+ ],
+ "support": [
+  {
+   "text": "El fin de semana pasado viajé con una amiga a otra ciudad.",
+   "meaning": "Last weekend I travelled with a friend to another city.",
+   "context": "El fin de semana pasado viajé con una amiga a otra ciudad.",
+   "source": "reading"
+  },
+  {
+   "text": "Al principio todo salió según lo previsto: llegamos a la terminal a tiempo y compramos los boletos.",
+   "meaning": "At first everything went as planned: we reached the bus terminal on time and bought the tickets.",
+   "context": "Al principio todo salió según lo previsto: llegamos a la terminal a tiempo y compramos los boletos.",
+   "source": "reading"
+  },
+  {
+   "text": "El autobús se había cancelado y el siguiente salía varias horas después.",
+   "meaning": "The bus had been cancelled, and the next one was leaving several hours later.",
+   "context": "El autobús se había cancelado y el siguiente salía varias horas después.",
+   "source": "reading"
+  },
+  {
+   "text": "Una empleada nos explicó que había otra ruta.",
+   "meaning": "An employee explained to us that there was another route.",
+   "context": "Una empleada nos explicó que había otra ruta.",
+   "source": "reading"
+  },
+  {
+   "text": "Al final encontramos una solución y continuamos el viaje, aunque llegamos más tarde de lo esperado.",
+   "meaning": "In the end we found a solution and continued the journey, although we arrived later than expected.",
+   "context": "Al final encontramos una solución y continuamos el viaje, aunque llegamos más tarde de lo esperado.",
+   "source": "reading"
+  },
+  {
+   "text": "Aun así, pudimos pasear por el centro y disfrutar de la tarde.",
+   "meaning": "Even so, we were able to walk around the centre and enjoy the afternoon.",
+   "context": "Aun así, pudimos pasear por el centro y disfrutar de la tarde.",
+   "source": "reading"
+  },
+  {
+   "text": "Esta experiencia me enseñó que no sirve de mucho buscar culpables cuando cambian los planes.",
+   "meaning": "This experience taught me that looking for someone to blame is not very useful when plans change.",
+   "context": "Esta experiencia me enseñó que no sirve de mucho buscar culpables cuando cambian los planes.",
+   "source": "reading"
+  },
+  {
+   "text": "En mi opinión, conviene prepararse con tiempo y mantener la calma para encontrar una salida.",
+   "meaning": "In my opinion, it is advisable to prepare ahead and stay calm to find a way out.",
+   "context": "En mi opinión, conviene prepararse con tiempo y mantener la calma para encontrar una salida.",
+   "source": "reading"
+  },
+  {
+   "text": "La próxima vez consultaré el horario antes de salir y tendré en cuenta otra forma de llegar.",
+   "meaning": "Next time I will check the timetable before leaving and consider another way to get there.",
+   "context": "La próxima vez consultaré el horario antes de salir y tendré en cuenta otra forma de llegar.",
+   "source": "reading"
+  },
+  {
+   "text": "Ayer viajé a un congreso en otra ciudad.",
+   "meaning": "Yesterday I travelled to a conference in another city.",
+   "context": "Ayer viajé a un congreso en otra ciudad.",
+   "source": "listen"
+  },
+  {
+   "text": "Había comprado el boleto con anticipación, pero en la terminal me dijeron que mi autobús llevaba dos horas de retraso.",
+   "meaning": "I had bought the ticket in advance, but at the bus terminal they told me that my bus was two hours late.",
+   "context": "Había comprado el boleto con anticipación, pero en la terminal me dijeron que mi autobús llevaba dos horas de retraso.",
+   "source": "listen"
+  },
+  {
+   "text": "Al principio me preocupé mucho porque tenía que hablar antes del mediodía.",
+   "meaning": "At first I became very worried because I had to speak before noon.",
+   "context": "Al principio me preocupé mucho porque tenía que hablar antes del mediodía.",
+   "source": "listen"
+  },
+  {
+   "text": "Le pedí consejo a una empleada.",
+   "meaning": "I asked an employee for advice.",
+   "context": "Le pedí consejo a una empleada.",
+   "source": "listen"
+  },
+  {
+   "text": "Me propuso tomar otro autobús y cambiar en un pueblo pequeño.",
+   "meaning": "She suggested taking another bus and changing in a small town.",
+   "context": "Me propuso tomar otro autobús y cambiar en un pueblo pequeño.",
+   "source": "listen"
+  },
+  {
+   "text": "El viaje costó un poco más, pero llegué a tiempo.",
+   "meaning": "The journey cost a little more, but I arrived on time.",
+   "context": "El viaje costó un poco más, pero llegué a tiempo.",
+   "source": "listen"
+  },
+  {
+   "text": "Llamé a un compañero para avisarle del cambio de ruta.",
+   "meaning": "I called a colleague to let them know about the change of route.",
+   "context": "Llamé a un compañero para avisarle del cambio de ruta.",
+   "source": "listen"
+  },
+  {
+   "text": "Ahora creo que conviene tener un plan alternativo.",
+   "meaning": "Now I think it is advisable to have an alternative plan.",
+   "context": "Ahora creo que conviene tener un plan alternativo.",
+   "source": "listen"
+  },
+  {
+   "text": "Sin embargo, no se puede prever todo.",
+   "meaning": "However, not everything can be predicted.",
+   "context": "Sin embargo, no se puede prever todo.",
+   "source": "listen"
+  },
+  {
+   "text": "A veces sirve más preguntar con calma qué opciones hay que enojarse por algo que no puedes cambiar.",
+   "meaning": "Sometimes it helps more to ask calmly what options there are than to get angry about something you cannot change.",
+   "context": "A veces sirve más preguntar con calma qué opciones hay que enojarse por algo que no puedes cambiar.",
+   "source": "listen"
+  },
+  {
+   "text": "¿Qué cambió durante su viaje?",
+   "meaning": "What changed during your journey?",
+   "context": "¿Qué cambió durante su viaje?",
+   "source": "partner"
+  },
+  {
+   "text": "¿Por qué eligió esa solución?",
+   "meaning": "Why did you choose that solution?",
+   "context": "¿Por qué eligió esa solución?",
+   "source": "partner"
+  },
+  {
+   "text": "¿Qué le recomendaría a otra persona que va a viajar?",
+   "meaning": "What would you recommend to another traveller?",
+   "context": "¿Qué le recomendaría a otra persona que va a viajar?",
+   "source": "partner"
+  },
+  {
+   "text": "Al principio pensaba...",
+   "meaning": "At first I was planning...",
+   "context": "Al principio pensaba...",
+   "source": "strategy"
+  },
+  {
+   "text": "Elegí esta solución porque...",
+   "meaning": "I chose this solution because...",
+   "context": "Elegí esta solución porque...",
+   "source": "strategy"
+  }
+ ],
+ "transfer": {
+  "title": "Follow another journey and its outcome",
+  "documentKind": "A connected travel account",
+  "variants": [
+   {
+    "id": "rail-alternative-cost",
+    "text": "El fin de semana pasado viajé con una amiga a otra ciudad. El autobús se había cancelado y el siguiente salía varias horas después. Decidí pedir ayuda. Una empleada nos explicó que había otra ruta. El viaje costó un poco más. Al final encontramos una solución y continuamos el viaje, aunque llegamos más tarde de lo esperado. Aun así, pudimos pasear por el centro. En mi opinión, es importante prepararse con tiempo. Sin embargo, no se puede prever todo.",
+    "questions": [
+     {
+      "prompt": "What combination describes the alternative journey?",
+      "options": [
+       "It cost less and arrived early",
+       "It cost more and arrived later",
+       "The message establishes no alternative"
+      ],
+      "answer": 1,
+      "model": "El viaje costó un poco más. Al final encontramos una solución y continuamos el viaje, aunque llegamos más tarde de lo esperado.",
+      "explanation": "The extra cost and later arrival both remain in the account; finding a solution does not erase them."
+     },
+     {
+      "prompt": "What useful outcome did they still achieve?",
+      "options": [
+       "They had time to walk around the city",
+       "They restored the cancelled departure",
+       "They received a guaranteed refund"
+      ],
+      "answer": 0,
+      "model": "Aun así, pudimos pasear por el centro.",
+      "explanation": "The remaining activity is explicitly reported. Neither restoration nor a refund is stated."
+     },
+     {
+      "prompt": "What is the writer’s qualified advice?",
+      "options": [
+       "Do not prepare because plans always fail",
+       "Preparation prevents every disruption",
+       "Prepare ahead, while recognising not everything is predictable"
+      ],
+      "answer": 2,
+      "model": "es importante prepararse con tiempo. Sin embargo, no se puede prever todo.",
+      "explanation": "The final contrast qualifies the advice; it does not reject preparation or guarantee success."
+     }
+    ]
+   },
+   {
+    "id": "bus-three-hours",
+    "text": "Ayer viajé a un congreso en otra ciudad. Había comprado el boleto con anticipación, pero en la terminal me dijeron que mi autobús llevaba tres horas de retraso. Tenía que hablar antes del mediodía. Le pedí consejo a una empleada. Me propuso tomar otro autobús y cambiar en un pueblo pequeño. El viaje costó un poco más, pero llegué a tiempo. Llamé a un compañero para avisarle del cambio de ruta.",
+    "questions": [
+     {
+      "prompt": "What delay affects the originally booked bus here?",
+      "options": [
+       "Two hours",
+       "Several days",
+       "Three hours"
+      ],
+      "answer": 2,
+      "model": "mi autobús llevaba tres horas de retraso.",
+      "explanation": "Read this version’s delay rather than carrying over the two hours from the prepared source."
+     },
+     {
+      "prompt": "Why was a timely alternative especially useful?",
+      "options": [
+       "The speaker needed to speak before lunch",
+       "The colleague wanted a cheaper ticket",
+       "The employee was closing the station"
+      ],
+      "answer": 0,
+      "model": "Tenía que hablar antes del mediodía.",
+      "explanation": "The scheduled speaking commitment explains the practical importance of arriving on time."
+     },
+     {
+      "prompt": "What does the account establish about the response?",
+      "options": [
+       "The traveller changed plans without informing anyone",
+       "The traveller paid more, arrived on time and notified a colleague",
+       "The colleague guaranteed the original bus would leave"
+      ],
+      "answer": 1,
+      "model": "El viaje costó un poco más, pero llegué a tiempo. Llamé a un compañero para avisarle del cambio de ruta.",
+      "explanation": "The response, its cost, the outcome and the communication are all explicit."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Follow another spoken travel account",
+  "documentKind": "A traveller explains a complication and its consequences",
+  "variants": [
+   {
+    "id": "cancelled-late-arrival",
+    "text": "Ayer viajé a un congreso en otra ciudad. El autobús se había cancelado. Le pedí consejo a una empleada. Me propuso tomar otro autobús y cambiar en un pueblo pequeño. El viaje costó un poco más. Sin embargo, llegué más tarde de lo esperado. Llamé a un compañero para avisarle del cambio de ruta. La próxima vez consultaré el horario antes de salir. Sin embargo, no se puede prever todo.",
+    "questions": [
+     {
+      "prompt": "What problem affected the original departure?",
+      "options": [
+       "The bus was cancelled",
+       "The colleague lost every ticket",
+       "The traveller arrived a day early"
+      ],
+      "answer": 0,
+      "model": "El autobús se había cancelado.",
+      "explanation": "The source language and transport differ between the two courses; the cancellation itself is explicit."
+     },
+     {
+      "prompt": "What outcome does this version report?",
+      "options": [
+       "A cheaper route and early arrival",
+       "Extra cost and a later arrival",
+       "A guaranteed on-time arrival"
+      ],
+      "answer": 1,
+      "model": "El viaje costó un poco más. Sin embargo, llegué más tarde de lo esperado.",
+      "explanation": "An alternative was found, but this version does not repeat the prepared message’s on-time outcome."
+     },
+     {
+      "prompt": "How strong is the speaker’s conclusion about future preparation?",
+      "options": [
+       "Checking a timetable guarantees no disruption",
+       "Preparation is pointless",
+       "They will check ahead while recognising not everything is predictable"
+      ],
+      "answer": 2,
+      "model": "consultaré el horario antes de salir. Sin embargo, no se puede prever todo.",
+      "explanation": "The final qualification limits the promise of advance preparation."
+     }
+    ]
+   },
+   {
+    "id": "delay-options-advice",
+    "text": "Mi autobús llevaba tres horas de retraso. Al principio me preocupé mucho porque tenía que hablar antes del mediodía. Le pedí consejo a una empleada. Me propuso tomar otro autobús. El viaje costó un poco más, pero llegué a tiempo. Ahora creo que conviene tener un plan alternativo. A veces sirve más preguntar con calma qué opciones hay que enojarse por algo que no puedes cambiar.",
+    "questions": [
+     {
+      "prompt": "Why did the delay worry the speaker?",
+      "options": [
+       "They had a speaking commitment before noon",
+       "Every alternative was free",
+       "The colleague had cancelled the conference"
+      ],
+      "answer": 0,
+      "model": "tenía que hablar antes del mediodía.",
+      "explanation": "The personal commitment explains the concern, rather than the delay alone."
+     },
+     {
+      "prompt": "What result followed asking for advice?",
+      "options": [
+       "No alternative was suggested",
+       "An alternative cost more but arrived on time",
+       "The original delayed bus was guaranteed to be early"
+      ],
+      "answer": 1,
+      "model": "El viaje costó un poco más, pero llegué a tiempo.",
+      "explanation": "The contrast links an extra cost with a successful timing outcome."
+     },
+     {
+      "prompt": "Which communication strategy does the speaker recommend?",
+      "options": [
+       "Demand certainty before asking any question",
+       "Blame the employee for every disruption",
+       "Ask calmly about available options"
+      ],
+      "answer": 2,
+      "model": "preguntar con calma qué opciones hay",
+      "explanation": "The advice concerns finding a workable response to an uncontrollable change."
+     }
+    ]
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Ask about a travel decision",
+  "goal": "Clarify a reason or seek advice, then connect the answer to a useful response.",
+  "supportMode": "intent_first",
+  "selectionGuide": "Choose the purpose of your question, then formulate it yourself. A prepared question frame and audio model are optional. Your selection drives the recorded reply; the app does not interpret your voice.",
+  "sourceGuide": "Hear the unit’s familiar message as background. In this exchange, use a question to clarify or challenge the speaker’s arrangement or reasoning. This reuses prepared material.",
+  "questionTitle": "2 · Ask, clarify or challenge",
+  "replyTitle": "3 · Hear the partner’s reply",
+  "questionGuide": "Choose an intention. Ask in your own words before opening a frame if you can. Valid paraphrases are welcome; the app records your practice without grading speech meaning.",
+  "questionRecordingPrompt": "Record a question that achieves the selected intention. You may use your own formulation.",
+  "questionReview": "I replayed my question and checked that it achieved the selected intention clearly.",
+  "questions": [
+   [
+    "reason",
+    "¿Por qué eligió esa solución?",
+    "Why did you choose that solution?"
+   ],
+   [
+    "advice",
+    "¿Qué le recomendaría a otra persona que va a viajar?",
+    "What would you recommend to another traveller?"
+   ]
+  ],
+  "replies": {
+   "reason": "Tenía que hablar antes del mediodía. El viaje costó un poco más, pero llegué a tiempo.",
+   "advice": "Ahora creo que conviene tener un plan alternativo. Sin embargo, no se puede prever todo. A veces sirve más preguntar con calma qué opciones hay."
+  },
+  "branches": {
+   "reason": {
+    "id": "reason",
+    "question": [
+     "¿Por qué eligió esa solución?",
+     "Why did you choose that solution?"
+    ],
+    "reply": "Tenía que hablar antes del mediodía. El viaje costó un poco más, pero llegué a tiempo.",
+    "detailQuestion": "Which trade-off explains the chosen alternative?",
+    "options": [
+     "A guaranteed refund replaced the trip",
+     "The traveller avoided all additional cost",
+     "Extra cost made it possible to arrive for the speaking commitment"
+    ],
+    "answer": 2,
+    "detailModel": "Tenía que hablar antes del mediodía. El viaje costó un poco más, pero llegué a tiempo.",
+    "responseGoal": "Acknowledge the timing need and extra cost, then ask a useful follow-up or explain when you would make a similar choice.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   },
+   "advice": {
+    "id": "advice",
+    "question": [
+     "¿Qué le recomendaría a otra persona que va a viajar?",
+     "What would you recommend to another traveller?"
+    ],
+    "reply": "Ahora creo que conviene tener un plan alternativo. Sin embargo, no se puede prever todo. A veces sirve más preguntar con calma qué opciones hay.",
+    "detailQuestion": "Which advice preserves the speaker’s qualification?",
+    "options": [
+     "Prepare an alternative and ask calmly, while recognising uncertainty",
+     "Planning guarantees every journey succeeds",
+     "Avoid planning because no problem can be handled"
+    ],
+    "answer": 0,
+    "detailModel": "Ahora creo que conviene tener un plan alternativo. Sin embargo, no se puede prever todo. A veces sirve más preguntar con calma qué opciones hay.",
+    "responseGoal": "Give a connected response linking preparation and asking for options. Preserve the limit on predicting every disruption.",
+    "responseContext": "Use the reply you actually heard. Keep its condition, responsibility or qualification when you respond.",
+    "responseReview": "I replayed my response and checked that it addressed this reply without changing its condition or strength."
+   }
+  }
+ },
+ "grammar": {
+  "id": "B1",
+  "title": "Narrate and attribute",
+  "rule": "Use the taught past forms to distinguish an event from its background. Connect a complication and outcome, and identify the source of an explanation.",
+  "examples": [
+   [
+    "Compré un boleto, pero el autobús llevaba retraso.",
+    "I bought a ticket, but the bus was running late.",
+    "Compré gives the event; llevaba describes the background situation here."
+   ],
+   [
+    "Llegué más tarde, pero pude asistir a la reunión.",
+    "I arrived later, but was able to attend the meeting.",
+    "Pero introduces the contrast with the successful outcome."
+   ],
+   [
+    "La empleada explicó que había otra ruta. Creo que conviene tener otro plan.",
+    "The employee explained that there was another route. I think it is useful to have another plan.",
+    "The reporting clause identifies the source; creo marks the speaker’s view."
+   ]
+  ],
+  "tasks": [
+   {
+    "kind": "choice",
+    "prompt": "Choose the completed purchase in the example.",
+    "options": [
+     "Compraré",
+     "Compro",
+     "Compré"
+    ],
+    "answer": 2,
+    "why": "Compré reports the completed past purchase."
+   },
+   {
+    "kind": "choice",
+    "prompt": "Which form describes the ongoing delay in the example?",
+    "options": [
+     "compré",
+     "llevaba",
+     "asistir"
+    ],
+    "answer": 1,
+    "why": "Llevaba supplies the background situation."
+   },
+   {
+    "kind": "choice",
+    "prompt": "Who explains the other route?",
+    "options": [
+     "The employee",
+     "The writer’s friend",
+     "No source is identified"
+    ],
+    "answer": 0,
+    "why": "La empleada explicó names the source."
+   },
+   {
+    "kind": "choice",
+    "prompt": "Which wording explicitly introduces the speaker’s view?",
+    "options": [
+     "La empleada explicó",
+     "El autobús llevaba retraso",
+     "Creo que"
+    ],
+    "answer": 2,
+    "why": "Creo que means I think that."
+   },
+   {
+    "kind": "typed",
+    "prompt": "Write the learned contrast between late arrival and attending the meeting.",
+    "accept": [
+     "Llegué más tarde, pero pude asistir a la reunión."
+    ],
+    "why": "Preserve the contrast and successful outcome."
+   },
+   {
+    "kind": "typed",
+    "prompt": "Attribute the other route information to the employee.",
+    "accept": [
+     "La empleada explicó que había otra ruta."
+    ],
+    "why": "Keep the reporting clause and its source."
+   }
+  ]
+ },
+ "preparation": {
+  "B1.unexpected-event": {
+   "range": [
+    90,
+    200
+   ],
+   "lines": [
+    {
+     "id": "plan",
+     "goal": "Set up the original plan and complication",
+     "text": "El fin de semana pasado viajé con una amiga a otra ciudad. Al principio todo salió según lo previsto: llegamos a la terminal a tiempo y compramos los boletos. Sin embargo, pronto surgió un problema. El autobús se había cancelado y el siguiente salía varias horas después.",
+     "why": "The opening establishes what was expected, then introduces the event that disrupts it. The reader can follow a change rather than a list of disconnected facts."
+    },
+    {
+     "id": "response",
+     "goal": "Connect your response to its outcome",
+     "text": "Decidí pedir ayuda. Una empleada nos explicó que había otra ruta. Al final encontramos una solución y continuamos el viaje, aunque llegamos más tarde de lo esperado. Aun así, pudimos pasear por el centro y disfrutar de la tarde.",
+     "why": "The middle explains how help led to another route and preserves both the delay and the useful outcome. A successful response does not erase the inconvenience."
+    },
+    {
+     "id": "reflection",
+     "goal": "Draw a practical lesson without overgeneralising",
+     "text": "Esta experiencia me enseñó que no sirve de mucho buscar culpables cuando cambian los planes. En mi opinión, conviene prepararse con tiempo y mantener la calma para encontrar una salida. La próxima vez consultaré el horario antes de salir y tendré en cuenta otra forma de llegar.",
+     "why": "The ending connects this experience to a next step. It gives a reasoned reflection rather than claiming every future problem can be prevented."
+    }
+   ],
+   "id": "B1.unexpected-event",
+   "model": "El fin de semana pasado viajé con una amiga a otra ciudad. Al principio todo salió según lo previsto: llegamos a la terminal a tiempo y compramos los boletos. Sin embargo, pronto surgió un problema. El autobús se había cancelado y el siguiente salía varias horas después.\n\nDecidí pedir ayuda. Una empleada nos explicó que había otra ruta. Al final encontramos una solución y continuamos el viaje, aunque llegamos más tarde de lo esperado. Aun así, pudimos pasear por el centro y disfrutar de la tarde.\n\nEsta experiencia me enseñó que no sirve de mucho buscar culpables cuando cambian los planes. En mi opinión, conviene prepararse con tiempo y mantener la calma para encontrar una salida. La próxima vez consultaré el horario antes de salir y tendré en cuenta otra forma de llegar.",
+   "guidance": "Use the model to inspect how events, reasons and consequences connect. Then close it and plan your own account in keywords. Keep confirmed facts separate from assumptions. The length range is practice guidance, not a CEFR threshold."
+  },
+  "B1.reasoned-review": {
+   "range": [
+    75,
+    180
+   ],
+   "lines": [
+    {
+     "id": "experience",
+     "goal": "Identify the experience being reviewed",
+     "text": "Ayer viajé a un congreso en otra ciudad. Había comprado el boleto con anticipación, pero en la terminal me dijeron que mi autobús llevaba dos horas de retraso. Le pedí consejo a una empleada.",
+     "why": "Concrete events give the review a basis. The reader knows what service and problem the opinion concerns."
+    },
+    {
+     "id": "balance",
+     "goal": "Support a strength and a limitation with details",
+     "text": "Me propuso tomar otro autobús y cambiar en un pueblo pequeño. El viaje costó un poco más, pero llegué a tiempo. Llamé a un compañero para avisarle del cambio de ruta.",
+     "why": "The alternative solved the timing problem but cost more and required a change. The review keeps the benefit and limitation together."
+    },
+    {
+     "id": "recommend",
+     "goal": "Give a recommendation linked to that evidence",
+     "text": "En mi opinión, es importante prepararse con tiempo. Por ejemplo, se puede consultar el horario antes de salir. Sin embargo, no se puede prever todo. Ahora creo que conviene tener un plan alternativo.",
+     "why": "The advice follows from the experience. It does not turn one journey into a claim about every service or traveller."
+    }
+   ],
+   "id": "B1.reasoned-review",
+   "model": "Ayer viajé a un congreso en otra ciudad. Había comprado el boleto con anticipación, pero en la terminal me dijeron que mi autobús llevaba dos horas de retraso. Le pedí consejo a una empleada.\n\nMe propuso tomar otro autobús y cambiar en un pueblo pequeño. El viaje costó un poco más, pero llegué a tiempo. Llamé a un compañero para avisarle del cambio de ruta.\n\nEn mi opinión, es importante prepararse con tiempo. Por ejemplo, se puede consultar el horario antes de salir. Sin embargo, no se puede prever todo. Ahora creo que conviene tener un plan alternativo.",
+   "guidance": "Use the model to inspect how events, reasons and consequences connect. Then close it and plan your own account in keywords. Keep confirmed facts separate from assumptions. The length range is practice guidance, not a CEFR threshold."
+  },
+  "B1.practical-complaint": {
+   "range": [
+    70,
+    180
+   ],
+   "lines": [
+    {
+     "id": "facts",
+     "goal": "State the service problem and what you know",
+     "text": "Quisiera explicar lo que ocurrió. Ayer viajé a un congreso en otra ciudad. Había comprado el boleto con anticipación, pero en la terminal me dijeron que mi autobús llevaba dos horas de retraso.",
+     "why": "A complaint starts with checkable events rather than a claim that someone deliberately caused the problem."
+    },
+    {
+     "id": "effect",
+     "goal": "Explain the practical effect and response",
+     "text": "Tenía que hablar antes del mediodía. Le pedí consejo a una empleada. Me propuso tomar otro autobús y cambiar en un pueblo pequeño. El viaje costó un poco más, pero llegué a tiempo.",
+     "why": "The effect is the risk to the commitment and extra cost. Arriving on time must remain in the account, even when explaining a complaint."
+    },
+    {
+     "id": "request",
+     "goal": "Ask for a proportionate next step politely",
+     "text": "¿Qué ocurrió? En mi opinión, es importante prepararse con tiempo, pero no se puede prever todo. Agradecería una respuesta.",
+     "why": "A request for an explanation and reply follows from the described problem. The model does not invent a legal entitlement or demand an unsupported remedy."
+    }
+   ],
+   "id": "B1.practical-complaint",
+   "model": "Quisiera explicar lo que ocurrió. Ayer viajé a un congreso en otra ciudad. Había comprado el boleto con anticipación, pero en la terminal me dijeron que mi autobús llevaba dos horas de retraso.\n\nTenía que hablar antes del mediodía. Le pedí consejo a una empleada. Me propuso tomar otro autobús y cambiar en un pueblo pequeño. El viaje costó un poco más, pero llegué a tiempo.\n\n¿Qué ocurrió? En mi opinión, es importante prepararse con tiempo, pero no se puede prever todo. Agradecería una respuesta.",
+   "guidance": "Use the model to inspect how events, reasons and consequences connect. Then close it and plan your own account in keywords. Keep confirmed facts separate from assumptions. The length range is practice guidance, not a CEFR threshold."
+  }
+ },
+ "pattern": {
+  "explanation": "Al principio and al final frame the account. Sin embargo introduces a contrast. En mi opinión marks a view; por ejemplo introduces supporting illustration.",
+  "phraseNumbers": [
+   0,
+   1,
+   4
+  ]
+ }
+}

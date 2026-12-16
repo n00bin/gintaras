@@ -1,0 +1,517 @@
+{
+ "id": "A1-shopping",
+ "band": "A1",
+ "skills": {
+  "id": "A1-shopping",
+  "band": "A1",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "A1-shopping",
+   "title": "Buy everyday things",
+   "focus": "Understand an item, quantity and price, and make a short purchase request.",
+   "phrases": [
+    [
+     "tienda",
+     "shop"
+    ],
+    [
+     "manzanas",
+     "apples"
+    ],
+    [
+     "dos manzanas",
+     "two apples"
+    ],
+    [
+     "treinta pesos",
+     "three euros / thirty pesos"
+    ],
+    [
+     "Quisiera pan.",
+     "I would like bread."
+    ],
+    [
+     "¿Cuánto cuesta?",
+     "How much does it cost?"
+    ],
+    [
+     "Voy a pagar con tarjeta.",
+     "I will pay by card."
+    ],
+    [
+     "Gracias, ¡hasta luego!",
+     "Thank you, goodbye!"
+    ]
+   ],
+   "lesson": [
+    "Say the item and quantity clearly. A price and an item count answer different questions.",
+    "Use quisiera for a polite request. Keep the noun plural after dos or tres: dos manzanas, tres manzanas.",
+    "The Lithuanian case uses euros; the Mexican Spanish case uses pesos. Keep each source’s amount separate."
+   ],
+   "model": "En la tienda compro dos manzanas y pan. Las manzanas cuestan treinta pesos. Voy a pagar con tarjeta. Gracias, ¡hasta luego!",
+   "meaning": "At the shop I buy two apples and bread. The apples cost three euros / thirty pesos. I will pay by card. Thank you, goodbye!",
+   "questions": [
+    [
+     "How many apples are bought?",
+     [
+      "Two",
+      "Three",
+      "Four"
+     ],
+     0
+    ],
+    [
+     "How will the customer pay?",
+     [
+      "In cash",
+      "By card",
+      "With a voucher"
+     ],
+     1
+    ],
+    [
+     "What other item is bought?",
+     [
+      "Milk",
+      "Tea",
+      "Bread"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Name two items.",
+    "Give at least one quantity.",
+    "Add a polite closing."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "¡Buenos días! Quisiera tres manzanas. ¿Cuánto cuestan? ¿Cuarenta pesos? Está bien. Voy a pagar en efectivo. ¡Gracias!",
+  "translation": "The customer asks for three apples, confirms a price of four euros / forty pesos, and pays in cash.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "How many apples are requested?",
+    [
+     "Two",
+     "Three",
+     "Four"
+    ],
+    1
+   ],
+   [
+    "How will this customer pay?",
+    [
+     "In cash",
+     "By card",
+     "The friend will pay"
+    ],
+    0
+   ],
+   [
+    "Which amount is confirmed?",
+    [
+     "Thirty pesos",
+     "Ten pesos",
+     "Forty pesos"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "¡Buenos días! ¿Qué desea?",
+    "Hello! What would you like?",
+    "Request an item and give a quantity."
+   ],
+   [
+    "¿Desea algo más?",
+    "Would you like anything else?",
+    "Add one item or politely say that is all."
+   ],
+   [
+    "¿Va a pagar con tarjeta o en efectivo?",
+    "Will you pay by card or in cash?",
+    "State your payment method and close politely."
+   ]
+  ],
+  "strategies": [
+   [
+    "tienda",
+    "shop"
+   ],
+   [
+    "Quisiera pan.",
+    "I would like bread."
+   ],
+   [
+    "Gracias, ¡hasta luego!",
+    "Thank you, goodbye!"
+   ]
+  ],
+  "production": [
+   "Describe a small shopping trip, including the items, one quantity and your payment method.",
+   [
+    "Name the items.",
+    "Keep quantities and prices distinct.",
+    "Make the payment method clear."
+   ]
+  ],
+  "mediation": "Tell a friend the difference between the two customers’ purchases and payment methods.",
+  "project": {
+   "title": "A shopping message",
+   "audience": "A friend buying things for you",
+   "brief": "Write a short message asking your friend to buy everyday items. Use real or invented details.",
+   "goals": [
+    "Name two items.",
+    "Give at least one quantity.",
+    "Add a polite closing."
+   ],
+   "range": [
+    25,
+    60
+   ]
+  },
+  "language": "es"
+ },
+ "vocabulary": [
+  {
+   "text": "tienda",
+   "meaning": "shop"
+  },
+  {
+   "text": "manzanas",
+   "meaning": "apples"
+  },
+  {
+   "text": "dos",
+   "meaning": "two"
+  },
+  {
+   "text": "treinta",
+   "meaning": "thirty"
+  },
+  {
+   "text": "pan",
+   "meaning": "bread"
+  },
+  {
+   "text": "cuestan",
+   "meaning": "cost (plural)"
+  },
+  {
+   "text": "tarjeta",
+   "meaning": "card"
+  },
+  {
+   "text": "efectivo",
+   "meaning": "cash"
+  }
+ ],
+ "support": [
+  {
+   "text": "algo",
+   "meaning": "something / anything",
+   "context": "¿Desea algo más?"
+  },
+  {
+   "text": "bien",
+   "meaning": "well / okay, in está bien",
+   "context": "Está bien."
+  },
+  {
+   "text": "buenos",
+   "meaning": "part of buenos días: good morning",
+   "context": "¡Buenos días!"
+  },
+  {
+   "text": "compro",
+   "meaning": "I buy / am buying",
+   "context": "En la tienda compro dos manzanas y pan."
+  },
+  {
+   "text": "cuarenta",
+   "meaning": "forty",
+   "context": "¿Cuarenta pesos?"
+  },
+  {
+   "text": "desea",
+   "meaning": "you would like / want, polite usted",
+   "context": "¿Qué desea?"
+  },
+  {
+   "text": "días",
+   "meaning": "days, in the greeting buenos días",
+   "context": "¡Buenos días!"
+  },
+  {
+   "text": "está",
+   "meaning": "is, in está bien: that is okay",
+   "context": "Está bien."
+  },
+  {
+   "text": "más",
+   "meaning": "more / else",
+   "context": "¿Desea algo más?"
+  },
+  {
+   "text": "o",
+   "meaning": "or",
+   "context": "¿Va a pagar con tarjeta o en efectivo?"
+  },
+  {
+   "text": "qué",
+   "meaning": "what",
+   "context": "¿Qué desea?"
+  },
+  {
+   "text": "tres",
+   "meaning": "three",
+   "context": "Quisiera tres manzanas."
+  },
+  {
+   "text": "va",
+   "meaning": "you are going to, polite usted in va a pagar",
+   "context": "¿Va a pagar con tarjeta o en efectivo?"
+  },
+  {
+   "text": "y",
+   "meaning": "and",
+   "context": "En la tienda compro dos manzanas y pan."
+  }
+ ],
+ "transfer": {
+  "title": "Check a different shopping note",
+  "documentKind": "A short shopping note: item, price and planned payment",
+  "variants": [
+   {
+    "id": "two-forty-card",
+    "text": "Dos manzanas. Cuarenta pesos. Voy a pagar con tarjeta.",
+    "questions": [
+     {
+      "prompt": "How many apples are listed?",
+      "answers": [
+       "2",
+       "two",
+       "dos",
+       "dos manzanas"
+      ],
+      "model": "Dos manzanas."
+     },
+     {
+      "prompt": "What is the total price in pesos?",
+      "answers": [
+       "40",
+       "forty",
+       "cuarenta",
+       "40 pesos",
+       "cuarenta pesos"
+      ],
+      "model": "Cuarenta pesos."
+     },
+     {
+      "prompt": "How will the shopper pay?",
+      "answers": [
+       "card",
+       "by card",
+       "con tarjeta",
+       "tarjeta",
+       "voy a pagar con tarjeta"
+      ],
+      "model": "Con tarjeta."
+     }
+    ]
+   },
+   {
+    "id": "three-thirty-cash",
+    "text": "Tres manzanas. Treinta pesos. Voy a pagar en efectivo.",
+    "questions": [
+     {
+      "prompt": "How many apples are listed?",
+      "answers": [
+       "3",
+       "three",
+       "tres",
+       "tres manzanas"
+      ],
+      "model": "Tres manzanas."
+     },
+     {
+      "prompt": "What is the total price in pesos?",
+      "answers": [
+       "30",
+       "thirty",
+       "treinta",
+       "30 pesos",
+       "treinta pesos"
+      ],
+      "model": "Treinta pesos."
+     },
+     {
+      "prompt": "How will the shopper pay?",
+      "answers": [
+       "cash",
+       "in cash",
+       "en efectivo",
+       "efectivo",
+       "voy a pagar en efectivo"
+      ],
+      "model": "En efectivo."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Understand another spoken purchase",
+  "documentKind": "A shopper says the quantity, price and payment method",
+  "variants": [
+   {
+    "id": "spoken-1",
+    "text": "¡Buenos días! Quisiera tres manzanas. Cuarenta pesos. Voy a pagar con tarjeta. ¡Gracias!",
+    "questions": [
+     {
+      "prompt": "How many apples does the shopper want?",
+      "answers": [
+       "3",
+       "three",
+       "tres",
+       "tres manzanas"
+      ],
+      "model": "Tres manzanas."
+     },
+     {
+      "prompt": "What is the total price in pesos?",
+      "answers": [
+       "40",
+       "forty",
+       "cuarenta",
+       "40 pesos",
+       "cuarenta pesos"
+      ],
+      "model": "Cuarenta pesos."
+     },
+     {
+      "prompt": "How will the shopper pay?",
+      "answers": [
+       "card",
+       "by card",
+       "con tarjeta",
+       "tarjeta"
+      ],
+      "model": "Con tarjeta."
+     }
+    ]
+   },
+   {
+    "id": "spoken-2",
+    "text": "¡Buenos días! Quisiera dos manzanas. Treinta pesos. Voy a pagar en efectivo. Gracias, ¡hasta luego!",
+    "questions": [
+     {
+      "prompt": "How many apples does the shopper want?",
+      "answers": [
+       "2",
+       "two",
+       "dos",
+       "dos manzanas"
+      ],
+      "model": "Dos manzanas."
+     },
+     {
+      "prompt": "What is the total price in pesos?",
+      "answers": [
+       "30",
+       "thirty",
+       "treinta",
+       "30 pesos",
+       "treinta pesos"
+      ],
+      "model": "Treinta pesos."
+     },
+     {
+      "prompt": "How will the shopper pay?",
+      "answers": [
+       "cash",
+       "in cash",
+       "en efectivo",
+       "efectivo"
+      ],
+      "model": "En efectivo."
+     }
+    ]
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Check a price",
+  "goal": "Ask a short question to check a price, then respond to the clarified amount.",
+  "questions": [
+   [
+    "confirm",
+    "¿Cuarenta pesos?",
+    "Forty pesos?"
+   ],
+   [
+    "correct",
+    "¿Treinta pesos?",
+    "Thirty pesos?"
+   ]
+  ],
+  "replies": {
+   "confirm": "Cuarenta pesos.",
+   "correct": "Cuarenta pesos. Voy a pagar en efectivo."
+  },
+  "detailQuestion": "Which total did your partner clarify?",
+  "options": [
+   "Thirty pesos",
+   "Forty pesos",
+   "Two apples"
+  ],
+  "answer": 1,
+  "detailModel": "Cuarenta pesos.",
+  "responseGoal": "Restate the price, keeping the amount and currency distinct from the item quantity."
+ },
+ "preparation": {
+  "A1-shopping.writing": {
+   "range": [
+    6,
+    25
+   ],
+   "lines": [
+    {
+     "id": "apples",
+     "goal": "Name an item and quantity",
+     "text": "Dos manzanas.",
+     "why": "A short shopping note can list an item and its quantity without a full request sentence."
+    },
+    {
+     "id": "bread",
+     "goal": "Name a different item",
+     "text": "Quisiera pan.",
+     "why": "The friend needs two different items; repeating apples twice does not add a second item."
+    },
+    {
+     "id": "closing",
+     "goal": "Close politely",
+     "text": "Gracias, ¡hasta luego!",
+     "why": "This closes the short note politely."
+    }
+   ],
+   "id": "A1-shopping.writing",
+   "model": "Dos manzanas. Quisiera pan. Gracias, ¡hasta luego!",
+   "guidance": "Use the information your reader needs. A short, complete message is fine; the suggested length is practice guidance, not a CEFR requirement."
+  }
+ },
+ "pattern": {
+  "explanation": "Dos manzanas gives a quantity; treinta pesos gives a price. Quisiera pan is a polite request. Voy a pagar con tarjeta gives the payment method.",
+  "phraseNumbers": [
+   2,
+   4,
+   6
+  ]
+ }
+}

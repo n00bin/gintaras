@@ -1,0 +1,733 @@
+{
+ "id": "A1-travel",
+ "band": "A1",
+ "skills": {
+  "id": "A1-travel",
+  "band": "A1",
+  "theme": "=writing.title",
+  "focus": "=writing.focus",
+  "writing": {
+   "id": "A1-travel",
+   "title": "Find a stop and buy a ticket",
+   "focus": "Understand simple directions, a departure time and a ticket request.",
+   "phrases": [
+    [
+     "parada",
+     "bus stop"
+    ],
+    [
+     "terminal",
+     "station / bus terminal"
+    ],
+    [
+     "Siga derecho.",
+     "Go straight."
+    ],
+    [
+     "Dé vuelta a la derecha.",
+     "Turn right."
+    ],
+    [
+     "Dé vuelta a la izquierda.",
+     "Turn left."
+    ],
+    [
+     "¿Dónde está la parada?",
+     "Where is the stop?"
+    ],
+    [
+     "Un boleto, por favor.",
+     "One ticket, please."
+    ],
+    [
+     "El autobús llega a las diez.",
+     "The bus arrives at ten."
+    ]
+   ],
+   "lesson": [
+    "Separate the walking directions from the bus destination.",
+    "The examples use polite directions: eikite / siga, sukite / dé vuelta. Follow the complete pattern.",
+    "A stop and a terminal are different places. Check the place, direction and time."
+   ],
+   "model": "La parada está junto al parque. Siga derecho y dé vuelta a la derecha. El autobús a la terminal llega a las diez. Compre el boleto en el autobús.",
+   "meaning": "The stop is beside the park. Go straight and turn right. The bus to the terminal arrives at ten. Buy the ticket on the bus.",
+   "questions": [
+    [
+     "What is beside the stop?",
+     [
+      "The park",
+      "The shop",
+      "The library"
+     ],
+     0
+    ],
+    [
+     "Which turn is given?",
+     [
+      "Left",
+      "Right",
+      "No turn"
+     ],
+     1
+    ],
+    [
+     "When does the bus arrive?",
+     [
+      "Eleven",
+      "Nine",
+      "Ten"
+     ],
+     2
+    ]
+   ],
+   "rubric": [
+    "Locate the stop.",
+    "Give a clear direction.",
+    "Include a time or ticket instruction."
+   ],
+   "projects": []
+  },
+  "reading": "=writing.model",
+  "readingGuide": "=writing.meaning",
+  "listen": "La parada está junto a la tienda. Siga derecho y después dé vuelta a la izquierda. El autobús a la terminal llega a las once. Puede comprar un boleto en el autobús.",
+  "translation": "This stop is beside the shop. Go straight, then turn left. The terminal bus arrives at eleven. A ticket can be bought on the bus.",
+  "notes": "=writing.lesson",
+  "readingQuestions": "=writing.questions",
+  "questions": [
+   [
+    "Which turn is given in the recording?",
+    [
+     "Right",
+     "Left",
+     "No turn"
+    ],
+    1
+   ],
+   [
+    "Where is this stop?",
+    [
+     "Beside the shop",
+     "Inside the terminal",
+     "Beside the library"
+    ],
+    0
+   ],
+   [
+    "What time is mentioned?",
+    [
+     "Ten",
+     "Twelve",
+     "Eleven"
+    ],
+    2
+   ]
+  ],
+  "turns": [
+   [
+    "¿Adónde quiere ir?",
+    "Where would you like to go?",
+    "State a simple destination."
+   ],
+   [
+    "¿Sabe dónde está la parada?",
+    "Do you know where the stop is?",
+    "Ask for the stop or check a direction."
+   ],
+   [
+    "¿Cuántos boletos quiere?",
+    "How many tickets would you like?",
+    "Request a quantity and close politely."
+   ]
+  ],
+  "strategies": [
+   [
+    "parada",
+    "bus stop"
+   ],
+   [
+    "Dé vuelta a la izquierda.",
+    "Turn left."
+   ],
+   [
+    "El autobús llega a las diez.",
+    "The bus arrives at ten."
+   ]
+  ],
+  "production": [
+   "Explain how a visitor can find a stop and catch a bus.",
+   [
+    "Locate the stop.",
+    "Give a direction.",
+    "State a time and ticket detail."
+   ]
+  ],
+  "mediation": "Tell a visitor how the written and spoken routes differ, especially the turning direction and bus time.",
+  "project": {
+   "title": "A short travel note",
+   "audience": "A visiting friend",
+   "brief": "Write simple directions to a real or invented stop, with a useful bus detail.",
+   "goals": [
+    "Locate the stop.",
+    "Give a clear direction.",
+    "Include a time or ticket instruction."
+   ],
+   "range": [
+    30,
+    70
+   ]
+  },
+  "language": "es"
+ },
+ "vocabulary": [
+  {
+   "text": "parada",
+   "meaning": "bus stop"
+  },
+  {
+   "text": "autobús",
+   "meaning": "bus"
+  },
+  {
+   "text": "derecho",
+   "meaning": "straight ahead"
+  },
+  {
+   "text": "derecha",
+   "meaning": "right (direction)"
+  },
+  {
+   "text": "izquierda",
+   "meaning": "left (direction)"
+  },
+  {
+   "text": "boleto",
+   "meaning": "ticket"
+  },
+  {
+   "text": "llega",
+   "meaning": "arrives"
+  },
+  {
+   "text": "once",
+   "meaning": "eleven"
+  }
+ ],
+ "support": [
+  {
+   "text": "adónde",
+   "meaning": "where to",
+   "context": "¿Adónde quiere ir?"
+  },
+  {
+   "text": "al",
+   "meaning": "a + el: to / by the, in junto al parque",
+   "context": "La parada está junto al parque."
+  },
+  {
+   "text": "boletos",
+   "meaning": "tickets",
+   "context": "¿Cuántos boletos quiere?"
+  },
+  {
+   "text": "comprar",
+   "meaning": "buy",
+   "context": "Puede comprar un boleto en el autobús."
+  },
+  {
+   "text": "compre",
+   "meaning": "buy, polite usted instruction",
+   "context": "Compre el boleto en el autobús."
+  },
+  {
+   "text": "cuántos",
+   "meaning": "how many, with masculine plural boletos",
+   "context": "¿Cuántos boletos quiere?"
+  },
+  {
+   "text": "después",
+   "meaning": "then / afterwards",
+   "context": "Siga derecho y después dé vuelta a la izquierda."
+  },
+  {
+   "text": "ir",
+   "meaning": "go",
+   "context": "¿Adónde quiere ir?"
+  },
+  {
+   "text": "junto",
+   "meaning": "part of junto a: next to",
+   "context": "La parada está junto al parque."
+  },
+  {
+   "text": "parque",
+   "meaning": "park",
+   "context": "La parada está junto al parque."
+  },
+  {
+   "text": "puede",
+   "meaning": "you can, polite usted",
+   "context": "Puede comprar un boleto en el autobús."
+  },
+  {
+   "text": "quiere",
+   "meaning": "you want, polite usted",
+   "context": "¿Adónde quiere ir?"
+  },
+  {
+   "text": "sabe",
+   "meaning": "you know, polite usted",
+   "context": "¿Sabe dónde está la parada?"
+  },
+  {
+   "text": "y",
+   "meaning": "and",
+   "context": "Siga derecho y dé vuelta a la derecha."
+  }
+ ],
+ "transfer": {
+  "title": "Follow different directions",
+  "documentKind": "Directions from a local person",
+  "variants": [
+   {
+    "id": "park-right-eleven",
+    "text": "La parada está junto al parque. Siga derecho y dé vuelta a la derecha. El autobús a la terminal llega a las once. Compre el boleto en el autobús.",
+    "questions": [
+     {
+      "prompt": "What is the stop near?",
+      "answers": [
+       "park",
+       "the park",
+       "near the park",
+       "by the park",
+       "parque",
+       "el parque",
+       "junto al parque"
+      ],
+      "model": "Junto al parque."
+     },
+     {
+      "prompt": "Which way should you turn?",
+      "answers": [
+       "right",
+       "to the right",
+       "derecha",
+       "a la derecha"
+      ],
+      "model": "A la derecha."
+     },
+     {
+      "prompt": "At what time does the bus arrive?",
+      "answers": [
+       "11",
+       "11:00",
+       "eleven",
+       "at eleven",
+       "a las once",
+       "once"
+      ],
+      "model": "A las once."
+     }
+    ]
+   },
+   {
+    "id": "shop-left-ten",
+    "text": "La parada está junto a la tienda. Siga derecho y después dé vuelta a la izquierda. El autobús a la terminal llega a las diez. Puede comprar un boleto en el autobús.",
+    "questions": [
+     {
+      "prompt": "What is the stop near?",
+      "answers": [
+       "shop",
+       "the shop",
+       "store",
+       "the store",
+       "near the shop",
+       "by the shop",
+       "tienda",
+       "la tienda",
+       "junto a la tienda"
+      ],
+      "model": "Junto a la tienda."
+     },
+     {
+      "prompt": "Which way should you turn?",
+      "answers": [
+       "left",
+       "to the left",
+       "izquierda",
+       "a la izquierda"
+      ],
+      "model": "A la izquierda."
+     },
+     {
+      "prompt": "At what time does the bus arrive?",
+      "answers": [
+       "10",
+       "10:00",
+       "ten",
+       "at ten",
+       "a las diez",
+       "diez"
+      ],
+      "model": "A las diez."
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "title": "Understand different spoken directions",
+  "documentKind": "A local person gives directions and a bus time",
+  "variants": [
+   {
+    "id": "spoken-1",
+    "text": "La parada está junto al parque. Siga derecho y después dé vuelta a la izquierda. El autobús a la terminal llega a las diez. Compre el boleto en el autobús.",
+    "questions": [
+     {
+      "prompt": "What is the stop near?",
+      "answers": [
+       "park",
+       "the park",
+       "by the park",
+       "near the park",
+       "parque",
+       "el parque",
+       "junto al parque"
+      ],
+      "model": "Junto al parque."
+     },
+     {
+      "prompt": "Which way should you turn?",
+      "answers": [
+       "left",
+       "to the left",
+       "izquierda",
+       "a la izquierda"
+      ],
+      "model": "A la izquierda."
+     },
+     {
+      "prompt": "At what time does the bus arrive?",
+      "answers": [
+       "10",
+       "10:00",
+       "ten",
+       "at ten",
+       "a las diez",
+       "diez"
+      ],
+      "model": "A las diez."
+     }
+    ]
+   },
+   {
+    "id": "spoken-2",
+    "text": "La parada está junto a la tienda. Siga derecho y dé vuelta a la derecha. El autobús a la terminal llega a las once. Puede comprar un boleto en el autobús.",
+    "questions": [
+     {
+      "prompt": "What is the stop near?",
+      "answers": [
+       "shop",
+       "the shop",
+       "store",
+       "the store",
+       "by the shop",
+       "near the shop",
+       "tienda",
+       "la tienda",
+       "junto a la tienda"
+      ],
+      "model": "Junto a la tienda."
+     },
+     {
+      "prompt": "Which way should you turn?",
+      "answers": [
+       "right",
+       "to the right",
+       "derecha",
+       "a la derecha"
+      ],
+      "model": "A la derecha."
+     },
+     {
+      "prompt": "At what time does the bus arrive?",
+      "answers": [
+       "11",
+       "11:00",
+       "eleven",
+       "at eleven",
+       "a las once",
+       "once"
+      ],
+      "model": "A las once."
+     }
+    ]
+   }
+  ]
+ },
+ "interaction": {
+  "title": "Check a direction",
+  "goal": "Ask a short question to check a turn, then respond to the clarified direction.",
+  "questions": [
+   [
+    "confirm",
+    "¿A la izquierda?",
+    "To the left?"
+   ],
+   [
+    "correct",
+    "¿A la derecha?",
+    "To the right?"
+   ]
+  ],
+  "replies": {
+   "confirm": "Dé vuelta a la izquierda.",
+   "correct": "Siga derecho y después dé vuelta a la izquierda."
+  },
+  "detailQuestion": "Which turn did your partner clarify?",
+  "options": [
+   "Right",
+   "Left",
+   "No turn"
+  ],
+  "answer": 1,
+  "detailModel": "Dé vuelta a la izquierda.",
+  "responseGoal": "Restate the clarified turn so the visitor can follow the correct direction."
+ },
+ "form": {
+  "id": "A1-travel",
+  "title": "A travel details form",
+  "note": "Keep the complete location chunks junto al parque / junto a la tienda. A la derecha and a la izquierda are opposite directions; a las introduces the time.",
+  "fields": [
+   {
+    "key": "stop",
+    "label": "Ubicación de la parada",
+    "meaning": "Stop location"
+   },
+   {
+    "key": "turn",
+    "label": "Vuelta",
+    "meaning": "Turn"
+   },
+   {
+    "key": "time",
+    "label": "Hora de llegada",
+    "meaning": "Arrival time"
+   }
+  ],
+  "variants": [
+   {
+    "id": "original",
+    "title": "Record the original details",
+    "source": "La parada está junto al parque. Siga derecho y dé vuelta a la derecha. El autobús a la terminal llega a las diez. Compre el boleto en el autobús.",
+    "sourceKind": "prepared reading",
+    "values": [
+     "junto al parque",
+     "a la derecha",
+     "a las diez"
+    ]
+   },
+   {
+    "id": "changed",
+    "title": "Record the changed source details",
+    "source": "La parada está junto a la tienda. Siga derecho y después dé vuelta a la izquierda. El autobús a la terminal llega a las once. Puede comprar un boleto en el autobús.",
+    "sourceKind": "prepared message shown as text",
+    "values": [
+     "junto a la tienda",
+     "a la izquierda",
+     "a las once"
+    ]
+   }
+  ],
+  "teaching": [
+   {
+    "label": "Ubicación de la parada",
+    "meaning": "Stop location",
+    "example": "junto al parque",
+    "secondExample": "junto a la tienda"
+   },
+   {
+    "label": "Vuelta",
+    "meaning": "Turn",
+    "example": "a la derecha",
+    "secondExample": "a la izquierda"
+   },
+   {
+    "label": "Hora de llegada",
+    "meaning": "Arrival time",
+    "example": "a las diez",
+    "secondExample": "a las once"
+   }
+  ]
+ },
+ "document": {
+  "id": "A1-travel",
+  "title": "A travel details · read a table",
+  "note": "Keep the complete location chunks junto al parque / junto a la tienda. A la derecha and a la izquierda are opposite directions; a las introduces the time.",
+  "fields": [
+   {
+    "key": "stop",
+    "label": "Ubicación de la parada",
+    "meaning": "Stop location"
+   },
+   {
+    "key": "turn",
+    "label": "Vuelta",
+    "meaning": "Turn"
+   },
+   {
+    "key": "time",
+    "label": "Hora de llegada",
+    "meaning": "Arrival time"
+   }
+  ],
+  "rows": [
+   {
+    "label": "Original details",
+    "values": [
+     "junto al parque",
+     "a la derecha",
+     "a las diez"
+    ],
+    "source": "La parada está junto al parque. Siga derecho y dé vuelta a la derecha. El autobús a la terminal llega a las diez. Compre el boleto en el autobús.",
+    "sourceKind": "prepared reading"
+   },
+   {
+    "label": "Changed / requested details",
+    "values": [
+     "junto a la tienda",
+     "a la izquierda",
+     "a las once"
+    ],
+    "source": "La parada está junto a la tienda. Siga derecho y después dé vuelta a la izquierda. El autobús a la terminal llega a las once. Puede comprar un boleto en el autobús.",
+    "sourceKind": "prepared message shown as text"
+   }
+  ],
+  "teaching": [
+   "A table gives meaning through both its headings and the position of each cell. Find the requested column before following its row.",
+   "The row labels distinguish original details from the changed or requested details. A proposed replacement is not proof that a real booking has been confirmed.",
+   "The second task turns the table: field labels run down the side. Compare the table with the displayed message before selecting an answer."
+  ],
+  "variants": [
+   {
+    "id": "rows",
+    "title": "Read across the rows",
+    "layout": "rows",
+    "sourceIndex": 0,
+    "questions": [
+     {
+      "prompt": "In the original details, what belongs under Ubicación de la parada?",
+      "choices": [
+       "junto al parque",
+       "junto a la tienda",
+       "a la derecha",
+       "a las diez"
+      ],
+      "answer": "junto al parque",
+      "explanation": "Ubicación de la parada means stop location. Follow that column to the original details row."
+     },
+     {
+      "prompt": "In the changed / requested details, what belongs under Hora de llegada?",
+      "choices": [
+       "a las once",
+       "a las diez",
+       "junto al parque",
+       "a la derecha"
+      ],
+      "answer": "a las once",
+      "explanation": "Hora de llegada means arrival time. Follow that column to the changed / requested details row."
+     },
+     {
+      "prompt": "Compare the two rows. Which details change?",
+      "choices": [
+       "Stop location + Turn + Arrival time",
+       "Stop location",
+       "Turn",
+       "Arrival time",
+       "None of the details"
+      ],
+      "answer": "Stop location + Turn + Arrival time",
+      "explanation": "Changed fields: Stop location + Turn + Arrival time. All three requested details differ."
+     }
+    ]
+   },
+   {
+    "id": "columns",
+    "title": "Compare a message with the table",
+    "layout": "columns",
+    "sourceIndex": 1,
+    "questions": [
+     {
+      "prompt": "In the changed / requested details, what belongs under Ubicación de la parada?",
+      "choices": [
+       "junto a la tienda",
+       "junto al parque",
+       "a la derecha",
+       "a las diez"
+      ],
+      "answer": "junto a la tienda",
+      "explanation": "Ubicación de la parada means stop location. Follow that column to the changed / requested details row."
+     },
+     {
+      "prompt": "In the original details, what belongs under Vuelta?",
+      "choices": [
+       "a la derecha",
+       "a la izquierda",
+       "junto al parque",
+       "a las diez"
+      ],
+      "answer": "a la derecha",
+      "explanation": "Vuelta means turn. Follow that column to the original details row."
+     },
+     {
+      "prompt": "Which table column matches the displayed changed / requested message?",
+      "choices": [
+       "Original details",
+       "Changed / requested details"
+      ],
+      "answer": "Changed / requested details",
+      "explanation": "Use the changed / requested details column. The other column records the original source."
+     }
+    ]
+   }
+  ]
+ },
+ "preparation": {
+  "A1-travel.writing": {
+   "range": [
+    12,
+    40
+   ],
+   "lines": [
+    {
+     "id": "stop",
+     "goal": "Locate the stop",
+     "text": "La parada está junto a la tienda.",
+     "why": "The landmark identifies where the visitor should go."
+    },
+    {
+     "id": "direction",
+     "goal": "Give a direction",
+     "text": "Siga derecho. Dé vuelta a la derecha.",
+     "why": "This gives the walking sequence. Right and left must stay distinct."
+    },
+    {
+     "id": "bus",
+     "goal": "Give a useful bus detail",
+     "text": "El autobús llega a las once.",
+     "why": "The arrival time adds a practical transport detail; a learned ticket instruction is another valid choice."
+    }
+   ],
+   "id": "A1-travel.writing",
+   "model": "La parada está junto a la tienda. Siga derecho. Dé vuelta a la derecha. El autobús llega a las once.",
+   "guidance": "Use the information your reader needs. A short, complete message is fine; the suggested length is practice guidance, not a CEFR requirement."
+  }
+ },
+ "pattern": {
+  "explanation": "Siga and dé vuelta are polite usted commands. A la derecha and a la izquierda give opposite directions. A las diez gives a time, not a destination.",
+  "phraseNumbers": [
+   2,
+   3,
+   4
+  ]
+ }
+}

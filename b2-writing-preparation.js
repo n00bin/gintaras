@@ -1,5 +1,5 @@
 /* B2 worked composition: a position, fair counterargument and conditional recommendation. */
-(()=>{'use strict';
+(()=>{'use strict';if(window.WordamiCourseContent)return;
 const api=window.WordamiWritingPreparation,course=window.WordamiSkillsContent;if(!api||!course)return;
 const lt=LANG.code==='lt',unit=id=>course.units.find(u=>u.id===id);
 const parts=(id,kind)=>unit(id)[kind].split(/(?<=[.!?])\s+|\n+/u).filter(s=>s.trim());

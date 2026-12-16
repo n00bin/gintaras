@@ -3,7 +3,7 @@
 'use strict';
 if(typeof COURSE_V2!=='undefined'&&COURSE_V2)return;
 const core=window.WordamiActivities,ui=window.WordamiPracticeUI;
-if(!core||!ui||!['lt','es'].includes(LANG.code))return;
+if(!core||!ui||!['lt','es','fr'].includes(LANG.code))return;
 const lessons=PATH.filter(id=>typeof id==='string'&&UNIT_BY[id]).flatMap(id=>UNIT_BY[id].lessons.filter(l=>!l.speak));
 const order=new Map(lessons.map((l,index)=>[l.id,index]));
 const entries=ui.topics();

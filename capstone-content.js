@@ -3,7 +3,7 @@
 'use strict';
 const base=window.WordamiSkillsContent,vocab=window.WordamiVocabularyContent,design=window.WordamiLearningDesign,support=window.WordamiSourceSupport,prep=window.WordamiWritingPreparation;
 if(!base||!vocab||!design||!support||!prep)return;
-const lt=LANG.code==='lt',pick=pair=>pair[lt?0:1];
+const lt=LANG.code==='lt',own=window.WordamiCourseContent?.bridges,pick=pair=>pair[lt?0:1];
 const cases=[
  {band:'A1',sources:['A1-shopping','A1-travel'],title:'Two useful messages',audience:'A friend buying something and finding a bus stop',brief:'Write two short messages: one about the purchase and one about reaching the stop. Keep the two requests separate.',goals:['Give the useful purchase details.','Give the useful travel details.','Close politely or request a useful detail.'],range:[20,65],bridge:['Prašau parašyti laiką. Ačiū!','Escribe la hora, por favor. ¡Gracias!'],meaning:'Please write the time. Thank you!',explanation:'Give one useful detail at a time. A polite request can close a brief practical message.'},
  {band:'A2',sources:['A2-services','A2-work'],title:'Coordinate two arrangements',audience:'A colleague helping to organise your day',brief:'Write two connected updates: explain the appointment arrangement and the work arrangement. Identify what must be confirmed before the plans can work.',goals:['Explain the appointment and any change.','Explain the work schedule and responsibilities.','Make the confirmation or next action clear.'],range:[55,150],bridge:['Tai du skirtingi planai. Reikia patikrinti laiką ir susitarti, ką darysime toliau.','Son dos planes distintos. Hay que confirmar la hora y acordar qué haremos después.'],meaning:'These are two different plans. We need to check the time and agree what we will do next.',explanation:'Keep each arrangement distinct. Use a clear next-step sentence instead of implying that every proposal has already been confirmed.'},
@@ -14,8 +14,9 @@ const cases=[
 ];
 const additions=[];
 for(const spec of cases){
+ if(own){spec.meaning=own[spec.band].meaning;if(own[spec.band].explanation)spec.explanation=own[spec.band].explanation;if(own[spec.band].audience)spec.audience=own[spec.band].audience;}
  const [a,b]=spec.sources.map(id=>base.units.find(u=>u.id===id));if(!a||!b)throw Error('Missing capstone prerequisite');
- const id=spec.band+'-capstone',bridge=pick(spec.bridge),phrases=[...a.writing.phrases.slice(0,4),...b.writing.phrases.slice(0,3),[bridge,spec.meaning]];
+ const id=spec.band+'-capstone',bridge=own?own[spec.band].text:pick(spec.bridge),phrases=[...a.writing.phrases.slice(0,4),...b.writing.phrases.slice(0,3),[bridge,spec.meaning]];
  const modelA=prep.get(a.id+'.writing'),modelB=prep.get(b.id+'.writing');if(!modelA||!modelB)throw Error('Missing worked capstone source');
  const lines=[{id:'first-case',goal:spec.goals[0],text:modelA.model,why:'The first case keeps its own details and qualifications. These model details come from the prepared unit.'},{id:'second-case',goal:spec.goals[1],text:modelB.model,why:'The second case is presented separately, so its people, conditions and decisions do not silently replace those of the first.'},{id:'purpose',goal:spec.goals[2],text:bridge,why:spec.explanation}];
  const model=lines.map(l=>l.text).join('\n\n'),count=(model.match(/[\p{L}\p{N}]+/gu)||[]).length;
