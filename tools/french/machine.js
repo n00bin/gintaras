@@ -135,8 +135,13 @@ const WORDS={};ITEMS.forEach(i=>{if(i.lt.replace(/\s*[?!]$/,'').split(' ').lengt
 Object.assign(WORDS,/*{WORDS}*/{});
 /* j'ai, l'hôtel, d'accord: the little word before the apostrophe belongs to the next one, so each shows its own meaning */
 const ELIDED={"j'":'I',"l'":'the',"d'":'of, some',"n'":'not',"m'":'me, myself',"t'":'you, yourself',"s'":'oneself; if',"c'":'it',"qu'":'that, what'};
-function builtFrom(item){const ws=item.lt.split(/\s+/).filter(w=>/\p{L}/u.test(w));const bits=ws.flatMap(w=>{const k=norm(w);if(WORDS[k]||GLUE[k])return [w];const m=w.match(/^((?:[jldnmtsc]|qu)')(.+)$/i);return m?[m[1],m[2]]:[w];});if(bits.length<2)return '';
-  const parts=bits.map(w=>{const k=norm(w);const g=ELIDED[w.toLowerCase()]||WORDS[k]||GLUE[k];return '<span class="bf"><b>'+esc(w.replace(/[.,!?…]+$/,''))+'</b>'+(g?' <i>'+esc(g)+'</i>':'')+'</span>';});
+/* What a word means in this very phrase, where its usual meaning is another one (extras.json, SENSE), and a few that depend on the word before. */
+const SENSE={};Object.entries(/*{SENSE}*/{}).forEach(([p,m])=>SENSE[norm(p)]=m);
+function senseHere(bits,k,phrase){const w=bits[k].toLowerCase().replace(/[.,!?;:…]+$/,''),p=(bits[k-1]||'').toLowerCase(),here=SENSE[phrase]?.[w];if(here)return here;
+  if(w==='été'&&/^(ai|as|a|avons|avez|ont|avais|avait|avions|aviez|avaient|aurai|aura|auront|aurais|aurait|auraient|avoir|ayant|ait|aient|déjà|pas|jamais|toujours|bien)$/.test(p))return 'been';
+  if(w==='grave')return 'serious';if(w==="s'"&&/^il$/i.test(bits[k+1]||''))return 'if';if(w==='il'&&p==="s'"&&/^vous|te$/i.test(bits[k+1]||''))return 'it';return '';}
+function builtFrom(item){const ws=item.lt.split(/\s+/).filter(w=>/\p{L}/u.test(w));const bits=ws.flatMap(w=>{const k=norm(w);if((WORDS[k]||GLUE[k])&&!/^[mtln]'(a|as|es)$/i.test(w))return [w];const m=w.match(/^((?:[jldnmtsc]|qu)')(.+)$/i);return m?[m[1],m[2]]:[w];});if(bits.length<2)return '';
+  const phrase=norm(item.lt),parts=bits.map((w,n)=>{const k=norm(w);const g=senseHere(bits,n,phrase)||ELIDED[w.toLowerCase()]||WORDS[k]||GLUE[k];return '<span class="bf"><b>'+esc(w.replace(/[.,!?…]+$/,''))+'</b>'+(g?' <i>'+esc(g)+'</i>':'')+'</span>';});
   return '<div class="built"><span class="eyebrow">Built from</span><div>'+parts.join('')+'</div></div>';}
 /* "Sounds like" shown to the learner: lowercase syllables separated by spaces, the last one of the phrase bolder. */
 function pronHtml(lt){const raw=pronFor(lt);
@@ -158,6 +163,8 @@ function pronFor(lt){const own=PRON[String(lt).toLowerCase()];if(own)return ring
       if(a==='huit')out[i]=out[i].replace(/t$/i,'');if(/^(six|dix)$/.test(a))out[i]=out[i].replace(/s$/i,'');out[i+1]=(/^[a-z]/i.test(out[i+1])?z:'')+out[i+1];}
     const last=out.length-1,sy=out[last].split('-');sy[sy.length-1]=sy[sy.length-1].toUpperCase().replace(/ᴺ/g,'ⁿ');out[last]=sy.join('-');return out.join(' ');}).filter(Boolean).join(' ');}
 function autoPron(word){let w=word.toLowerCase().replace(/['’]/g,'').replace(/œ/g,'œ');if(!w)return '';
+  /* étaient sounds like était, and premiers like premier (but not tiers, fiers) */
+  w=w.replace(/aient$/,'ait').replace(/^(.{2,}[^aeiouy])iers$/,'$1ier');
   const V='aàâeéèêëiîïoôuùûüyœ';const isV=c=>!!c&&V.includes(c);
   /* endings nobody says */
   let s=w.replace(/(?<=[^cgp])h/g,'').replace(/^h/,'').replace(/(?<=t)h/g,'');

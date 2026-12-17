@@ -1257,9 +1257,9 @@ details.tipcard.tipmore{padding-top:12px;padding-bottom:12px}details.tipcard.tip
 /* APP_RELEASE is the version people see (1.0, 1.0.1 for fixes, 1.1 for new features, 2.0 for big changes).
    APP_VERSION is the build number behind it: raise it by one with every release, together with SHELL in sw.js.
    Add each release to CHANGELOG.md. */
-const APP_RELEASE='3.235';
-const APP_VERSION=307;
-const WHATS_NEW='Spanish: 47 new short lessons teach the words you need just before each workshop, and you learn to ask for the toilet, a bus and a ticket early on.';
+const APP_RELEASE='3.236';
+const APP_VERSION=308;
+const WHATS_NEW='Speaking listens better: if you say "second floor" or "ten per cent" right, it counts, even when your phone writes it with numbers.';
 if(typeof document!=='undefined'){const v=document.getElementById('splash-v');if(v)v.textContent='Version '+APP_RELEASE;}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function norm(s){return s.toLowerCase().replace(/[.,!?;:"'¿¡]/g,'').replace(/\s+/g,' ').trim();}
@@ -4911,11 +4911,18 @@ function sayKey(w){
     while(k.length>1&&/[stdxpe]$/.test(k))k=k.slice(0,-1);return k.replace(/[^a-zA-Z]/g,'');}
   return soundKey(w);}
 /* what the phone wrote, as words: 8:00, 8h and 15 € are said in words */
+/* (3.236) phones write "deuxième" as 2e, "primer" as 1er, "antras" as 2-as and "trente pour cent" as 30 %: back to the words that were said */
+const SAY_ORD={fr:['','premi','deuxième','troisième','quatrième','cinquième','sixième','septième','huitième','neuvième','dixième','onzième','douzième','treizième','quatorzième','quinzième','seizième','dix-septième','dix-huitième','dix-neuvième','vingtième'],
+  es:['','primer','segund','tercer','cuart','quint','sext','séptim','octav','noven','décim'],lt:['','pirm','antr','treči','ketvirt','penkt','šešt','septint','aštunt','devint','dešimt']};
+function sayOrdinals(t){const O=SAY_ORD[LANG.code]||[],pc={lt:'procentų',es:'por ciento',fr:'pour cent'}[LANG.code];if(pc)t=t.replace(/(\d)\s?%/g,'$1 '+pc+' ');
+  if(LANG.code==='fr')return t.replace(/(?<![\d\p{L}])(\d{1,2})(ères?|res?|ers?|èmes?|emes?|ndes?|nds?|es?|ᵉ)(?!\p{L})/giu,(m,n,e)=>!O[n]?m:+n===1?/^(èr|r)/i.test(e)?'première':/^er/i.test(e)?'premier':m:/^nd/i.test(e)?+n===2?(/e/i.test(e)?'seconde':'second'):m:O[n]);
+  if(LANG.code==='es')return t.replace(/(?<![\d\p{L}])(\d{1,2})\.?(er|[rdtmvn][oa]|º|ª)(?!\p{L})/giu,(m,n,e)=>!O[n]?m:/^er$/i.test(e)?(+n===1||+n===3?O[n]:m):O[n]+(/a$|ª/i.test(e)?'a':'o'));
+  if(LANG.code==='lt')return t.replace(/(?<![\d\p{L}])(\d{1,2})[-–](\p{L}{1,6})/gu,(m,n,e)=>O[n]?(O[n]+e).replace('ii','i'):m);return t;}
 function sayWords(t){const cur={lt:'eurų',es:'euros',fr:'euros'}[LANG.code]||'';
-  return norm(String(t).replace(/(\d{1,2})\s?[h:.](\d\d)\b/gi,(m,a,b)=>a+(LANG.code==='fr'?' heures ':' ')+(b==='00'?'':b)).replace(/(\d)\s?h\b/gi,'$1 heures').replace(/€\s?(\d+)/g,'$1 '+cur+' ').replace(/(\d)\s?€/g,'$1 '+cur+' ').replace(/\$\s?(\d+)/g,'$1 pesos ').replace(/(\d)\s?\$/g,'$1 pesos ').replace(/[’]/g,"'").replace(/[-–…]/g,' ')).split(' ').filter(Boolean);}
+  return norm(sayOrdinals(String(t)).replace(/(\d{1,2})\s?[h:.](\d\d)\b/gi,(m,a,b)=>a+(LANG.code==='fr'?' heures ':' ')+(b==='00'?'':b)).replace(/(\d)\s?h\b/gi,'$1 heures').replace(/€\s?(\d+)/g,'$1 '+cur+' ').replace(/(\d)\s?€/g,'$1 '+cur+' ').replace(/\$\s?(\d+)/g,'$1 pesos ').replace(/(\d)\s?\$/g,'$1 pesos ').replace(/[’]/g,"'").replace(/[-–…]/g,' ')).split(' ').filter(Boolean);}
 /* number words side by side as one number, so "treinta y cinco" meets "35": [{w, ks:[places]}] */
 function sayGroups(ws,digits){if(!digits)return ws.map((w,k)=>({w,ks:[k]}));const out=[];
-  for(let k=0;k<ws.length;k++){let n=/^\d+$/.test(ws[k])?null:sayNum(ws[k]);if(n==null){out.push({w:ws[k],ks:[k]});continue;}const ks=[k];
+  for(let k=0;k<ws.length;k++){let n=/^\d+$/.test(ws[k])||/^(por ciento|pour cent)$/.test(ws[k-1]+' '+ws[k])?null:sayNum(ws[k]);if(n==null){out.push({w:ws[k],ks:[k]});continue;}const ks=[k];
     for(let j=k+1;j<ws.length;j++){const and=/^(y|et|ir)$/.test(ws[j])&&j+1<ws.length,m=sayNum(ws[and?j+1:j]);if(m==null)break;
       const v=m===100&&n<10&&n>0?n*100:n===4&&m===20?80:n>=20&&n%10===0&&m<(n===60||n===80?20:10)&&m>0?n+m:n>=100&&n%100===0&&m<100?n+m:null;if(v==null)break;n=v;if(and)ks.push(j++);ks.push(j);k=j;}
     out.push({w:String(n),ks});}return out;}

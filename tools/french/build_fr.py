@@ -155,7 +155,7 @@ def main():
         PATH=X['PATH'], GLUE=X['GLUE'], EMOJI=keyed(X['EMOJI']), PICTURES=pics, NO_PIC=[fr(x) for x in X['NO_PIC']], HOOK=keyed(X['HOOK']),
         LESSON_TIPS={k: v for u in U for k, v in u['tips'].items()}, SPEAK_TIPS={u['id']: u['speak'] for u in U}, PATTERNS=X['PATTERNS'],
         DRILLS=[{k: fr(v) if k == 'frame' else v for k, v in d.items()} for d in X['DRILLS']], GRAMMAR=X['GRAMMAR'], MAKE=[[fr(a), b] + [[fr(z) for z in r] for r in rest] for a, b, *rest in X['MAKE']],
-        CONVS=C, REPLY_PATTERNS=pats, WORDS=X['WORDS'], PRON={fr(k) if k[-1:] in '?!' else k: v for k, v in X['PRON'].items()}, PRON_LIKE=keyed(X['PRON_LIKE']), CANDO=X['CANDO'], ALSO=X['ALSO'])
+        CONVS=C, REPLY_PATTERNS=pats, WORDS=X['WORDS'], PRON={fr(k) if k[-1:] in '?!' else k: v for k, v in X['PRON'].items()}, PRON_LIKE=keyed(X['PRON_LIKE']), CANDO=X['CANDO'], ALSO=X['ALSO'], SENSE=X['SENSE'])
     for k, v in data.items():
         a = f'/*{{{k}}}*/'; assert s.count(a) == 1, k
         i = s.index(a); j = i + len(a); assert s[j:j + 2] in ('[]', '{}'), k

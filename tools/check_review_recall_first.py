@@ -15,7 +15,7 @@ R = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(R / 'tools'))
 from check_moving_shopping_context import Quiet, ready, FOUNDATIONS_SEED
 
-O = R / 'output/review-recall-first-3.235'
+O = R / 'output/review-recall-first-3.236'
 O.mkdir(parents=True, exist_ok=True)
 FILES = ['index.html', 'sw.js', 'lang/lt.js', 'lang/es.js', 'course-path.js', 'learning-design.js', 'activity-core.js']
 H = lambda: {f: hashlib.sha256((R / f).read_bytes()).hexdigest() for f in FILES}
