@@ -10,9 +10,19 @@ const LEVELS=[[0,'Touriste','Tourist'],[150,'Voyageur','Traveller'],[400,'Connai
 /* ===================== COURSE CONTENT ===================== */
 /* item: [fr, en, note?, altFr?] */
 const COURSE=/*{COURSE}*/[];
+/* (3.235) the beginner part follows the ten steps of docs/COURSE-RULES.md, the same in every language; tools/check_course_rules.py checks them */
 const PATH=/*{PATH}*/[];
-const RESHAPE={};
-(()=>{const U={};COURSE.forEach(u=>{U[u.id]=u;});COURSE.length=0;PATH.forEach(p=>{if(typeof p==='string'&&U[p])COURSE.push(U[p]);});})();
+/* (3.235) Units regrouped for the ten steps. A lesson keeps its id wherever it sits, so nobody's progress or recordings change.
+   'u29b:1' is the first five words of u29b, 'u29b:2' the next five: they are the lessons u29b-1 and u29b-2, as before. */
+const RESHAPE={
+ u901:{speak:"Count out loud on your fingers, starting with your thumb, the way French people do. <b>Au secours !</b> is the one phrase to say loudly: oh suh-KOOR.",title:'De un à dix, et au secours',en:'One to ten, and help',tip:"One to ten are worth knowing by heart: you need them from your first day. Some end in a letter you don't say: <b>deux</b>, <b>trois</b>. The last lesson here teaches you to call for help, so you have the words before you ever need them.",lessons:['u3a',['u29b:1','Calling for help']]},
+ u3:{speak:"Join the number to <b>euros</b> without a gap. After <b>deux</b> you hear a z: duh-zuh-ROH.",title:'Les prix',en:'Numbers and prices',tip:"Ask any price with <b>C'est combien ?</b> The answer is a number. Eleven to sixteen each have their own form; after that, French simply adds.",lessons:['u3b','u3c']},
+ u29:{speak:"Say <b>J'ai mal</b> and point to where it hurts. Every doctor and pharmacist will understand.",en:'Health and seeing a doctor',lessons:['u29a',['u29b:2','Telling a doctor']]},
+};
+(()=>{const L={},U={};COURSE.forEach(u=>{U[u.id]=u;u.lessons.forEach(l=>L[l.id]=l);});
+  const take=x=>{if(typeof x==='string')return L[x];const [id,n]=x[0].split(':');return {id,title:x[1],items:L[id].items.slice((n-1)*5,n*5),from:n-1};};
+  Object.keys(RESHAPE).forEach(id=>{const r=RESHAPE[id];U[id]=Object.assign({},U[id]||{},r,{id,lessons:r.lessons.map(take)});});
+  COURSE.length=0;PATH.forEach(p=>{if(typeof p==='string'&&U[p])COURSE.push(U[p]);});})();
 /* Small glossary of glue words so phrase cards can show what they are built from. */
 const GLUE=/*{GLUE}*/{};
 const EMOJI=/*{EMOJI}*/{};
@@ -32,7 +42,7 @@ const HOOK=/*{HOOK}*/{};
 /* Split every lesson into bite-size parts of 5 words, then flatten items with ids and back-references */
 const BITE=5;
 COURSE.forEach(u=>{const out=[];u.lessons.forEach(l=>{const parts=Math.ceil(l.items.length/BITE);
-  for(let p=0;p<parts;p++){out.push({id:l.id+'-'+(p+1),title:l.title+(parts>1?' · part '+(p+1):''),items:l.items.slice(p*BITE,(p+1)*BITE)});}});u.lessons=out;});
+  for(let p=0;p<parts;p++){out.push({id:l.id+'-'+(p+1+(l.from||0)),title:l.title+(parts>1?' · part '+(p+1):''),items:l.items.slice(p*BITE,(p+1)*BITE)});}});u.lessons=out;});
 const ITEMS=[]; const BYID={};
 COURSE.forEach(u=>u.lessons.forEach(l=>{l.unit=u;l.items=l.items.map((raw,i)=>{
   const it={id:l.id+':'+i,lt:raw[0],en:raw[1],note:raw[2]||'',alt:raw[3]||[],lesson:l,unit:u};
@@ -45,6 +55,7 @@ COURSE.forEach(u=>{const all=u.lessons.flatMap(l=>l.items);const phrases=all.fil
 /* One tip per lesson, written for that lesson's words. <b> marks French. */
 const LESSON_TIPS=/*{LESSON_TIPS}*/{};
 const SPEAK_TIPS=/*{SPEAK_TIPS}*/{};
+Object.entries(RESHAPE).forEach(([id,r])=>{if(r.speak)SPEAK_TIPS[id]=r.speak;});
 /* Sentence patterns: shown on a unit's first lesson as colour-coded slots. Each row is [word, its job]. */
 const PATTERNS=/*{PATTERNS}*/{};
 /* Fill-the-gap drills: test endings and word order once a unit has taught them. */

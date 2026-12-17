@@ -136,6 +136,12 @@ def main():
         smap.setdefault(v, {})
     if not todo:
         print('All audio is up to date.')
+    # Recording costs money, so without --record this only says what it would do. (2026-12-17: "--help" recorded two chats by accident.)
+    letters = sum(len(e['text']) for g in todo for e in groups[g]) * len(VOICES)
+    print(f"{LANG}: {len(todo)} group(s) to record, {sum(len(groups[g]) for g in todo)} clips x {len(VOICES)} voices, {letters:,} letters, at most ${letters * 30 / 1e6:.2f}")
+    if '--record' not in sys.argv:
+        for g in todo: print('  ', g, len(groups[g]), 'clips')
+        return print('Nothing recorded. Add --record to record them.')
     with tempfile.TemporaryDirectory() as tmp:
         for g in todo:
             print(f'Recording {g} ({len(groups[g])} clips x {len(VOICES)} voices)...', flush=True)

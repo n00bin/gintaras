@@ -49,6 +49,7 @@ function mergeState(a,b){if(window.upEpoch){a=window.upEpoch(a);b=window.upEpoch
     if(x.fs&&y.fs&&x.fs.t!==y.fs.t){const n=x.fs.t>y.fs.t?x:y,o=out.items[k];o.lvl=n.lvl;o.due=n.due;if(n.ivl!=null)o.ivl=n.ivl;if(n.ease)o.ease=n.ease;else delete o.ease;}}});
   if(a.placedTo||b.placedTo)out.placedTo=Math.max(a.placedTo||0,b.placedTo||0);if(window.placeMerge)window.placeMerge(a,b,out);
   if(a.coursePathAccess||b.coursePathAccess)out.coursePathAccess=[...new Set([...(a.coursePathAccess||[]),...(b.coursePathAccess||[])])];
+  if(a.courseBehind||b.courseBehind)out.courseBehind=[...new Set([...(a.courseBehind||[]),...(b.courseBehind||[])])];
   if(a.courseLater||b.courseLater)out.courseLater=Object.assign({},a.courseLater||{},b.courseLater||{});
   if(a.checks||b.checks)out.checks=Object.assign({},a.checks||{},b.checks||{});
   Object.keys(out.items).forEach(k=>{const v=out.items[k];if(v&&!v.seen&&!v.ok&&!v.bad&&!v.lvl&&!v.up)delete out.items[k];});delete out.time;

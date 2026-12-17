@@ -169,7 +169,7 @@ def main():
     n = sum(len(l['items']) for u in U for l in u['lessons']); mine = sum(1 for c in C for l in c['lines'] for _ in ([1] if l[0] == 'm' else l[1] if l[0] == 'c' else []))
     if '--check' in sys.argv:
         ok = OUT.exists() and OUT.read_text(encoding='utf-8') == s; print('up to date' if ok else 'lang/fr.js is out of date: run tools/french/build_fr.py'); return 0 if ok else 1
-    OUT.write_bytes(s.encode('utf-8'))
+    new = OUT.with_suffix('.js.new'); new.write_bytes(s.encode('utf-8')); new.replace(OUT)
     print(json.dumps(dict(units=len(U), cards=n, conversations=len(C), replies=mine, replies_with_patterns=len(pats), pictures=len(pics), without=[it[0] for u in U for l in u['lessons'] for it in l['items'] if it[0] not in pics and it[0] not in data['NO_PIC'] and it[0] not in data['EMOJI']]), ensure_ascii=False)); return 0
 
 

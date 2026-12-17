@@ -1,88 +1,101 @@
 {
 "PATH": [
 {
-"part": "First words",
-"sub": "How French sounds, hello, and phrases to get by"
+"part": "Say hello and get unstuck",
+"sub": "Greetings, help when you get stuck, and one to ten"
 },
 "u0",
 "u1",
 "cv1",
 "u21",
+"u901",
 "cv16",
 {
-"part": "A1 · Getting by",
-"sub": "The café, numbers, the time, asking the way, family and what you like"
-},
-"u2",
-"cv2",
-"u3",
-"u4",
-"u6",
-"cv3",
-"u5",
-"u7",
-{
-"part": "A1 · Your own sentences",
-"sub": "To be, to have, everyday verbs and questions"
+"part": "Say who you are",
+"sub": "I am, I have, I live, I work, I speak"
 },
 "u8",
 "u9",
-"u10",
-"u25",
-"cv4",
 {
-"part": "A1 · Day and table",
-"sub": "Your day, food, ordering a meal, and your home"
+"part": "Get what you need",
+"sub": "The café, and I can, I want and I must"
+},
+"u2",
+"cv2",
+"u22",
+{
+"part": "Ask and get around",
+"sub": "Questions, places, directions, trains and prices"
+},
+"u10",
+"u6",
+"u15",
+"u3",
+"u25",
+{
+"part": "Make a plan",
+"sub": "Days, the time, bigger numbers, and what you are going to do"
+},
+"u4",
+"cv3",
+"u35",
+"u23",
+{
+"part": "Talk about your life",
+"sub": "Your day, what you like, and free time"
 },
 "u11",
-"u12",
-"u13",
-"cv5",
-"u14",
+"u7",
+"cv4",
+"u20",
 {
-"part": "A1 · Out and about",
-"sub": "Trains, tickets, directions, shops and clothes"
+"part": "Your people and home",
+"sub": "Family, your home, describing people, and work"
 },
-"u15",
-"u35",
+"u5",
 "cv6",
-"u16",
-"u17",
-"u34",
-"cv7",
-{
-"part": "A1 · People and work",
-"sub": "Describing people, jobs, free time, and can, must and want"
-},
+"u14",
 "u18",
 "u40",
 "u19",
-"cv8",
-"u20",
-"u22",
 {
-"part": "A1 · Plans and yesterday",
-"sub": "Inviting people, dates, and telling what happened"
+"part": "Food and shopping",
+"sub": "Food, ordering a meal, shops, clothes and colours"
 },
-"u23",
+"u12",
+"u13",
+"cv5",
+"cv8",
+"u16",
+"u17",
+{
+"part": "Yesterday and tomorrow",
+"sub": "Dates, and telling what happened"
+},
 "u24",
 "cv9",
-"u397",
 "u26",
-"u39",
-"cv10",
 {
-"part": "A1 · Travel and help",
-"sub": "Hotels, airports, feeling ill and getting help"
+"part": "Trouble and weather",
+"sub": "The weather, what hurts, and seeing a doctor"
 },
-"u27",
-"u28",
-"cv11",
+"u34",
+"cv7",
 "u29",
 "u36",
 "cv12",
 {
-"part": "A1 · Real conversations",
+"part": "Hotels and travel",
+"sub": "Whole sentences, what you carry, checking in and journeys"
+},
+"u397",
+"u39",
+"cv10",
+"u27",
+"u28",
+"cv11",
+{
+"part": "Real conversations",
 "sub": "Opinions, keeping a chat going, phone and messages"
 },
 "u30",
@@ -5963,7 +5976,7 @@
 "going to"
 ],
 [
-"voyager",
+"travailler",
 "verb"
 ]
 ],
@@ -7068,7 +7081,7 @@
 "why": "Vous forms end in -ez."
 },
 {
-"u": "u9",
+"u": "u12",
 "en": "I don't eat meat.",
 "frame": "Je ne mange pas ___ viande.",
 "ans": "de",
@@ -8876,7 +8889,7 @@
 },
 {
 "id": "fr-agree",
-"u": "u18",
+"u": "u17",
 "name": "Words that describe",
 "ans": [
 "grande",

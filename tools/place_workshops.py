@@ -10,7 +10,7 @@ for k, e in enumerate(units):
     for l in e['lessons']:
         for i in l['items']:
             for w in i['words']: met.add(w, k)
-src = (C.ROOT / f'lang/{lang}.js').read_text(encoding='utf-8'); order = re.findall(r"part:\s*[\"']([^\"']+)|[\"'](u\d+)[\"']", src[src.index('const PATH='):]); band = 'A1'; of = {}
+src = (C.ROOT / f'lang/{lang}.js').read_text(encoding='utf-8'); order = re.findall(r"part[\"']?:\s*[\"']([^\"']+)|[\"'](u\d+)[\"']", src[src.index('const PATH='):]); band = 'A1'; of = {}
 for part, u in order:
     m = re.match(r'(A1|A2|B1|B2|C1|C2)\b', part or '')
     if m: band = m.group(1)

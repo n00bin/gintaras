@@ -27,7 +27,7 @@ class Met:
     def add(self, w, k):
         if w not in self.at: self.at[w] = k; self.by.setdefault(w[:3], []).append(w)
     def since(self, w):
-        return self.at[w] if w in self.at else min((self.at[m] for m in self.by.get(w[:3], []) if same(w, m)), default=None)
+        return min((self.at[m] for m in self.by.get(w[:3], []) if same(w, m)), default=None)  # the first form of it that was taught, even when this form has a card of its own later
 def steps_of(lang): return RULES.get('units', {}).get(lang, {})
 def walk(path, lang, steps=None):
     """every break of a rule along this path: (rule, where, what)"""
