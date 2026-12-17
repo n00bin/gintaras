@@ -25,7 +25,7 @@ PAGE = next((a.split('=',1)[1] for a in sys.argv if a.startswith('--page=')), ''
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
 
-srv = socketserver.TCPServer(('127.0.0.1', 0), partial(Quiet, directory=ROOT))
+srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), partial(Quiet, directory=ROOT))
 threading.Thread(target=srv.serve_forever, daemon=True).start()
 URL = next((a.split('=',1)[1] for a in sys.argv if a.startswith('--url=')), 'http://127.0.0.1:%d/' % srv.server_address[1])   # --url= checks the live app
 
@@ -167,10 +167,11 @@ with sync_playwright() as p:
     earlier = lambda: set(pg.evaluate("""u=>{const ids=STEPS.filter(id=>UNIT_BY[id]&&!UNIT_BY[id].retire),out=[];for(const id of ids.slice(0,ids.indexOf(u)))unitItems(UNIT_BY[id]).forEach(i=>{S.items[i.id]={lvl:4,seen:true,intro:1,due:Date.now()+9e9,ok:5,bad:0,ivl:60};out.push(i.id);});save();return out;}""", units[0])) if ONLY_UNITS else set()
     taught = earlier()
     course(pg, taught, units, 'fresh')
-    # a learner who started with "Check my level" and missed half of the first unit
-    print('After Check my level (half of', units[0], 'missed)')
+    # a learner who started with "Check my level": a third of the first unit typed right, a third missed, a third never asked. (3.233) What was
+    # never asked counts as known and is asked first; what was missed has to be taught first
+    print('After Check my level (a third of', units[0], 'missed)')
     fresh(pg, 'Mark')
-    got = pg.evaluate("""u=>{const its=unitItems(UNIT_BY[u]),got={};its.forEach((i,k)=>{if(k%2===0)got[i.id]=1;});creditUnit(u,got);save();return Object.keys(got);}""", units[0])
+    got = pg.evaluate("""u=>{const its=unitItems(UNIT_BY[u]),got={};its.forEach((i,k)=>{if(k%3===0)got[i.id]=1;else if(k%3===1)got[i.id]=false;});creditUnit(u,got,true);save();return its.map(i=>i.id).filter(id=>got[id]!==false);}""", units[0])
     taught = set(got) | earlier()
     course(pg, taught, units[1:3], 'placed')
     # (Round 7) conversations, in path order with only the units before them taught: every word the other person uses that

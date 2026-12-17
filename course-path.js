@@ -27,10 +27,9 @@ if(S.coursePathSignature!==signature){
  const previous=Array.isArray(S.coursePathOrder)?S.coursePathOrder:originalSteps,index=S.placedTo||0,anchor=previous[index];
  // Preserve only access that the prior order actually allowed. Access is not completion or earned credit.
  const oldPlaced=id=>index>previous.indexOf(id),oldDone=id=>{
-  const row=rows.get(id);if(row)return studio.progress(row.unitId)?.complete===true;
+  const row=rows.get(id);if(oldPlaced(id))return true;if(row)return studio.progress(row.unitId)?.complete===true;
   const unit=UNIT_BY[id],conversation=CONV_BY[id];if(!unit&&!conversation)return false;
   const skills=!unit||!window.WordamiUnitSkills||WordamiUnitSkills.done(id);
-  if(oldPlaced(id))return skills;
   return conversation?convDone(id):skills&&unit.lessons.every(l=>l.speak||crowns(l.id)>=1)&&finOk(unit);
  };
  const oldStarted=id=>{const row=rows.get(id);return row?studio.started(row.unitId):CONV_BY[id]?!!(S.convs||{})[id]:!!UNIT_BY[id]?.lessons.some(l=>crowns(l.id)>0);};
@@ -55,7 +54,7 @@ function renderUnit(id,parent){
  const row=rows.get(id),done=status(id)?.complete===true,open=studio.isOpen(row.unitId),section=document.createElement('section');
  section.id='unit-'+id.replaceAll('.','-');section.className='unit'+(open?'':' locked')+(done?' done':'');section.dataset.curriculumUnit=row.unitId;section.dataset.required='true';
  const head=document.createElement('div');head.className='unit-head';const text=document.createElement('div'),label=document.createElement('span');label.className='eyebrow';label.textContent=row.band+' · Put it to use';
- const title=document.createElement('h2');title.textContent=row.title;const description=document.createElement('span');description.className='sub';description.textContent=done?'Everything in this unit is done':open?'New words, then reading, listening, speaking and writing':'Finish the unit before this one to open it';text.append(label,title,description);head.append(text);section.append(head);
+ const title=document.createElement('h2');title.textContent=row.title;const description=document.createElement('span');description.className='sub';description.textContent=done?'Everything in this unit is done':open?placed(id)?'You skipped past this one. Open it any time.':'New words, then reading, listening, speaking and writing':'Finish the unit before this one to open it';text.append(label,title,description);head.append(text);section.append(head);
  const button=document.createElement('button');button.type='button';button.className='lesson-row'+(done?' did':'');button.textContent=done?'Review this unit':open?'Open this unit':'Finish the unit before this one';button.disabled=!open;button.onclick=()=>studio.openUnit(row.unitId);section.append(button);parent.append(section);
 }
 window.WordamiCoursePath=Object.freeze({isUnit:id=>rows.has(id),done:id=>status(id)?.complete===true,started:id=>{const row=rows.get(id);return !!row&&studio.started(row.unitId);},title:id=>rows.get(id)?.title,canEnter:unitId=>stepUnlocked('course.'+unitId),renderUnit,units:()=>[...rows.values()].map(row=>({...row}))});
@@ -63,5 +62,6 @@ function refreshPath(){renderTree();renderBite();renderCatchUp();}
 window.addEventListener('wordami:curriculum-progress',refreshPath);
 window.addEventListener('wordami:practice-extensions-ready',refreshPath);
 window.addEventListener('wordami:practice',()=>{renderBite();renderCatchUp();});
+placeRepair();
 refreshPath();
 })();

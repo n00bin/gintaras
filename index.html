@@ -480,6 +480,8 @@ div.done:not(.unit){text-align:center;display:grid;gap:14px;padding-top:24px}
 @keyframes fadein{from{opacity:0}}
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom,0px));background:var(--fg);color:var(--bg);padding:10px 16px;border-radius:12px;font-weight:800;z-index:30;opacity:0;transition:opacity .25s;pointer-events:none;max-width:calc(100% - 32px)}
 .toast.show{opacity:1}
+/* (3.233) Undo could never be tapped: the pop-up lets every tap through to what is under it */
+.toast.show button{pointer-events:auto;min-height:44px;padding:0 10px;color:inherit}
 .confirm{display:grid;gap:10px;background:var(--bad-soft);border-radius:12px;padding:12px}
 .confirm[hidden]{display:none}
 
@@ -1255,9 +1257,9 @@ details.tipcard.tipmore{padding-top:12px;padding-bottom:12px}details.tipcard.tip
 /* APP_RELEASE is the version people see (1.0, 1.0.1 for fixes, 1.1 for new features, 2.0 for big changes).
    APP_VERSION is the build number behind it: raise it by one with every release, together with SHELL in sw.js.
    Add each release to CHANGELOG.md. */
-const APP_RELEASE='3.232';
-const APP_VERSION=304;
-const WHATS_NEW='The microphone hears you better. It tells you when to speak, keeps the words it caught, and takes what you said right.';
+const APP_RELEASE='3.233';
+const APP_VERSION=305;
+const WHATS_NEW='Reviews no longer show you a word you already learned and then ask for it. And the placement check now starts you where it says.';
 if(typeof document!=='undefined'){const v=document.getElementById('splash-v');if(v)v.textContent='Version '+APP_RELEASE;}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function norm(s){return s.toLowerCase().replace(/[.,!?;:"'¿¡]/g,'').replace(/\s+/g,' ').trim();}
@@ -1587,7 +1589,7 @@ const NO_REC={lvl:0,due:0,seen:false,ok:0,bad:0};
 function peek(id){return S.items[id]||NO_REC;}
 /* (Round 6) taught = had its New word card, or recalled right on a later day (level 2). Being seen (a tip, a placement
    question, a conversation, a game) is not being taught. */
-function taught(i){const r=peek(i.id);return !!(r.intro||(r.lvl||0)>=2);}
+function taught(i){const r=peek(i.id);return !!(r.intro||(r.lvl||0)>=2||r.cred===1&&!(r.bad>0));} /* (3.233) cred: a word of a unit you skipped by showing you know it: asked first, its New word card comes if you miss it */
 /* (Round 10) a word of this lesson, the first time through it, that has never been answered right: its New word card comes
    (again) in this lesson. A judge met Ačiū only in a tip: its card was "had" on an earlier visit, then it was tested cold. */
 function freshHere(i,l){if(!l||l.speak||!(l.items||[]).includes(i)||(S.lessons[l.id]||0)>0)return false;const r=peek(i.id);return !(r.ok>0)&&!((r.lvl||0)>=1);}
@@ -1639,7 +1641,10 @@ function rejudgeMisses(){if(!S||!S.items)return;
   Object.entries(S.items).forEach(([id,r])=>{const it=BYID[id];if(!it||!r||!r.missG||!(r.bad>0))return;
     const short=r.missT==='gaps'&&[...strip(r.missG)].filter(c=>/\p{L}/u.test(c)).length<[...strip(it.lt)].filter(c=>/\p{L}/u.test(c)).length;
     if(short||judgeAll(r.missG,answersFor(it),it.en).ok){r.bad--;delete r.missG;delete r.missT;if(!r.bad&&r.lapse)r.lapse=0;}});}
-function migrateLessons(){rejudgeMisses();if(!S||!S.lessons)return;COURSE.forEach(u=>u.lessons.forEach(l=>{if(!l.parts||S.lessons[l.id]>0)return;
+/* (3.233) Until now every sync dropped the mark that a word had had its New word card (and its step), so a review showed the
+   word and then asked for it. A word answered right in a lesson you have finished has been taught. */
+function repairMet(){if(!S||!S.items||!S.lessons)return;const part=S.lpart||{};Object.keys(S.items).forEach(id=>{const r=S.items[id],i=BYID[id];if(r&&!r.intro&&r.ok>0&&i&&i.lesson&&(S.lessons[i.lesson.id]>0||part[i.lesson.id]>0))r.intro=1;});}
+function migrateLessons(){rejudgeMisses();repairMet();placeRepair();if(!S||!S.lessons)return;COURSE.forEach(u=>u.lessons.forEach(l=>{if(!l.parts||S.lessons[l.id]>0)return;
   const n=Math.min(...l.parts.map(p=>S.lessons[p]||0));if(n>0)S.lessons[l.id]=n;}));}
 /* A Speak it lesson's crowns measure speaking instead: each word's speaking level (spk) goes up by one when you say it
    right (microphone, or rating yourself Good or Easy), at most once a day, and down by one when you rate it Hard. */
@@ -1660,11 +1665,13 @@ function convState(id){S.convs=S.convs||{};return S.convs[id]||(S.convs[id]={});
 function convDone(id){const c=(S.convs||{})[id];return !!(c&&(c.done||c.text||c.speak));}
 /* A conversation step is done once it's been written AND said out loud. */
 function convSpoken(id){const c=(S.convs||{})[id];return !!(c&&c.speak);}
-/* Steps before where the placement check put you count as done (S.placedTo = index in STEPS). */
+/* Steps before where the placement check put you count as done (S.placedTo = index in STEPS). (3.233) All of them: the units'
+   "Use it" activities, the workshops and the chats stay open if you want them, but nothing waits for them. They used to keep
+   the path (and Today) at the first unit after you were told you start further on. */
 const placed=id=>(S.placedTo||0)>STEPS.indexOf(id);
 /* (Round 11) speaking never locks anything: a conversation step is done once written, a unit once its lessons are (its Speak it
    lesson is extra practice, and so is Say it) */
-function stepDone(id){if(window.WordamiCoursePath?.isUnit(id))return WordamiCoursePath.done(id);const skills=!UNIT_BY[id]||!window.WordamiUnitSkills||WordamiUnitSkills.done(id);if(placed(id))return skills;return CONV_BY[id]?convDone(id):skills&&UNIT_BY[id].lessons.every(l=>l.speak||crowns(l.id)>=1)&&finOk(UNIT_BY[id]);}
+function stepDone(id){if(window.WordamiCoursePath?.isUnit(id))return placed(id)||WordamiCoursePath.done(id);if(placed(id))return true;const skills=!UNIT_BY[id]||!window.WordamiUnitSkills||WordamiUnitSkills.done(id);return CONV_BY[id]?convDone(id):skills&&UNIT_BY[id].lessons.every(l=>l.speak||crowns(l.id)>=1)&&finOk(UNIT_BY[id]);}
 function stepStarted(id){if(window.WordamiCoursePath?.isUnit(id))return WordamiCoursePath.started(id);return CONV_BY[id]?!!(S.convs||{})[id]:UNIT_BY[id].lessons.some(l=>crowns(l.id)>0);}
 function stepUnlocked(id){if((S.coursePathAccess||[]).includes(id))return true;const mc=CONV_BY[id];if(mc&&mc.after){const l=LESSON_BY[mc.after];return !l||crowns(l.id)>=1||!!(S.convs||{})[id]||placed(l.unit.id);}const k=STEPS.indexOf(id),previous=STEPS[k-1];return k<=0||stepDone(previous)||!!(UNIT_BY[previous]&&window.WordamiUnitSkills?.canContinue?.(previous)&&UNIT_BY[previous].lessons.every(l=>l.speak||crowns(l.id)>=1)&&finOk(UNIT_BY[previous]))||stepStarted(id);}
 function unitUnlocked(ui){return stepUnlocked(COURSE[ui].id);}
@@ -1839,11 +1846,11 @@ const calmStart=()=>{const u=UNIT_BY[STEPS[0]];return !!(u&&u.finale&&!finOk(u)&
 function tipLesson(u){return u.lessons.find(l=>l.id===u.tipAt)||u.lessons[0];}
 function tipSeen(u){return !!u&&crowns(tipLesson(u).id)>0;}
 function unitBand(u,ui,t){const unlocked=unitUnlocked(ui);const el=document.createElement('section');
-  const doneCount=u.lessons.filter(l=>crowns(l.id)>0).length;const done=u.lessons.every(l=>l.speak||crowns(l.id)>0)&&(!window.WordamiUnitSkills||WordamiUnitSkills.done(u.id))&&finOk(u);
+  const doneCount=u.lessons.filter(l=>crowns(l.id)>0).length;const done=u.lessons.every(l=>l.speak||crowns(l.id)>0)&&(!window.WordamiUnitSkills||WordamiUnitSkills.done(u.id))&&finOk(u)||placed(u.id),skipped=placed(u.id)&&!(window.WordamiUnitSkills?.done(u.id)!==false&&u.lessons.every(l=>l.speak||!onlyCredited(l)));
   const open=unlocked&&(!done||OPEN_UNITS.has(u.id));
   el.className='unit'+(unlocked?'':' locked')+(open?'':' folded')+(done?' done':'');el.id='unit-'+u.id;
   const skillProgress=window.WordamiUnitSkills?.summary(u.id)||{required:0,complete:0};const nL=u.lessons.filter(l=>!l.speak).length+skillProgress.required,spk=u.lessons.find(l=>l.speak),spkTodo=spk&&crowns(spk.id)<1;
-  const sub=!unlocked?nL+' lessons · finish '+esc(prevStepName(u.id))+' to unlock':done?'✓ All '+nL+' lessons done'+(spkTodo&&!u.finale?' · Speak it to try':''):(u.lessons.filter(l=>!l.speak&&crowns(l.id)>0).length+skillProgress.complete)+' of '+nL+' lessons done';
+  const sub=!unlocked?nL+' lessons · finish '+esc(prevStepName(u.id))+' to unlock':skipped?'✓ Skipped · open it any time':done?'✓ All '+nL+' lessons done'+(spkTodo&&!u.finale?' · Speak it to try':''):(u.lessons.filter(l=>!l.speak&&crowns(l.id)>0).length+skillProgress.complete)+' of '+nL+' lessons done';
   el.innerHTML='<div class="unit-head"'+(unlocked&&done?' role="button" tabindex="0" aria-expanded="'+open+'" data-fold':'')+'><div>'+(u.goal?'<span class="eyebrow">Unit '+(ui+1)+' · '+esc(u.title)+(u.gloss?' ('+esc(u.gloss)+')':'')+'</span><h2>'+esc(u.goal)+'</h2>'+(open&&u.promise?'<span class="promise">'+esc(u.promise)+'</span>':''):'<span class="eyebrow">Unit '+(ui+1)+' · '+esc(u.en)+'</span><h2>'+esc(u.title)+'</h2>')+'<span class="sub">'+sub+'</span></div>'+
     (unlocked?'<span class="head-btns"><button type="button" data-tip aria-expanded="false">Tip</button>'+(done?'<span class="chev" aria-hidden="true">'+(open?'▴':'▾')+'</span>':'')+'</span>':'')+'</div><div class="tip" hidden>'+(tipSeen(u)?u.tip:'<p class="note">This unit\'s tip comes with the lesson "'+esc(tipLesson(u).title)+'", once you have met the words in it.</p>')+'<button type="button" class="linkbtn" data-gram>📐 Grammar so far</button></div>'+(open?'<div class="lessons"></div>':'')+(unlocked&&done&&!u.finale&&bossItems(u).length>=5?'<button type="button" class="btn '+((S.checks||{})[u.id]?'ghost':'amber')+' boss" data-boss>⚔️ Unit check'+((S.checks||{})[u.id]?' · passed ✓ · play again':': beat the boss')+'</button>':'')+
     (canTestOut(u,ui)&&!u.finale?'<button type="button" class="btn ghost boss" data-testout>⏩ Know this already? Test out</button>':'');
@@ -2083,7 +2090,7 @@ function renderSpeakSet(){const m=spMode(),p=spkPref(),mic=!!(SR||CAN_REC);
     m==='later'?'Speaking cards wait in Say it later (on Practice) for today'+(p.mode?'. Tomorrow it\'s back to '+(p.mode==='mic'?'the microphone':'out loud'):'')+'. You keep learning by typing.':
     'You choose the first time a speaking card comes up. Speaking never locks a lesson or a unit.';}
 /* Next thing on the path: the first unfinished lesson or conversation, then lessons that are not yet mastered. */
-function nextLesson(){for(const id of STEPS){if(!stepUnlocked(id))continue;
+function nextLesson(){for(const id of STEPS){if(placed(id)||!stepUnlocked(id))continue;
     if(window.WordamiCoursePath?.isUnit(id)){if(!WordamiCoursePath.done(id))return {course:id};continue;}
     if(CONV_BY[id]){if(!stepDone(id))return {conv:id};continue;}
     const u=UNIT_BY[id];if(!u)continue;const ui=COURSE.indexOf(u);for(let li=0;li<u.lessons.length;li++){const l=u.lessons[li];if(lessonUnlocked(ui,li)&&crowns(l.id)<1&&!(l.speak&&(speakOff()||window.WordamiUnitSkills?.hasDeferred?.(u.id))))return l;
@@ -2118,7 +2125,7 @@ function renderBite(){rollDay();const d=dueNow().length;const l=nextLesson();con
   {const n=laterList().length;if(n&&!speakOff())$('#bite-note').textContent+=' 🎙️ '+n+' to say later, on Practice.';}}
 /* Lessons and conversations added behind where you already are (the course keeps growing): listed so nobody misses them. */
 function renderCatchUp(){const box=$('#catchup');if(!box)return;let far=-1;STEPS.forEach((id,i)=>{if(stepStarted(id))far=i;});
-  const missed=MINI.filter(c=>{const l=LESSON_BY[c.after],u=l.unit;return stepUnlocked(c.id)&&!stepStarted(c.id)&&(u.lessons.slice(u.lessons.indexOf(l)+1).some(x=>crowns(x.id)>0)||STEPS.indexOf(u.id)<far);}).map(c=>c.id)
+  const missed=MINI.filter(c=>{const l=LESSON_BY[c.after],u=l.unit;return !placed(u.id)&&stepUnlocked(c.id)&&!stepStarted(c.id)&&(u.lessons.slice(u.lessons.indexOf(l)+1).some(x=>crowns(x.id)>0)||STEPS.indexOf(u.id)<far);}).map(c=>c.id)
     .concat(STEPS.slice(0,Math.max(0,far)).filter(id=>!stepStarted(id)&&stepUnlocked(id)&&!placed(id)));box.hidden=!missed.length;if(!missed.length)return;
   const name=id=>window.WordamiCoursePath?.isUnit(id)?'📘 '+WordamiCoursePath.title(id):CONV_BY[id]?'💬 '+CONV_BY[id].title:'📘 '+(UNIT_BY[id]?.en||id);
   box.innerHTML='<span class="eyebrow">New since you passed</span><h2>'+missed.length+(missed.length===1?' new step':' new steps')+' behind you</h2><p class="note">These were added to the course after you went past them. They use words you already know.</p>'+
@@ -2129,7 +2136,9 @@ function renderCatchUp(){const box=$('#catchup');if(!box)return;let far=-1;STEPS
    ("I don't know" is fine). 3 of 4 passes the unit: its lessons count as done, the words you got right start at level 2
    and the rest at level 1, all due for review soon so nothing is taken on trust for long. The first unit missed is where you start. */
 const isFresh=()=>!S.lessonsDone&&!(S.placedTo>0)&&!S.placeDone;
-function renderPlaceCard(){const box=$('#place-card');if(!box)return;box.hidden=!isFresh();if(box.hidden)return;
+function renderPlaceCard(){const box=$('#place-card');if(!box)return;const back=isFresh()?null:placeBack();box.hidden=!isFresh()&&!back;if(box.hidden)return;
+  if(back){box.innerHTML='<span class="eyebrow">Your start: '+esc(back.start.en)+'</span><h2>Is it too hard?</h2><p class="note">Go back one unit, to “'+esc(back.to.en)+'”. You can do that again if you need to.</p><button type="button" class="btn ghost" id="btn-placeback">Go back to “'+esc(back.to.en)+'”</button><button type="button" class="linkbtn" id="btn-placeok">No, this is right for me</button>';
+    $('#btn-placeback').onclick=goBackUnit;$('#btn-placeok').onclick=()=>{S.placeOk=today();save();renderPlaceCard();};return;}
   box.innerHTML='<span class="eyebrow">Already know some '+esc(LANG.en)+'?</span><h2>Skip what you know</h2><p class="note">A quick check, unit by unit: type the '+esc(LANG.en)+' for a few words. Get 3 in every 4 right and that unit is done (testing out of one unit later is the same: 6 of 8). Tap “I don’t know” whenever you don’t; it stops where you need to start.</p><button type="button" class="btn ghost" id="btn-place">Take the check</button>';
   $('#btn-place').onclick=startPlace;}
 function startPlace(){const units=STEPS.filter(id=>UNIT_BY[id]&&!UNIT_BY[id].retire&&!stepDone(id));if(!units.length)return toast('You have finished every unit already');
@@ -2138,14 +2147,42 @@ function startPlace(){const units=STEPS.filter(id=>UNIT_BY[id]&&!UNIT_BY[id].ret
 /* After each unit's 4 words: passed, go on to the next unit; otherwise stop. Returns true when more questions were added. */
 function placeNext(){const P=Q.place;
   if(P.testout){if(P.right>=P.need&&!P.passed.length)P.passed.push(P.units[0]);return false;}
-  if(P.i>=0){if(P.right>=3)P.passed.push(P.units[P.i]);else return false;}
+  if(P.i>=0){if(P.right>=P.pass)P.passed.push(P.units[P.i]);else return false;}
   P.i++;P.right=0;if(P.i>=P.units.length)return false;
-  const its=sample(unitItems(UNIT_BY[P.units[P.i]]).filter(i=>i.lt.split(' ').length<=4),4);
+  /* four short ones; a unit of whole sentences gives its shortest (the Spanish check stopped at unit 50, with nothing short left to ask) */
+  const all=unitItems(UNIT_BY[P.units[P.i]]),wc=i=>i.lt.split(' ').length,short=all.filter(i=>wc(i)<=4),
+    its=sample(short.length>=4?short:all.slice().sort((a,b)=>wc(a)-wc(b)||a.lt.length-b.lt.length).slice(0,4),4);P.pass=Math.min(3,its.length);
   its.forEach(it=>Q.queue.push({type:'type',item:it}));Q.items=Q.items.concat(its);Q.total=Q.queue.length;return true;}
 /* A unit you've shown you know: its lessons count as done, and its words you hadn't learned yet start at level 1 (level 2 if you
    typed them right in the check), due over the next two days, so nothing is taken on trust for long. */
-function creditUnit(uid,got){const now=new Date();now.setHours(0,0,0,0);UNIT_BY[uid].lessons.forEach(l=>{S.lessons[l.id]=Math.max(1,S.lessons[l.id]||0);
-  l.items.forEach(it=>{const r=rec(it.id);if(r.lvl>0)return;r.seen=true;r.lvl=got[it.id]?2:1;r.up=today();r.due=now.getTime()+DAY*(got[it.id]?2:1);});});}
+function creditUnit(uid,got,known){const now=new Date();now.setHours(0,0,0,0);UNIT_BY[uid].lessons.forEach(l=>{S.lessons[l.id]=Math.max(1,S.lessons[l.id]||0);
+  l.items.forEach(it=>{const r=rec(it.id);if(r.lvl>0)return;r.seen=true;r.lvl=got[it.id]?2:1;if(known)r.cred=got[it.id]===false?2:1;r.up=today();r.due=now.getTime()+DAY*(got[it.id]?2:1);});});}
+/* (3.233) The words of skipped units come back a few a day, the units nearest your start first, instead of all at once: skipping 12
+   units made 300 words due the next day, and Today then offered nothing but reviews. A word missed in the check comes first. */
+const CRED_A_DAY=8;
+function spreadCredit(){const t0=new Date();t0.setHours(0,0,0,0);const at={};STEPS.forEach((id,k)=>{at[id]=k;});
+  ITEMS.filter(i=>{const r=S.items[i.id];return r&&r.cred&&!r.intro&&!(r.ok>0)&&!(r.bad>0)&&!i.unit.retire;}).map((i,n)=>({r:S.items[i.id],u:at[i.unit.id]??-1,n}))
+    .sort((a,b)=>b.u-a.u||(b.r.cred===2)-(a.r.cred===2)||a.r.lvl-b.r.lvl||a.n-b.n).forEach((x,k)=>{x.r.due=t0.getTime()+DAY*(1+Math.floor(k/CRED_A_DAY));});}
+/* a lesson that only counts as done because its unit was skipped: hardly any of its words has been taught or answered */
+const onlyCredited=l=>(S.lessons||{})[l.id]>0&&l.items.filter(i=>{const r=peek(i.id);return r.intro||r.ok>0||r.bad>0;}).length*2<l.items.length;
+/* once, for everyone placed before 3.233: their skipped words are marked and spread out */
+function placeRepair(){if(S.placeFix||!(S.placedTo>0)||typeof COURSE_V2!=='undefined'&&COURSE_V2&&!window.WordamiCoursePath)return;S.placeFix='3.233';
+  STEPS.slice(0,S.placedTo).forEach(id=>{const u=UNIT_BY[id];if(u)u.lessons.forEach(l=>{if(S.lessons[l.id]>0)l.items.forEach(i=>{const r=S.items[i.id];if(r&&r.lvl>0&&!r.intro&&!(r.ok>0)&&!(r.bad>0)&&!r.cred)r.cred=1;});});});
+  spreadCredit();save();}
+/* Placed too high? One unit back at a time, until a unit after the start is done. */
+function placeBack(){if(!S.placeDone||!(S.placedTo>0)||S.placeOk)return null;
+  const rest=STEPS.slice(S.placedTo).filter(id=>UNIT_BY[id]&&!UNIT_BY[id].retire),k=rest.findIndex(id=>!stepDone(id));if(k<0||k>1)return null;
+  const to=STEPS.slice(0,S.placedTo).filter(id=>UNIT_BY[id]&&!UNIT_BY[id].retire&&UNIT_BY[id].lessons.some(onlyCredited)).pop();return to?{start:UNIT_BY[rest[k]],to:UNIT_BY[to]}:null;}
+function goBackUnit(){const b=placeBack();if(!b)return;const was=JSON.stringify({items:S.items,lessons:S.lessons,placedTo:S.placedTo});
+  b.to.lessons.filter(onlyCredited).forEach(l=>{delete S.lessons[l.id];});
+  unitItems(b.to).forEach(i=>{const r=S.items[i.id];if(!r)return;if(!r.intro&&!(r.ok>0)&&!(r.bad>0))delete S.items[i.id];else delete r.cred;});
+  S.placedTo=STEPS.indexOf(b.to.id);S.placeAt=Date.now();save();renderAll();
+  undoToast('You now start at “'+b.to.en+'”',()=>{Object.assign(S,JSON.parse(was));S.placeAt=Date.now();save();renderAll();});}
+/* two copies of your progress: the placement changed last decides where you start, also after going back */
+window.placeMerge=function(a,b,out){const A=a.placeAt||0,B=b.placeAt||0;if(A===B)return;const n=A>B?a:b,o=A>B?b:a,N=n.items||{},O=o.items||{},hit=r=>!!r&&(r.intro||r.ok>0||r.bad>0);out.placedTo=n.placedTo||0;out.placeAt=n.placeAt;
+  STEPS.slice(n.placedTo||0,o.placedTo||0).forEach(id=>{const u=UNIT_BY[id];if(u)u.lessons.forEach(l=>{if(!((n.lessons||{})[l.id]>0)&&l.items.filter(i=>hit(O[i.id])).length*2<l.items.length)delete out.lessons[l.id];
+    l.items.forEach(i=>{if(!N[i.id]&&!hit(O[i.id]))delete out.items[i.id];});});});};
+window.repairMet=repairMet;
 /* Test out: a unit you've opened but not finished can be skipped by showing you know it: 8 of its words to type from the
    English, 6 right first time passes. One try per unit a day. The conversation after it is still yours to have. */
 const TEST_N=8,TEST_PASS=6;
@@ -2160,15 +2197,15 @@ function startTestOut(u){if(window.WordamiUnitSkills&&S.unitSkillTestout?.langua
     place:{units:[u.id],also:unitsBefore(u),i:0,right:0,got:{},passed:[],testout:true,need:Math.ceil(its.length*TEST_PASS/TEST_N)}};
   $('#sheet').hidden=false;document.body.style.overflow='hidden';renderStep();}
 function placeFinish(){const P=Q.place;$('#lcount').textContent=''; /* (Round 7) the results don't keep the last card's "3 of 4" */
-  if(P.testout){const u=UNIT_BY[P.units[0]],ok=P.passed.length>0;const skillPending=ok&&window.WordamiUnitSkills?.beginTestout([u.id,...(P.also||[])],P.got);if(ok&&!skillPending){creditUnit(u.id,P.got);(P.also||[]).forEach(id=>creditUnit(id,P.got));if((P.also||[]).length)S.placedTo=Math.max(S.placedTo||0,STEPS.indexOf(u.id));}save();
+  if(P.testout){const u=UNIT_BY[P.units[0]],ok=P.passed.length>0;const skillPending=ok&&window.WordamiUnitSkills?.beginTestout([u.id,...(P.also||[])],P.got);if(ok&&!skillPending){creditUnit(u.id,P.got,true);(P.also||[]).forEach(id=>creditUnit(id,P.got,true));if((P.also||[]).length){S.placedTo=Math.max(S.placedTo||0,STEPS.indexOf(u.id));S.placeAt=Date.now();}S.placeFix='3.233';spreadCredit();}save();
     $('#stage').innerHTML='<div class="done">'+mascot(ok?'cheer':'encourage','done-mascot')+'<h2>'+(skillPending?'Words passed. Next: use them.':ok?esc(u.en)+' tested out!':'Not this time')+'</h2><div class="tiles"><div class="tile"><strong class="num">'+P.right+' of '+(Q.total-(P.early||0))+'</strong><small>Right first time</small></div></div><p class="note">'+(P.early&&!ok?'Stopped early: '+P.need+' right wasn\'t possible any more. ':'')+
       (skillPending?'Finish the required reading, listening, writing and speaking tasks to complete this unit check. Your lessons have not been skipped yet.':ok?'Its lessons count as done. Its words come up in your reviews over the next few days, so anything you were unsure of comes back.':'You need '+P.need+'. The lessons will get you there, and you can test out again tomorrow.')+'</p></div>';
     $('#lbar').style.width='100%';const b=$('#btn-check');b.textContent=skillPending?'Continue to unit skills':'Continue';b.disabled=false;b.onclick=()=>{quit();if(skillPending)WordamiUnitSkills.continueTestout();};setFoot('');return;}
   const reach=P.units[P.passed.length]?STEPS.indexOf(P.units[P.passed.length]):STEPS.length;
-  P.passed.concat(P.passed.length?STEPS.filter((id,k)=>UNIT_BY[id]&&UNIT_BY[id].retire&&k<reach):[]).forEach(uid=>creditUnit(uid,P.got));
-  const stop=P.units[P.passed.length],started=Object.keys(S.lessons||{}).some(id=>S.lessons[id]>0);S.placeDone=today();if(P.passed.length)S.placedTo=Math.max(S.placedTo||0,stop?STEPS.indexOf(stop):STEPS.length);save();
-  $('#stage').innerHTML='<div class="done">'+mascot(P.passed.length?'cheer':'encourage','done-mascot')+'<h2>'+(P.passed.length?'You start at '+esc(stop?UNIT_BY[stop].en:'the end')+'!':started?'You carry on from '+esc(UNIT_BY[P.units[0]].en):'You start at the beginning')+'</h2><p class="note">'+
-    (P.passed.length?P.passed.length+' unit'+(P.passed.length===1?'':'s')+' skipped. Those words come up in your reviews over the next few days, so anything you were unsure of comes back.':started?'Everything you have done so far is kept. The lessons in '+esc(UNIT_BY[P.units[0]].en)+' are next.':'No problem: the course starts from zero, and goes at your pace.')+'</p></div>';
+  P.passed.concat(P.passed.length?STEPS.filter((id,k)=>UNIT_BY[id]&&UNIT_BY[id].retire&&k<reach):[]).forEach(uid=>creditUnit(uid,P.got,true));
+  const stop=P.units[P.passed.length],started=Object.keys(S.lessons||{}).some(id=>S.lessons[id]>0);S.placeDone=today();if(P.passed.length){S.placedTo=Math.max(S.placedTo||0,stop?STEPS.indexOf(stop):STEPS.length);S.placeAt=Date.now();S.placeFix='3.233';delete S.placeOk;spreadCredit();}save();
+  $('#stage').innerHTML='<div class="done">'+mascot(P.passed.length?'cheer':'encourage','done-mascot')+'<h2>'+(P.passed.length?stop?'You start at '+esc(UNIT_BY[stop].en)+'!':'You passed every unit!':started?'You carry on from '+esc(UNIT_BY[P.units[0]].en):'You start at the beginning')+'</h2><p class="note">'+
+    (P.passed.length?P.passed.length+' unit'+(P.passed.length===1?'':'s')+' skipped. A few of their words come up in your reviews each day, so anything you only half know gets caught. Is it too hard? You can go back a unit on the Learn page.':started?'Everything you have done so far is kept. The lessons in '+esc(UNIT_BY[P.units[0]].en)+' are next.':'No problem: the course starts from zero, and goes at your pace.')+'</p></div>';
   $('#lbar').style.width='100%';const btn=$('#btn-check');btn.textContent='Continue';btn.disabled=false;btn.onclick=quit;setFoot('');}
 function renderAll(){migrateLessons();personalise();renderTop();renderBite();renderCatchUp();renderPlaceCard();renderTree();renderPractice();renderProfile();if(typeof renderTalkIntro==='function')renderTalkIntro();}
 
@@ -2884,7 +2921,7 @@ function drawStep(){bossDraw();if(!Q)return;noteShown();stopHearing();Q.shownAt=
   const btn=$('#btn-check');btn.disabled=true;btn.textContent='Check';btn.onclick=check;
   const idk=$('#btn-idk');idk.hidden=true;
   /* a pass can't happen any more: the rest of that unit's words aren't asked */
-  if(Q.mode==='place'&&Q.idx>0&&Q.idx<Q.queue.length&&Q.place.right+(Q.queue.length-Q.idx)<(Q.place.testout?Q.place.need:3)){Q.place.early=(Q.place.early||0)+Q.queue.length-Q.idx;Q.queue.length=Q.idx;}
+  if(Q.mode==='place'&&Q.idx>0&&Q.idx<Q.queue.length&&Q.place.right+(Q.queue.length-Q.idx)<(Q.place.testout?Q.place.need:Q.place.pass)){Q.place.early=(Q.place.early||0)+Q.queue.length-Q.idx;Q.queue.length=Q.idx;}
   if(Q.idx>=Q.queue.length&&Q.mode==='place'&&placeNext())return renderStep();
   if(Q.idx>=Q.queue.length)return Q.mode==='place'?placeFinish():finish();
   keepPlace();

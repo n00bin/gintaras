@@ -26,6 +26,13 @@ const weekWhen=add=>weekAt(monday(),add);
 function msg(t,bad){const m=$('#auth-msg');if(!m)return;m.textContent=t||'';m.style.color=bad?'var(--bad)':'var(--muted)';}
 
 /* ---------- merge local and cloud progress ---------- */
+/* (3.233) The rest of a word's record: whether it has had its New word card, its step, what was last missed, and when it was last
+   recalled. These were dropped at every sync, so at every start a word learned yesterday was shown again as new and then asked.
+   They come from the copy answered last; a mark that the word was taught stays; each day's count goes with its day. */
+function wordDetails(x,y){const at=r=>Math.max(r.fs&&r.fs.t||0,r.badAt||0,r.recAt||0,r.at||0,...['up','recD','prodD','okD','badD','dD'].map(k=>Date.parse(r[k]||'')||0)),[n,o]=at(x)>=at(y)?[x,y]:[y,x],out={...o,...n};
+  ['missG','missT','missPick','badAt'].forEach(k=>{if(n[k]===undefined)delete out[k];});if(x.intro||y.intro)out.intro=1;
+  ['recD','prodD','badD','warmD'].forEach(k=>{const v=[x[k]||'',y[k]||''].sort().pop();if(v)out[k]=v;});
+  [['okD','okN'],['dD','dN'],['pcD','pcN']].forEach(([d,c])=>{const p=x[d]||'',q=y[d]||'';if(!p&&!q)return;out[d]=p>q?p:q;out[c]=p===q?Math.max(x[c]||0,y[c]||0):(p>q?x:y)[c]||0;});return out;}
 /* Field by field: counts take the larger, sets are joined, dated fields take the newer. Anything else (settings)
    comes from whichever copy is further along, so a new phone's blank defaults never replace your real ones. */
 function mergeState(a,b){if(window.upEpoch){a=window.upEpoch(a);b=window.upEpoch(b);}if(!a)return b;if(!b)return a;
@@ -37,14 +44,14 @@ function mergeState(a,b){if(window.upEpoch){a=window.upEpoch(a);b=window.upEpoch
   if((b.restWeek||'')>(a.restWeek||'')){out.restWeek=b.restWeek;out.restsUsed=b.restsUsed;}else if(b.restWeek===a.restWeek)out.restsUsed=Math.max(a.restsUsed||0,b.restsUsed||0);
   if(b.me&&(!a.me||(b.me.at||0)>(a.me.at||0)))out.me=b.me;out.lastDay=[a.lastDay||'',b.lastDay||''].sort().pop();
   out.typedSpk=Object.assign({},a.typedSpk||{},b.typedSpk||{});out.lessons={};new Set(Object.keys(a.lessons||{}).concat(Object.keys(b.lessons||{}))).forEach(k=>out.lessons[k]=Math.max((a.lessons||{})[k]||0,(b.lessons||{})[k]||0));
-  out.items={};new Set(Object.keys(a.items||{}).concat(Object.keys(b.items||{}))).forEach(k=>{const x=(a.items||{})[k],y=(b.items||{})[k];if(!x)out.items[k]=y;else if(!y)out.items[k]=x;else out.items[k]={lvl:Math.max(x.lvl,y.lvl),due:Math.max(x.due,y.due),seen:x.seen||y.seen,ok:Math.max(x.ok,y.ok),bad:Math.max(x.bad,y.bad)};if(x&&y){const up=[x.up||'',y.up||''].sort().pop();if(up)out.items[k].up=up;if(x.ease||y.ease)out.items[k].ease=Math.min(x.ease||2.5,y.ease||2.5);if(x.fs||y.fs)out.items[k].fs=!x.fs?y.fs:!y.fs?x.fs:(x.fs.t>=y.fs.t?x.fs:y.fs);if(x.ivl||y.ivl)out.items[k].ivl=Math.max(x.ivl||0,y.ivl||0);const ld=[x.lapseDay||'',y.lapseDay||''].sort().pop();if(ld){out.items[k].lapseDay=ld;out.items[k].lapse=Math.max(x.lapse||0,y.lapse||0);}const su=[x.spkUp||'',y.spkUp||''].sort().pop();if(su){out.items[k].spkUp=su;out.items[k].spk=Math.max(x.spk||0,y.spk||0);}
+  out.items={};new Set(Object.keys(a.items||{}).concat(Object.keys(b.items||{}))).forEach(k=>{const x=(a.items||{})[k],y=(b.items||{})[k];if(!x)out.items[k]=y;else if(!y)out.items[k]=x;else out.items[k]={...wordDetails(x,y),lvl:Math.max(x.lvl,y.lvl),due:Math.max(x.due,y.due),seen:x.seen||y.seen,ok:Math.max(x.ok,y.ok),bad:Math.max(x.bad,y.bad)};if(x&&y){const up=[x.up||'',y.up||''].sort().pop();if(up)out.items[k].up=up;if(x.ease||y.ease)out.items[k].ease=Math.min(x.ease||2.5,y.ease||2.5);if(x.fs||y.fs)out.items[k].fs=!x.fs?y.fs:!y.fs?x.fs:(x.fs.t>=y.fs.t?x.fs:y.fs);if(x.ivl||y.ivl)out.items[k].ivl=Math.max(x.ivl||0,y.ivl||0);const ld=[x.lapseDay||'',y.lapseDay||''].sort().pop();if(ld){out.items[k].lapseDay=ld;out.items[k].lapse=Math.max(x.lapse||0,y.lapse||0);}const su=[x.spkUp||'',y.spkUp||''].sort().pop();if(su){out.items[k].spkUp=su;out.items[k].spk=Math.max(x.spk||0,y.spk||0);}
     /* the copy with the newer review sets the word's schedule, so a word missed offline isn't pushed back by an older copy */
     if(x.fs&&y.fs&&x.fs.t!==y.fs.t){const n=x.fs.t>y.fs.t?x:y,o=out.items[k];o.lvl=n.lvl;o.due=n.due;if(n.ivl!=null)o.ivl=n.ivl;if(n.ease)o.ease=n.ease;else delete o.ease;}}});
-  if(a.placedTo||b.placedTo)out.placedTo=Math.max(a.placedTo||0,b.placedTo||0);
+  if(a.placedTo||b.placedTo)out.placedTo=Math.max(a.placedTo||0,b.placedTo||0);if(window.placeMerge)window.placeMerge(a,b,out);
   if(a.checks||b.checks)out.checks=Object.assign({},a.checks||{},b.checks||{});
   Object.keys(out.items).forEach(k=>{const v=out.items[k];if(v&&!v.seen&&!v.ok&&!v.bad&&!v.lvl&&!v.up)delete out.items[k];});delete out.time;
   out.replies={};new Set(Object.keys(a.replies||{}).concat(Object.keys(b.replies||{}))).forEach(k=>{const x=(a.replies||{})[k],y=(b.replies||{})[k];if(!x)out.replies[k]=y;else if(!y)out.replies[k]=x;else{out.replies[k]={lvl:Math.max(x.lvl,y.lvl),due:Math.max(x.due,y.due),ok:Math.max(x.ok||0,y.ok||0),bad:Math.max(x.bad||0,y.bad||0)};const up=[x.up||'',y.up||''].sort().pop();if(up)out.replies[k].up=up;if(x.fs||y.fs)out.replies[k].fs=!x.fs?y.fs:!y.fs?x.fs:(x.fs.t>=y.fs.t?x.fs:y.fs);if(x.ivl||y.ivl)out.replies[k].ivl=Math.max(x.ivl||0,y.ivl||0);}});
-  out.convs={};new Set(Object.keys(a.convs||{}).concat(Object.keys(b.convs||{}))).forEach(k=>{const x=(a.convs||{})[k]||{},y=(b.convs||{})[k]||{};out.convs[k]={};['done','text','speak','s2','s3'].forEach(m=>{const v=[x[m]||'',y[m]||''].sort().pop();if(v)out.convs[k][m]=v;});const ps=[...new Set((x.paths||[]).concat(y.paths||[]))];if(ps.length)out.convs[k].paths=ps;});
+  out.convs={};new Set(Object.keys(a.convs||{}).concat(Object.keys(b.convs||{}))).forEach(k=>{const x=(a.convs||{})[k]||{},y=(b.convs||{})[k]||{};out.convs[k]={};['done','text','speak','mic','aloud','s2','s3'].forEach(m=>{const v=[x[m]||'',y[m]||''].sort().pop();if(v)out.convs[k][m]=v;});const ps=[...new Set((x.paths||[]).concat(y.paths||[]))];if(ps.length)out.convs[k].paths=ps;});
   out.badges=Object.assign({},a.badges||{},b.badges||{});
   {const lk=(b.lookAt||0)>(a.lookAt||0)?b:a;if(lk.look){out.look=lk.look;out.lookAt=lk.lookAt;}}
   out.cando={};new Set(Object.keys(a.cando||{}).concat(Object.keys(b.cando||{}))).forEach(k=>out.cando[k]=[(a.cando||{})[k],(b.cando||{})[k]].filter(Boolean).sort()[0]);
@@ -75,7 +82,7 @@ let savePending=false,lastSaveFailed=false;
 window.cloudDirty=function(){if(quiet||!sb||!user||!booted)return;savePending=true;clearTimeout(saveTimer);saveTimer=setTimeout(cloudSave,1500);};
 /* Before saving, check whether another phone or tab saved since this one last did. If so, fold its progress in
    first (waiting until any open lesson is finished), so an older copy never writes over newer progress. */
-function adopt(state,at){quiet=true;window.S=mergeState(window.S,state);window.save();quiet=false;cloudAt=at;window.renderAll();}
+function adopt(state,at){quiet=true;window.S=mergeState(window.S,state);if(window.repairMet)window.repairMet();window.save();quiet=false;cloudAt=at;window.renderAll();}
 async function cloudSave(){if(!sb||!user||!window.S)return;
   try{const {data:c,error:e1}=await progRead('updated_at');if(e1)throw e1;
     if(c&&Date.parse(c.updated_at)!==Date.parse(cloudAt)){
