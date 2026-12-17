@@ -86,7 +86,8 @@ function open(id,callback){if(!bank.units[id]){home();return;}if(typeof callback
   const summary=n('section',null,'a1-panel');summary.append(n('h4','What you clarified'));for(const text of [spec.questions.find(q=>q[0]===round.question)?.[1],spec.replies[round.question],branch.detailModel]){const p=n('p',text);p.lang=LANG.code;summary.append(p);}const reflection=n('p',round.responseReview?.reflection||'');reflection.style.overflowWrap='anywhere';
   dialog.append(n('h3','Guided exchange self-reviewed'),n('p','You recorded a question, heard the selected partner reply, identified its meaning and recorded a response.'),n('p','These are guided practice records. Speech meaning, pronunciation and CEFR proficiency were not independently assessed.','a1-small'),summary,n('h4','Your improvement for next time'),reflection,b('Practise another exchange',()=>start(id),'a1-primary'));
  }
- dialog.append(b('Back to unit',()=>back(id)),b('Export guided exchange records',exportData));ui.announce();
+ const later=window.WordamiSkillsStudio?.canDefer?.(id,'clarify')?[b('Save speaking for later',()=>{WordamiSkillsStudio.defer(id,'clarify');returnTo=null;dialog.close();WordamiSkillsStudio.openUnit(id);})]:[];
+ dialog.append(...later,b('Back to unit',()=>back(id)),b('Export guided exchange records',exportData));ui.announce();
  });}
 ui.registerTopic({title:'Check and clarify · guided exchanges',open:home});
 window.WordamiInteractionPractice=Object.freeze({open,home,exportData,progress,catalogue:()=>Object.keys(bank.units).map(id=>({id,ready:ready(id),completed:unit(id).rounds.filter(r=>r.completedAt&&r.signature===signature(id)).length,scope:'guided_self_review',cefrLevel:null}))});

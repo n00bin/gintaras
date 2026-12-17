@@ -1257,9 +1257,9 @@ details.tipcard.tipmore{padding-top:12px;padding-bottom:12px}details.tipcard.tip
 /* APP_RELEASE is the version people see (1.0, 1.0.1 for fixes, 1.1 for new features, 2.0 for big changes).
    APP_VERSION is the build number behind it: raise it by one with every release, together with SHELL in sw.js.
    Add each release to CHANGELOG.md. */
-const APP_RELEASE='3.233';
-const APP_VERSION=305;
-const WHATS_NEW='Reviews no longer show you a word you already learned and then ask for it. And the placement check now starts you where it says.';
+const APP_RELEASE='3.234';
+const APP_VERSION=306;
+const WHATS_NEW='Workshops no longer hold you up: save the speaking for later, or carry on with the course. Spanish has a better order, with numbers and help first.';
 if(typeof document!=='undefined'){const v=document.getElementById('splash-v');if(v)v.textContent='Version '+APP_RELEASE;}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function norm(s){return s.toLowerCase().replace(/[.,!?;:"'¿¡]/g,'').replace(/\s+/g,' ').trim();}
@@ -1668,12 +1668,13 @@ function convSpoken(id){const c=(S.convs||{})[id];return !!(c&&c.speak);}
 /* Steps before where the placement check put you count as done (S.placedTo = index in STEPS). (3.233) All of them: the units'
    "Use it" activities, the workshops and the chats stay open if you want them, but nothing waits for them. They used to keep
    the path (and Today) at the first unit after you were told you start further on. */
-const placed=id=>(S.placedTo||0)>STEPS.indexOf(id);
+const placed=id=>(S.placedTo||0)>STEPS.indexOf(id)||!!S.placedSkip&&S.placedSkip.includes(id); /* placedSkip: skipped units that a new order moved to after your start */
 /* (Round 11) speaking never locks anything: a conversation step is done once written, a unit once its lessons are (its Speak it
    lesson is extra practice, and so is Say it) */
 function stepDone(id){if(window.WordamiCoursePath?.isUnit(id))return placed(id)||WordamiCoursePath.done(id);if(placed(id))return true;const skills=!UNIT_BY[id]||!window.WordamiUnitSkills||WordamiUnitSkills.done(id);return CONV_BY[id]?convDone(id):skills&&UNIT_BY[id].lessons.every(l=>l.speak||crowns(l.id)>=1)&&finOk(UNIT_BY[id]);}
 function stepStarted(id){if(window.WordamiCoursePath?.isUnit(id))return WordamiCoursePath.started(id);return CONV_BY[id]?!!(S.convs||{})[id]:UNIT_BY[id].lessons.some(l=>crowns(l.id)>0);}
-function stepUnlocked(id){if((S.coursePathAccess||[]).includes(id))return true;const mc=CONV_BY[id];if(mc&&mc.after){const l=LESSON_BY[mc.after];return !l||crowns(l.id)>=1||!!(S.convs||{})[id]||placed(l.unit.id);}const k=STEPS.indexOf(id),previous=STEPS[k-1];return k<=0||stepDone(previous)||!!(UNIT_BY[previous]&&window.WordamiUnitSkills?.canContinue?.(previous)&&UNIT_BY[previous].lessons.every(l=>l.speak||crowns(l.id)>=1)&&finOk(UNIT_BY[previous]))||stepStarted(id);}
+function stepUnlocked(id){if((S.coursePathAccess||[]).includes(id))return true;const mc=CONV_BY[id];if(mc&&mc.after){const l=LESSON_BY[mc.after];return !l||crowns(l.id)>=1||!!(S.convs||{})[id]||placed(l.unit.id);}/* (3.234) a workshop never holds the path up: what comes after it opens when the step before it is done */
+  let k=STEPS.indexOf(id);while(k>0&&window.WordamiCoursePath?.isUnit(STEPS[k-1]))k--;const previous=STEPS[k-1];return k<=0||stepDone(previous)||!!(UNIT_BY[previous]&&window.WordamiUnitSkills?.canContinue?.(previous)&&UNIT_BY[previous].lessons.every(l=>l.speak||crowns(l.id)>=1)&&finOk(UNIT_BY[previous]))||stepStarted(id);}
 function unitUnlocked(ui){return stepUnlocked(COURSE[ui].id);}
 function lessonUnlocked(ui,li){if(!unitUnlocked(ui))return false;if(li===0)return true;return crowns(COURSE[ui].lessons[li-1].id)>=1;}
 
@@ -1884,7 +1885,7 @@ function miniRow(c,fin){const open=stepUnlocked(c.id),st=(S.convs||{})[c.id]||{}
   el.innerHTML='<span class="ring" style="--p:'+(done?100:0)+'"><b class="num">'+(done?'✓':fin?'☕':'💬')+'</b></span><span class="t"><strong>'+esc(fin?fin.title:c.title)+'</strong><small>'+(fin?esc(fin.sub)+(done?' · done':open?', only words you know':' · opens after the lesson above'):open?'A first short chat with '+esc(c.cast.map(p=>p.name).join(' and '))+', only words you know':'Opens after the lesson above')+'</small></span>'+
     '<span class="mini-btns"><button type="button" class="btn '+(done?'ghost':'amber')+'" data-conv="text"'+(open?'':' disabled')+'>'+(done?'✓ ':'')+'✍️ Write</button><button type="button" class="btn ghost" data-conv="speak"'+(open&&done?'':' disabled')+'>'+(st.speak?'✓ ':'')+'🎙️ Say</button></span>';
   el.querySelectorAll('[data-conv]').forEach(b=>b.onclick=e=>{e.stopPropagation();startConv(c.id,b.dataset.conv);});return el;}
-function prevStepName(id){const p=STEPS[STEPS.indexOf(id)-1];return !p?'':window.WordamiCoursePath?.isUnit(p)?WordamiCoursePath.title(p):CONV_BY[p]?'the conversation "'+CONV_BY[p].title+'"':UNIT_BY[p].en;}
+function prevStepName(id){let k=STEPS.indexOf(id)-1;while(k>0&&window.WordamiCoursePath?.isUnit(STEPS[k]))k--;const p=STEPS[k];return !p?'':window.WordamiCoursePath?.isUnit(p)?WordamiCoursePath.title(p):CONV_BY[p]?'the conversation "'+CONV_BY[p].title+'"':UNIT_BY[p].en;}
 
 /* ===================== RENDER: PRACTICE / PROFILE ===================== */
 /* Every conversation you have reached, in path order, with its stars and its Write it / Say it buttons, so you can
@@ -1900,11 +1901,13 @@ function renderConvList(){const box=$('#cv-list');if(!box)return;let n=0;
       :'<p class="note">Your first chat opens '+(MINI.length?'after the lesson "'+esc(LESSON_BY[MINI[0].after].title)+'" in '+esc(LESSON_BY[MINI[0].after].unit.en):'once you finish '+(()=>{const k=STEPS.findIndex(id=>CONV_BY[id]),u=k>0&&UNIT_BY[STEPS[k-1]];return u?esc(u.en):'the first units';})())+'. Once you reach one, it stays here so you can replay it any time.</p>');
   box.querySelectorAll('[data-cvl]').forEach(b=>b.onclick=()=>startConv(b.dataset.id,b.dataset.cvl));}
 /* (Round 11) Say it later: the speaking you saved while you couldn't talk, said whenever you can. Nothing waits on it. */
-function renderSayLater(){const box=$('#saylater');if(!box)return;const L=laterList(),its=L.filter(k=>k[0]==='i').map(k=>BYID[k.slice(2)]),cvs=L.filter(k=>k[0]==='c').map(k=>CONV_BY[k.slice(2)]);
+function renderSayLater(){const box=$('#saylater');if(!box)return;const L=laterList(),its=L.filter(k=>k[0]==='i').map(k=>BYID[k.slice(2)]),cvs=L.filter(k=>k[0]==='c').map(k=>CONV_BY[k.slice(2)]),wss=L.filter(k=>k[0]==='w').map(k=>k.slice(2));
   box.hidden=!L.length;if(!L.length)return;
-  box.innerHTML='<span class="eyebrow">Speaking</span><h2>🎙️ Say it later · <span class="num">'+[its.length?its.length+(its.length===1?' word':' words'):'',cvs.length?cvs.length+(cvs.length===1?' conversation':' conversations'):''].filter(Boolean).join(' and ')+'</span> to say</h2><p class="note">What you saved while you couldn\'t talk. Say '+(L.length===1?'it':'them')+' whenever you can: saying it is how a word gets from your head to your mouth. Nothing is locked meanwhile.</p>'+
+  box.innerHTML='<span class="eyebrow">Speaking</span><h2>🎙️ Say it later · <span class="num">'+[its.length?its.length+(its.length===1?' word':' words'):'',cvs.length?cvs.length+(cvs.length===1?' conversation':' conversations'):'',wss.length?wss.length+(wss.length===1?' workshop':' workshops'):''].filter(Boolean).join(', ').replace(/, ([^,]*)$/,' and $1')+'</span> to say</h2><p class="note">What you saved while you couldn\'t talk. Say '+(L.length===1?'it':'them')+' whenever you can: saying it is how a word gets from your head to your mouth. Nothing is locked meanwhile.</p>'+
     (its.length?'<p class="note later-words">'+its.slice(0,8).map(i=>'<b lang="'+LANG.code+'">'+esc(i.lt)+'</b>').join(' · ')+(its.length>8?' and '+(its.length-8)+' more':'')+'</p><button type="button" class="btn amber" id="btn-later">Say '+(its.length===1?'it':its.length>10?'10 of them':'these '+its.length)+' now</button>':'')+
-    cvs.map(c=>'<button type="button" class="btn ghost" data-later-cv="'+c.id+'">💬 Say "'+esc(c.title)+'"</button>').join('');
+    cvs.map(c=>'<button type="button" class="btn ghost" data-later-cv="'+c.id+'">💬 Say "'+esc(c.title)+'"</button>').join('')+
+    wss.map(id=>'<button type="button" class="btn ghost" data-later-ws="'+id+'">🎙️ The speaking in "'+esc(WordamiCoursePath.title('course.'+id))+'"</button>').join('');
+  box.querySelectorAll('[data-later-ws]').forEach(x=>x.onclick=()=>WordamiSkillsStudio.openUnit(x.dataset.laterWs));
   const b=$('#btn-later');if(b)b.onclick=startSayLater;
   box.querySelectorAll('[data-later-cv]').forEach(x=>x.onclick=()=>startConv(x.dataset.laterCv,'speak'));}
 function startSayLater(){const its=laterList().filter(k=>k[0]==='i').map(k=>BYID[k.slice(2)]).slice(0,10);if(!its.length)return;personalise();
@@ -2090,13 +2093,16 @@ function renderSpeakSet(){const m=spMode(),p=spkPref(),mic=!!(SR||CAN_REC);
     m==='later'?'Speaking cards wait in Say it later (on Practice) for today'+(p.mode?'. Tomorrow it\'s back to '+(p.mode==='mic'?'the microphone':'out loud'):'')+'. You keep learning by typing.':
     'You choose the first time a speaking card comes up. Speaking never locks a lesson or a unit.';}
 /* Next thing on the path: the first unfinished lesson or conversation, then lessons that are not yet mastered. */
+/* (3.234) a workshop you put off ("Not now") is offered again after a week; one with only its speaking left waits in Say it later */
+const courseWaits=id=>WordamiCoursePath.speakingLater?.(id)===true||((S.courseLater||{})[id]||0)>Date.now()-7*864e5;
 function nextLesson(){for(const id of STEPS){if(placed(id)||!stepUnlocked(id))continue;
-    if(window.WordamiCoursePath?.isUnit(id)){if(!WordamiCoursePath.done(id))return {course:id};continue;}
+    if(window.WordamiCoursePath?.isUnit(id)){if(!WordamiCoursePath.done(id)&&!courseWaits(id))return {course:id};continue;}
     if(CONV_BY[id]){if(!stepDone(id))return {conv:id};continue;}
     const u=UNIT_BY[id];if(!u)continue;const ui=COURSE.indexOf(u);for(let li=0;li<u.lessons.length;li++){const l=u.lessons[li];if(lessonUnlocked(ui,li)&&crowns(l.id)<1&&!(l.speak&&(speakOff()||window.WordamiUnitSkills?.hasDeferred?.(u.id))))return l;
       /* (Round 11) a mini chat comes straight after its lesson, unless you've already gone on to the next one */
       const mc=MINI.find(c=>c.after===l.id),nx=u.lessons[li+1];if(mc&&crowns(l.id)>=1&&!convDone(mc.id)&&!(nx&&crowns(nx.id)>0))return {conv:mc.id};}
     if(typeof window.WordamiUnitSkills?.canContinue==='function'&&!WordamiUnitSkills.canContinue(u.id)&&u.lessons.every(l=>l.speak||crowns(l.id)>=1)){const entry=WordamiUnitSkills.entries(u.id).find(e=>!WordamiActivities.status(e.activityId).finished||!WordamiActivities.status(e.activityId+'-speaking').finished&&!WordamiUnitSkills.isSpeakingDeferred(e.activityId));if(entry)return {application:entry.activityId};}}
+  for(const id of STEPS)if(window.WordamiCoursePath?.isUnit(id)&&!placed(id)&&stepUnlocked(id)&&!WordamiCoursePath.done(id)&&!WordamiCoursePath.speakingLater(id))return {course:id};
   for(let ui=0;ui<COURSE.length;ui++)for(let li=0;li<COURSE[ui].lessons.length;li++){const l=COURSE[ui].lessons[li];if(lessonUnlocked(ui,li)&&crowns(l.id)<5)return l;}return null;}
 function renderBite(){rollDay();const d=dueNow().length;const l=nextLesson();const b=$('#btn-bite');const b2=$('#btn-bite2');b2.hidden=true;const P=PACES[S.pace]||PACES.m10;
   const planDone=goalMet();
@@ -2108,7 +2114,8 @@ function renderBite(){rollDay();const d=dueNow().length;const l=nextLesson();con
   else if(d>=1&&(d>=10||S.reviewDay!==today()||happyHour())){const n=Math.min(d,10);$('#bite-title').textContent='Review '+n+' word'+(n===1?'':'s');
     $('#bite-note').textContent=(happyHour()?'Happy hour: reviews count double right now. ':'')+(d>10?d+' words are due, so this is one round of 10. ':'')+'These are about to slip. A quick review keeps them, then the next lesson is waiting.';b.textContent='Start review';b.onclick=()=>startReview(false);
     if(l&&!l.conv&&d<30){b2.hidden=false;b2.textContent='Learn something new instead';b2.onclick=()=>startNext(l);}}
-  else if(l&&(l.course||l.application)){const title=l.course?WordamiCoursePath.title(l.course):WordamiActivities.definition(l.application)?.title;$('#bite-title').textContent='Put it to use: '+(title||'your next activity');$('#bite-note').textContent='Practise the language in reading, listening, writing and conversation. Your saved work is kept when you return.';b.textContent='Continue';b.onclick=()=>startNext(l);}
+  else if(l&&(l.course||l.application)){const title=l.course?WordamiCoursePath.title(l.course):WordamiActivities.definition(l.application)?.title;$('#bite-title').textContent='Put it to use: '+(title||'your next activity');$('#bite-note').textContent=l.course?'A workshop: read, listen, speak and write with what you have learned. Do it in one go or in parts, or carry on with the course and come back to it.':'Practise the language in reading, listening, writing and conversation. Your saved work is kept when you return.';b.textContent='Continue';b.onclick=()=>startNext(l);
+    if(l.course){b2.hidden=false;b2.textContent='Not now, carry on with the course';b2.onclick=()=>{S.courseLater=S.courseLater||{};S.courseLater[l.course]=Date.now();save();renderAll();undoToast('It waits on the path. Today asks again in a week',()=>{delete S.courseLater[l.course];save();renderAll();});};}}
   else if(l&&l.conv){const c=CONV_BY[l.conv],w=convDone(c.id);$('#bite-title').textContent=(w?'Say it: ':'Conversation: ')+c.title;
     $('#bite-note').textContent=w?'You wrote this one. Say the same conversation out loud too, for the Spoken star.':'Chat with '+c.cast.map(p=>p.name).join(' and ')+' in '+LANG.en+'. New words are underlined. Write it, like texting. Then, if you can speak, Say it out loud too.';
     b.textContent=w?'Say it':'Start conversation';b.onclick=()=>startConv(c.id,w?'speak':'text');
@@ -2126,9 +2133,9 @@ function renderBite(){rollDay();const d=dueNow().length;const l=nextLesson();con
 /* Lessons and conversations added behind where you already are (the course keeps growing): listed so nobody misses them. */
 function renderCatchUp(){const box=$('#catchup');if(!box)return;let far=-1;STEPS.forEach((id,i)=>{if(stepStarted(id))far=i;});
   const missed=MINI.filter(c=>{const l=LESSON_BY[c.after],u=l.unit;return !placed(u.id)&&stepUnlocked(c.id)&&!stepStarted(c.id)&&(u.lessons.slice(u.lessons.indexOf(l)+1).some(x=>crowns(x.id)>0)||STEPS.indexOf(u.id)<far);}).map(c=>c.id)
-    .concat(STEPS.slice(0,Math.max(0,far)).filter(id=>!stepStarted(id)&&stepUnlocked(id)&&!placed(id)));box.hidden=!missed.length;if(!missed.length)return;
+    .concat(STEPS.slice(0,Math.max(0,far)).filter(id=>!stepStarted(id)&&stepUnlocked(id)&&!placed(id)&&!window.WordamiCoursePath?.isUnit(id)));box.hidden=!missed.length;if(!missed.length)return;
   const name=id=>window.WordamiCoursePath?.isUnit(id)?'📘 '+WordamiCoursePath.title(id):CONV_BY[id]?'💬 '+CONV_BY[id].title:'📘 '+(UNIT_BY[id]?.en||id);
-  box.innerHTML='<span class="eyebrow">New since you passed</span><h2>'+missed.length+(missed.length===1?' new step':' new steps')+' behind you</h2><p class="note">These were added to the course after you went past them. They use words you already know.</p>'+
+  box.innerHTML='<span class="eyebrow">Earlier on the path</span><h2>'+missed.length+(missed.length===1?' step':' steps')+' you have not done yet</h2><p class="note">The order of the course changed, or these were added after you went past them.</p>'+
     missed.slice(0,4).map(id=>'<button type="button" class="btn ghost" data-catch="'+id+'">'+esc(name(id))+'</button>').join('')+(missed.length>4?'<p class="note">…and '+(missed.length-4)+' more on the path.</p>':'');
   box.querySelectorAll('[data-catch]').forEach(b=>b.onclick=()=>{const id=b.dataset.catch;if(window.WordamiCoursePath?.isUnit(id))startNext({course:id});else if(CONV_BY[id])startConv(id);else if(UNIT_BY[id]){const l=UNIT_BY[id].lessons.find(x=>crowns(x.id)<1)||UNIT_BY[id].lessons[0];startLesson(l);}});}
 /* ===================== PLACEMENT CHECK ===================== */
@@ -2179,7 +2186,7 @@ function goBackUnit(){const b=placeBack();if(!b)return;const was=JSON.stringify(
   S.placedTo=STEPS.indexOf(b.to.id);S.placeAt=Date.now();save();renderAll();
   undoToast('You now start at “'+b.to.en+'”',()=>{Object.assign(S,JSON.parse(was));S.placeAt=Date.now();save();renderAll();});}
 /* two copies of your progress: the placement changed last decides where you start, also after going back */
-window.placeMerge=function(a,b,out){const A=a.placeAt||0,B=b.placeAt||0;if(A===B)return;const n=A>B?a:b,o=A>B?b:a,N=n.items||{},O=o.items||{},hit=r=>!!r&&(r.intro||r.ok>0||r.bad>0);out.placedTo=n.placedTo||0;out.placeAt=n.placeAt;
+window.placeMerge=function(a,b,out){const A=a.placeAt||0,B=b.placeAt||0;if(A===B)return;const n=A>B?a:b,o=A>B?b:a,N=n.items||{},O=o.items||{},hit=r=>!!r&&(r.intro||r.ok>0||r.bad>0);out.placedTo=n.placedTo||0;out.placeAt=n.placeAt;if(n.placedSkip)out.placedSkip=n.placedSkip;else delete out.placedSkip;
   STEPS.slice(n.placedTo||0,o.placedTo||0).forEach(id=>{const u=UNIT_BY[id];if(u)u.lessons.forEach(l=>{if(!((n.lessons||{})[l.id]>0)&&l.items.filter(i=>hit(O[i.id])).length*2<l.items.length)delete out.lessons[l.id];
     l.items.forEach(i=>{if(!N[i.id]&&!hit(O[i.id]))delete out.items[i.id];});});});};
 window.repairMet=repairMet;
@@ -2404,7 +2411,7 @@ function micOn(){return spMode()==='mic'&&!!SR&&!SR_BAD;}
 /* how long the pause is to say it out loud: longer for a longer line, 2 to 5 seconds */
 function sayPause(lt){const n=String(lt||'').split(/\s+/).filter(Boolean).length;return Math.min(6,Math.max(4,3.4+n*0.6))*(window.SAY_PAUSE||1);}
 /* Say it later: speaking saved while you couldn't speak, 'i:<card id>' or 'c:<conversation id>', oldest first */
-function laterList(){const L=S.sayLater||{};return Object.keys(L).filter(k=>k[0]==='i'?!!BYID[k.slice(2)]&&!BYID[k.slice(2)].me:!!CONV_BY[k.slice(2)]).sort((a,b)=>L[a]-L[b]);}
+function laterList(){const L=S.sayLater||{};return Object.keys(L).filter(k=>k[0]==='i'?!!BYID[k.slice(2)]&&!BYID[k.slice(2)].me:k[0]==='w'?!!window.WordamiCoursePath?.isUnit('course.'+k.slice(2)):!!CONV_BY[k.slice(2)]).sort((a,b)=>L[a]-L[b]);}
 function laterAdd(k){S.sayLater=S.sayLater||{};if(!S.sayLater[k])S.sayLater[k]=Date.now();}
 function laterDel(k){if(S.sayLater&&S.sayLater[k])delete S.sayLater[k];}
 /* asked once, the first time speaking comes up (and again after "not now" when you go to say something) */

@@ -48,6 +48,8 @@ function mergeState(a,b){if(window.upEpoch){a=window.upEpoch(a);b=window.upEpoch
     /* the copy with the newer review sets the word's schedule, so a word missed offline isn't pushed back by an older copy */
     if(x.fs&&y.fs&&x.fs.t!==y.fs.t){const n=x.fs.t>y.fs.t?x:y,o=out.items[k];o.lvl=n.lvl;o.due=n.due;if(n.ivl!=null)o.ivl=n.ivl;if(n.ease)o.ease=n.ease;else delete o.ease;}}});
   if(a.placedTo||b.placedTo)out.placedTo=Math.max(a.placedTo||0,b.placedTo||0);if(window.placeMerge)window.placeMerge(a,b,out);
+  if(a.coursePathAccess||b.coursePathAccess)out.coursePathAccess=[...new Set([...(a.coursePathAccess||[]),...(b.coursePathAccess||[])])];
+  if(a.courseLater||b.courseLater)out.courseLater=Object.assign({},a.courseLater||{},b.courseLater||{});
   if(a.checks||b.checks)out.checks=Object.assign({},a.checks||{},b.checks||{});
   Object.keys(out.items).forEach(k=>{const v=out.items[k];if(v&&!v.seen&&!v.ok&&!v.bad&&!v.lvl&&!v.up)delete out.items[k];});delete out.time;
   out.replies={};new Set(Object.keys(a.replies||{}).concat(Object.keys(b.replies||{}))).forEach(k=>{const x=(a.replies||{})[k],y=(b.replies||{})[k];if(!x)out.replies[k]=y;else if(!y)out.replies[k]=x;else{out.replies[k]={lvl:Math.max(x.lvl,y.lvl),due:Math.max(x.due,y.due),ok:Math.max(x.ok||0,y.ok||0),bad:Math.max(x.bad||0,y.bad||0)};const up=[x.up||'',y.up||''].sort().pop();if(up)out.replies[k].up=up;if(x.fs||y.fs)out.replies[k].fs=!x.fs?y.fs:!y.fs?x.fs:(x.fs.t>=y.fs.t?x.fs:y.fs);if(x.ivl||y.ivl)out.replies[k].ivl=Math.max(x.ivl||0,y.ivl||0);}});
@@ -82,7 +84,7 @@ let savePending=false,lastSaveFailed=false;
 window.cloudDirty=function(){if(quiet||!sb||!user||!booted)return;savePending=true;clearTimeout(saveTimer);saveTimer=setTimeout(cloudSave,1500);};
 /* Before saving, check whether another phone or tab saved since this one last did. If so, fold its progress in
    first (waiting until any open lesson is finished), so an older copy never writes over newer progress. */
-function adopt(state,at){quiet=true;window.S=mergeState(window.S,state);if(window.repairMet)window.repairMet();window.save();quiet=false;cloudAt=at;window.renderAll();}
+function adopt(state,at){quiet=true;if(window.WordamiCoursePath?.modern)state=WordamiCoursePath.modern(state);window.S=mergeState(window.S,state);if(window.repairMet)window.repairMet();window.save();quiet=false;cloudAt=at;window.renderAll();}
 async function cloudSave(){if(!sb||!user||!window.S)return;
   try{const {data:c,error:e1}=await progRead('updated_at');if(e1)throw e1;
     if(c&&Date.parse(c.updated_at)!==Date.parse(cloudAt)){

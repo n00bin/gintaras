@@ -5441,102 +5441,33 @@ COURSE.push(...[
 // END SPANISH UNITS
 /* The learning path: parts, units in teaching order, and a conversation every couple of units. */
 const PATH=[
-  {
-    "part": "First words",
-    "sub": "Sounds, greetings and help when you get stuck"
-  },
-  "u0",
-  "u1",
-  "cv1",
-  "u21",
-  "cv16",
-  {
-    "part": "Build your own sentences",
-    "sub": "Who you are, where you are, actions and questions"
-  },
-  "u22",
-  "u23",
-  "u24",
-  "u25",
-  "cv2",
-  {
-    "part": "Numbers, time and my day",
-    "sub": "Count, tell the time and describe a routine"
-  },
-  "u2",
-  "u5",
-  "u26",
-  "cv3",
-  {
-    "part": "Food and drink",
-    "sub": "Say what you eat and order a meal"
-  },
-  "u3",
-  "u15",
-  "cv4",
-  {
-    "part": "Getting around",
-    "sub": "Find places, travel, shop and choose clothes"
-  },
-  "u4",
-  "u14",
-  "cv5",
-  "u7",
-  "u16",
-  "cv6",
-  "u28",
-  "cv7",
-  {
-    "part": "People and things",
-    "sub": "Family, home, descriptions, feelings and work"
-  },
-  "u6",
-  "u30",
-  "u29",
-  "u9",
-  "u31",
-  "cv8",
-  {
-    "part": "Plans and the future",
-    "sub": "Interests, what you can do, invitations and dates"
-  },
-  "u8",
-  "u32",
-  "u33",
-  "u18",
-  "cv9",
-  {
-    "part": "Tell your story",
-    "sub": "Connect ideas, talk about yesterday and give background"
-  },
-  "u41",
-  "u34",
-  "u35",
-  "cv10",
-  {
-    "part": "Travel and getting help",
-    "sub": "Hotels, journeys and explaining a problem"
-  },
-  "u13",
-  "cv11",
-  "u10",
-  "u36",
-  "cv12",
-  {
-    "part": "Real conversations",
-    "sub": "Share opinions, keep talking and stay in touch"
-  },
-  "u37",
-  "u38",
-  "u39",
-  "cv14",
-  {
-    "part": "More of Mexico",
-    "sub": "Animals, food, culture and one final conversation"
-  },
-  "u11",
-  "u12",
-  "cv13"
+ /* (3.234) the ten steps of docs/COURSE-RULES.md, the same in every language; tools/check_course_rules.py checks them */
+ {part:'Say hello and get unstuck',sub:'Greetings, help when you get stuck, and one to ten'},
+ 'u0','u1','cv1','u21','u901','cv16',
+ {part:'Say who you are',sub:'I am, I live, I work, I speak'},
+ 'u22','u23',
+ {part:'Get what you need',sub:'I want, I have, I need and I can'},
+ 'u25','u32',
+ {part:'Ask and get around',sub:'Questions, places, directions, buses and prices'},
+ 'u24','cv2','u4','u14','cv5','u7','u902','u41',
+ {part:'Make a plan',sub:'Bigger numbers, days, the time, and what you are going to do'},
+ 'u2','u5','u33',
+ {part:'Talk about your life',sub:'Your day, and what you like'},
+ 'u26','cv3','u8',
+ {part:'Your people and home',sub:'Family, your home, describing people, and work'},
+ 'u6','u30','u29','u31','cv8',
+ {part:'Food and shopping',sub:'Food, ordering a meal, paying, clothes and colours'},
+ 'u3','u15','cv4','u16','cv6','u28','cv7',
+ {part:'Yesterday and tomorrow',sub:'Dates, what happened, and telling a story'},
+ 'u18','cv9','u34','u35','cv10',
+ {part:'Trouble and weather',sub:'The weather, what hurts, and getting help'},
+ 'u9','u36','cv12',
+ {part:'Hotels and travel',sub:'Checking in, journeys and tickets'},
+ 'u13','cv11','u10',
+ {part:'Real conversations',sub:'Share opinions, keep talking and stay in touch'},
+ 'u37','u38','u39','cv14',
+ {part:'More of Mexico',sub:'Animals, food, culture and one final conversation'},
+ 'u11','u12','cv13',
 ];
 /* BEGIN ES CEFR PATH: the new units go after the course so far. */
 PATH.push({part:'A1 · More everyday Spanish',sub:'Describing words, the body, home, food, things you carry and what you do'},
@@ -5954,8 +5885,19 @@ PATH.push({part:'A1 · More everyday Spanish',sub:'Describing words, the body, h
  'u405',
  'u406');
 /* END ES CEFR PATH */
-const RESHAPE={};
-(()=>{const U={};COURSE.forEach(u=>{U[u.id]=u;});COURSE.length=0;PATH.forEach(p=>{if(typeof p==='string'&&U[p])COURSE.push(U[p]);});})();
+/* (3.234) Units regrouped for the ten steps. A lesson keeps its id wherever it sits, so nobody's progress or recordings change. */
+const RESHAPE={
+ u901:{title:'Del uno al diez, y ayuda',en:'One to ten, and help',tip:'Count to ten first: you need these numbers from your first day. The last lesson here teaches you to call for help, so you have the words before you ever need them.',lessons:['u2a','u2b','u36c']},
+ u902:{title:'¿Cuánto cuesta?',en:'How much is it?',tip:'Ask any price with <b>¿Cuánto cuesta?</b> The answer is a number and <b>pesos</b>. This unit also gives you the words for expensive and cheap.',lessons:['u2d','u16a','u16c']},
+ u2:{en:'Bigger numbers',tip:'Eleven to fifteen each have their own form. After that, numbers are built from parts you already know.',lessons:['u2c','u2e','u2f','u2g']},
+ u16:{tip:'Point and choose: <b>este</b> (this one), <b>otro</b> (another one). Then finish with the phrases you will hear at every checkout.',lessons:['u16b','u16d']},
+ u29:{lessons:['u29a','u29b','u29c','u29d','u9a']},
+ u9:{title:'El tiempo',en:'The weather',tip:'Feeling hot or cold uses the verb for "have": <b>Tengo frío</b> (I am cold). The weather uses <b>hace</b>: <b>Hace frío</b> (it is cold).',lessons:['u9b','u9c','u9d']},
+ u36:{lessons:['u36a','u36b','u36d','u36e']},
+};
+(()=>{const L={},U={};COURSE.forEach(u=>{U[u.id]=u;u.lessons.forEach(l=>L[l.id]=l);});
+  Object.keys(RESHAPE).forEach(id=>{const r=RESHAPE[id];U[id]=Object.assign({},U[id]||{},r,{id,lessons:r.lessons.map(x=>L[x])});});
+  COURSE.length=0;PATH.forEach(p=>{if(typeof p==='string'&&U[p])COURSE.push(U[p]);});})();
 /* Small glossary of glue words so phrase cards can show what they are built from. */
 const GLUE={
  /* (3.223) words people say in conversations that no card teaches: their meaning, as used there */
@@ -8833,6 +8775,8 @@ const LESSON_TIPS={
 'u21b-2':'<b>¿Mande?</b> is how Mexicans say "sorry, what?", politely. <b>Más despacio, por favor</b> asks people to slow down, and <b>estoy aprendiendo</b> tells them why.',
 };
 const SPEAK_TIPS={
+u901:'Say the numbers out loud, one by one, then out of order. Shout the last ones: a call for help has to be heard.',
+u902:'Ask the price out loud, then answer it yourself with a number. Let your voice go up at the end of the question.',
 'u0':'Say every vowel clearly and keep it short. Spanish vowels never slide: "oh", not "oh-oo".',
 'u1':'Greetings are all about rhythm. Hit the bold syllable and keep the rest quick and light.',
 'u21':'Real small talk is quick. Say each phrase three times, a little faster each time.',
@@ -9325,7 +9269,7 @@ Object.assign(PATTERNS,{
           "join"
         ],
         [
-          "estudio",
+          "aprendo",
           "does"
         ]
       ],

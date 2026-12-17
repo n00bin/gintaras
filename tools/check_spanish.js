@@ -23,7 +23,7 @@ assert.equal(new Set(c.PATH.filter(x=>typeof x==='string')).size,c.PATH.filter(x
 for(const line of c.ITEMS.concat(c.ME_BANK,c.CONVS.flatMap(v=>v.all.filter(l=>l.lt)))){const pron=c.pronFor(line.lt);assert(pron&&!/undefined|NaN|[áéíóúñü]/i.test(pron),`Invalid respelling ${line.lt}: ${pron}`);}
 assert(c.persText('Estoy enfermo.','me',{g:'f'})==='Estoy enferma.');
 assert(c.persText('Soy alérgico a esta medicina.','me',{g:'f'})==='Soy alérgica a esta medicina.');
-let missing=0;for(const voice of ['ona','leonas'])for(const it of c.ITEMS)if(!(c.SMAP[voice]&&c.SMAP[voice][it.unit.id]&&c.SMAP[voice][it.unit.id][it.id]))missing++;
+let missing=0;for(const voice of ['ona','leonas'])for(const it of c.ITEMS){const group=it.id.match(/^[a-z]+\d+/)[0];/* as the app does (unitOf): a lesson moved to another unit keeps its recordings */if(!c.SMAP[voice]?.[group]?.[it.id])missing++;}
 const audio=JSON.parse(cp.execFileSync('node',['tools/audio_list.js','lang/es.js'],{encoding:'utf8'}));
 let castMissing=0;
 for(const [group,entries] of Object.entries(audio.groups))for(const entry of entries){const base=group==='me2'?entry.id.slice(4).split('~')[0]:entry.id,who=audio.speakers[base];
