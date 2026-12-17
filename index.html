@@ -1257,9 +1257,9 @@ details.tipcard.tipmore{padding-top:12px;padding-bottom:12px}details.tipcard.tip
 /* APP_RELEASE is the version people see (1.0, 1.0.1 for fixes, 1.1 for new features, 2.0 for big changes).
    APP_VERSION is the build number behind it: raise it by one with every release, together with SHELL in sw.js.
    Add each release to CHANGELOG.md. */
-const APP_RELEASE='3.238';
-const APP_VERSION=310;
-const WHATS_NEW='Lithuanian: 13 new short lessons teach the words you need just before each workshop, and the stress in 35 "sounds like" hints is corrected.';
+const APP_RELEASE='3.239';
+const APP_VERSION=311;
+const WHATS_NEW='Lithuanian: every "sounds like" hint now puts the stress where the dictionary does. About 1,300 were wrong, like mano and dirbu.';
 if(typeof document!=='undefined'){const v=document.getElementById('splash-v');if(v)v.textContent='Version '+APP_RELEASE;}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function norm(s){return s.toLowerCase().replace(/[.,!?;:"'¿¡]/g,'').replace(/\s+/g,' ').trim();}
