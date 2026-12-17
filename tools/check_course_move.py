@@ -11,8 +11,8 @@ from check_answer_gap import Quiet, ROOT, PREP
 from check_sync_words import STUB
 sys.stdout.reconfigure(encoding='utf-8')
 # builds the progress of a learner who followed the OLD order up to step n (placed: they skipped it with the check instead)
-OLD = r"""([old,n,placed])=>{const st=Object.assign({},S,{welcomed:true,toured:true,signinAsked:'x',meAsked:1,nameAsked:1,xp:900,lessonsDone:placed?0:30,items:{},lessons:{},convs:{},checks:{},seenVersion:APP_VERSION});['placedTo','placedSkip','placeAt','placeFix','placeDone','placeOk','coursePathAccess','courseLater'].forEach(k=>delete st[k]);
- const origin={u901:['u2','u36'],u902:['u2','u16']},oldUnit=l=>{const m=l.id.match(/^(u\d+)/)[1];return m},day='2026-12-10',t=Date.now();const doneUnits=new Set(old.slice(0,n).filter(id=>/^u\d/.test(id)));
+OLD = r"""([old,n,placed,sat={}])=>{const st=Object.assign({},S,{welcomed:true,toured:true,signinAsked:'x',meAsked:1,nameAsked:1,xp:900,lessonsDone:placed?0:30,items:{},lessons:{},convs:{},checks:{},seenVersion:APP_VERSION});['placedTo','placedSkip','placeAt','placeFix','placeDone','placeOk','coursePathAccess','courseLater'].forEach(k=>delete st[k]);
+ const origin={u901:['u2','u36'],u902:['u2','u16']},oldUnit=l=>sat[l.id]||l.id.match(/^(u\d+)/)[1],day='2026-12-10',t=Date.now();const doneUnits=new Set(old.slice(0,n).filter(id=>/^u\d/.test(id)));
  COURSE.forEach(u=>u.lessons.forEach(l=>{const grouped=old.includes('u901'),from=grouped?u.id:l.speak?l.id.replace('-speak',''):oldUnit(l);if(!doneUnits.has(from))return;if(!grouped&&l.speak&&/^u90[12]$/.test(from))return;st.lessons[l.id]=1;if(!l.speak)l.items.forEach(i=>{st.items[i.id]=placed?{seen:true,lvl:1,cred:1,ok:0,bad:0,up:day,due:t+5*864e5}:{seen:true,intro:1,lvl:2,st:1,ok:4,bad:0,ivl:3,up:day,due:t+3*864e5,fs:{s:4,d:5,t:t-864e5,day}}})}));
  old.slice(0,n).forEach(id=>{if(/^cv/.test(id)&&!placed)st.convs[id]={done:day,text:day};if(/^u\d/.test(id)&&!placed&&window.WordamiUnitSkills)WordamiUnitSkills.entries(id).forEach(e=>st.lessons['unit-skill:'+e.activityId]=1)});
  if(placed){st.placedTo=n;st.placeDone=day;st.placeAt=t-9e8;st.placeFix='3.233'}st.coursePathOrder=old;st.coursePathSignature='an older order';return st}"""
@@ -20,9 +20,11 @@ def main():
     srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), partial(Quiet, directory=str(ROOT))); threading.Thread(target=srv.serve_forever, daemon=True).start(); fails = []; n = 0
     with sync_playwright() as w:
         b = w.chromium.launch(channel='chrome', headless=True)
-        for f in sorted((ROOT / 'tools/course_orders').glob('*.json')):
-            lang, ver = f.stem.split('-', 1); old = json.loads(f.read_text(encoding='utf-8'))
-            for at in (4, 9, 14, 22, 33, 45, 60, 120):
+        only = next((a[7:] for a in sys.argv if a.startswith('--only=')), '')
+        for f in sorted((ROOT / 'tools/course_orders').glob(only + '*.json')):
+            lang, ver = f.stem.split('-', 1); old = json.loads(f.read_text(encoding='utf-8')); sat = {}
+            if isinstance(old, dict): old, sat = old['steps'], old['units']  # lessons that sat in another unit than their name says
+            for at in (2, 4, 6, 9, 12, 14, 18, 22, 26, 30, 33, 38, 45, 52, 60, 80, 120, 200) if lang == 'lt' else (4, 9, 14, 22, 33, 45, 60, 120):
                 for placed in (False, True):
                     for cloud in (False, True):
                         c = b.new_context(service_workers='block', viewport={'width': 390, 'height': 844}); n += 1; tag = f'{lang} from {ver}, step {at}{", placed" if placed else ""}{", older copy in the account" if cloud else ""}'
@@ -31,7 +33,7 @@ def main():
                         def ck(name, ok, more=''):
                             if not ok: fails.append(f'{tag}: {name} {more}')
                         p.goto(url); p.wait_for_function('window.gintarasReady&&window.WordamiCoursePath'); p.wait_for_timeout(500)
-                        p.evaluate("([mk,a])=>{const st=eval('('+mk+')')(a);localStorage.setItem(KEY,JSON.stringify(st));localStorage.setItem('test.cloud',JSON.stringify(st));window.__wiped=true;sessionStorage.setItem('before',JSON.stringify({lessons:Object.keys(st.lessons),items:Object.keys(st.items),convs:Object.keys(st.convs)}))}", [OLD, [old, at, placed]])
+                        p.evaluate("([mk,a])=>{const st=eval('('+mk+')')(a);localStorage.setItem(KEY,JSON.stringify(st));localStorage.setItem('test.cloud',JSON.stringify(st));window.__wiped=true;sessionStorage.setItem('before',JSON.stringify({lessons:Object.keys(st.lessons),items:Object.keys(st.items),convs:Object.keys(st.convs)}))}", [OLD, [old, at, placed, sat]])
                         for visit in (1, 2):
                             p.goto('about:blank'); p.goto(url); p.wait_for_function('window.gintarasReady&&window.WordamiCoursePath'); p.wait_for_timeout(1500 if cloud else 600)
                         r = p.evaluate("""([old,at])=>{const B=JSON.parse(sessionStorage.getItem('before')||'null')||{lessons:[],items:[],convs:[]},l=nextLesson(),id=l&&(l.unit?l.unit.id:l.conv||l.course||l.application),u=l&&l.unit;

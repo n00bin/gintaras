@@ -1,13 +1,14 @@
-/* Read-only inventory of the first three actual learning-path units. */
+/* Read-only inventory of the three units with the hand-made first activities (meeting someone, small talk, ordering a coffee), in path order.
+   Since 3.237 other units can stand between them; each activity may use only what the path has taught by its own unit. */
 const fs=require('fs'),path=require('path');
 const root=path.resolve(process.argv[2]||path.join(__dirname,'..')),out={};
 const source=fs.readFileSync(path.join(root,'lang/lt.js'),'utf8');
 new Function('out','function esc(s){return s};function norm(s){return s.toLowerCase().replace(/[.,!?;:"\u0027¿¡]/g, "").replace(/\\s+/g," ").trim()};'+source+';Object.assign(out,{COURSE,ITEMS,PATH,CONVS,PICTURE_ASSETS,CAST_PICTURES,picFor,picFile,SMAP,NO_PIC});')(out);
-const units=out.PATH.filter(id=>typeof id==='string'&&out.COURSE.some(u=>u.id===id)).slice(0,3);
+const units=out.PATH.filter(id=>['u1','u21','u3'].includes(id)&&out.COURSE.some(u=>u.id===id)),path_=out.PATH.filter(id=>typeof id==='string');
 const rows=units.map(id=>{const u=out.COURSE.find(u=>u.id===id),cards=out.ITEMS.filter(i=>i.unit.id===id);return {id,title:u.en,lessons:u.lessons.map(l=>({id:l.id,title:l.title,speaking:!!l.speak,cards:cards.filter(i=>i.lesson.id===l.id).length})),cards:cards.length,illustrations:cards.filter(i=>out.picFor(i.lt)?.startsWith('art-v2/')).length,pictureless:cards.filter(i=>!out.picFor(i.lt)).map(i=>i.lt),otherPictures:cards.filter(i=>{const p=out.picFor(i.lt);return p&&!p.startsWith('art-v2/');}).map(i=>({text:i.lt,picture:out.picFor(i.lt)})),missingAssets:cards.filter(i=>{const p=out.picFor(i.lt);return p&&p[0]!=='#'&&!fs.existsSync(path.join(root,out.picFile(p)));}).map(i=>i.lt)};});
 const assert=require('assert/strict');
 assert.deepEqual(units,['u1','u21','u3'],'Audit must follow actual teaching order');
-assert.deepEqual(rows.map(r=>r.cards),[29,30,55]);
+assert.deepEqual(rows.map(r=>r.cards),[29,30,24]);
 rows.forEach(r=>assert(r.illustrations===r.cards&&!r.missingAssets.length,'Incomplete artwork for '+r.title));
 const contentFile=path.join(root,'foundation-content.js');
 if(fs.existsSync(contentFile)){
@@ -15,7 +16,7 @@ if(fs.existsSync(contentFile)){
  new Function('window','LANG',fs.readFileSync(contentFile,'utf8'))(sandbox,{code:'lt'});
  assert.equal(sandbox.WordamiTopicContent.length,3);
  sandbox.WordamiTopicContent.forEach((topic,index)=>{
-  const available=out.ITEMS.filter(i=>units.slice(0,index+1).includes(i.unit.id));
+  const available=out.ITEMS.filter(i=>path_.indexOf(i.unit.id)>=0&&path_.indexOf(i.unit.id)<=path_.indexOf(units[index]));
   for(const phrase of Object.values(topic.sources))assert(available.some(i=>(i.lt0||i.lt)===phrase),'Untaught prerequisite: '+phrase);
   assert(topic.sources[topic.speech]);
   for(const variant of [0,1]){

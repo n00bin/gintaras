@@ -646,7 +646,7 @@ COURSE.push(
   ['Aš ieškau darbo','I\'m looking for work'],['Mano darbas sunkus','My job is hard'],['Aš dirbu visą dieną','I work all day'],['Kada baigi darbą?','When do you finish work?'],['Aš baigiu penktą','I finish at five'],
  ]},
 ]},
-{id:'u32',title:'Namai',en:'Home',tip:'<b>Namai</b> (home) and <b>durys</b> (door) are always plural. "In" a room is an ending: kambarys → <b>kambaryje</b>. Commands to a friend end in <b>-k</b>: atidaryk, uždaryk.',lessons:[
+{id:'u32',title:'Namai',en:'Home',tip:'<b>Namai</b> (home) and <b>durys</b> (door) are always plural. "In" a room is an ending: <b>kambaryje</b>. Commands to a friend end in <b>-k</b>: atidaryk, uždaryk.',lessons:[
  {id:'u32a',title:'Rooms',items:[
   ['namai','home','Always plural when it means home.'],['butas','flat / apartment'],['virtuvė','kitchen'],['vonia','bathroom'],['miegamasis','bedroom'],
   ['svetainė','living room'],['langas','window'],['durys','door','Always plural.'],['stalas','table'],['kėdė','chair'],
@@ -803,25 +803,30 @@ COURSE.push({id:'u42',title:'Dažni žodžiai',en:'Everyday words',tip:'These ar
 ]});
 /* The learning path: parts, units in teaching order, and a conversation every couple of units.
    Units are rebuilt from existing lessons so ids (and saved progress) stay the same. */
+/* (3.237) the beginner part follows the ten steps of docs/COURSE-RULES.md, the same in every language; tools/check_course_rules.py checks them */
 const PATH=[
- {part:'First words',sub:'Hello, thank you, small talk, and set phrases to get by'},
- 'u1','u21','cv16',
- {part:'Food and drink',sub:'Coffee, tea and bread, and ordering at a café or a restaurant'},
- 'u3','cv22','u15','cv3',
- {part:'Simple sentences',sub:'Who does what: I am, I speak, questions and "not"'},
- 'u8','cv17','u27','cv18','u41','u42','u13','cv19','u20','u244','cv2',
- {part:'Numbers and time',sub:'Counting, prices, days, times and your daily routine'},
- 'u2','cv20','u7','cv21','u28','cv11','u33','cv28',
- {part:'Getting around',sub:'To, in and from: places change their endings'},
- 'u9','u19','cv4','u14','cv23','u16','u245','cv5','u29','cv12',
- {part:'People and things',sub:'Describing words, my and your, and "to me it pleases"'},
- 'u5','u30','cv24','u4','u25','cv25','u31','cv26','u11','u32','u246','u247','cv27',
- {part:'Plans and the future',sub:'Can, must and want + a verb, and "I will"'},
- 'u26','u22','cv7','u23','cv6','u24','u34','cv13',
- {part:'Telling stories',sub:'"I was", "I went", and joining sentences with and, but, because'},
- 'u35','cv29','u36','cv30','u37','cv14',
- {part:'Travelling and health',sub:'Hotels, trains, the body, and when something goes wrong'},
- 'u10','cv31','u17','cv8','u40','cv32','u18','cv9','cv33','cv10',
+ {part:'Say hello and get unstuck',sub:'Greetings, small talk, help when you get stuck, and one to ten'},
+ 'u1','u21','u901','cv16',
+ {part:'Say who you are',sub:'I am, I speak, where I am from, and "not"'},
+ 'u8','cv17','u20',
+ {part:'Get what you need',sub:'I can, I want, I need, and coffee, tea and bread'},
+ 'u33','cv28','u3',
+ {part:'Ask and get around',sub:'Questions, places, buses, prices and little words'},
+ 'u13','cv19','u9','u14','u247','u2','cv20','u41','u19','cv4',
+ {part:'Make a plan',sub:'Days, the time, and what you are going to do'},
+ 'u7','cv21','u23','cv6',
+ {part:'Talk about your life',sub:'What you do, your day, and free time'},
+ 'u27','cv18','u28','cv11','u22','cv7','u42',
+ {part:'Your people and home',sub:'Family, your home, describing people, and work'},
+ 'u4','u25','u32','u30','cv25','u31','cv26','u244','cv2','u246',
+ {part:'Food and shopping',sub:'Food, ordering a meal, shops, clothes and colours'},
+ 'u902','cv22','u15','cv3','cv23','u16','u245','cv5','u29','cv12','u5','cv24',
+ {part:'Yesterday and tomorrow',sub:'Seasons, "I was", "I went", and "I will"'},
+ 'u24','u26','u35','cv27','cv29','u36','cv30','u37','u34','cv13','cv14',
+ {part:'Trouble and weather',sub:'The weather, the body, and when something goes wrong'},
+ 'u11','u40','cv32','u18','cv9',
+ {part:'Hotels and travel',sub:'Journeys, tickets and checking in'},
+ 'u10','cv31','cv10','cv33','u17','cv8',
  {part:'Real conversations',sub:'Opinions, reactions, and keeping a chat going'},
  'u38','cv15','u39','cv34',
  {part:'Everyday life',sub:'Home, work, health, shopping, feelings, nature and free time'},
@@ -3066,6 +3071,38 @@ COURSE.forEach(u=>{const all=u.lessons.flatMap(l=>l.items);const phrases=all.fil
  add('u37',2,'More time words',[['vakar vakare','yesterday evening'],['šį savaitgalį','this weekend'],['praėjusį mėnesį','last month'],['kitą mėnesį','next month'],['visą dieną','all day']]);
 })();
 
+/* (3.237) Units regrouped for the ten steps. This runs after every lesson has been made, so a lesson keeps its name, its words and its
+   recordings wherever it sits, and nobody's progress changes. [lessons, in order] for each unit that gets others or gives some away. */
+const TEN_STEPS={
+ u901:{title:'Pirmieji skaičiai ir pagalba',en:'First numbers, and help',tip:'Count to ten first: you need these numbers from your first day. The last lesson here teaches you to ask for help, so you have the words before you ever need them.',lessons:['u2.L1','u2.L2','u19.L2']},
+ u2:{title:'Skaičiai ir kainos',en:'Numbers and prices',tip:'Ask any price with <b>Kiek kainuoja?</b> The answer is a number and the word for euro, which changes with the number: <b>vienas euras</b>, <b>du eurai</b>, <b>dešimt eurų</b>.',lessons:['u2.L3','u2.L4']},
+ u19:{lessons:['u19.L1','u19.L3']},
+ u3:{title:'Kava ir duona',en:'Coffee and bread',lessons:['u3.L1','u3.L3','u3.L4']},
+ u902:{title:'Daugiau maisto',en:'More food',tip:'Learn food in small sets: what is on the table, then fruit and vegetables, then everyday meals. When you want some of something, its ending changes, as with <b>kavos</b>.',lessons:['u3.L2','u3.L5','u3.more1','u3.more2','u3.more3']},
+ u4:{first:['u4a-1']},
+};
+/* their titles, and tips that fit what each lesson holds now (these replace the tips of the five-word parts they were made from) */
+const TEN_TITLES={'u2.L1':'One to eight','u2.L2':'Nine to fifteen','u2.L3':'Bigger numbers','u19.L2':'Asking for help','u19.L3':'Getting by','u3.L1':'Everyday food and drink','u3.L3':'Something sweet, and I want','u3.L2':'Basic food','u3.L5':'At the table'};
+const TEN_TIPS={
+ 'u2.L1':'<b>Du</b>, <b>trys</b> and <b>penki</b> look like "duo", "three" and "penta". Put the stress where the bold is: ke-tu-<b>RI</b>, pen-<b>KI</b>. <b>Šeši</b> (six) has two "sh" sounds: sheh-SHI.',
+ 'u2.L2':'Eleven to nineteen all end in <b>-lika</b>: vienuo-lika, dvy-lika, try-lika. Learn the start and add -lika. <b>Nulis</b> (zero) is like "null".',
+ 'u19.L2':'<b>Atleiskite</b> gets a stranger\'s attention; <b>atsiprašau</b> is more "sorry". <b>Ar galima?</b> (may I?) plus pointing works for almost anything.',
+ 'u19.L3':'<b>Minutėlę</b> (just a moment) and <b>žinoma</b> (of course) are everyday fillers. <b>Nieko</b> means "nothing", and it is also a casual reply to "thank you".',
+ 'u3.L1':'Words ending in <b>-a</b> (duona, kava, arbata) are usually "her" words; words ending in -as, -is or -us are "him" words. <b>Vanduo</b> (water) is a "him" word too: a few of them end in <b>-uo</b>. Hold the long vowels: <b>mėsa</b>, <b>sūris</b>.',
+ 'u3.L4':'<b>Skanaus!</b> is said before eating, like "bon appétit". <b>Į sveikatą!</b> ("to health") is for clinking glasses. <b>Sąskaitą, prašau</b> gets you the bill anywhere.',
+ 'u3.L2':'<b>Kiaušinis</b> (egg) is long, so split it: kyow-SHI-nis. <b>Obuolys</b> (apple) and <b>bulvė</b> (potato) are everyday staples. <b>Vištiena</b> is chicken meat.',
+};
+(()=>{const L={},U={},gone=new Set();COURSE.forEach(u=>{U[u.id]=u;u.lessons.forEach(l=>L[l.id]=l);});
+  const speakOf=u=>{const all=u.lessons.filter(l=>!l.speak).flatMap(l=>l.items),ph=all.filter(i=>i.lt.split(' ').length>1),w=all.filter(i=>i.lt.split(' ').length===1);return ph.slice(0,6).concat(w.slice(0,Math.max(0,6-ph.length)));};
+  Object.values(TEN_STEPS).forEach(r=>(r.lessons||r.first).forEach(id=>{if(!L[id])throw Error('No lesson '+id);gone.add(id);}));
+  Object.entries(TEN_TITLES).forEach(([id,t])=>{L[id].title=t;});
+  const touched=new Set([...gone].map(id=>L[id].unit));touched.forEach(u=>{u.lessons=u.lessons.filter(l=>!gone.has(l.id));});
+  Object.entries(TEN_STEPS).forEach(([id,r])=>{let u=U[id];if(!u){u=U[id]={id,lessons:[{id:id+'-speak',title:'Speak it',items:[],speak:true}]};u.lessons[0].unit=u;COURSE.push(u);}
+    ['title','en','tip'].forEach(k=>{if(r[k])u[k]=r[k];});const mine=(r.lessons||r.first).map(x=>L[x]);mine.forEach(l=>{l.unit=u;l.items.forEach(i=>{i.unit=u;});});
+    const at=u.lessons.findIndex(l=>l.speak);u.lessons=r.first?mine.concat(u.lessons):u.lessons.slice(0,at).concat(mine,u.lessons.slice(at));touched.add(u);RESHAPE[id]=RESHAPE[id]||{lessons:r.lessons||[]};});
+  touched.forEach(u=>{const l=u.lessons.find(x=>x.speak);if(l)l.items=speakOf(u);});
+  const pos=new Map(PATH.map((p,k)=>[p,k]));COURSE.sort((a,b)=>pos.get(a.id)-pos.get(b.id));})();
+
 /* A1 top-up: the new art-v2 pictures (PICTURE_ASSETS) are what shows; the fallback is a short text tile, like the months.
    They are not in the older pics/art set, so they are listed in ART_NONE for the finished-unit check. */
 (()=>{ITEMS.filter(i=>/x\d+:/.test(i.id)).forEach(i=>{if(!EMOJI[i.lt])EMOJI[i.lt]='#'+i.en.split(/[ ,(]/)[0].slice(0,4).toUpperCase();ART_NONE.add(i.lt);});})();
@@ -3234,7 +3271,7 @@ const LESSON_TIPS={
 'u28a-1':'<b>Keliuosi</b> and <b>prausiuosi</b> end in -uosi: you do it to yourself (get yourself up, wash yourself). Time goes after the verb: keliuosi <b>septintą valandą</b>.',
 'u28a-2':'<b>Kavą</b>, <b>naujienas</b>, <b>darbą</b> all end in -ą/-as because they are the "what" or "where to". <b>Autobusu</b> means "by bus": the -u ending means "using".',
 'u28b-1':'<b>Iki penkių</b> means "until five". Meals are verbs: <b>pietauju</b> (I have lunch), <b>vakarieniauju</b> (I have dinner). No "have" needed.',
-'u28b-2':'<b>Skambinu mamai</b>: you call "to" someone, so mama → <b>mamai</b>. <b>Einu miegoti</b> is literally "I go to sleep".',
+'u28b-2':'<b>Skambinu mamai</b>: you call "to" someone, and the ending says so. <b>Einu miegoti</b> is literally "I go to sleep".',
 'u28c-1':'Put the how-often word first or right before the verb: <b>visada</b>, <b>dažnai</b>, <b>kartais</b>, <b>retai</b>. With <b>niekada</b> the verb needs ne- too.',
 'u28c-2':'<b>Aš niekada nevėluoju</b> has two "not"s, and that is correct in Lithuanian. <b>Kasdien</b> (every day) is one word.',
 'u29a-1':'<b>Marškiniai</b> (shirt) and <b>kelnės</b> (trousers) are always plural, even for one. <b>Suknelė</b> and <b>sijonas</b> are dress and skirt.',
@@ -3310,7 +3347,9 @@ const SPEAK_TIPS={
 'u42':'Say each phrase with feeling, the way you would really say it: Pažiūrėk! Tiesa? Aš maniau...',
 'u41':'Say each little word inside a phrase you know: Labas, ir ačiū. Gerai, bet truputį.',
 'u21':'Real small talk is quick. Say each phrase three times, a little faster each time.',
-'u2':'Count out loud on your fingers. Numbers are the easiest words to practise anywhere.',
+'u901':'Count out loud on your fingers. Then the one phrase to say loudly: <b>Padėkite!</b>',
+'u902':'Walk through your kitchen in your head and name what you see. Hold the long vowels a beat longer.',
+'u2':'Say a number and its euro together, as if they were one word: <b>du eurai</b>, <b>dešimt eurų</b>.',
 'u13':'Questions rise at the end, just like in English. Lift your voice on the last word.',
 'u20':'Make it true: swap in your own country, city or job as you say each line.',
 'u8':'The ending carries the meaning (kalb<b>u</b>, kalb<b>i</b>), so say the last syllable clearly.',
@@ -3332,7 +3371,7 @@ const SPEAK_TIPS={
 'u5':'Name the colour of something you can see right now.',
 'u6':'Animal words are fun to say loudly. Go for it.',
 'u26':'Say the dictionary form, then the "I" form: kalbėti → kalbu.',
-'u24':'Say each month with the weather you picture: <b>liepa</b>, šilta; <b>gruodis</b>, šalta.',
+'u24':'Picture something with each month as you say it: <b>liepa</b>, sunshine; <b>gruodis</b>, snow.',
 'u27':'Say each verb, then act it out: sitting, standing, waiting. Moving while you speak helps it stick.',
 'u28':'Talk through your real morning out loud, step by step, in Lithuanian.',
 'u29':'Point at what you are wearing and name it.',
@@ -3402,7 +3441,7 @@ const unitTipText=u=>{const p=PATTERNS[u.id];return (u.tip||'')+(p?' '+p.rows.fl
     const got=u.lessons.map(()=>[]),done=new Set();
     u.lessons.forEach((l,j)=>{if(l.speak)return;(l.parts||[l.id]).forEach(p=>{const t=OWN[p];if(!t||done.has(t))return;done.add(t);got[place(t,j)].push(t);});});
     u.lessons.forEach((l,j)=>{if(l.speak)return;if(got[j].length)LESSON_TIPS[l.id]=got[j].join('<br><br>');else delete LESSON_TIPS[l.id];});
-    const first=u.lessons.findIndex(l=>!l.speak);if(first>=0)u.tipAt=u.lessons[place(unitTipText(u),first)].id;});})();
+    const first=u.lessons.findIndex(l=>!l.speak);if(first>=0)u.tipAt=u.lessons[place(unitTipText(u),first)].id;});Object.assign(LESSON_TIPS,TEN_TIPS);})();
 
 const GRAMMAR=[
  {id:'be',u:'u21',name:'"To be": am, are, is',frame:['esu','esi','yra'],rows:[['aš esu','I am'],['tu esi','you are (to a friend)'],['jis, ji yra','he, she is']],note:'Each "who" has its own form. Yra also means "there is".'},
@@ -3486,7 +3525,7 @@ const DRILLS=[
  {off:'choices not taught yet',u:'u27',en:'I\'m looking for the station.',frame:'Aš ieškau ___.',ans:'stoties',opts:['stotis','stotį'],why:'After ieškau, stotis becomes stoties.'},
  {off:'words not taught yet',u:'u28',en:'I\'m never late.',frame:'Aš niekada ___.',ans:'nevėluoju',opts:['vėluoju','vėluoji'],why:'With niekada the verb takes ne- too.'},
  {off:'choices not taught yet',u:'u28',en:'I go by bus.',frame:'Aš važiuoju ___.',ans:'autobusu',opts:['autobusas','autobusą'],why:'"By" a vehicle is the -u ending: autobusu.'},
- {u:'u28',en:'I call my mom.',frame:'Aš skambinu ___.',ans:'mamai',opts:['mama','mamą'],why:'You call "to" someone: mama → mamai.'},
+ {u:'u4',en:'I call my mom.',frame:'Aš skambinu ___.',ans:'mamai',opts:['mama','mamą'],why:'You call "to" someone: mama → mamai.'},
  {off:'words not taught yet',u:'u29',en:'I like this jacket.',frame:'Man patinka ___ striukė.',ans:'ši',opts:['šis','šią'],why:'Striukė is a "her" word, so this = ši.'},
  {u:'u29',en:'He is wearing a hat.',frame:'Jis dėvi ___.',ans:'kepurę',opts:['kepurė','kepurės'],why:'The thing you wear takes the -ę ending.'},
  {u:'u30',en:'My sister is tall.',frame:'Mano sesuo ___.',ans:'aukšta',opts:['aukštas','aukštą'],why:'Sesuo is a "her" word, so aukštas becomes aukšta.'},
@@ -3495,7 +3534,7 @@ const DRILLS=[
  {u:'u31',en:'I\'m looking for work.',frame:'Aš ieškau ___.',ans:'darbo',opts:['darbas','darbą'],why:'After ieškau, darbas becomes darbo.'},
  {u:'u32',en:'Open the window.',frame:'Atidaryk ___.',ans:'langą',opts:['langas','lango'],why:'The thing you open takes -ą.'},
  {u:'u32',en:'I live in a flat.',frame:'Aš gyvenu ___.',ans:'bute',opts:['butas','butą'],why:'"In" a flat is bute.'},
- {u:'u33',en:'I can help.',frame:'Aš galiu ___.',ans:'padėti',opts:['padėk'],why:'After galiu, use the -ti form.'},
+ {u:'u33',en:'I can help.',frame:'Aš galiu ___.',ans:'padėti',opts:['padėkite'],why:'After galiu, use the -ti form.'},
  {off:'choices not taught yet',u:'u33',en:'I need money.',frame:'Man reikia ___.',ans:'pinigų',opts:['pinigai','pinigus'],why:'After reikia, pinigai becomes pinigų.'},
  {u:'u34',en:'Tomorrow I will work.',frame:'Rytoj aš ___.',ans:'dirbsiu',opts:['dirbu','dirbau'],why:'"I will" adds -siu.'},
  {u:'u34',en:'It will be fun!',frame:'___ smagu!',ans:'Bus',opts:['Yra'],why:'Bus = it will be. Buvo = it was.'},
