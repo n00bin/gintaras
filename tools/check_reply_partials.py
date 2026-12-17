@@ -9,7 +9,7 @@ must cue every part of the reply that is required. This check:
 - requires feedback never to print doubled punctuation ("Iki!.");
 - in spoken ("Say it") practice, requires a line you are only hearing (Rūta's counter-offer in cv6) to stay out of the reply
   panel and out of the reply picture/caption until you answer.
-Writes output/reply-partials-3.237/verification.json.
+Writes output/reply-partials-3.238/verification.json.
 """
 from pathlib import Path
 import sys, re, json, hashlib, http.server, threading
@@ -20,7 +20,7 @@ R = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(R / 'tools'))
 from check_moving_shopping_context import Quiet, ready, FOUNDATIONS_SEED, SETUP
 
-O = R / 'output/reply-partials-3.237'
+O = R / 'output/reply-partials-3.238'
 O.mkdir(parents=True, exist_ok=True)
 FILES = ['index.html', 'sw.js', 'lang/lt.js', 'lithuanian-dialogue-context.js']
 H = lambda: {f: hashlib.sha256((R / f).read_bytes()).hexdigest() for f in FILES}

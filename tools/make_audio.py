@@ -132,6 +132,8 @@ def main():
     groups, smap = data['groups'], data['smap']
     manifest = json.load(open(MANIFEST, encoding='utf8')) if os.path.exists(MANIFEST) else {}
     todo = stale_groups(groups, smap, manifest)
+    only = next((x[7:].split(',') for x in sys.argv if x.startswith('--only=')), None)  # --only=u903,u904: just these groups
+    if only: todo = [g for g in todo if g in only]
     for v in VOICES:
         smap.setdefault(v, {})
     if not todo:
