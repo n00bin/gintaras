@@ -110,7 +110,8 @@ function produce(it){open();stop();head(it.title,list);
     m.append(save);end.append(m);}}
 const save_=()=>{if(typeof save==='function')save();};
 
-function show(it){if(it.kind==='write'||it.kind==='speak')return produce(it);open();stop();head(it.title,list);
+/* o.alone: opened from the end of a unit, so no "Next" text from the library (it may use words not taught yet) */
+function show(it,o){if(it.kind==='write'||it.kind==='speak')return produce(it);open();stop();head(it.title,list);
   const listening=it.kind!=='read'&&!!A[it.id]; /* a text with no recording yet is read, not listened to */
   dlg.append(el('p','note',KIND[it.kind]+' · '+it.level+(it.intro?' · '+it.intro:'')));
   dlg.append(playBar(it));
@@ -136,7 +137,7 @@ function show(it){if(it.kind==='write'||it.kind==='speak')return produce(it);ope
     if(listening){showText();enBtn.hidden=false;}
     end.replaceChildren(el('p','note',right+' of '+it.questions.length+' right.'+(right<it.questions.length?' Read it again with the recording, then try once more.':' Nicely done.')));
     const same=C.items.filter(i=>i.level===it.level),next=same[same.indexOf(it)+1];
-    end.append(btn('Try again','',()=>show(it)));if(next)end.append(btn('Next: '+next.title,'go',()=>show(next)));end.append(btn('All texts','',list));if(typeof renderAll==='function')renderAll();}}
+    end.append(btn('Try again','',()=>show(it,o)));if(o&&o.alone){end.append(btn('Done','go',()=>dlg.close()));}else{if(next)end.append(btn('Next: '+next.title,'go',()=>show(next)));end.append(btn('All texts','',list));}if(typeof renderAll==='function')renderAll();}}
 
 function card(){const prac=document.getElementById('view-practice');if(!prac)return;let box=document.getElementById('graded-card');
   if(!box){box=el('div','card');box.id='graded-card';const game=document.getElementById('game-card');prac.insertBefore(box,game||null);}
@@ -147,5 +148,5 @@ function card(){const prac=document.getElementById('view-practice');if(!prac)ret
 const prev=window.renderPractice;
 if(typeof prev==='function')window.renderPractice=function(){prev.apply(this,arguments);card();};
 card();
-window.WordamiGraded=Object.freeze({open:list,show:id=>{const it=C.items.find(i=>i.id===id);if(it)show(it);},items:()=>C.items.map(i=>({id:i.id,level:i.level,kind:i.kind}))});
+window.WordamiGraded=Object.freeze({open:list,show:(id,o)=>{const it=C.items.find(i=>i.id===id);if(it)show(it,o);},items:()=>C.items.map(i=>({id:i.id,level:i.level,kind:i.kind}))});
 })();

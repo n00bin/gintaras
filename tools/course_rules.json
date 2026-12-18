@@ -1,18 +1,856 @@
 {
  "about": "Steps and core words of docs/COURSE-RULES.md. Each core word lists the forms that count as teaching it ('a|b' = either). 'units' gives each beginner unit its step, in path order.",
- "steps": ["", "Say hello and get unstuck", "Say who you are", "Get what you need", "Ask and get around", "Make a plan", "Talk about your life", "Your people and home", "Food and shopping", "Yesterday and tomorrow", "Trouble and weather"],
+ "steps": [
+  "",
+  "Say hello and get unstuck",
+  "Say who you are",
+  "Get what you need",
+  "Ask and get around",
+  "Make a plan",
+  "Talk about your life",
+  "Your people and home",
+  "Food and shopping",
+  "Yesterday and tomorrow",
+  "Trouble and weather"
+ ],
  "core": {
-  "1": {"hello": {"lt": "labas", "es": "hola", "fr": "bonjour"}, "goodbye": {"lt": "iki", "es": "adiós", "fr": "revoir"}, "please": {"lt": "prašau|prašom", "es": "favor", "fr": "plaît"}, "thank you": {"lt": "ačiū", "es": "gracias", "fr": "merci"}, "yes": {"lt": "taip", "es": "sí", "fr": "oui"}, "no": {"lt": "ne", "es": "no", "fr": "non"}, "sorry": {"lt": "atsiprašau", "es": "perdón|disculpe", "fr": "pardon|désolé|excusez-moi"}, "don't understand": {"lt": "nesuprantu|suprantu", "es": "entiendo", "fr": "comprends"}, "help": {"lt": "padėkite|gelbėkite|pagalbos", "es": "ayuda", "fr": "secours|aide|aider"}, "one": {"lt": "vienas", "es": "uno", "fr": "un"}, "five": {"lt": "penki", "es": "cinco", "fr": "cinq"}, "ten": {"lt": "dešimt", "es": "diez", "fr": "dix"}},
-  "2": {"I am": {"lt": "esu", "es": "soy", "fr": "suis"}, "my name": {"lt": "vardas", "es": "llamo", "fr": "appelle"}, "from": {"lt": "iš", "es": "de", "fr": "de|viens"}, "live": {"lt": "gyvenu", "es": "vivo|vivir", "fr": "habite|habiter"}, "speak": {"lt": "kalbu", "es": "hablo|hablar", "fr": "parle|parler"}, "work": {"lt": "dirbu", "es": "trabajo|trabajar", "fr": "travaille|travailler"}, "not": {"lt": "ne", "es": "no", "fr": "pas"}, "and": {"lt": "ir", "es": "y", "fr": "et"}},
-  "3": {"I want": {"lt": "noriu", "es": "quiero", "fr": "voudrais|veux"}, "I have": {"lt": "turiu", "es": "tengo", "fr": "ai"}, "I can": {"lt": "galiu|galima", "es": "puedo", "fr": "peux"}, "I need": {"lt": "reikia", "es": "necesito", "fr": "besoin|faut"}, "water": {"lt": "vanduo|vandens|vandenį", "es": "agua", "fr": "eau"}, "coffee": {"lt": "kava|kavos", "es": "café", "fr": "café"}, "bread": {"lt": "duona|duonos|duoną", "es": "pan", "fr": "pain"}},
-  "4": {"what": {"lt": "kas|ką", "es": "qué", "fr": "quoi|est-ce"}, "where": {"lt": "kur", "es": "dónde", "fr": "où"}, "who": {"lt": "kas", "es": "quién", "fr": "qui"}, "how much": {"lt": "kiek", "es": "cuánto|cuesta", "fr": "combien"}, "station": {"lt": "stotis|stoties|stotelė", "es": "estación", "fr": "gare"}, "bus": {"lt": "autobusas|autobusu", "es": "camión|autobús", "fr": "bus"}, "ticket": {"lt": "bilietas|bilietą|bilieto", "es": "boleto", "fr": "billet"}, "toilet": {"lt": "tualetas", "es": "baño", "fr": "toilettes"}, "left": {"lt": "kairėn|kairę", "es": "izquierda", "fr": "gauche"}, "right": {"lt": "dešinėn|dešinę", "es": "derecha", "fr": "droite"}, "but": {"lt": "bet", "es": "pero", "fr": "mais"}, "because": {"lt": "nes", "es": "porque", "fr": "parce"}},
-  "5": {"today": {"lt": "šiandien", "es": "hoy", "fr": "aujourdhui"}, "tomorrow": {"lt": "rytoj", "es": "mañana", "fr": "demain"}, "Monday": {"lt": "pirmadienis|pirmadienį", "es": "lunes", "fr": "lundi"}, "o'clock": {"lt": "valandą|valanda", "es": "las", "fr": "heure|heures"}, "when": {"lt": "kada", "es": "cuándo", "fr": "quand"}, "going to": {"lt": "eisiu|einu|einam|eiti", "es": "voy|vamos", "fr": "vais|va"}},
-  "6": {"like": {"lt": "patinka|mėgstu", "es": "gusta", "fr": "aime"}, "eat": {"lt": "valgau|valgyti", "es": "como|comer", "fr": "mange|manger"}, "do": {"lt": "darau|veiki", "es": "hago|haces|hacer", "fr": "fais|faites|faire"}, "know": {"lt": "žinau|moku", "es": "sé|sabes|conozco", "fr": "sais|connais"}, "every day": {"lt": "kasdien", "es": "días|siempre", "fr": "jours|toujours"}},
-  "7": {"mother": {"lt": "mama", "es": "mamá|madre", "fr": "mère|maman"}, "father": {"lt": "tėtis|tėvas", "es": "papá|padre", "fr": "père|papa"}, "friend": {"lt": "draugas|draugė", "es": "amigo|amiga|amigos", "fr": "ami|amie|amis"}, "house": {"lt": "namas|butas|namai", "es": "casa", "fr": "maison|appartement"}, "big": {"lt": "didelis|didelė", "es": "grande", "fr": "grand|grande"}, "small": {"lt": "mažas|maža", "es": "pequeño|pequeña|chico|chica", "fr": "petit|petite"}},
-  "8": {"the bill": {"lt": "sąskaitą", "es": "cuenta", "fr": "addition"}, "menu": {"lt": "meniu", "es": "menú", "fr": "menu|carte"}, "jacket": {"lt": "striukė|striukę|švarkas", "es": "chamarra", "fr": "veste|manteau"}, "red": {"lt": "raudona|raudonas", "es": "rojo|roja", "fr": "rouge"}, "expensive": {"lt": "brangu|brangus|brangi", "es": "caro|cara", "fr": "cher|chère"}},
-  "9": {"yesterday": {"lt": "vakar", "es": "ayer", "fr": "hier"}, "was / went": {"lt": "buvau|buvo", "es": "fui|fue", "fr": "allé|allée|suis"}, "did": {"lt": "dariau|padariau|veikei", "es": "hice|hiciste|comí|trabajé", "fr": "fait|mangé|vu"}},
-  "10": {"hurts": {"lt": "skauda", "es": "duele", "fr": "tête|ventre"}, "doctor": {"lt": "gydytojas|gydytojo|gydytoją", "es": "doctor|doctora", "fr": "médecin"}, "lost": {"lt": "pasiklydau", "es": "perdido|perdida", "fr": "perdu|perdue"}, "cold": {"lt": "šalta", "es": "frío", "fr": "froid"}, "rain": {"lt": "lyja|lietus", "es": "llueve|lluvia", "fr": "pleut|pluie"}}
+  "1": {
+   "hello": {
+    "lt": "labas",
+    "es": "hola",
+    "fr": "bonjour"
+   },
+   "goodbye": {
+    "lt": "iki",
+    "es": "adiós",
+    "fr": "revoir"
+   },
+   "please": {
+    "lt": "prašau|prašom",
+    "es": "favor",
+    "fr": "plaît"
+   },
+   "thank you": {
+    "lt": "ačiū",
+    "es": "gracias",
+    "fr": "merci"
+   },
+   "yes": {
+    "lt": "taip",
+    "es": "sí",
+    "fr": "oui"
+   },
+   "no": {
+    "lt": "ne",
+    "es": "no",
+    "fr": "non"
+   },
+   "sorry": {
+    "lt": "atsiprašau",
+    "es": "perdón|disculpe",
+    "fr": "pardon|désolé|excusez-moi"
+   },
+   "don't understand": {
+    "lt": "nesuprantu|suprantu",
+    "es": "entiendo",
+    "fr": "comprends"
+   },
+   "help": {
+    "lt": "padėkite|gelbėkite|pagalbos",
+    "es": "ayuda",
+    "fr": "secours|aide|aider"
+   },
+   "one": {
+    "lt": "vienas",
+    "es": "uno",
+    "fr": "un"
+   },
+   "five": {
+    "lt": "penki",
+    "es": "cinco",
+    "fr": "cinq"
+   },
+   "ten": {
+    "lt": "dešimt",
+    "es": "diez",
+    "fr": "dix"
+   }
+  },
+  "2": {
+   "I am": {
+    "lt": "esu",
+    "es": "soy",
+    "fr": "suis"
+   },
+   "my name": {
+    "lt": "vardas",
+    "es": "llamo",
+    "fr": "appelle"
+   },
+   "from": {
+    "lt": "iš",
+    "es": "de",
+    "fr": "de|viens"
+   },
+   "live": {
+    "lt": "gyvenu",
+    "es": "vivo|vivir",
+    "fr": "habite|habiter"
+   },
+   "speak": {
+    "lt": "kalbu",
+    "es": "hablo|hablar",
+    "fr": "parle|parler"
+   },
+   "work": {
+    "lt": "dirbu",
+    "es": "trabajo|trabajar",
+    "fr": "travaille|travailler"
+   },
+   "not": {
+    "lt": "ne",
+    "es": "no",
+    "fr": "pas"
+   },
+   "and": {
+    "lt": "ir",
+    "es": "y",
+    "fr": "et"
+   }
+  },
+  "3": {
+   "I want": {
+    "lt": "noriu",
+    "es": "quiero",
+    "fr": "voudrais|veux"
+   },
+   "I have": {
+    "lt": "turiu",
+    "es": "tengo",
+    "fr": "ai"
+   },
+   "I can": {
+    "lt": "galiu|galima",
+    "es": "puedo",
+    "fr": "peux"
+   },
+   "I need": {
+    "lt": "reikia",
+    "es": "necesito",
+    "fr": "besoin|faut"
+   },
+   "water": {
+    "lt": "vanduo|vandens|vandenį",
+    "es": "agua",
+    "fr": "eau"
+   },
+   "coffee": {
+    "lt": "kava|kavos",
+    "es": "café",
+    "fr": "café"
+   },
+   "bread": {
+    "lt": "duona|duonos|duoną",
+    "es": "pan",
+    "fr": "pain"
+   }
+  },
+  "4": {
+   "what": {
+    "lt": "kas|ką",
+    "es": "qué",
+    "fr": "quoi|est-ce"
+   },
+   "where": {
+    "lt": "kur",
+    "es": "dónde",
+    "fr": "où"
+   },
+   "who": {
+    "lt": "kas",
+    "es": "quién",
+    "fr": "qui"
+   },
+   "how much": {
+    "lt": "kiek",
+    "es": "cuánto|cuesta",
+    "fr": "combien"
+   },
+   "station": {
+    "lt": "stotis|stoties|stotelė",
+    "es": "estación",
+    "fr": "gare"
+   },
+   "bus": {
+    "lt": "autobusas|autobusu",
+    "es": "camión|autobús",
+    "fr": "bus"
+   },
+   "ticket": {
+    "lt": "bilietas|bilietą|bilieto",
+    "es": "boleto",
+    "fr": "billet"
+   },
+   "toilet": {
+    "lt": "tualetas",
+    "es": "baño",
+    "fr": "toilettes"
+   },
+   "left": {
+    "lt": "kairėn|kairę",
+    "es": "izquierda",
+    "fr": "gauche"
+   },
+   "right": {
+    "lt": "dešinėn|dešinę",
+    "es": "derecha",
+    "fr": "droite"
+   },
+   "but": {
+    "lt": "bet",
+    "es": "pero",
+    "fr": "mais"
+   },
+   "because": {
+    "lt": "nes",
+    "es": "porque",
+    "fr": "parce"
+   }
+  },
+  "5": {
+   "today": {
+    "lt": "šiandien",
+    "es": "hoy",
+    "fr": "aujourdhui"
+   },
+   "tomorrow": {
+    "lt": "rytoj",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "Monday": {
+    "lt": "pirmadienis|pirmadienį",
+    "es": "lunes",
+    "fr": "lundi"
+   },
+   "o'clock": {
+    "lt": "valandą|valanda",
+    "es": "las",
+    "fr": "heure|heures"
+   },
+   "when": {
+    "lt": "kada",
+    "es": "cuándo",
+    "fr": "quand"
+   },
+   "going to": {
+    "lt": "eisiu|einu|einam|eiti",
+    "es": "voy|vamos",
+    "fr": "vais|va"
+   }
+  },
+  "6": {
+   "like": {
+    "lt": "patinka|mėgstu",
+    "es": "gusta",
+    "fr": "aime"
+   },
+   "eat": {
+    "lt": "valgau|valgyti",
+    "es": "como|comer",
+    "fr": "mange|manger"
+   },
+   "do": {
+    "lt": "darau|veiki",
+    "es": "hago|haces|hacer",
+    "fr": "fais|faites|faire"
+   },
+   "know": {
+    "lt": "žinau|moku",
+    "es": "sé|sabes|conozco",
+    "fr": "sais|connais"
+   },
+   "every day": {
+    "lt": "kasdien",
+    "es": "días|siempre",
+    "fr": "jours|toujours"
+   }
+  },
+  "7": {
+   "mother": {
+    "lt": "mama",
+    "es": "mamá|madre",
+    "fr": "mère|maman"
+   },
+   "father": {
+    "lt": "tėtis|tėvas",
+    "es": "papá|padre",
+    "fr": "père|papa"
+   },
+   "friend": {
+    "lt": "draugas|draugė",
+    "es": "amigo|amiga|amigos",
+    "fr": "ami|amie|amis"
+   },
+   "house": {
+    "lt": "namas|butas|namai",
+    "es": "casa",
+    "fr": "maison|appartement"
+   },
+   "big": {
+    "lt": "didelis|didelė",
+    "es": "grande",
+    "fr": "grand|grande"
+   },
+   "small": {
+    "lt": "mažas|maža",
+    "es": "pequeño|pequeña|chico|chica",
+    "fr": "petit|petite"
+   }
+  },
+  "8": {
+   "the bill": {
+    "lt": "sąskaitą",
+    "es": "cuenta",
+    "fr": "addition"
+   },
+   "menu": {
+    "lt": "meniu",
+    "es": "menú",
+    "fr": "menu|carte"
+   },
+   "jacket": {
+    "lt": "striukė|striukę|švarkas",
+    "es": "chamarra",
+    "fr": "veste|manteau"
+   },
+   "red": {
+    "lt": "raudona|raudonas",
+    "es": "rojo|roja",
+    "fr": "rouge"
+   },
+   "expensive": {
+    "lt": "brangu|brangus|brangi",
+    "es": "caro|cara",
+    "fr": "cher|chère"
+   }
+  },
+  "9": {
+   "yesterday": {
+    "lt": "vakar",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "was / went": {
+    "lt": "buvau|buvo",
+    "es": "fui|fue",
+    "fr": "allé|allée|suis"
+   },
+   "did": {
+    "lt": "dariau|padariau|veikei",
+    "es": "hice|hiciste|comí|trabajé",
+    "fr": "fait|mangé|vu"
+   }
+  },
+  "10": {
+   "hurts": {
+    "lt": "skauda",
+    "es": "duele",
+    "fr": "tête|ventre"
+   },
+   "doctor": {
+    "lt": "gydytojas|gydytojo|gydytoją",
+    "es": "doctor|doctora",
+    "fr": "médecin"
+   },
+   "lost": {
+    "lt": "pasiklydau",
+    "es": "perdido|perdida",
+    "fr": "perdu|perdue"
+   },
+   "cold": {
+    "lt": "šalta",
+    "es": "frío",
+    "fr": "froid"
+   },
+   "rain": {
+    "lt": "lyja|lietus",
+    "es": "llueve|lluvia",
+    "fr": "pleut|pluie"
+   }
+  }
  },
- "units": {"es": {"1": ["u0", "u1", "u21", "u901"], "2": ["u22", "u23"], "3": ["u25", "u32"], "4": ["u24", "u4", "u14", "u7", "u902", "u41", "u903"], "5": ["u2", "u5", "u33"], "6": ["u26", "u8"], "7": ["u6", "u30", "u29", "u31", "u904"], "8": ["u3", "u15", "u16", "u28"], "9": ["u18", "u34", "u35"], "10": ["u9", "u36"]}, "fr": {"1": ["u0", "u1", "u21", "u901"], "2": ["u8", "u9"], "3": ["u2", "u22"], "4": ["u10", "u6", "u15", "u3", "u25", "u902"], "5": ["u4", "u35", "u23"], "6": ["u11", "u7", "u20"], "7": ["u5", "u14", "u18", "u40", "u19", "u903"], "8": ["u12", "u13", "u16", "u17", "u904"], "9": ["u24", "u26"], "10": ["u34", "u29", "u36"]}, "lt": {"1": ["u1", "u21", "u901"], "2": ["u8", "u20"], "3": ["u33", "u3"], "4": ["u13", "u9", "u14", "u247", "u2", "u41", "u19"], "5": ["u7", "u23"], "6": ["u27", "u28", "u22", "u42"], "7": ["u4", "u25", "u32", "u30", "u31", "u244", "u246"], "8": ["u902", "u15", "u16", "u245", "u29", "u5"], "9": ["u24", "u26", "u35", "u36", "u37", "u34"], "10": ["u11", "u40", "u18"]}},
- "workshops": {"es": {"A1": "u31", "A1-shopping": "u28", "A1-home": "u904", "A1-travel": "u903", "A1-capstone": "u36", "A2": "u905", "A2-services": "u906", "A2-work": "u907", "A2-meals": "u908", "A2-capstone": "u96", "B1": "u909", "B1-housing": "u910", "B1-appointments": "u911", "B1-community": "u912", "B1-capstone": "u148", "B2-workplace": "u913", "B2-media": "u914", "B2": "u915", "B2-mobility": "u916", "B2-capstone": "u231", "C1": "u917", "C1-academic": "u918", "C1-culture": "u284", "C1-professional": "u301", "C1-capstone": "u319"}, "fr": {"A1-travel": "u902", "A1-home": "u903", "A1": "u19", "A1-shopping": "u904", "A1-capstone": "u36", "A2": "u50", "A2-services": "u905", "A2-meals": "u906", "A2-work": "u907", "A2-capstone": "u79", "B1": "u95", "B1-appointments": "u120", "B1-housing": "u108", "B1-community": "u132", "B1-capstone": "u136", "B2-media": "u908", "B2-mobility": "u909", "B2-workplace": "u193", "B2": "u188", "B2-capstone": "u181", "C1": "u910", "C1-culture": "u911", "C1-professional": "u289", "C1-academic": "u278", "C1-capstone": "u252"}, "lt": {"A1-travel": "u19", "A1": "u244", "A1-home": "u246", "A1-shopping": "u5", "A1-capstone": "u18", "A2": "u39", "A2-services": "u47", "A2-work": "u903", "A2-meals": "u904", "A2-capstone": "u59", "B1": "u905", "B1-appointments": "u76", "B1-housing": "u82", "B1-community": "u88", "B1-capstone": "u95", "B2": "u105", "B2-workplace": "u906", "B2-media": "u123", "B2-mobility": "u132", "B2-capstone": "u141", "C1": "u150", "C1-academic": "u159", "C1-culture": "u168", "C1-professional": "u907", "C1-capstone": "u186", "C2": "u231", "C2-science": "u191", "C2-literature": "u202", "C2-register": "u212", "C2-capstone": "u222"}}
+ "units": {
+  "es": {
+   "1": [
+    "u0",
+    "u1",
+    "u21",
+    "u901"
+   ],
+   "2": [
+    "u22",
+    "u23"
+   ],
+   "3": [
+    "u25",
+    "u32"
+   ],
+   "4": [
+    "u24",
+    "u4",
+    "u14",
+    "u7",
+    "u902",
+    "u41",
+    "u903"
+   ],
+   "5": [
+    "u2",
+    "u5",
+    "u33"
+   ],
+   "6": [
+    "u26",
+    "u8"
+   ],
+   "7": [
+    "u6",
+    "u30",
+    "u29",
+    "u31",
+    "u904"
+   ],
+   "8": [
+    "u3",
+    "u15",
+    "u16",
+    "u28"
+   ],
+   "9": [
+    "u18",
+    "u34",
+    "u35"
+   ],
+   "10": [
+    "u9",
+    "u36"
+   ]
+  },
+  "fr": {
+   "1": [
+    "u0",
+    "u1",
+    "u21",
+    "u901"
+   ],
+   "2": [
+    "u8",
+    "u9"
+   ],
+   "3": [
+    "u2",
+    "u22"
+   ],
+   "4": [
+    "u10",
+    "u6",
+    "u15",
+    "u3",
+    "u25",
+    "u902"
+   ],
+   "5": [
+    "u4",
+    "u35",
+    "u23"
+   ],
+   "6": [
+    "u11",
+    "u7",
+    "u20"
+   ],
+   "7": [
+    "u5",
+    "u14",
+    "u18",
+    "u40",
+    "u19",
+    "u903"
+   ],
+   "8": [
+    "u12",
+    "u13",
+    "u16",
+    "u17",
+    "u904"
+   ],
+   "9": [
+    "u24",
+    "u26"
+   ],
+   "10": [
+    "u34",
+    "u29",
+    "u36"
+   ]
+  },
+  "lt": {
+   "1": [
+    "u1",
+    "u21",
+    "u901"
+   ],
+   "2": [
+    "u8",
+    "u20"
+   ],
+   "3": [
+    "u33",
+    "u3"
+   ],
+   "4": [
+    "u13",
+    "u9",
+    "u14",
+    "u247",
+    "u2",
+    "u41",
+    "u19"
+   ],
+   "5": [
+    "u7",
+    "u23"
+   ],
+   "6": [
+    "u27",
+    "u28",
+    "u22",
+    "u42"
+   ],
+   "7": [
+    "u4",
+    "u25",
+    "u32",
+    "u30",
+    "u31",
+    "u244",
+    "u246"
+   ],
+   "8": [
+    "u902",
+    "u15",
+    "u16",
+    "u245",
+    "u29",
+    "u5"
+   ],
+   "9": [
+    "u24",
+    "u26",
+    "u35",
+    "u36",
+    "u37",
+    "u34"
+   ],
+   "10": [
+    "u11",
+    "u40",
+    "u18"
+   ]
+  }
+ },
+ "workshops": {
+  "es": {
+   "A1": "u31",
+   "A1-shopping": "u28",
+   "A1-home": "u904",
+   "A1-travel": "u903",
+   "A1-capstone": "u36",
+   "A2": "u905",
+   "A2-services": "u906",
+   "A2-work": "u907",
+   "A2-meals": "u908",
+   "A2-capstone": "u96",
+   "B1": "u909",
+   "B1-housing": "u910",
+   "B1-appointments": "u911",
+   "B1-community": "u912",
+   "B1-capstone": "u148",
+   "B2-workplace": "u913",
+   "B2-media": "u914",
+   "B2": "u915",
+   "B2-mobility": "u916",
+   "B2-capstone": "u231",
+   "C1": "u917",
+   "C1-academic": "u918",
+   "C1-culture": "u284",
+   "C1-professional": "u301",
+   "C1-capstone": "u319"
+  },
+  "fr": {
+   "A1-travel": "u902",
+   "A1-home": "u903",
+   "A1": "u19",
+   "A1-shopping": "u904",
+   "A1-capstone": "u36",
+   "A2": "u50",
+   "A2-services": "u905",
+   "A2-meals": "u906",
+   "A2-work": "u907",
+   "A2-capstone": "u79",
+   "B1": "u95",
+   "B1-appointments": "u120",
+   "B1-housing": "u108",
+   "B1-community": "u132",
+   "B1-capstone": "u136",
+   "B2-media": "u908",
+   "B2-mobility": "u909",
+   "B2-workplace": "u193",
+   "B2": "u188",
+   "B2-capstone": "u181",
+   "C1": "u910",
+   "C1-culture": "u911",
+   "C1-professional": "u289",
+   "C1-academic": "u278",
+   "C1-capstone": "u252"
+  },
+  "lt": {
+   "A1-travel": "u19",
+   "A1": "u244",
+   "A1-home": "u246",
+   "A1-shopping": "u5",
+   "A1-capstone": "u18",
+   "A2": "u39",
+   "A2-services": "u47",
+   "A2-work": "u903",
+   "A2-meals": "u904",
+   "A2-capstone": "u59",
+   "B1": "u905",
+   "B1-appointments": "u76",
+   "B1-housing": "u82",
+   "B1-community": "u88",
+   "B1-capstone": "u95",
+   "B2": "u105",
+   "B2-workplace": "u906",
+   "B2-media": "u123",
+   "B2-mobility": "u132",
+   "B2-capstone": "u141",
+   "C1": "u150",
+   "C1-academic": "u159",
+   "C1-culture": "u168",
+   "C1-professional": "u907",
+   "C1-capstone": "u186",
+   "C2": "u231",
+   "C2-science": "u191",
+   "C2-literature": "u202",
+   "C2-register": "u212",
+   "C2-capstone": "u222"
+  }
+ },
+ "readings": {
+  "lt": {
+   "u21": "lt-a1-r01",
+   "u901": "lt-a1-r20",
+   "u8": "lt-a1-r18",
+   "u20": "lt-a1-r10",
+   "u33": "lt-a1-r09",
+   "u3": "lt-a1-r04",
+   "u9": "lt-a1-r07",
+   "u2": "lt-a1-r15",
+   "u41": "lt-a1-r14",
+   "u19": "lt-a1-r03",
+   "u7": "lt-a1-r05",
+   "u23": "lt-a1-r08",
+   "u28": "lt-a1-r19",
+   "u22": "lt-a2-r02",
+   "u42": "lt-a1-r11",
+   "u4": "lt-a1-r16",
+   "u25": "lt-a1-r13",
+   "u32": "lt-a2-r22",
+   "u30": "lt-a1-r02",
+   "u31": "lt-a2-r04",
+   "u244": "lt-a1-r17",
+   "u29": "lt-a2-r13",
+   "u24": "lt-a2-r03",
+   "u26": "lt-a2-r06",
+   "u36": "lt-a2-r15",
+   "u37": "lt-a2-r08",
+   "u34": "lt-a2-r16",
+   "u11": "lt-a2-r19",
+   "u40": "lt-a2-r18",
+   "u18": "lt-a2-r05",
+   "u10": "lt-a2-r09",
+   "u17": "lt-a2-r10",
+   "u38": "lt-a2-r25",
+   "u39": "lt-a2-r17",
+   "u45": "lt-a2-r11",
+   "u46": "lt-a1-r12",
+   "u47": "lt-a2-r01",
+   "u48": "lt-a1-r06",
+   "u50": "lt-a2-r21",
+   "u56": "lt-a2-r07",
+   "u58": "lt-a2-r14",
+   "u59": "lt-b1-r03",
+   "u60": "lt-b1-r30",
+   "u63": "lt-a2-r12",
+   "u905": "lt-a2-r23",
+   "u70": "lt-b1-r16",
+   "u73": "lt-b1-r25",
+   "u74": "lt-b1-r13",
+   "u75": "lt-b1-r14",
+   "u79": "lt-b1-r28",
+   "u83": "lt-b1-r27",
+   "u84": "lt-b1-r10",
+   "u86": "lt-b1-r24",
+   "u91": "lt-b1-r01",
+   "u105": "lt-b1-r08",
+   "u906": "lt-b1-r07",
+   "u198": "lt-b1-r05"
+  },
+  "es": {
+   "u5": "es-a1-r07",
+   "u33": "es-a1-r08",
+   "u26": "es-a1-r11",
+   "u8": "es-a1-r15",
+   "u6": "es-a1-r02",
+   "u30": "es-a1-r01",
+   "u29": "es-a1-r16",
+   "u31": "es-a1-r13",
+   "u904": "es-a1-r09",
+   "u3": "es-a1-r03",
+   "u15": "es-a1-r10",
+   "u18": "es-a1-r17",
+   "u11": "es-a1-r12",
+   "u54": "es-a1-r14",
+   "u55": "es-a2-r07",
+   "u56": "es-a2-r01",
+   "u57": "es-a2-r20",
+   "u58": "es-b1-r11",
+   "u905": "es-a2-r14",
+   "u60": "es-a2-r19",
+   "u62": "es-a2-r06",
+   "u63": "es-a2-r04",
+   "u64": "es-a2-r05",
+   "u65": "es-b1-r03",
+   "u66": "es-a2-r12",
+   "u67": "es-b1-r15",
+   "u906": "es-a2-r03",
+   "u68": "es-a2-r02",
+   "u69": "es-a2-r08",
+   "u70": "es-a2-r13",
+   "u72": "es-b1-r18",
+   "u73": "es-a2-r25",
+   "u74": "es-a2-r24",
+   "u907": "es-b1-r27",
+   "u75": "es-b1-r01",
+   "u77": "es-a2-r22",
+   "u78": "es-b1-r25",
+   "u81": "es-a2-r10",
+   "u908": "es-a2-r17",
+   "u87": "es-a2-r18",
+   "u88": "es-a2-r16",
+   "u96": "es-a2-r21",
+   "u89": "es-a2-r23",
+   "u90": "es-b2-r09",
+   "u91": "es-b1-r22",
+   "u92": "es-a2-r09",
+   "u93": "es-b1-r29",
+   "u94": "es-b1-r23",
+   "u97": "es-b1-r30",
+   "u98": "es-b1-r06",
+   "u99": "es-b1-r20",
+   "u100": "es-b1-r24",
+   "u909": "es-b1-r02",
+   "u102": "es-b1-r17",
+   "u103": "es-b1-r16",
+   "u910": "es-b1-r05",
+   "u114": "es-b1-r07",
+   "u115": "es-b1-r04",
+   "u116": "es-b1-r21",
+   "u117": "es-b2-r18",
+   "u118": "es-b1-r28",
+   "u119": "es-b2-r12",
+   "u120": "es-b1-r14",
+   "u121": "es-b1-r09",
+   "u122": "es-b2-r14",
+   "u123": "es-b1-r19",
+   "u124": "es-b1-r12",
+   "u132": "es-b2-r07",
+   "u133": "es-a2-r11",
+   "u136": "es-b2-r17",
+   "u157": "es-a2-r15",
+   "u158": "es-b2-r24",
+   "u159": "es-b2-r15",
+   "u160": "es-b2-r22",
+   "u174": "es-b1-r08",
+   "u178": "es-b2-r19",
+   "u251": "es-a1-r06"
+  },
+  "fr": {
+   "u6": "fr-a1-r09",
+   "u15": "fr-a1-r04",
+   "u3": "fr-a1-r02",
+   "u902": "fr-a1-r14",
+   "u4": "fr-a1-r16",
+   "u20": "fr-a1-r05",
+   "u5": "fr-a1-r01",
+   "u14": "fr-a1-r13",
+   "u18": "fr-a1-r06",
+   "u40": "fr-a1-r17",
+   "u903": "fr-a1-r07",
+   "u17": "fr-a1-r08",
+   "u904": "fr-a1-r11",
+   "u24": "fr-a1-r15",
+   "u32": "fr-a2-r08",
+   "u42": "fr-a2-r11",
+   "u43": "fr-a1-r12",
+   "u44": "fr-a2-r13",
+   "u45": "fr-a2-r20",
+   "u46": "fr-a2-r25",
+   "u47": "fr-a2-r19",
+   "u48": "fr-a2-r21",
+   "u80": "fr-a2-r18",
+   "u64": "fr-a2-r06",
+   "u78": "fr-a2-r03",
+   "u55": "fr-a2-r15",
+   "u56": "fr-a2-r07",
+   "u905": "fr-b1-r26",
+   "u74": "fr-a2-r24",
+   "u52": "fr-a2-r10",
+   "u59": "fr-a2-r09",
+   "u72": "fr-a2-r23",
+   "u51": "fr-b1-r08",
+   "u62": "fr-a2-r16",
+   "u63": "fr-b1-r06",
+   "u906": "fr-a2-r05",
+   "u69": "fr-b1-r03",
+   "u907": "fr-a2-r12",
+   "u61": "fr-a1-r03",
+   "u65": "fr-b1-r13",
+   "u68": "fr-a2-r14",
+   "u76": "fr-b1-r28",
+   "u79": "fr-a2-r01",
+   "u81": "fr-b1-r02",
+   "u82": "fr-a2-r02",
+   "u139": "fr-a1-r10",
+   "u95": "fr-b1-r27",
+   "u99": "fr-a2-r17",
+   "u127": "fr-b1-r18",
+   "u90": "fr-b1-r05",
+   "u124": "fr-b2-r24",
+   "u140": "fr-b2-r05",
+   "u100": "fr-b1-r30",
+   "u91": "fr-b1-r01",
+   "u112": "fr-b1-r24",
+   "u120": "fr-b1-r23",
+   "u106": "fr-b1-r17",
+   "u143": "fr-a2-r04",
+   "u145": "fr-b1-r19",
+   "u149": "fr-b1-r09",
+   "u908": "fr-b2-r19",
+   "u909": "fr-b1-r22",
+   "u256": "fr-a2-r22"
+  }
+ }
 }
