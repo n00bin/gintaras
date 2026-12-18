@@ -1215,9 +1215,9 @@ details.tipcard.tipmore{padding-top:12px;padding-bottom:12px}details.tipcard.tip
 /* APP_RELEASE is the version people see (1.0, 1.0.1 for fixes, 1.1 for new features, 2.0 for big changes).
    APP_VERSION is the build number behind it: raise it by one with every release, together with SHELL in sw.js.
    Add each release to CHANGELOG.md. */
-const APP_RELEASE='3.241';
-const APP_VERSION=313;
-const WHATS_NEW='New: many units now end with a short reading made of the words you have just learned. The translator is gone, so Wordami stays about learning.';
+const APP_RELEASE='3.242';
+const APP_VERSION=314;
+const WHATS_NEW='New: French is open for testing (beta). Pick it from the country flag at the top; each language keeps its own progress. If a card looks or sounds wrong, tap Report a problem on it.';
 if(typeof document!=='undefined'){const v=document.getElementById('splash-v');if(v)v.textContent='Version '+APP_RELEASE;}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function norm(s){return s.toLowerCase().replace(/[.,!?;:"'¿¡]/g,'').replace(/\s+/g,' ').trim();}
@@ -1228,8 +1228,8 @@ const LANGS=[{code:'lt',en:'Lithuanian',label:'Lithuanian',own:'Lietuvių',flag:
   /* Planned next, in this order: the world's most spoken languages after English (the course language), Spanish and
      Lithuanian, by total speakers (Ethnologue 2025). planned: listed only, never picked, not even in preview (no course file
      yet). eta is an estimate: each starts once Lithuanian, then Spanish, are finished, about one a quarter. */
-  /* French moved to the front on 2026-12-15 (owner's decision): being built, so it opens with ?preview=1 only */
-  {code:'fr',en:'French',label:'French (France)',own:'Français',flag:'🇫🇷',ready:false,eta:'Jul 2027'},
+  /* French moved to the front on 2026-12-15 (owner's decision), open to everyone as a beta since 3.242. beta: can be picked, marked Beta */
+  {code:'fr',en:'French',label:'French (France)',own:'Français',flag:'🇫🇷',ready:true,beta:true},
   {code:'zh',en:'Chinese',label:'Chinese (Mandarin)',own:'中文',flag:'🇨🇳',ready:false,planned:true,eta:'Oct 2027'},
   {code:'hi',en:'Hindi',label:'Hindi',own:'हिन्दी',flag:'🇮🇳',ready:false,planned:true,eta:'Jan 2028'},
   {code:'ar',en:'Arabic',label:'Arabic',own:'العربية',flag:'🌍',ready:false,planned:true,eta:'Apr 2028'},
@@ -5457,12 +5457,12 @@ function pickLang(code){const l=LANGS.find(x=>x.code===code);if(!l||!langUsable(
   document.body.insertAdjacentHTML('beforeend','<div class="lang-switching" role="status"><div>'+mascot('think')+'<p>Switching to '+esc(l.en)+'…</p></div></div>');
   Promise.race([Promise.resolve(window.cloudFlush&&window.cloudFlush()).catch(()=>{}),new Promise(r=>setTimeout(r,1500))]).then(()=>{const next=new URL(location.href);if(next.searchParams.has('lang'))next.searchParams.set('lang',code);location.assign(next.href);});}
 function renderLangPick(){
-  const opts=LANGS.map(l=>'<option value="'+l.code+'"'+(l.code===LANG_CODE?' selected':'')+(langUsable(l)?'':' disabled')+'>'+esc(l.label+' · '+l.own)+(l.ready?'':LANG_PREVIEW&&!l.planned?' · preview':l.eta?' · coming soon (est. '+l.eta+')':' · coming soon')+'</option>').join('');
+  const opts=LANGS.map(l=>'<option value="'+l.code+'"'+(l.code===LANG_CODE?' selected':'')+(langUsable(l)?'':' disabled')+'>'+esc(l.label+' · '+l.own)+(l.ready?(l.beta?' · beta':''):LANG_PREVIEW&&!l.planned?' · preview':l.eta?' · coming soon (est. '+l.eta+')':' · coming soon')+'</option>').join('');
   const welcome=$('#lang-select-w');if(welcome){welcome.innerHTML=opts;welcome.onchange=()=>pickLang(welcome.value);}
   const flagPath=l=>'pics/'+[...l.flag].map(ch=>ch.codePointAt(0).toString(16)).join('-')+'.svg';
   const current=LANGS.find(l=>l.code===LANG_CODE),button=$('#btn-course-language'),dialog=$('#course-picker');
   $('#course-flag-image').src=flagPath(current);button.setAttribute('aria-label',current.label+' course. Change language');button.title=current.label+' · Change language';
-  $('#course-choices').innerHTML=LANGS.map(l=>'<li><button type="button" class="course-choice" data-course-language="'+l.code+'"'+(l.code===LANG_CODE?' aria-current="true"':'')+(langUsable(l)?'':' disabled')+'><img src="'+flagPath(l)+'" alt=""><span><strong>'+esc(l.label)+'</strong><small dir="auto">'+esc(l.own)+'</small></span><span class="course-status">'+(l.code===LANG_CODE?'Learning':l.ready?'':l.planned?'Coming soon<small>est. '+esc(l.eta)+'</small>':LANG_PREVIEW?'Preview':'Coming soon')+'</span></button></li>').join('');
+  $('#course-choices').innerHTML=LANGS.map(l=>'<li><button type="button" class="course-choice" data-course-language="'+l.code+'"'+(l.code===LANG_CODE?' aria-current="true"':'')+(langUsable(l)?'':' disabled')+'><img src="'+flagPath(l)+'" alt=""><span><strong>'+esc(l.label)+'</strong><small dir="auto">'+esc(l.own)+'</small></span><span class="course-status">'+(l.code===LANG_CODE?'Learning':l.ready?(l.beta?'Beta':''):l.planned?'Coming soon<small>est. '+esc(l.eta)+'</small>':LANG_PREVIEW?'Preview':'Coming soon')+'</span></button></li>').join('');
   button.onclick=()=>{dialog.showModal();button.setAttribute('aria-expanded','true');const r=button.getBoundingClientRect();dialog.style.left=Math.min(Math.max(12,r.left),Math.max(12,innerWidth-dialog.offsetWidth-12))+'px';dialog.style.top=Math.min(r.bottom+10,Math.max(12,innerHeight-dialog.offsetHeight-12))+'px';(dialog.querySelector('[aria-current="true"]')||dialog.querySelector('button')).focus();};
   $('#course-picker-close').onclick=()=>dialog.close();dialog.onclose=()=>button.setAttribute('aria-expanded','false');
   dialog.onclick=e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}};

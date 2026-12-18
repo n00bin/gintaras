@@ -306,8 +306,8 @@ window.addEventListener('online',()=>sendReports());
 /* Ten weekly leagues, each with two divisions (II, I): 20 steps, stored as profile.league 0-19.
    The database settles each week once: the top 3 move up a division if they reached their league's XP bar
    (the same for everyone, rising with the league); no XP means moving down. The app only shows where you stand and pays the amber. */
-const LEAGUES=[{lt:'Smėlis',es:'Arena',en:'Sand',icon:'🟫'},{lt:'Akmenėlis',es:'Piedra',en:'Pebble',icon:'🪨'},{lt:'Varis',es:'Cobre',en:'Copper',icon:'🟤'},{lt:'Gintaras',es:'Ámbar',en:'Amber',icon:'🟠'},{lt:'Sidabras',es:'Plata',en:'Silver',icon:'🥈'},
-  {lt:'Auksas',es:'Oro',en:'Gold',icon:'🥇'},{lt:'Krištolas',es:'Cristal',en:'Crystal',icon:'💎'},{lt:'Mėnulis',es:'Luna',en:'Moon',icon:'🌙'},{lt:'Žvaigždė',es:'Estrella',en:'Star',icon:'⭐'},{lt:'Saulė',es:'Sol',en:'Sun',icon:'☀️'}];
+const LEAGUES=[{lt:'Smėlis',es:'Arena',fr:'Sable',en:'Sand',icon:'🟫'},{lt:'Akmenėlis',es:'Piedra',fr:'Galet',en:'Pebble',icon:'🪨'},{lt:'Varis',es:'Cobre',fr:'Cuivre',en:'Copper',icon:'🟤'},{lt:'Gintaras',es:'Ámbar',fr:'Ambre',en:'Amber',icon:'🟠'},{lt:'Sidabras',es:'Plata',fr:'Argent',en:'Silver',icon:'🥈'},
+  {lt:'Auksas',es:'Oro',fr:'Or',en:'Gold',icon:'🥇'},{lt:'Krištolas',es:'Cristal',fr:'Cristal',en:'Crystal',icon:'💎'},{lt:'Mėnulis',es:'Luna',fr:'Lune',en:'Moon',icon:'🌙'},{lt:'Žvaigždė',es:'Estrella',fr:'Étoile',en:'Star',icon:'⭐'},{lt:'Saulė',es:'Sol',fr:'Soleil',en:'Sun',icon:'☀️'}];
 LEAGUES.forEach(L=>L.own=L[LC]||L.en);
 const DIVS=['II','I'],TOP=19,SUN=18;
 const stepOf=n=>Math.max(0,Math.min(TOP,n||0));
